@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T20:26:29.477115+00:00",
+ "updated": "2026-11-29T20:46:25.076842+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "Microsoft MSRC",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -309,7 +309,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 119,
+  "done": 120,
   "pending": 158,
   "unenriched": 74,
   "errors": [
@@ -339,6 +339,28 @@
    "enriched": true,
    "why": "Porque uma eventual quebra da encriptação teria consequências catastróficas para a segurança online global.",
    "todo": "Acompanhe os desenvolvimentos oficiais de segurança e mantenha uma postura de vigilância sobre a resiliência criptográfica da sua organização."
+  },
+  {
+   "id": "81aea015568fb652",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+   "published": "2026-11-29T18:15:41+00:00",
+   "title": "Defending against ARTEX with Microsoft Perception",
+   "summary": "A ferramenta ARTEX evoluiu rapidamente de um projeto open-source no GitHub para uma ameaça autónoma baseada em IA para testes de intrusão. O Microsoft Threat Intelligence detetou o seu uso por cibercriminosos, incluindo ataques direcionados ao setor financeiro associados ao Storm-0940. Para mitigar esta ameaça, a Microsoft introduziu o sistema Microsoft Perception, que automatiza fluxos de trabalho de segurança desde a análise de inteligência até às correções.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/image-61.webp",
+   "points": [
+    "ARTEX é uma ferramenta de IA autónoma para testes de intrusão que atua à velocidade da máquina.",
+    "A Microsoft detetou o abuso da ferramenta por cibercriminosos contra o setor financeiro.",
+    "O sistema Microsoft Perception utiliza agentes para automatizar a deteção e priorização de correções."
+   ],
+   "title_original": "Defending against ARTEX with Microsoft Perception",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite mitigar ameaças baseadas em IA que operam a uma velocidade impossível de acompanhar manualmente.",
+   "todo": "Utilize sistemas automatizados de inteligência de ameaças para detetar e responder rapidamente a exposições."
   },
   {
    "id": "7d3f6ab93bf12a19",
@@ -13759,28 +13781,6 @@
    "enriched": true,
    "why": "Anula a eficácia da encriptação de disco como barreira de segurança física em computadores portáteis.",
    "todo": "Mantenha o sistema operativo atualizado e desligue ou encerre completamente o computador em vez de usar apenas o modo de suspensão."
-  },
-  {
-   "id": "720ee136746742db",
-   "source": "Google Project Zero",
-   "region": "US",
-   "lang": "en",
-   "link": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
-   "published": "2026-11-23T08:00:00+00:00",
-   "title": "Endurecimento de processos do VirtualBox no Windows: A importância de um bit",
-   "summary": "Uma investigação efetuada ao Oracle VirtualBox no Windows revelou novos métodos para contornar os mecanismos de proteção de processos da ferramenta. O estudo focou-se na vulnerabilidade CVE-2026-87268, que combina uma funcionalidade do framework .NET com ganchos de carregador de DLL do VirtualBox. Esta falha permitiu contornar as verificações de segurança e carregar código arbitrário para dentro de um processo protegido.",
-   "image": null,
-   "points": [
-    "Identificados três novos bypasses de processos protegidos no VirtualBox.",
-    "A vulnerabilidade CVE-2026-87268 abusa do carregamento de assemblies do .NET.",
-    "Permite carregar código arbitrário para o processo protegido da máquina virtual."
-   ],
-   "title_original": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia falhas em mecanismos de proteção de processos que podem levar à execução de código não autorizado.",
-   "todo": "Mantenha o VirtualBox atualizado com os patches mais recentes fornecidos pela Oracle."
   }
  ]
 }

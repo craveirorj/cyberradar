@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T20:46:25.076842+00:00",
+ "updated": "2026-11-29T21:06:49.412587+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 5
+   "added": 4
   },
   {
    "source": "Microsoft MSRC",
@@ -184,7 +184,7 @@
   {
    "source": "Google Project Zero",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CrowdStrike Blog",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -310,13 +310,35 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 158,
+  "pending": 159,
   "unenriched": 74,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "29b054e24c462f45",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33556",
+   "published": "2026-11-29T20:58:27+00:00",
+   "title": "Ofuscador PHP com Backdoor Descoberto",
+   "summary": "Um investigador de segurança identificou um ofuscador de código PHP malicioso alojado num website de ferramentas. Esta ferramenta oculta código malicioso nos scripts enquanto aparenta servir apenas para proteger código legítimo. O impacto afeta programadores e sites que utilizem estas ferramentas online não verificadas. A descoberta alerta para os riscos de usar serviços web de terceiros para manipulação de código.",
+   "image": null,
+   "points": [
+    "Investigador encontrou um ofuscador PHP com funcionalidades ocultas.",
+    "A ferramenta disfarça código malicioso sob o pretexto de proteger scripts.",
+    "O impacto recai sobre sites e criadores que confiam em ferramentas web desconhecidas."
+   ],
+   "title_original": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Utilizar ferramentas de ofuscação de terceiros sem verificação pode introduzir backdoors graves nos seus servidores.",
+   "todo": "Evite utilizar serviços online desconhecidos para ofuscar código e valide sempre todas as ferramentas num ambiente de testes."
+  },
   {
    "id": "0afff1bd7381c891",
    "source": "CyberScoop",
@@ -355,9 +377,9 @@
     "A Microsoft detetou o abuso da ferramenta por cibercriminosos contra o setor financeiro.",
     "O sistema Microsoft Perception utiliza agentes para automatizar a deteção e priorização de correções."
    ],
-   "title_original": "Defending against ARTEX with Microsoft Perception",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite mitigar ameaças baseadas em IA que operam a uma velocidade impossível de acompanhar manualmente.",
    "todo": "Utilize sistemas automatizados de inteligência de ameaças para detetar e responder rapidamente a exposições."
@@ -13759,28 +13781,6 @@
    "enriched": true,
    "why": "Permite identificar ameaças em tempo real associadas ao uso e manipulação autónoma de agentes de IA.",
    "todo": "Ative a integração Security for AI para monitorizar e auditar pedidos e respostas de sistemas GenAI."
-  },
-  {
-   "id": "e973aa63d8e4dcf3",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/windows-11-falha-fastunlock-bitlocker-ecra-bloqueio-narrador/",
-   "published": "2026-11-23T08:00:00+00:00",
-   "title": "Windows 11 tem falha que ignora BitLocker com um simples atalho de teclado",
-   "summary": "Uma nova falha zero-day no Windows 11, designada por FastUnlock, permite contornar o ecrã de bloqueio e aceder a ficheiros protegidos pela encriptação BitLocker. O problema afeta o sistema operativo mesmo com os patches de novembro de 2026 aplicados e não requer a utilização de malware. Esta vulnerabilidade compromete a última linha de defesa física e digital de portáteis que caiam em mãos alheias.",
-   "image": null,
-   "points": [
-    "A falha zero-day FastUnlock afeta a segurança do Windows 11.",
-    "Permite ignorar o ecrã de bloqueio e aceder a dados protegidos pelo BitLocker.",
-    "Não necessita de malware e persiste com os patches de novembro de 2026 instalados."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Anula a eficácia da encriptação de disco como barreira de segurança física em computadores portáteis.",
-   "todo": "Mantenha o sistema operativo atualizado e desligue ou encerre completamente o computador em vez de usar apenas o modo de suspensão."
   }
  ]
 }

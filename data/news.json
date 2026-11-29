@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T10:46:57.998203+00:00",
+ "updated": "2026-11-29T11:06:46.171713+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -310,13 +310,36 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 155,
-  "unenriched": 72,
+  "pending": 156,
+  "unenriched": 73,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "fb796c9834d951e5",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+   "published": "2026-11-29T10:01:16+00:00",
+   "title": "NFS2ROOT: Falha de 12 anos no Linux NFS dá acesso root a atacantes",
+   "summary": "Uma falha crítica com 12 anos no servidor NFS do núcleo do Linux, identificada como CVE-2026-99362 e com uma pontuação CVSS de 9.8, permite que atacantes remotos obtenham privilégios de root sem necessidade de autenticação. A exploração ocorre quando um atacante reduz o tamanho da cache de respostas para zero, gerando um estouro de memória (heap overflow) que corrompe dados e coloca comandos na memória. O impacto afeta servidores de ficheiros, sistemas de armazenamento e nós do Kubernetes que utilizam a porta TCP 2049. A correção passa por verificar o tamanho do buffer antes de copiar a resposta.",
+   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/11/image-65.png?resize=1024%2C602&#038;ssl=1",
+   "points": [
+    "Alvo: Servidores NFS vulneráveis no núcleo do Linux na porta TCP 2049.",
+    "O quê: Falha CVE-2026-99362 permite estouro de memória na cache de respostas.",
+    "Como: Atacantes reduzem a cache para zero e enviam pedidos para executar código.",
+    "Impacto: Acesso remoto total com privilégios de root sem autenticação."
+   ],
+   "title_original": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham controlo total de sistemas afetados sem qualquer autenticação.",
+   "todo": "Atualize o núcleo do Linux e os pacotes do servidor NFS para aplicar a validação do tamanho do buffer."
+  },
   {
    "id": "bc881bfa77d3099e",
    "source": "Pplware Segurança",
@@ -13759,29 +13782,6 @@
    "enriched": true,
    "why": "Permite que os cibercriminosos enganem os consumidores muito antes do período oficial de compras, dificultando a deteção.",
    "todo": "Desconfie de promoções demasiado vantajosas em redes sociais e verifique sempre a autenticidade dos sites antes de efetuar compras."
-  },
-  {
-   "id": "708dbfd388db9c01",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/",
-   "published": "2026-11-23T05:30:49+00:00",
-   "title": "COBIT 7 adiciona cenários de risco de IA ao framework de governação da ISACA",
-   "summary": "A ISACA lançou o COBIT 7, a versão mais recente do seu framework de governação de tecnologias e informação. Esta atualização introduz recursos e ferramentas para ajudar as organizações a gerir novos riscos, incluindo os perigos associados à inteligência artificial. O objetivo é permitir que os profissionais alinhem as decisões tecnológicas com a estratégia empresarial e criem valor mensurável. A framework combina plataformas digitais intuitivas com orientações práticas para reforçar a segurança e a gestão de riscos.",
-   "image": null,
-   "points": [
-    "A ISACA lançou o COBIT 7 para a governação de tecnologias e informação.",
-    "O framework integra ferramentas para gerir riscos emergentes, incluindo a inteligência artificial.",
-    "Ajuda as organizações a alinhar a tecnologia com a estratégia empresarial.",
-    "Permite transformar tecnologia em valor mensurável de forma segura."
-   ],
-   "title_original": "COBIT 7 adds AI risk scenarios to ISACA’s governance framework",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite às organizações adaptarem a governação tecnológica aos novos desafios e riscos trazidos pela inteligência artificial.",
-   "todo": "Atualize os processos internos de governação de TI e adote as novas diretrizes do COBIT 7 para mitigar riscos de IA."
   }
  ]
 }

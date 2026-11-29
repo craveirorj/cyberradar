@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:08:55.497610+00:00",
+ "updated": "2026-11-29T10:27:25.952889+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 4
   },
   {
    "source": "DataBreaches.net",
@@ -310,14 +310,37 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 163,
-  "unenriched": 80,
+  "pending": 168,
+  "unenriched": 85,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+   "Expecting value: line 44 column 7 (char 4423)"
   ]
  },
  "items": [
+  {
+   "id": "bc881bfa77d3099e",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/inteligencia-artificial/o-que-e-o-artex-ia-open-source-acusada-de-estar-por-tras-de-ciberataques-a-cia-e-a-microsoft/",
+   "published": "2026-11-29T10:00:31+00:00",
+   "title": "O que é o Artex? IA open-source acusada de ciberataques à CIA e à Microsoft",
+   "summary": "O Artex é uma ferramenta de inteligência artificial open-source desenvolvida originalmente para testes de segurança. No entanto, tem sido utilizada por grupos de piratas informáticos para automatizar ciberataques. A Microsoft associou esta tecnologia a campanhas maliciosas contra centenas de organizações e ao ataque à cadeia de fornecimento da ConnectWise. O impacto traduz-se numa maior facilidade e velocidade na execução de ataques automatizados por parte de agentes maliciosos.",
+   "image": null,
+   "points": [
+    "Ferramenta: Artex, uma inteligência artificial open-source de pentest.",
+    "Atores: Grupos de hackers e a Microsoft (que detetou a associação).",
+    "O quê: Automatização de ataques a centenas de organizações e à ConnectWise.",
+    "Impacto: Facilita a execução rápida de ciberataques em grande escala."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra como ferramentas de IA legítimas podem ser instrumentalizadas por atacantes para escalar e automatizar ameaças.",
+   "todo": "Monitorize o tráfego de rede e utilize soluções de deteção comportamental para identificar tentativas de automatização de ataques nos seus sistemas."
+  },
   {
    "id": "c7cbc2a21f73753c",
    "source": "SANS ISC",
@@ -13760,29 +13783,6 @@
    "enriched": true,
    "why": "Permite às organizações adaptarem a governação tecnológica aos novos desafios e riscos trazidos pela inteligência artificial.",
    "todo": "Atualize os processos internos de governação de TI e adote as novas diretrizes do COBIT 7 para mitigar riscos de IA."
-  },
-  {
-   "id": "3f820b37d30aa112",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-since-september/5311547",
-   "published": "2026-11-23T04:39:19+00:00",
-   "title": "Google afirma que falha crítica no VMware da semana passada estava a ser explorada desde setembro",
-   "summary": "Um grupo de ameaças ligado à China, denominado ARMORY CASTLE, explorou ativamente a falha crítica CVE-2026-123890 no vCenter da VMware. Os atacantes utilizaram aplicações vulneráveis da BeyondTrust para aceder às redes e instalar a ferramenta de malware BONESAW. Esta ameaça permitiu aos intrusos contornar a autenticação multifator, falsificar tokens e extrair dados sensíveis dos sistemas ESXi. A investigação da Google revelou que o grupo já utilizava ferramentas semelhantes desde julho.",
-   "image": "https://image.theregister.com/?imageId=261387&width=800",
-   "points": [
-    "Grupo ARMORY CASTLE explorou a vulnerabilidade CVE-2026-123890 no VMware vCenter.",
-    "Invasores usaram eletrodomésticos remotos da BeyondTrust e malware BONESAW para o ataque.",
-    "O malware permitiu contornar a autenticação multifator e roubar dados dos sistemas.",
-    "A campanha maliciosa inclui várias ferramentas de reconhecimento e roubo de dados."
-   ],
-   "title_original": "Google claims last week’s critical VMware bug was under attack since September",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como agentes maliciosos sofisticados comprometem infraestruturas críticas através de falhas de autenticação em software de gestão.",
-   "todo": "Atualize imediatamente os produtos VMware afetados e aplique as correções de segurança disponibilizadas pelo fabricante."
   }
  ]
 }

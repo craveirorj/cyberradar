@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:09:05.880568+00:00",
+ "updated": "2026-11-30T07:28:58.017133+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 13
   },
   {
    "source": "Help Net Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -294,7 +294,7 @@
   {
    "source": "Troy Hunt",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Cyber Centre Canadá",
@@ -309,16 +309,38 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 153,
-  "unenriched": 75,
+  "done": 120,
+  "pending": 155,
+  "unenriched": 76,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "214cbe6b945e2489",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
+   "published": "2026-11-30T06:52:33+00:00",
+   "title": "Ataque ao Hex.pm expõe falha de 2016",
+   "summary": "O serviço de registo de pacotes Hex.pm sofreu um ataque que permitiu a execução remota de comandos nos seus servidores. A vulnerabilidade, identificada como CVE-2026-129514, existia desde 2016 e permitia o acesso não autorizado sem autenticação. Embora a empresa tenha bloqueado o tráfego e corrigido a falha rapidamente, não é possível descartar o roubo de dados sensíveis, como e-mails e chaves de API. Como medida de precaução, todos os utilizadores foram desconectados e as credenciais do sistema foram substituídas.",
+   "image": null,
+   "points": [
+    "Falha crítica (CVE-2026-129514) permitia execução remota de comandos.",
+    "Ataque explorou vulnerabilidade existente desde 2016.",
+    "Dados de utilizadores podem ter sido comprometidos.",
+    "Hex.pm forçou o logout de todos os utilizadores."
+   ],
+   "title_original": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração de uma vulnerabilidade com quase uma década destaca a importância da auditoria contínua de código legado.",
+   "todo": "Altere imediatamente a sua palavra-passe e rode as chaves de API utilizadas no serviço."
+  },
   {
    "id": "308363ee452f4cef",
    "source": "Help Net Security",
@@ -13757,29 +13779,6 @@
    "enriched": true,
    "why": "Importa porque o Badbox 3.0 afeta gravemente a integridade das redes e consome recursos através de fraudes massivas.",
    "todo": "Monitorize o tráfego de rede para detetar padrões anómalos de pedidos e mantenha todos os dispositivos e aplicações atualizados."
-  },
-  {
-   "id": "31afdc96e80bb016",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-   "published": "2026-11-23T09:11:56+00:00",
-   "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-   "summary": "Os investigadores de cibersegurança alertam para a exploração ativa de uma vulnerabilidade crítica numa biblioteca ASP.NET descontinuada chamada Idunno.AntiCsrf. O problema, registado como CVE-2026-131914 com uma pontuação CVSS de 9.3, afeta as versões 0.9.1.0 e 0.9.1 Beta. Esta falha permite a execução remota de código sem necessidade de autenticação. Como impacto, os atacantes conseguem comprometer sistemas que ainda utilizem esta biblioteca legada.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWv3LP9w9Iv-ZmqonS5mwf1jDE-lTLUcDPxCOvYn3RF87-n2epMtdhqH5xXf-bsIIyKXq6U9qU5T1OQ6_Y3VeytS0CCA4TLJtFDcfcHR-I2EHY3t2e94UPvppaaXG9jDQPj4wNwt6CdwQCmXm5uK16BAp5Fn12DmxUk-Wu5ZwPT2kPQFo37oxSeqc6hX7X/s1600/asp.net.jpg",
-   "points": [
-    "Foi detetada uma falha crítica na biblioteca ASP.NET Idunno.AntiCsrf.",
-    "A vulnerabilidade CVE-2026-131914 permite execução remota de código sem autenticação.",
-    "A falha tem sido ativamente explorada por cibercriminosos.",
-    "O impacto afeta as versões 0.9.1.0 e 0.9.1 Beta do software afetado."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a falha permite a execução remota de código sem autenticação e já está a ser explorada por atacantes.",
-   "todo": "Descontinue imediatamente o uso da biblioteca afetada Idunno.AntiCsrf."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:46:33.807712+00:00",
+ "updated": "2026-11-30T19:07:21.518672+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "The Record",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -310,13 +310,57 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 172,
-  "unenriched": 85,
+  "pending": 173,
+  "unenriched": 84,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "a4f4766283a1bc3c",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "published": "2026-11-30T18:55:41+00:00",
+   "title": "pCloud Afirma que Hackers Acederam a Dados Encriptados de Gestor de Passwords",
+   "summary": "A pCloud reportou que atacantes conseguiram visualizar endereços de correio eletrónico de utilizadores e uma cópia encriptada de dados do pCloud Pass. No entanto, as passwords mestras que protegem estes cofres digitais não foram comprometidas. O incidente expõe dados sensíveis de utilizadores, aumentando o risco de engenharia social.",
+   "image": null,
+   "points": [
+    "Atacantes visualizaram emails e dados encriptados do pCloud Pass.",
+    "As passwords mestras permaneceram a salvo e não foram acedidas.",
+    "A empresa revelou a brecha para alertar os utilizadores afetados."
+   ],
+   "title_original": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que os utilizadores saibam que os seus dados parciais foram expostos, embora as credenciais principais estejam seguras.",
+   "todo": "Fique atento a tentativas de phishing e altere a sua password mestra caso suspeite de atividade anómala."
+  },
+  {
+   "id": "465013a4cabfee2c",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/whatsapp-e-telegram-pedem-aos-usuarios-de-iphones-que-atualizem-o-ios-imediatamente/",
+   "published": "2026-11-30T18:50:00+00:00",
+   "title": "WhatsApp e Telegram pedem aos usuários de iPhones que atualizem o iOS imediatamente",
+   "summary": "O WhatsApp e o Telegram emitiram alertas urgentes para utilizadores com versões antigas do iOS atualizarem os seus iPhones. A medida surge devido a uma vulnerabilidade no sistema operativo que permite a infeção por malware capaz de roubar dados e controlar aplicações. Os atacantes conseguem explorar esta falha apenas ao fazer com que a vítima visite um site infetado, sem necessidade de descarregar ficheiros.",
+   "image": "https://www.estadao.com.br/resizer/v2/P6FBNFHNJZDEBKKBXK7QCM2CWA.jpeg?quality=80&auth=91db26d65dbf321438763a7457206757358e03fb6d77bca3cd2119a1c8fa8f3b&width=1150",
+   "points": [
+    "O CEO do Telegram e o WhatsApp alertaram para ataques em larga escala no iOS.",
+    "Um malware explora falhas antigas do sistema operativo através de sites maliciosos.",
+    "Basta visitar uma página web infetada para comprometer o dispositivo e as aplicações."
+   ],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": true,
+   "why": "Protege os utilizadores contra ataques automatizados que exploram vulnerabilidades críticas em sistemas desatualizados.",
+   "todo": "Atualize o iOS do seu iPhone para a versão mais recente imediatamente."
+  },
   {
    "id": "fe5e955290a45ae5",
    "source": "SecurityWeek",
@@ -333,9 +377,9 @@
     "Quem: Utilizadores não autenticados.",
     "Impacto: Acesso não autorizado e controlo do servidor."
    ],
-   "title_original": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite que atacantes externos assumam o controlo total de servidores vulneráveis sem necessidade de credenciais.",
    "todo": "Atualize o Cacti para a versão mais recente que corrige a falha de injeção de SQL e restrinja o acesso aos servidores."
@@ -379,9 +423,9 @@
     "Como: Comprometimento de contas e processos financeiros.",
     "Impacto: Exposição de dados de utilizadores e pedidos de redefinição de palavra-passe."
    ],
-   "title_original": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como os atacantes utilizam ferramentas modernas de IA para comprometer plataformas educativas e financeiras sensíveis.",
    "todo": "Monitore tentativas suspeitas de redefinição de credenciais e reforce a autenticação multifator nos sistemas."
@@ -13754,51 +13798,6 @@
    "enriched": true,
    "why": "Permite que atacantes mantenham acessos furtivos em redes infetadas sem serem detetados por defesas tradicionais.",
    "todo": "Monitorize o tráfego de rede e valide a integridade de ferramentas VPN para detetar comportamentos anómalos."
-  },
-  {
-   "id": "c23cd2a7d9a6c495",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/crowdstrike-zscaler",
-   "published": "2026-11-23T17:14:00+00:00",
-   "title": "CrowdStrike vai comprar a Zscaler por 43,9 mil milhões de dólares",
-   "summary": "A empresa de cibersegurança CrowdStrike planeia adquirir a Zscaler por um valor avultado. A transação visa criar uma empresa focada em segurança e IA. O objetivo estratégico é posicionar a organização na área da segurança para inteligência artificial.",
-   "image": "https://cms.therecord.media/uploads/zscaler_sign_d3fa4be7dd.jpg",
-   "points": [
-    "Quem: CrowdStrike e Zscaler.",
-    "O quê: Anúncio de compra da Zscaler pela CrowdStrike por 43,9 mil milhões de dólares.",
-    "Impacto: Criação de uma grande empresa focada em segurança e IA."
-   ],
-   "title_original": "CrowdStrike to purchase Zscaler for $43.9 billion",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Representa uma consolidação massiva no setor tecnológico, unindo capacidades de segurança e IA.",
-   "todo": ""
-  },
-  {
-   "id": "150147ab1470bb5d",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/23/bulgaria-evicts-cyber-snoops-who-lurked-inside-government-networks-for-5-years/5311629",
-   "published": "2026-11-23T17:01:00+00:00",
-   "title": "Bulgária expulsa espiões cibernéticos que estiveram em redes governamentais durante 5 anos",
-   "summary": "A Bulgária desmantelou uma operação de ciberespionagem que manteve acesso a redes governamentais durante cinco anos. Os atacantes descarregaram mais de 130 GB de dados, correspondentes a milhões de páginas de informação sensível. A intrusão prolongou-se porque os sistemas de proteção anteriores não funcionavam de forma integrada, tendo sido detetada apenas com a implementação de um novo sistema nacional.",
-   "image": "https://image.theregister.com/?imageId=256287&width=800",
-   "points": [
-    "Quem: Governo da Bulgária e atacantes não identificados.",
-    "O quê: Infiltração em redes governamentais durante cinco anos com roubo de dados.",
-    "Impacto: Mais de 130 GB de dados descarregados de instituições do Estado.",
-    "Como: A deteção só foi possível graças à implementação de um novo sistema nacional de cibersegurança."
-   ],
-   "title_original": "Bulgaria evicts cyber snoops who lurked inside government networks for 5 years",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o perigo de intrusões prolongadas em infraestruturas estatais devido a deficiências de integração na segurança.",
-   "todo": "Integre as ferramentas de proteção numa arquitetura unificada para garantir visibilidade total sobre a rede."
   }
  ]
 }

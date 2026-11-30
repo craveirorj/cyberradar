@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:06:33.141238+00:00",
+ "updated": "2026-11-30T09:25:44.285263+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,16 +309,39 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 96,
-  "pending": 176,
-  "unenriched": 103,
+  "done": 36,
+  "pending": 237,
+  "unenriched": 163,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting property name enclosed in double quotes: line 114 column 5 (char 11009)",
-   "Expecting property name enclosed in double quotes: line 149 column 5 (char 14022)"
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "3d03f6e1f1f97805",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
+   "published": "2026-11-30T09:20:00+00:00",
+   "title": "New Balance Japão revela incidente de cibersegurança que afeta clientes da loja online",
+   "summary": "A New Balance Japan sofreu uma violação na cadeia de abastecimento que comprometeu os dados de 3,7 milhões de registos. O incidente afetou diretamente os clientes da loja online da marca no país. A empresa revelou publicamente o sucedido após a deteção da falha.",
+   "image": null,
+   "points": [
+    "Quem: New Balance Japan e clientes da loja online.",
+    "O quê: Violação na cadeia de abastecimento com exposição de dados.",
+    "Impacto: 3,7 milhões de registos de utilizadores afetados.",
+    "Como: Incidente de cibersegurança na infraestrutura digital."
+   ],
+   "title_original": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como grandes marcas e respetivas cadeias de abastecimento são alvos vulneráveis a roubos massivos de dados de clientes.",
+   "todo": "Monitorize extratos bancários e alertas de segurança associados às suas contas de e-commerce."
+  },
   {
    "id": "5d885b0f565e29e0",
    "source": "BleepingComputer",
@@ -326,15 +349,21 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
    "published": "2026-11-30T08:53:56+00:00",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "title": "Violação de dados na easyDNS expõe informações pessoais de clientes e chaves AWS",
+   "summary": "A registadora de domínios canadiana easyDNS foi alvo de um ataque após uma intrusão na respetiva conta da Amazon Web Services (AWS) na semana passada. Os atacantes conseguiram roubar informações pessoais de alguns clientes e chaves de acesso da AWS. A empresa confirmou a exposição de dados na sequência do incidente.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: A empresa easyDNS e os seus clientes.",
+    "O quê: Roubo de dados pessoais e chaves AWS através de acesso não autorizado.",
+    "Como: Infiltração na conta AWS da empresa registadora.",
+    "Impacto: Exposição de informações sensíveis de utilizadores e credenciais técnicas."
+   ],
+   "title_original": "easyDNS data breach exposes customer personal info, AWS keys",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o risco crítico associado à segurança das contas de serviços de computação em cloud de empresas fornecedoras.",
+   "todo": "Utilize autenticação multifator rigorosa em todas as contas de serviços em nuvem e altere credenciais comprometidas de imediato."
   },
   {
    "id": "53c93a9854fb470c",
@@ -343,15 +372,21 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
    "published": "2026-11-30T08:51:11+00:00",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+   "title": "Malware Android visa 182 bancos e usa IA para encontrar vítimas com mais dinheiro",
+   "summary": "Pesquisadores de cibersegurança descobriram o malware comercial Godfather Tech, focado em dispositivos Android. A ameaça foi criada para fingir ser aplicações de 182 bancos e 38 plataformas de criptomoedas e pagamentos em 56 países. Os criadores utilizaram inteligência artificial para identificar as vítimas com maior capacidade financeira.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Investigadores de cibersegurança e criadores do malware Godfather Tech.",
+    "O quê: Descoberta de software malicioso para Android focado em roubo bancário e criptomoedas.",
+    "Como: Utilização de IA para selecionar alvos com mais fundos e imitação de centenas de instituições.",
+    "Impacto: Ameaça a utilizadores de 56 países e dezenas de plataformas financeiras."
+   ],
+   "title_original": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote"
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a evolução do cibercrime através do uso de inteligência artificial para maximizar lucros ilícitos no mobile banking.",
+   "todo": "Descarregue aplicações apenas das lojas oficiais e utilize soluções de segurança fidedignas no seu telemóvel."
   },
   {
    "id": "89ed680d47a6a72c",
@@ -13749,28 +13784,6 @@
    "enriched": true,
    "why": "Mostra como ferramentas legítimas de testes de intrusão baseadas em IA podem ser instrumentalizadas por atacantes para campanhas automatizadas.",
    "todo": "Monitorize o tráfego de rede para detetar padrões anómalos de sondagem e mantenha todo o software médico e de infraestrutura devidamente atualizado."
-  },
-  {
-   "id": "e561a4b35863f029",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/",
-   "published": "2026-11-23T10:45:00+00:00",
-   "title": "Cleverbridge Confirma Roubo de Dados de Cartões de Pagamento de Clientes",
-   "summary": "A empresa Cleverbridge confirmou que sofreu uma violação de segurança que resultou no roubo de dados de cartões de pagamento dos seus clientes. A informação comprometida inclui números de cartões e respetivos códigos de segurança que estavam armazenados na plataforma. Como resultado direto desta exposição, os utilizadores afetados enfrentam agora um risco imediato de fraude financeira. A confirmação surge após relatórios indicarem o rouuo destes dados sensíveis.",
-   "image": null,
-   "points": [
-    "Cleverbridge confirmou uma violação de dados de cartões de pagamento.",
-    "Informação roubada inclui números de cartões e códigos de segurança.",
-    "Utilizadores afetados enfrentam um risco imediato de fraude."
-   ],
-   "title_original": "Cleverbridge Confirms Customers’ Payment Card Data Breached",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Exposição direta de credenciais financeiras coloca utilizadores em risco iminente de transações fraudulentas.",
-   "todo": "Monitorize regularmente os extratos bancários e desative ou substitua os cartões associados a plataformas de pagamento vulneráveis."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:07:34.595092+00:00",
+ "updated": "2026-11-30T06:26:34.607147+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -310,7 +310,7 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 159,
+  "pending": 158,
   "unenriched": 78,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
@@ -339,6 +339,28 @@
    "enriched": true,
    "why": "A crise atual força os líderes de segurança a evoluírem as suas estratégias para enfrentar ameaças modernas.",
    "todo": "Foque-se na resiliência e na adaptação proativa em vez de reagir apenas às crises imediatas."
+  },
+  {
+   "id": "3d5994da4325ada8",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "published": "2026-11-30T05:46:07+00:00",
+   "title": "Falha Crítica de TLS no Erlang/OTP Poderia Permitir que Atacantes Se Fizessem Passar por Servidores e Interceptassem Tráfego Encriptado",
+   "summary": "Foi descoberta uma vulnerabilidade de segurança crítica na implementação de SSH do Erlang/Open Telecom Platform (OTP), identificada como CVE-2026-124286 e com uma pontuação CVSS de 9,1. Um atacante pode explorar esta falha para se fazer passar por um servidor HTTPS/TLS legítimo e intercetar comunicações encriptadas. A falha afeta clientes Erlang/OTP configurados com autenticação total de servidor durante uma ligação TLS 1.2.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+   "points": [
+    "Vulnerabilidade grave (CVE-2026-124286) descoberta no Erlang/Open Telecom Platform (OTP).",
+    "Permite a um atacante fingir ser um servidor legítimo e intercetar tráfego encriptado.",
+    "Afeta clientes Erlang/OTP configurados com autenticação completa de servidor."
+   ],
+   "title_original": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atores maliciosos intersetem dados encriptados confidenciais fingindo ser servidores legítimos.",
+   "todo": "Atualize o Erlang/OTP assim que o fornecedor disponibilizar patches de correção para a falha."
   },
   {
    "id": "f2a82614b2cb2473",
@@ -13757,28 +13779,6 @@
    "enriched": true,
    "why": "Importa porque a falha permite a execução remota de código sem autenticação e já está a ser explorada por atacantes.",
    "todo": "Descontinue imediatamente o uso da biblioteca afetada Idunno.AntiCsrf."
-  },
-  {
-   "id": "d0dd2916cf583a59",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-printing-issues-after-kb5132043-windows-hotpatch/",
-   "published": "2026-11-23T09:11:15+00:00",
-   "title": "Microsoft confirms Windows printing issues affecting Forcepoint users",
-   "summary": "A Microsoft confirmou problemas de impressão em sistemas que utilizam o software Forcepoint DLP, após a instalação do hotpatch KB5132043 do Windows 11 lançado em novembro de 2026. A falha afeta o funcionamento normal da impressão nestes dispositivos corporativos. O impacto restringe-se aos utilizadores que combinam o sistema operativo da Microsoft com a solução da Forcepoint.",
-   "image": null,
-   "points": [
-    "A Microsoft confirmou problemas de impressão no Windows 11.",
-    "A falha afeta sistemas com o software Forcepoint DLP instalado.",
-    "O problema surgiu após a aplicação do hotpatch KB5132043 de novembro de 2026."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Afeta a capacidade de impressão em computadores empresariais que utilizam software de segurança específico.",
-   "todo": "Acompanhe os comunicados da Microsoft para obter uma correção oficial para o hotpatch afetado."
   }
  ]
 }

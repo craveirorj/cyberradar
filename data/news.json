@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:46:29.464756+00:00",
+ "updated": "2026-11-30T14:07:49.839635+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -179,7 +179,7 @@
   {
    "source": "Google Threat Intelligence",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Google Project Zero",
@@ -194,7 +194,7 @@
   {
    "source": "SentinelLabs",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Elastic Security Labs",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 12
+   "added": 13
   },
   {
    "source": "The Register Security",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 13
+   "added": 14
   },
   {
    "source": "ACSC Austrália",
@@ -310,14 +310,59 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 177,
-  "unenriched": 96,
+  "pending": 176,
+  "unenriched": 94,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting value: line 71 column 7 (char 6679)"
+   "Expecting property name enclosed in double quotes: line 19 column 5 (char 2281)"
   ]
  },
  "items": [
+  {
+   "id": "f84a511b8e6ad891",
+   "source": "SentinelLabs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+   "published": "2026-11-30T14:00:00+00:00",
+   "title": "Agentes LLM Cegantes: Ferramenta Open-Source visa derrotar a engenharia inversa assistida por IA",
+   "summary": "Ferramentas concebidas para bloquear a engenharia inversa assistida por inteligência artificial estão agora disponíveis de forma gratuita. A SentinelLABS analisou o BLA (Blind LLM Agents), um ofuscador open-source apresentado como proteção de propriedade intelectual. A análise revelou que o BLA abriga armadilhas de exaustão de analisadores e foi detetado em ficheiros suspeitos, incluindo instaladores de extensões de browser associados ao toolkit bancário KREMLIN. Embora o BLA abrande o trabalho dos analistas, os fluxos de trabalho assistidos por IA conseguiram recuperar o comportamento principal do malware.",
+   "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg",
+   "points": [
+    "SentinelLABS analisou a ferramenta open-source BLA de proteção de propriedade intelectual.",
+    "Foram detetados ficheiros modificados e instaladores ligados ao malware KREMLIN.",
+    "A ferramenta usa armadilhas para esgotar os analisadores e dificultar a IA.",
+    "O impacto inclui a desaceleração da análise de malware, embora não impeça a recuperação."
+   ],
+   "title_original": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ferramentas de ofuscação baseadas em IA estão a evoluir para dificultar o trabalho dos analistas de cibersegurança.",
+   "todo": "Utilize ferramentas de análise preparadas para lidar com táticas de exaustão de analisadores e orçamento de tokens."
+  },
+  {
+   "id": "4de0291cd7ca7ce3",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/japan-jera-cyberattack-energy",
+   "published": "2026-11-30T13:30:00+00:00",
+   "title": "Empresa de energia japonesa JERA afirma ter sofrido um ciberataque",
+   "summary": "A JERA, a maior empresa de geração de energia do Japão, anunciou publicamente que foi alvo de um incidente de cibersegurança. Uma entidade não autorizada conseguiu aceder aos sistemas informáticos da companhia. O acontecimento coloca em destaque os riscos enfrentados pelas infraestruturas críticas no setor energético.",
+   "image": "https://cms.therecord.media/uploads/JERA_thermal_plant_8135922d11.jpg",
+   "points": [
+    "A JERA, maior geradora de energia do Japão, sofreu um acesso não autorizado.",
+    "Entidades externas acederam aos sistemas informáticos da empresa.",
+    "O incidente afeta uma infraestrutura crítica do setor energético."
+   ],
+   "title_original": "Japan’s JERA power company says it was hacked",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a vulnerabilidade contínua das infraestruturas críticas e empresas de energia a acessos não autorizados.",
+   "todo": "Reforce a monitorização de acessos e implemente controlos rigorosos de autenticação em redes industriais e corporativas."
+  },
   {
    "id": "9f0ae831b308f0d2",
    "source": "Pplware Segurança",
@@ -403,9 +448,9 @@
     "Foram afetados dados de faturação de 190.000 clientes.",
     "O incidente ocorreu e foi travado a 19 de novembro."
    ],
-   "title_original": "Buda crypto exchange says hacker accessed 190K customers’ data by guessing a password",
+   "title_original": null,
    "category": "Ataque/APT",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Alerta para os perigos do uso de palavras-passe fracas em plataformas administrativas e de contabilidade com dados de clientes.",
    "todo": "Implemente autenticação multifator (MFA) em todas as contas e utilize palavras-passe fortes e exclusivas."
@@ -13743,50 +13788,6 @@
    "enriched": true,
    "why": "Importa porque representa uma enorme fuga de dados pessoais de milhões de consumidores.",
    "todo": "Monitore contas associadas e comunique rapidamente com os clientes caso os seus dados tenham sido expostos."
-  },
-  {
-   "id": "a5e2f5470ca2f664",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/noticias/internet/artigos/comissao-europeia-suspeita-que-hackers-apoiados-pela-china-estao-por-tras-do-ciberataque-em-curso/",
-   "published": "2026-11-23T14:13:07+00:00",
-   "title": "Comissão Europeia suspeita que hackers apoiados pela China estão por trás do ciberataque em curso",
-   "summary": "Vários sistemas da Comissão Europeia foram alvo de um ciberataque que ainda não foi totalmente contido após cerca de um mês. Verificou-se a primeira fuga confirmada de dados pessoais, afetando utilizadores da plataforma EU Academy. Como medida de precaução, o site afetado foi retirado temporariamente do ar.",
-   "image": null,
-   "points": [
-    "A Comissão Europeia sofreu um ciberataque prolongado e ainda não contido.",
-    "Existe a suspeita de envolvimento de hackers apoiados pela China.",
-    "O site da EU Academy foi retirado do ar devido a uma fuga de dados."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque compromete a segurança de plataformas institucionais e dados de utilizadores da UE.",
-   "todo": "Suspenda serviços afetados e reforce a monitorização de acessos em plataformas institucionais."
-  },
-  {
-   "id": "828536289363d134",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/off-prem/2026/11/23/everything-going-down-at-once-wasnt-evidence-of-a-conspiracy-but-the-truth-may-be-scarier/5311458",
-   "published": "2026-11-23T14:04:00+00:00",
-   "title": "Tudo a ir abaixo ao mesmo tempo não era prova de conspiração – mas a verdade pode ser mais assustadora",
-   "summary": "Várias plataformas tecnológicas e de infraestrutura enfrentaram falhas graves e simultâneas a nível global. Especialistas discutem que a causa não se deve a ataques de Estados estrangeiros nem unicamente a IA. O problema real reside na fragilidade estrutural das tecnologias essenciais modernas, comparadas a soluções precárias.",
-   "image": "https://image.theregister.com/?imageId=5309241&width=800",
-   "points": [
-    "Várias infraestruturas tecnológicas sofreram falhas globais simultâneas.",
-    "As interrupções não foram causadas por IA ou ataques estatais maliciosos.",
-    "Especialistas apontam a fragilidade estrutural da tecnologia atual como a verdadeira causa."
-   ],
-   "title_original": "Everything going down at once wasn't evidence of a conspiracy – but the truth may be scarier",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe a fragilidade sistémica das infraestruturas tecnológicas globais de que dependemos.",
-   "todo": "Diversifique fornecedores e crie redundâncias robustas para mitigar falhas generalizadas de sistemas."
   }
  ]
 }

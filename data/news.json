@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:26:09.690769+00:00",
+ "updated": "2026-11-30T18:46:33.807712+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "The Record",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 8
+   "added": 7
   },
   {
    "source": "Schneier on Security",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 5
+   "added": 6
   },
   {
    "source": "Cisco Talos",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,15 +309,83 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 182,
-  "unenriched": 95,
+  "done": 120,
+  "pending": 172,
+  "unenriched": 85,
   "errors": [
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting property name enclosed in double quotes: line 11 column 5 (char 701)"
+   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "fe5e955290a45ae5",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "published": "2026-11-30T18:38:45+00:00",
+   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "summary": "Uma vulnerabilidade de injeção de SQL no Cacti foi ativamente explorada em ataques recentes. Esta falha, conhecida como '4HTTP2SHELL', permite que utilizadores não autenticados executem comandos diretamente no servidor afetado. O incidente representa um risco crítico para a integridade e segurança dos sistemas vulneráveis.",
+   "image": null,
+   "points": [
+    "Alvo: Servidores Cacti vulneráveis.",
+    "O quê: Injeção de SQL permitia execução de comandos.",
+    "Quem: Utilizadores não autenticados.",
+    "Impacto: Acesso não autorizado e controlo do servidor."
+   ],
+   "title_original": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes externos assumam o controlo total de servidores vulneráveis sem necessidade de credenciais.",
+   "todo": "Atualize o Cacti para a versão mais recente que corrige a falha de injeção de SQL e restrinja o acesso aos servidores."
+  },
+  {
+   "id": "d3028c21fa923770",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+   "published": "2026-11-30T18:35:27+00:00",
+   "title": "Anthropic adia novo modelo de fronteira por seis semanas para reforçar a segurança",
+   "summary": "A Anthropic anunciou um atraso de seis semanas no lançamento do seu novo modelo de IA para implementar medidas de segurança adicionais. O CEO Dario Amodei referiu que a pausa visa evitar utilizações indevidas, como ações não autorizadas ou hacking. A empresa também integrou avaliadores terceiros para testar rigorosamente os sistemas.",
+   "image": null,
+   "points": [
+    "Quem: A empresa de IA Anthropic.",
+    "O quê: Atraso de seis semanas no lançamento de um modelo de IA.",
+    "Como: Implementação de novas defesas e avaliadores externos.",
+    "Impacto: Prevenção de uso malicioso e aumento da segurança."
+   ],
+   "title_original": "Anthropic announces six-week delay for latest frontier model to address security",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a necessidade urgente de mitigar riscos de segurança e uso indevido antes de disponibilizar modelos de IA avançados.",
+   "todo": "Acompanhe as diretrizes de segurança dos fornecedores de IA e reforce a monitorização interna das ferramentas implementadas."
+  },
+  {
+   "id": "7813c8af0ad22a07",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "published": "2026-11-30T18:27:07+00:00",
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "summary": "Os sistemas do College Board, administrador do SAT, foram comprometidos num ataque auxiliado por inteligência artificial. Os atacantes conseguiram aceder a plataformas utilizadas para a criação de contas e submissão de candidaturas a ajuda financeira. Além disso, foram iniciados reinícios de palavra-passe em vários casos.",
+   "image": null,
+   "points": [
+    "Alvo: Sistemas do College Board.",
+    "O quê: Acesso não autorizado através de um ataque assistido por IA.",
+    "Como: Comprometimento de contas e processos financeiros.",
+    "Impacto: Exposição de dados de utilizadores e pedidos de redefinição de palavra-passe."
+   ],
+   "title_original": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes utilizam ferramentas modernas de IA para comprometer plataformas educativas e financeiras sensíveis.",
+   "todo": "Monitore tentativas suspeitas de redefinição de credenciais e reforce a autenticação multifator nos sistemas."
+  },
   {
    "id": "a62b95fca48fd8ec",
    "source": "WIRED Security",
@@ -13731,72 +13799,6 @@
    "enriched": true,
    "why": "Evidencia o perigo de intrusões prolongadas em infraestruturas estatais devido a deficiências de integração na segurança.",
    "todo": "Integre as ferramentas de proteção numa arquitetura unificada para garantir visibilidade total sobre a rede."
-  },
-  {
-   "id": "58827c77fb83a03c",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/splitsecure-launches-new-access-control-architecture-for-humans-and-ai-agents/",
-   "published": "2026-11-23T17:00:07+00:00",
-   "title": "SplitSecure lança nova arquitetura de controlo de acessos para humanos e agentes de IA",
-   "summary": "A empresa SplitSecure anunciou o lançamento de uma nova arquitetura de controlo de acessos a partir de São Francisco. A solução destina-se a gerir permissões tanto para utilizadores humanos como para agentes de inteligência artificial. O anúncio foi divulgado através de uma plataforma de notícias de cibersegurança.",
-   "image": null,
-   "points": [
-    "Quem: SplitSecure.",
-    "O quê: Lançamento de uma nova arquitetura de controlo de acessos.",
-    "Alvo: Humanos e agentes de IA."
-   ],
-   "title_original": "SplitSecure Launches New Access Control Architecture for Humans and AI Agents",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Oferece novos métodos de gestão de acessos num cenário onde a IA assume papéis operacionais nas empresas.",
-   "todo": "Reveja as políticas de controlo de acessos para incluir de forma segura identidades automatizadas e agentes de IA."
-  },
-  {
-   "id": "4cf6189c290c29f8",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/",
-   "published": "2026-11-23T16:59:03+00:00",
-   "title": "Kirsten Davies vai ser nomeada diretora cibernética nacional e Jay Clayton assume cargo interino",
-   "summary": "O presidente Donald Trump vai nomear Kirsten Davies para o cargo permanente de diretora cibernética nacional. Até à confirmação oficial, a função interina será assumida por Jay Clayton, diretor de inteligência nacional. A decisão surge após alterações recentes na liderança federal na sequência de movimentações políticas.",
-   "image": null,
-   "points": [
-    "Quem: Donald Trump, Kirsten Davies e Jay Clayton.",
-    "O quê: Nomeação de Kirsten Davies para diretora cibernética nacional e Jay Clayton como interino.",
-    "Contexto: Reestruturação na liderança federal de cibersegurança nos Estados Unidos."
-   ],
-   "title_original": "Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Define a liderança estratégica de cibersegurança a nível federal nos Estados Unidos.",
-   "todo": ""
-  },
-  {
-   "id": "0af9a7510182f44f",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/globetopper-loses-25-million-after-hackers-steal-70k-in-gift-cards/",
-   "published": "2026-11-23T16:50:01+00:00",
-   "title": "GlobeTopper perde 2,5 milhões de dólares após hackers roubarem 70 mil dólares em cartões-oferta",
-   "summary": "A empresa de serviços B2B GlobeTopper sofreu um ataque cibernético que perturbou as suas operações. O incidente resultou numa perda estimada de 2,5 milhões de dólares em receitas. Além disso, os atacantes conseguiram resgatar cartões-oferta digitais num valor de 70 000 dólares.",
-   "image": null,
-   "points": [
-    "Quem: GlobeTopper.",
-    "O quê: Ataque cibernético com roubo de cartões-oferta.",
-    "Impacto: 2,5 milhões de dólares em receitas perdidas e 70 mil dólares em cartões roubados."
-   ],
-   "title_original": "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como ataques a fornecedores B2B podem causar permias financeiras avultadas e perturbações operacionais.",
-   "todo": "Refforce a monitorização de transações financeiras e o controlo de emissão de cartões e vales digitais."
   }
  ]
 }

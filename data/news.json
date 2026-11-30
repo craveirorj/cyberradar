@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T09:45:36.369152+00:00",
+ "updated": "2026-11-30T10:07:40.003477+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 2
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -254,7 +254,7 @@
   {
    "source": "WeLiveSecurity (ESET)",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Sophos News",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -309,16 +309,60 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 24,
-  "pending": 247,
-  "unenriched": 173,
+  "done": 120,
+  "pending": 149,
+  "unenriched": 75,
   "errors": [
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "a2fb95aaadb1bb3c",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+   "published": "2026-11-30T10:00:00+00:00",
+   "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+   "summary": "A gigante de dispositivos médicos Boston Scientific revelou uma violação de dados de clientes após concluir uma investigação de seis meses. O incidente resultou do acesso não autorizado a sistemas através de um ataque baseado em vishing. A empresa procedeu à notificação dos clientes afetados para os alertar sobre o sucedido.",
+   "image": null,
+   "points": [
+    "Alvo: Boston Scientific, uma empresa de dispositivos médicos.",
+    "O quê: Violação de dados de clientes devido a acesso não autorizado.",
+    "Como: Através de um ataque baseado em vishing.",
+    "Impacto: Divulgação de dados pessoais de clientes após uma investigação de seis meses."
+   ],
+   "title_original": "Boston Scientific Notifies Customers About Personal Data Breach",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ataques de engenharia social direcionados podem comprometer dados sensíveis em grandes empresas de saúde.",
+   "todo": "Formar os colaboradores para reconhecerem tentativas de vishing e reforçar os controlos de autenticação."
+  },
+  {
+   "id": "dbcd5a8bfae56808",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+   "published": "2026-11-30T09:52:24+00:00",
+   "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+   "summary": "Investigadores da Group-IB descobriram um kit de phishing inédito chamado MadApe, capaz de roubar o acesso a contas do Microsoft 365. O sistema destaca-se por não solicitar passwords nas páginas falsas, explorando em vez disso a autenticação por código de dispositivo da Microsoft. Com esta técnica, os atacantes obtêm tokens de acesso e de atualização, comprometendo as caixas de correio e os ficheiros das vítimas.",
+   "image": null,
+   "points": [
+    "Quem: Investigadores da Group-IB identificaram a ameaça.",
+    "O quê: Um kit de phishing chamado MadApe.",
+    "Como: Abusa da autenticação por código de dispositivo da Microsoft sem pedir passwords.",
+    "Impacto: Concede aos atacantes acesso direto a caixas de correio e ficheiros do Microsoft 365."
+   ],
+   "title_original": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a evolução dos ataques de phishing para métodos sem password que contornam as credenciais tradicionais.",
+   "todo": "Monitorizar e restringir o uso de códigos de dispositivo e implementar políticas rigorosas de acesso condicional."
+  },
   {
    "id": "3d03f6e1f1f97805",
    "source": "Infosecurity Magazine",
@@ -13739,51 +13783,6 @@
    "enriched": true,
    "why": "Evidencia os riscos legais e éticos associados à falta de restrições em ferramentas de IA generativa.",
    "todo": ""
-  },
-  {
-   "id": "ca30c9b6b18169c3",
-   "source": "Elastic Security Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
-   "published": "2026-11-23T10:50:41+00:00",
-   "title": "Elastic lança 143 regras de deteção para agentes de IA e plataformas de LLM",
-   "summary": "A versão 9.6 do Elastic vai incluir 143 regras de deteção de segurança de IA para proteger ambientes de desenvolvimento e plataformas de linguagem. As regras cobrem cenários como agentes de IA sequestrados, servidores MCP maliciosos, credenciais coladas em prompts e chaves de API roubadas. O Elastic Defend pode inclusive interromper processos maliciosos diretamente nas máquinas dos programadores quando esta atividade ocorre.",
-   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt4851e59e3ca65c79/6b02cc4de56da3d6ac09092d/image5.jpg",
-   "points": [
-    "Lançamento de 143 regras de SIEM e de comportamento para segurança de inteligência artificial.",
-    "Proteção direcionada a agentes de codificação, servidores MCP e plataformas como OpenAI, Anthropic e AWS Bedrock.",
-    "Capacidade de interromper processos maliciosos automaticamente através do Elastic Defend."
-   ],
-   "title_original": "Elastic ships 143 detection rules for AI agents and LLM platforms",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege os ecossistemas de desenvolvimento e utilização de inteligência artificial contra novos vetores de ataque.",
-   "todo": "Implemente as novas regras de deteção da Elastic para monitorizar o tráfego e a atividade de agentes de IA."
-  },
-  {
-   "id": "ade3122cc9bd6da8",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/23/cairn-ai-agents-autonomous-attacks/",
-   "published": "2026-11-23T10:49:38+00:00",
-   "title": "Framework de IA de código aberto Cairn descoberto em ataques reais",
-   "summary": "Agentes de IA autónomos operados por um grupo ligado à China utilizaram o framework Cairn para explorar uma vulnerabilidade zero-day numa aplicação médica de IA. A ofensiva começou após falhas em servidores universitários e decorreu com pouca intervenção humana. Os operadores forneceram apenas endereços IP e o objetivo de obter acesso por shell, segundo a Amazon Threat Intelligence. O incidente demonstra a utilização maliciosa de ferramentas de pentesting de inteligência artificial em cenários reais.",
-   "image": null,
-   "points": [
-    "Agentes de IA autónomos exploraram uma zero-day em software médico.",
-    "Ataque executado com o framework de código aberto Cairn.",
-    "Atores maliciosos ligados à China obtiveram acesso inicial após dias de tentativas.",
-    "Operadores forneceram apenas IPs alvo e o objetivo de obter shell."
-   ],
-   "title_original": "Open-source AI pentesting framework Cairn keeps turning up in real-world attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como ferramentas legítimas de testes de intrusão baseadas em IA podem ser instrumentalizadas por atacantes para campanhas automatizadas.",
-   "todo": "Monitorize o tráfego de rede para detetar padrões anómalos de sondagem e mantenha todo o software médico e de infraestrutura devidamente atualizado."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:44:03.753728+00:00",
+ "updated": "2026-11-30T17:07:17.033967+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 13
+   "added": 12
   },
   {
    "source": "The Register Security",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 18
+   "added": 19
   },
   {
    "source": "ACSC Austrália",
@@ -309,16 +309,38 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 288,
-  "unenriched": 202,
+  "done": 108,
+  "pending": 183,
+  "unenriched": 96,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting ':' delimiter: line 98 column 3 (char 7635)",
-   "Expecting ':' delimiter: line 39 column 3 (char 2881)"
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "36ca70b15eec0f2f",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/cyberattack-college-board-ai",
+   "published": "2026-11-30T16:45:00+00:00",
+   "title": "College Board diz que «ferramentas de IA sofisticadas» foram usadas para invadir contas de utilizadores",
+   "summary": "A organização sem fins lucrativos responsável pelos exames SAT e AP foi alvo de um ciberataque. Os piratas informáticos utilizaram ferramentas avançadas de inteligência artificial para comprometer as contas dos utilizadores. O incidente resultou na violação de segurança dos sistemas da entidade.",
+   "image": "https://cms.therecord.media/uploads/SAT_exam_d1090126c2.jpg",
+   "points": [
+    "Alvo: Organização College Board responsável pelos exames SAT e AP.",
+    "O quê: Contas de utilizadores comprometidas por piratas informáticos.",
+    "Como: Utilização de ferramentas de inteligência artificial sofisticadas.",
+    "Impacto: Acesso não autorizado a contas na plataforma."
+   ],
+   "title_original": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a IA está a ser ativamente usada por atacantes para quebrar defesas e aceder a contas.",
+   "todo": "Ative a autenticação multifator (MFA) nas suas contas e monitorize regularmente o acesso aos sistemas."
+  },
   {
    "id": "7a1027e259c912e3",
    "source": "Infosecurity Magazine",
@@ -326,15 +348,21 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/",
    "published": "2026-11-30T16:30:00+00:00",
-   "title": "Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network",
-   "summary": "Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link",
+   "title": "Anúncios de emprego comuns no Telegram ligados a rede de recrutamento com marca do Irão",
+   "summary": "A Group-IB detetou milhares de publicações de recrutamento na aplicação Telegram. Cerca de dois em cada cinco anúncios analisados não apresentavam qualquer ligação visível ao Irão. A investigação associou estas ofertas a uma rede de recrutamento específica.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: A empresa de investigação Group-IB.",
+    "O quê: Descoberta de 3089 publicações de recrutamento no Telegram.",
+    "Como: Através da análise de anúncios de emprego comuns ligados a uma rede iraniana.",
+    "Impacto: Identificação de esquemas de aliciamento encobertos em plataformas de mensagens."
+   ],
+   "title_original": "Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link"
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para o uso dissimulado de plataformas de chat para recrutamento malicioso.",
+   "todo": "Desconfie de ofertas de emprego fáceis ou vagas no Telegram e verifique sempre a legitimidade das empresas."
   },
   {
    "id": "852a324e96efe69b",
@@ -13771,28 +13799,6 @@
    "enriched": true,
    "why": "Evidencia novas táticas de mascaramento de ameaças automatizadas em ambientes tecnológicos.",
    "todo": "Monitore o comportamento de acessos automatizados e proteja credenciais sensíveis contra consultas indevidas."
-  },
-  {
-   "id": "89ca5702dc4a8765",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/noisytcp-falha-no-kernel-do-linux-ficou-escondida-por-11-anos/",
-   "published": "2026-11-23T16:00:00+00:00",
-   "title": "NoisyTCP: falha no kernel do Linux ficou escondida por 11 anos",
-   "summary": "Uma falha de segurança com 11 anos, registada como CVE-2026-99288 e denominada NoisyTCP, foi descoberta no kernel do Linux. O problema afeta o subsistema de rede TCP e permite que atacantes desencadeiem ataques de Negação de Serviço através de pacotes adulterados. O impacto inclui o derrube remoto de servidores com softwares populares como Apache e Nginx através de um 'kernel panic'.",
-   "image": "https://www.estadao.com.br/resizer/v2/B33LDPMWFBHHFEG56PPNYAT63Q.jpg?quality=80&auth=d6cf64a2a6e32c794f8f73364358960b2e96a4c93f7c7d96b3557381f32eaf04&width=710",
-   "points": [
-    "Descoberta falha NoisyTCP no kernel do Linux com 11 anos.",
-    "Rastreada sob a CVE-2026-99288 no subsistema de rede.",
-    "Permite ataques DoS que causam falhas críticas e reinicialização de servidores."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Ameaça infraestruturas globais de servidores ao permitir o encerramento remoto de sistemas Linux.",
-   "todo": "Atualize o kernel do Linux nas distribuições afetadas assim que as correções oficiais estiverem disponíveis."
   }
  ]
 }

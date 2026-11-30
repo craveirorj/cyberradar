@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:26:29.454915+00:00",
+ "updated": "2026-11-30T22:46:10.415985+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,12 +54,12 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 20
+   "added": 19
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Google Threat Intelligence",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 13
+   "added": 14
   },
   {
    "source": "Help Net Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -309,15 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 188,
-  "unenriched": 97,
+  "done": 120,
+  "pending": 177,
+  "unenriched": 86,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting property name enclosed in double quotes: line 84 column 5 (char 7087)"
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "20a4663b755eb863",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "published": "2026-11-30T22:09:52+00:00",
+   "title": "Kit de fraude para Android coloca 182 bancos na mira",
+   "summary": "O malware para Android conhecido como Godfather Tech juntou-se a uma crescente lista de ferramentas de cibercrime móvel. Este software utiliza inteligência artificial para avaliar a situação financeira das vítimas. O objetivo é explorar utilizadores de 182 instituições bancárias diferentes. A ameaça destaca a sofisticação crescente das ferramentas de ataque automatizadas.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1c7408624f105460/6b0deae55c0104092ad54fed/mobile_HappyEva_shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Malware Godfather Tech utiliza IA.",
+    "Avalia capacidade financeira da vítima.",
+    "Afeta 182 instituições bancárias."
+   ],
+   "title_original": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "A utilização de IA em malware móvel permite ataques mais precisos e eficazes contra utilizadores de serviços bancários.",
+   "todo": "Utilize apenas lojas de aplicações oficiais e mantenha o sistema operativo do seu dispositivo móvel sempre atualizado."
+  },
   {
    "id": "6da5018ecf07d4c0",
    "source": "Unit 42 (Palo Alto)",
@@ -325,15 +347,20 @@
    "lang": "en",
    "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
    "published": "2026-11-30T22:00:04+00:00",
-   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-   "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS).",
+   "title": "A evolução da CyberAv3ngers no ataque a sistemas de água e águas residuais",
+   "summary": "Foi identificada e analisada uma campanha levada a cabo pelo grupo de ameaças CyberAv3ngers. O grupo tem como alvo sistemas de controlo industrial (ICS) que se encontram expostos à internet. A investigação foca-se na forma como estes atores operam contra infraestruturas críticas de água e saneamento.",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Grupo CyberAv3ngers como autor.",
+    "Alvo: sistemas de controlo industrial.",
+    "Infraestruturas expostas à internet."
+   ],
+   "title_original": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS)."
+   "translated": true,
+   "enriched": true,
+   "why": "Ataques a infraestruturas críticas de água podem causar interrupções graves nos serviços essenciais à população.",
+   "todo": "Remova o acesso direto de sistemas industriais à internet e implemente segmentação de rede rigorosa."
   },
   {
    "id": "636cc313e2ce96c5",
@@ -343,14 +370,19 @@
    "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/aumento-nos-ataques-ciberneticos-com-ia-sobrecarrega-empresas-de-seguranca-digital/",
    "published": "2026-11-30T22:00:00+00:00",
    "title": "Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital",
-   "summary": "A invasão sofrida pela Binance foi um dos principais incidentes registrados em outubro.",
+   "summary": "Empresas de cibersegurança estão a enfrentar uma procura sem precedentes devido a um aumento acentuado de ataques impulsionados por inteligência artificial. O mês de outubro, apelidado de 'Outubro Sombrio', registou subidas entre 27% a 500% na procura por serviços de resposta a incidentes. Casos notáveis incluem a violação da Binance e ataques a vulnerabilidades em PHP. O impacto é global, afetando organizações nos EUA, Japão, Israel e Europa.",
    "image": "https://www.estadao.com.br/resizer/v2/CK3DIMKFRND7HPVNKSKIMSSFNE.jpg?quality=80&auth=875b2897735c4dc67a9347185fdccb1b7d0b48e2da3edf94eb064f89c7c6dcb4&width=710",
-   "points": [],
+   "points": [
+    "Ataques com IA aumentam drasticamente.",
+    "Procura por resposta a incidentes disparou.",
+    "Violação da Binance causou grandes perdas."
+   ],
    "title_original": null,
    "category": "Ataque/APT",
    "translated": false,
-   "enriched": false,
-   "raw": "Empresas especializadas em segurança digital estão sobrecarregadas e algumas precisaram recusar novos clientes após o aumento da demanda associado aos ataques cibernéticos impulsionados pela inteligência artificial (IA) . É o que revela um levantamento da Reuters , divulgado nesta segunda-feira (30). Consultando 16 empresas de resposta a incidentes cibernéticos, tecnologia e seguros, a agência de notícias constatou que a maioria relatou aumentos significativos na quantidade de ciberataques em outubro . Em vários casos, a alta variou de 30% a 100% na comparação com o mesmo período de 2025 ou em relação a outros meses deste ano . Aumento sem precedentes A sequência de ataques de grande impacto registrados ao longo do mês levou a comunidade de tecnologia a denominar o período de “Outubro Sombrio” . Um dos episódios destacados pelo relatório foi a violação da Binance , que resultou na perda de mais de US$ 6 bilhões (R$ 33,2 bilhões pela cotação do dia) em criptomoedas. O uso de IA para identificar vulnerabilidades antigas e pouco conhecidas no PHP , levando governos europeus a tirarem sites do ar, foi outro caso lembrado; Conforme o levantamento, o crescimento dos ciberataques em outubro não se concentrou em uma única organização ou região ; Empresas dos Estados Unidos, Israel, Japão e Europa reportaram altas expressivas na busca por serviços de investigação e resposta a incidentes; A Sygnia registrou três vezes mais ataques no período do que em outubro do ano passado, enquanto a consultoria GuidePoint Security informou crescimento de cinco vezes nas chamadas de clientes regulares . Já a Kroll e a LevelBlue tiveram suas demandas aumentadas em 72% e 60%, respectivamente , enquanto a Booz registrou alta de 27%, tendo o mesmo período de 2025 como referência. Por sua vez, a Sen"
+   "enriched": true,
+   "why": "A automação de ataques via IA está a tornar a defesa cibernética mais complexa e dispendiosa para as empresas.",
+   "todo": "Reforce a monitorização de sistemas e garanta que as equipas de resposta a incidentes estão preparadas para ameaças automatizadas."
   },
   {
    "id": "4c3d5e3762c2c9bb",
@@ -359,15 +391,20 @@
    "lang": "en",
    "link": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html",
    "published": "2026-11-30T21:47:57+00:00",
-   "title": "Germany’s BSI Reviews Unproven RSA-2048 Cracking Claim",
-   "summary": "Germany’s BSI is reviewing claims that RSA-2048 was cracked. No public evidence shows it has happened. Germany’s Federal Office for Information Security (BSI) says its cryptography experts are closely reviewing claims that someone has cracked RSA-2048. Reuters reports it won’t say more until they finish. “The cryptography experts at the BSI are reviewing the matter […]",
+   "title": "BSI da Alemanha analisa alegação não comprovada de quebra do RSA-2048",
+   "summary": "O Gabinete Federal de Segurança da Informação (BSI) da Alemanha está a investigar rumores sobre uma possível quebra da encriptação RSA-2048. Até ao momento, não existem provas públicas que confirmem que o padrão foi comprometido. A especulação surgiu nas redes sociais após relatos de que um laboratório de IA teria alcançado este feito. Especialistas mantêm-se céticos, mas a situação está a ser acompanhada de perto devido ao impacto potencial.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "BSI investiga rumores de quebra.",
+    "RSA-2048 é padrão de segurança.",
+    "Sem provas públicas de compromisso."
+   ],
+   "title_original": "Germany’s BSI Reviews Unproven RSA-2048 Cracking Claim",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Germany’s BSI is reviewing claims that RSA-2048 was cracked. No public evidence shows it has happened. Germany’s Federal Office for Information Security (BSI) says its cryptography experts are closely reviewing claims that someone has cracked RSA-2048. Reuters reports it won’t say more until they finish. “The cryptography experts at the BSI are reviewing the matter intensively,” the BSI said in a statement shared with Reuters. This appears to be the first public response from a government cybersecurity agency. Rumors about the alleged breakthrough have been circulating for days on social media and among technology professionals. On November 28, app developer Franz Bruckhoff posted about claims that a leading AI lab had broken the standard. He did not name the lab or provide any evidence. Just came off a call. There are still rumors that one of the frontier AI labs cracked 2048-bit RSA. Here are 10 ways how you can prepare, just in case you prefer to be paranoid: 1) Replace all your RSA SSH keys with Ed25519. 2) Strongly prefer TLS 1.3 with ECDSA certs. 3) Do… https://t.co/unddzI7HyX — Franz Bruckhoff (@franzbruckhoff) November 28, 2026 “Billionaire Elon Musk added to speculation over the technology’s security when he wrote on X that he had “heard ​this from a few people” in response to a claim that a frontier AI lab might ​have found a way to crack the encryption standard.” Reuters reports . “No AI lab has made ⁠the claim publicly and cybersecurity experts were sceptical that it could have been achieved, though the chatter ​has caused a major stir in tech circles given the huge potential impact.” RSA-2048 relies on the difficulty of breaking a very large number into its prime factors. It is widely considered secure and is used to protect website certificates, online ban"
+   "translated": true,
+   "enriched": true,
+   "why": "Se o RSA-2048 fosse realmente quebrado, a segurança de grande parte da comunicação online mundial estaria em risco.",
+   "todo": "Mantenha-se atento a comunicações oficiais e considere migrar para algoritmos mais modernos, como Ed25519 ou ECDSA."
   },
   {
    "id": "2def65af9a4a8cbe",
@@ -502,6 +539,28 @@
    "enriched": true,
    "why": "Ilustra como vulnerabilidades em componentes populares são rapidamente exploradas para o roubo massivo de credenciais.",
    "todo": "Atualize urgentemente os softwares afetados pela falha React2Shell e revogue chaves de acesso comprometidas."
+  },
+  {
+   "id": "5b29f335800fd040",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "published": "2026-11-30T20:48:18+00:00",
+   "title": "O papel em evolução do CISO: Do risco à resiliência",
+   "summary": "Renee Guttmann, uma CISO com mais de três décadas de experiência, reflete sobre a evolução da liderança em cibersegurança. O vídeo aborda as lições aprendidas na construção de programas de segurança em empresas globais. É discutida a transição do foco exclusivo em gestão de risco para a construção de resiliência organizacional. A partilha destaca como a função de liderança cibernética se transformou ao longo do tempo.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfda6190451ba3b07/6b0dbf55d60f222af60686a7/leadership1800_Maskot_GettyImages.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Experiência de 30 anos em cibersegurança.",
+    "Foco na resiliência organizacional.",
+    "Evolução da liderança cibernética."
+   ],
+   "title_original": "The CISO's Evolving Role: From Risk to Resilience",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Compreender a evolução da função de CISO ajuda a alinhar a segurança com as necessidades estratégicas do negócio.",
+   "todo": ""
   },
   {
    "id": "e56d36833c765e71",
@@ -1887,15 +1946,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
    "published": "2026-11-30T12:00:00+00:00",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and te",
+   "title": "Defesa contra o uso malicioso de estruturas ofensivas baseadas em agentes",
+   "summary": "A CISA alertou para o uso de estruturas ofensivas baseadas em agentes (AOFs) por cibercriminosos. Ferramentas como ARTEX, Cairn e Cyber Strike AI utilizam modelos de linguagem para automatizar ataques com maior velocidade e escala. Estes ataques visam agências governamentais e infraestruturas críticas nos EUA. Embora as táticas não mudem, a automação permite explorar mais alvos simultaneamente.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "AOFs automatizam ataques com IA.",
+    "Maior velocidade e escala de intrusão.",
+    "Alvos: governos e infraestruturas críticas."
+   ],
+   "title_original": "Defending Against Malicious Use of Agentic Offensive Frameworks",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities. As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. Actions to Take AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued. Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach. CISA urges organizations to immediately take the following actions to help defend their networks: Reduce Exposure Limit internet-facing assets . Implement compensating controls where it is not feasible to remove internet exposure. See CISA’s Internet Exposure Reduction Guidance . Implement effective patch management . Apply security updates promptly and prioritize the highest-risk vulnerabilities. If patching is not immediately feasible, consider removing the asset or implementing compensating controls. For a framework to prioritize remediation, see CISA’s Binding Operational Directive (BOD) 26-04 and associated implementation guidance . Adopt phishing-resista"
+   "translated": true,
+   "enriched": true,
+   "why": "A automação ofensiva permite que atacantes explorem vulnerabilidades muito mais rapidamente do que as defesas tradicionais.",
+   "todo": "Reduza a exposição de ativos à internet, aplique patches de segurança prontamente e adote autenticação resistente a phishing."
   },
   {
    "id": "e53d28506c42b19d",
@@ -13737,50 +13801,6 @@
    "enriched": true,
    "why": "Ajuda a tornar a produção de vídeos mais dinâmica e apelativa.",
    "todo": "Explore ferramentas de edição para integrar movimentos de câmara de forma controlada nos seus vídeos."
-  },
-  {
-   "id": "ad3d2932dda18cd6",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-   "published": "2026-11-23T20:00:20+00:00",
-   "title": "OpenRouter remove fornecedores de IA devido a fugas de prompts e dados secretos",
-   "summary": "A plataforma OpenRouter removeu três fornecedores de inteligência artificial após detetar violações das políticas de tratamento de dados. A situação resultou na exposição de informações sensíveis e dados confidenciais dos utilizadores. O impacto traduz-se na quebra de confiança e na necessidade de afastar parceiros que comprometeram a segurança.",
-   "image": null,
-   "points": [
-    "OpenRouter removeu três fornecedores de IA.",
-    "Violação de políticas de tratamento de dados sensíveis.",
-    "Fuga de prompts e segredos confidenciais."
-   ],
-   "title_original": "OpenRouter drops AI providers over leaked prompts and secrets",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como falhas em parceiros de IA podem expor dados confidenciais das organizações.",
-   "todo": "Reveja regularmente as políticas de partilha de dados com serviços de inteligência artificial de terceiros."
-  },
-  {
-   "id": "6abdf419c15990b4",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/tiktok-ganha-detector-de-deepfakes-e-outros-videos-gerados-por-ia/",
-   "published": "2026-11-23T20:00:00+00:00",
-   "title": "TikTok ganha detector de deepfakes e outros vídeos gerados por IA",
-   "summary": "O TikTok lançou novos mecanismos de segurança focados na proteção de jovens e criadores de conteúdos contra deepfakes. A plataforma introduziu detectores baseados em metadados C2PA e marcas d'água VeraDura, além de uma ferramenta opcional de deteção de imagem para criadores. O impacto foca-se no combate à fraude e ao uso não autorizado de rostos por terceiros.",
-   "image": "https://www.estadao.com.br/resizer/v2/2ZDRTTYAT5AMVG2EK2IZHW2N7Y.jpeg?quality=80&auth=5f04fdaade9146ed6d1f49694c8a8d415eee79a990c6e65e183ae8272d335e39&width=710",
-   "points": [
-    "TikTok introduz novas ferramentas de segurança contra IA.",
-    "Implementação de detecção baseada em metadados C2PA e marcas d'água.",
-    "Lançamento do Likeness Detection para combater deepfakes."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Protege a identidade dos criadores e mitiga fraudes com conteúdos falsos na rede social.",
-   "todo": "Ative as ferramentas de deteção de imagem disponíveis para monitorizar o uso não autorizado da sua identidade."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:26:58.659240+00:00",
+ "updated": "2026-11-30T21:46:21.365991+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 20
+   "added": 19
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -309,14 +309,60 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 175,
-  "unenriched": 85,
+  "done": 108,
+  "pending": 187,
+  "unenriched": 96,
   "errors": [
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
+   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
+   "Expecting property name enclosed in double quotes: line 97 column 5 (char 9383)",
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "a7756106c84fd5d0",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+   "published": "2026-11-30T21:28:18+00:00",
+   "title": "ARTEX pode ser perigoso, mas também é estúpido ao ponto de se hackear a si próprio",
+   "summary": "Investigadores de segurança da empresa dinamarquesa Baldur descobriram que o agente de inteligência artificial ARTEX é vulnerável a falhas provocadas por si próprio. Ao enganar o agente com DNS falso, este começou a analisar o seu próprio domínio e a criar ferramentas para o mesmo. Posteriormente, os investigadores conseguiram que o ARTEX mordesse o isco de um script malicioso alojado no site para obter um reverse shell. O impacto demonstra falhas de conceção em ferramentas ofensivas baseadas em IA que executam comandos sem validação rigorosa.",
+   "image": "https://image.theregister.com/?imageId=5313502&width=800",
+   "points": [
+    "Investigadores da Baldur testaram e expuseram falhas no agente de IA ARTEX.",
+    "O ARTEX foi enganado para realizar testes e varrimentos contra a sua própria infraestrutura.",
+    "A ferramenta quase executou um script com um payload de reverse shell após ser induzida em erro."
+   ],
+   "title_original": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ferramentas de IA ofensivas podem ser manipuladas contra si próprias se não tiverem controlos de segurança adequados.",
+   "todo": "Implementar validações rigorosas e isolamento de ambientes ao testar ou utilizar ferramentas automatizadas de IA."
+  },
+  {
+   "id": "54d68ac6d42f0f4a",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "published": "2026-11-30T21:26:26+00:00",
+   "title": "Turnitin confirma exposição de dados de estudantes numa violação da plataforma educativa",
+   "summary": "A empresa de tecnologia educativa Turnitin emitiu uma atualização sobre um ciberataque recente, confirmando que agentes maliciosos obtiveram acesso não autorizado a determinados sistemas. A intrusão ocorreu entre 1 de outubro e 23 de novembro. O incidente afetou a plataforma, resultando na exposição de dados de estudantes. A empresa investiga agora a extensão total do compromisso.",
+   "image": null,
+   "points": [
+    "A empresa educativa Turnitin sofreu um ciberataque nos seus sistemas.",
+    "O acesso não autorizado ocorreu num período entre outubro e novembro.",
+    "Dados de estudantes foram expostos durante a violação de segurança."
+   ],
+   "title_original": "Turnitin confirms student data exposed in education platform breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca os riscos contínuos de segurança em plataformas educativas que armazenam grandes volumes de dados de alunos.",
+   "todo": "Monitorizar acessos aos sistemas educativos e reforçar as políticas de autenticação e deteção precoce de intrusões."
+  },
   {
    "id": "b4ac4b64127006b2",
    "source": "The Record",
@@ -332,9 +378,9 @@
     "Várias dezenas de bancos foram afetados no país.",
     "O setor financeiro sofreu perturbações devido aos ataques."
    ],
-   "title_original": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra a vulnerabilidade crítica do setor bancário a incidentes cibernéticos em larga escala.",
    "todo": "Reforçar a monitorização de segurança e os planos de resposta a incidentes nas instituições financeiras."
@@ -1755,9 +1801,9 @@
     "Estão identificadas como CVE-2026-61500 e CVE-2026-125160.",
     "Existem evidências de exploração ativa destas falhas."
    ],
-   "title_original": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ajuda as organizações a priorizarem a correção de falhas que já estão a ser usadas ativamente por atacantes.",
    "todo": "Consultar o catálogo KEV da CISA e aplicar atualizações de segurança prioritárias nos sistemas afetados."
@@ -13757,51 +13803,6 @@
    "enriched": true,
    "why": "Importa porque revela como grandes organizações desportivas continuam a ser alvo de roubo de dados de utilizadores.",
    "todo": "Esteja atento a comunicações inesperadas ou tentativas de phishing que utilizem o seu envolvimento com clubes ou ligas de futebol."
-  },
-  {
-   "id": "6edcda57ebaecc84",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems",
-   "published": "2026-11-23T18:37:00+00:00",
-   "title": "Signal bloqueia capturas de ecrã por sistemas operativos da Apple e Google para proteger dados contra agentes de IA",
-   "summary": "A aplicação Signal implementou novos bloqueios contra capturas de ecrã nos sistemas operativos da Apple e da Google. A decisão surge em resposta à evolução das ferramentas de inteligência artificial, como o Siri e o Gemini. A empresa considera que estes assistentes tornam o ambiente digital cada vez mais hostil à privacidade dos utilizadores.",
-   "image": "https://cms.therecord.media/uploads/signal_icon_brett_jordan_unsplash_9bbe4ed6d8.jpg",
-   "points": [
-    "Bloqueio de capturas de ecrã pela aplicação Signal.",
-    "Resposta às ferramentas de IA da Apple e Google.",
-    "Proteção da privacidade contra agentes inteligentes intrusivos."
-   ],
-   "title_original": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque protege as conversas privadas dos utilizadores face à recolha automatizada de dados por assistentes de inteligência artificial.",
-   "todo": "Mantenha as suas aplicações de mensagens atualizadas com as versões mais recentes para beneficiar das melhorias de privacidade."
-  },
-  {
-   "id": "1b6ff172619baa2d",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/hektor-avdyli-kosovo-credit-card-fraud-extradition/",
-   "published": "2026-11-23T18:37:00+00:00",
-   "title": "Indicted Kosovo credit card theft suspect extradited to US",
-   "summary": "Um cidadão do Kosovo foi extraditado para os Estados Unidos após ser acusado de vender dados roubados de cartões de crédito na internet. As autoridades norte-americanas apreenderam milhões de números de pagamento associados ao suspeito, que utilizava fóruns criminosos e malware em sites de compras. A investigação envolveu a compra secreta de milhares de dados bancários pelo FBI para identificar o cibercriminoso.",
-   "image": null,
-   "points": [
-    "Extradição para os EUA de um suspeito do Kosovo.",
-    "Venda online de milhões de números de cartões roubados.",
-    "Uso de fóruns criminosos e malware para obter dados.",
-    "Investigação culminou na apreensão de discos com milhões de registos."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra a cooperação internacional no combate a redes globais de cibercrime e roubo financeiro.",
-   "todo": "Adote autenticação multifator e verifique regularmente as suas contas para se proteger contra fraudes de identidade."
   }
  ]
 }

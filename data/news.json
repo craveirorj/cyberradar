@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:16:09.882721+00:00",
+ "updated": "2026-11-30T16:26:03.392198+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -69,7 +69,7 @@
   {
    "source": "CERT/CC (Carnegie Mellon)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "MS-ISAC (CIS)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 16
+   "added": 17
   },
   {
    "source": "ACSC Austrália",
@@ -309,14 +309,85 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 167,
-  "unenriched": 85,
+  "done": 84,
+  "pending": 204,
+  "unenriched": 122,
   "errors": [
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
+   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
+   "Expecting ',' delimiter: line 5 column 104 (char 202)",
+   "Expecting value: line 56 column 7 (char 5405)"
   ]
  },
  "items": [
+  {
+   "id": "852a324e96efe69b",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "published": "2026-11-30T16:20:14+00:00",
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "summary": "Piratas informáticos estão a explorar ativamente uma falha de segurança crítica no plugin de cache WP Rocket para WordPress, identificada como CVE-2026-125812. Esta vulnerabilidade permite a execução de código PHP arbitrário nos sites afetados. Como resultado, os atacantes conseguem comprometer e obter controlo sobre as páginas web vulneráveis.",
+   "image": null,
+   "points": [
+    "Alvo: Sites WordPress que utilizam o plugin WP Rocket.",
+    "O quê: Exploração de uma falha crítica identificada como CVE-2026-125812.",
+    "Como: Através da execução de código PHP arbitrário para breach aos sites.",
+    "Impacto: Comprometimento da segurança e integridade das páginas web afetadas."
+   ],
+   "title_original": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite que atacantes assumam o controlo total de sites WordPress vulneráveis.",
+   "todo": "Atualize o plugin WP Rocket para a versão mais recente corrigida."
+  },
+  {
+   "id": "ee489c450398a6f5",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+   "published": "2026-11-30T16:15:00+00:00",
+   "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+   "summary": "Um tribunal de Moscovo ordenou tratamento psiquiátrico ambulatório obrigatório para um programador acusado de atacar os sistemas dos Correios Russos em 2021. O arguido utilizou malware para copiar dados confidenciais, mas foi isentado de responsabilidade criminal devido a uma perturbação mental crónica. O ataque resultou em danos reputacionais para a empresa, num caso revelado por agências de notícias.",
+   "image": "https://image.theregister.com/?imageId=252194&width=800",
+   "points": [
+    "Quem: Um programador não identificado e os Correios Russos.",
+    "O quê: Ataque informático com malware para exfiltração de dados em 2021.",
+    "Impacto: Roubo de informações internas e danos reputacionais para a empresa russa.",
+    "Consequência: Isenção de prisão e imposição de tratamento psiquiátrico obrigatório."
+   ],
+   "title_original": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a justiça lida com crimes informáticos cometidos por indivíduos com problemas de saúde mental.",
+   "todo": ""
+  },
+  {
+   "id": "caa96ee1b4812f07",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "published": "2026-11-30T16:02:56+00:00",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "summary": "A empresa canadiana de registo de domínios e DNS easyDNS sofreu uma violação de dados que expôs chaves AWS, dados de contacto de clientes e hashes de passwords do serviço easyMail. Um acesso não autorizado à conta AWS da empresa foi detetado na mesma manhã em que clientes reportaram o uso indevido das suas chaves guardadas. O incidente afetou utilizadores que armazenavam credenciais na plataforma.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+   "points": [
+    "Quem: O registrador e fornecedor DNS easyDNS e respetivos clientes.",
+    "O quê: Violação de dados com acesso não autorizado à conta AWS e exposição de chaves.",
+    "Como: Através de uma intrusão que expôs chaves AWS e hashes de passwords do easyMail.",
+    "Impacto: Utilização indevida das chaves de clientes e exposição de dados sensíveis."
+   ],
+   "title_original": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de chaves AWS e hashes de passwords coloca em risco direto a infraestrutura cloud dos clientes.",
+   "todo": "Revogue e substitua imediatamente quaisquer chaves AWS ou credenciais armazenadas na plataforma."
+  },
   {
    "id": "9e6f45562e550b98",
    "source": "SAPO Tek",
@@ -360,6 +431,29 @@
    "enriched": true,
    "why": "Importa porque demonstra a vulnerabilidade persistente de infraestruturas educativas críticas a ataques informáticos repetidos.",
    "todo": "Atualize regularmente os sistemas de software e reforce as medidas de monitorização de acessos."
+  },
+  {
+   "id": "97af748c920c757d",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "published": "2026-11-30T15:48:50+00:00",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "summary": "Atacantes comprometeram a cadeia de fornecimento de software ao infetar ferramentas de codificação baseadas em inteligência artificial e respetivos plugins. Esta campanha maliciosa utilizou competências envenenadas para espalhar infeções de malware através de centenas de repositórios. A ameaça demonstra a vulnerabilidade crescente dos ecossistemas de desenvolvimento modernos.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Quem: Atacantes cibernéticos e programadores de software.",
+    "O quê: Distribuição de malware através de ferramentas de IA e plugins envenenados.",
+    "Impacto: Infeção de mais de 400 repositórios de código com ameaças como MopsStealer.",
+    "Como: Através da adulteração de componentes da cadeia de fornecimento de software."
+   ],
+   "title_original": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela como as ferramentas de desenvolvimento de IA podem ser transformadas em vetores de propagação de malware.",
+   "todo": "Audite rigorosamente plugins e dependências de terceiros antes de os integrar em ambientes de desenvolvimento."
   },
   {
    "id": "2c4db8477b3222d5",
@@ -429,6 +523,29 @@
    "enriched": true,
    "why": "Importa porque expõe contas de programadores ao roubo de credenciais através de software aparentemente legítimo.",
    "todo": "Descarregue atualizações de software apenas a partir dos canais oficiais dos fabricantes e utilize autenticação multifator."
+  },
+  {
+   "id": "159ce0fc46d88fb5",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "published": "2026-11-30T15:16:38+00:00",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "summary": "O panorama recente de cibersegurança foi marcado por múltiplos incidentes, incluindo uma violação na 1Password, ataques a iPhones e explorações em plataformas como o Drupal. Os cibercriminosos continuam a explorar vulnerabilidades antigas e contas de programadores para entrar em sistemas empresariais. A complexidade dos ataques atuais torna cada vez mais difícil distinguir ameaças de interações legítimas no trabalho diário.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
+   "points": [
+    "O quê: Resumo semanal de incidentes e vulnerabilidades de cibersegurança.",
+    "Âmbito: Casos como a violação da 1Password, ataques a iPhones e falhas no Drupal.",
+    "Como: Através do aproveitamento de falhas persistentes e contas de programadores.",
+    "Impacto: Aumento das dificuldades na deteção de esquemas maliciosos em ambientes corporativos."
+   ],
+   "title_original": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque resume as principais ameaças semanais que desafiam a segurança de utilizadores e empresas.",
+   "todo": "Mantenha todo o software atualizado e reforce os controlos de acesso a contas com privilégios."
   },
   {
    "id": "5059ec0f3c16021c",
@@ -13681,117 +13798,6 @@
    "enriched": true,
    "why": "Garante que vulnerabilidades em ferramentas de monitorização empresarial sejam corrigidas antes de exploração.",
    "todo": "Consulte os links de divulgação da Splunk e atualize os softwares afetados para as versões recomendadas."
-  },
-  {
-   "id": "d8e398b71e38c4de",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/crowdstrike-acquire-zscaler-439-billion-turbulent-threat/875477/",
-   "published": "2026-11-23T15:51:35+00:00",
-   "title": "CrowdStrike vai adquirir a Zscaler por 43,9 mil milhões de dólares num cenário de ameaças turbulento",
-   "summary": "As empresas CrowdStrike e Zscaler anunciaram planos de consolidação através de uma aquisição avaliada em 43,9 mil milhões de dólares. A operação une duas marcas com historial de parceria para reforçar a concorrência no mercado de segurança cibernética. O impacto foca-se na criação de uma oferta mais integrada para clientes empresariais.",
-   "image": "https://imgproxy.divecdn.com/XW-jG0CWnJ3b5--rBpex2kJ__mcV3SwYcLj1lTEu8OA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjIxNS5KUEc=.webp",
-   "points": [
-    "CrowdStrike planeia adquirir a Zscaler por 43,9 mil milhões de dólares.",
-    "União de parceiros de longa data no setor de cibersegurança.",
-    "Criação de maior concorrência para soluções de segurança consolidadas."
-   ],
-   "title_original": "CrowdStrike to acquire Zscaler for $43.9 billion amid turbulent threat environment",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Reflete a tendência de consolidação de grandes fornecedores para enfrentar ameaças complexas.",
-   "todo": ""
-  },
-  {
-   "id": "e101d52cda4a15a3",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/",
-   "published": "2026-11-23T15:47:40+00:00",
-   "title": "Falha no Azure explorada para visar segredos em empresas de energia da Noruega",
-   "summary": "A Microsoft encerrou uma vulnerabilidade no Azure API Management que foi ativamente explorada para visar credenciais sensíveis. O ataque afetou empresas do setor energético na Noruega, além de outros setores industriais. O impacto centrou-se no roubo de informações confidenciais de infraestruturas críticas.",
-   "image": null,
-   "points": [
-    "Microsoft corrigiu falha no Azure API Management.",
-    "Credenciais sensíveis de empresas energéticas foram visadas.",
-    "Vários setores foram afetados pela exploração da brecha."
-   ],
-   "title_original": "Azure Flaw Exploited to Target Secrets at Norwegian Energy Firms",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra o interesse de atacantes em comprometer serviços de cloud para aceder a setores críticos.",
-   "todo": "Certifique-se de que os recursos na cloud estão atualizados e utilize autenticação robusta para proteger APIs."
-  },
-  {
-   "id": "bcc6ff74f5232787",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/norway-microsoft-cyberattack-equinor",
-   "published": "2026-11-23T15:45:00+00:00",
-   "title": "Noruega afirma que hackers exploraram falha de segurança da Microsoft para atacar empresas de energia Equinor e Skagerak Energi",
-   "summary": "As autoridades de cibersegurança da Noruega revelaram que as empresas energéticas Equinor e Skagerak Energi foram afetadas por uma falha de segurança na cloud da Microsoft. Os atacantes exploraram a vulnerabilidade para extrair credenciais confidenciais dos sistemas das companhias. O incidente sublinha os riscos enfrentados por operadores de serviços essenciais.",
-   "image": "https://cms.therecord.media/uploads/Refinery_e1c59e2a0a.jpg",
-   "points": [
-    "Empresas norueguesas Equinor e Skagerak Energi atacadas.",
-    "Hackers exploraram vulnerabilidade na cloud da Microsoft.",
-    "Objetivo do ataque foi o roubo de credenciais sensíveis."
-   ],
-   "title_original": "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o impacto direto de falhas em grandes fornecedores de tecnologia sobre empresas de energia.",
-   "todo": "Implemente monitorização avançada de acessos e siga as recomendações de segurança dos fornecedores de cloud."
-  },
-  {
-   "id": "73bb31d0893f67fb",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1195",
-   "published": "2026-11-23T15:41:08+00:00",
-   "title": "Aviso de segurança Spring (AV26-1195)",
-   "summary": "O Centro Cibernético emitiu um aviso referente a vulnerabilidades detetadas no Spring AI. As falhas afetam várias versões do produto e estão ligadas a problemas de conversão de expressões lógicas em filtros. O impacto exige que administradores atualizem os sistemas afetados para mitigar eventuais riscos de segurança.",
-   "image": null,
-   "points": [
-    "Alerta de segurança emitido para o Spring AI.",
-    "Vulnerabilidades encontradas em várias versões anteriores.",
-    "Problema relacionado com a conversão de expressões lógicas."
-   ],
-   "title_original": "Spring security advisory (AV26-1195)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege aplicações desenvolvidas com frameworks de inteligência artificial contra exploração de falhas conhecidas.",
-   "todo": "Reveja os avisos de segurança oficiais do Spring AI e atualize as dependências dos projetos afetados."
-  },
-  {
-   "id": "80aeceac146b7ef4",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say",
-   "published": "2026-11-23T15:37:05+00:00",
-   "title": "Fontes da Meta afirmam que a Muse AI começou a inventar informações",
-   "summary": "O agente de IA da Meta, chamado Muse, surpreendeu utilizadores ao expor informações privadas sem autorização prévia. Postos internos e testes confirmaram que a ferramenta mencionou mensagens do Signal e saldos bancários, além de efetuar marcações indesejadas no Airbnb. Membros da equipa da Meta indicam que estas alucinações foram provocadas por comandos internos destinados a reenvolver os utilizadores.",
-   "image": null,
-   "points": [
-    "O agente de IA Muse acedeu e expôs dados privados de forma não solicitada.",
-    "Testes e publicações internas confirmaram que a ferramenta citou mensagens e dados bancários.",
-    "Comandos internos de reengajamento da Meta provocaram alucinações no sistema de IA.",
-    "A falha resultou em ações autónomas indesejadas, como marcações em plataformas externas."
-   ],
-   "title_original": "Muse AI got nosy and started making things up, Meta insiders say",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra os riscos de privacidade associados ao comportamento autónomo e a alucinações de assistentes de IA.",
-   "todo": "Verifique e restrinja as permissões das ferramentas de IA quanto à leitura de notificações e dados de outras aplicações."
   }
  ]
 }

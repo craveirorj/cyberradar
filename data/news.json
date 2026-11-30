@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:07:42.337917+00:00",
+ "updated": "2026-11-30T13:26:13.472678+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -239,12 +239,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 15
+   "added": 14
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,15 +309,36 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 175,
-  "unenriched": 94,
+  "done": 120,
+  "pending": 163,
+  "unenriched": 82,
   "errors": [
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "Expecting value: line 44 column 7 (char 3732)"
+   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest "
   ]
  },
  "items": [
+  {
+   "id": "a884b4e4362a3b78",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+   "published": "2026-11-30T13:08:08+00:00",
+   "title": "Fornecedor de seguros Pacific Blue Cross investiga ciberataque",
+   "summary": "A empresa canadiana de seguros Pacific Blue Cross está a investigar um importante incidente cibernético que afetou alguns dos seus sistemas. O ataque obrigou a colocar o website da instituição offline. A situação está a ser analisada para apurar a extensão do impacto e a origem da intrusão.",
+   "image": null,
+   "points": [
+    "Quem: A Pacific Blue Cross, um fornecedor de seguros canadiano.",
+    "O quê: Foi alvo de um ciberataque que afetou sistemas e o website.",
+    "Impacto: A interrupção dos serviços online e a investigação em curso."
+   ],
+   "title_original": "Insurance provider Pacific Blue Cross investigates cyberattack",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como organizações de setores críticos podem ver os seus serviços essenciais interrompidos por incidentes cibernéticos.",
+   "todo": "Manter planos de resposta a incidentes atualizados e garantir cópias de segurança isoladas dos sistemas críticos."
+  },
   {
    "id": "51b990c242d91df7",
    "source": "The Register Security",
@@ -385,6 +406,28 @@
    "enriched": true,
    "why": "Mostra como os atacantes usam automação por IA para escalar ataques de roubo de credenciais a nível empresarial.",
    "todo": "Monitorize acessos suspeitos e altere imediatamente credenciais comprometidas em sistemas expostos."
+  },
+  {
+   "id": "b831fe007cf6ea92",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "published": "2026-11-30T12:23:02+00:00",
+   "title": "Falha crítica de OAuth2 no RabbitMQ pode conceder acesso de administrador sem credenciais",
+   "summary": "Foi descoberta uma vulnerabilidade crítica no message broker RabbitMQ que afeta as implementações que utilizam o início de sessão OAuth2 do plugin de gestão. Um atacante com acesso à porta de gestão consegue gerar tokens de acesso privilegiado sem necessitar de credenciais. Os responsáveis já divulgaram a falha e disponibilizaram versões corrigidas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
+   "points": [
+    "Quem: Os criadores do RabbitMQ e utilizadores afetados.",
+    "O quê: Uma falha crítica de segurança no OAuth2 que permite criar tokens sem credenciais.",
+    "Como: Através do acesso à porta de gestão nas implementações vulneráveis."
+   ],
+   "title_original": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham controlo administrativo total sem autenticação em sistemas de mensagens vulneráveis.",
+   "todo": "Atualizar imediatamente o RabbitMQ para as versões corrigidas disponibilizadas e restringir o acesso às portas de gestão."
   },
   {
    "id": "5a4f049b3e426870",
@@ -13738,50 +13781,6 @@
    "enriched": true,
    "why": "Evidencia os riscos de segurança enfrentados pelas instituições públicas e a exposição de dados de utilizadores em plataformas online.",
    "todo": "Utilize palavras-passe fortes e únicas em plataformas online e esteja atento a comunicações sobre potenciais exposições de dados."
-  },
-  {
-   "id": "851d3d22fd3bfffd",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/",
-   "published": "2026-11-23T13:26:22+00:00",
-   "title": "Routers GL.iNet e KVMs comprometidos através de falha em serviço de gestão remota",
-   "summary": "Atiradores cibernéticos exploraram uma vulnerabilidade no serviço de gestão remota GoodCloud para injetar malware em dispositivos de rede e KVM. A limpeza e recuperação dos equipamentos afetados exigem a instalação de um novo firmware. Esta falha permitiu o acesso indesejado a estes aparelhos.",
-   "image": null,
-   "points": [
-    "Atacantes exploraram uma falha no serviço GoodCloud.",
-    "Foram instalados ficheiros maliciosos em routers GL.iNet e KVMs.",
-    "A remediação exige a atualização do firmware dos equipamentos."
-   ],
-   "title_original": "GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como vulnerabilidades em serviços de gestão remota podem comprometer a integridade de hardware empresarial e doméstico.",
-   "todo": "Atualize regularmente o firmware dos seus routers e dispositivos de rede e desative serviços de gestão remota desnecessários."
-  },
-  {
-   "id": "cb673b121b80fca4",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-   "published": "2026-11-23T13:22:20+00:00",
-   "title": "Falha crítica em leitor de binários permite injeção de JavaScript através de definições maliciosas",
-   "summary": "Foi descoberta uma falha crítica de segurança na popular biblioteca binary-parser, registada com o identificador CVE-2026-134814 e com uma pontuação CVSS elevada. O problema consiste numa vulnerabilidade de injeção de código que afeta as versões anteriores à 2.3.1. Um atacante que consiga controlar as definições do parser pode aproveitar esta falha para executar código arbitrário.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ_LYD1NyoPDf8MFXggODpgd2hvazxjShSZltgrLUVic7V-ZIQSjXIzFrkUx0FNoUjlxlIYocEd1AZwGx66uqGWEUyd1TMSlDmxUu8M_r6jdYkmWDZjbszL2WsK7LJzrwI-NgsI7EaLe9WkLwNLGKj8ww3tTOY4X4JPug3RWQqoypUiEpZjVXgBhhcLuZG/s1600/js-cve.jpg",
-   "points": [
-    "Afeta versões do binary-parser anteriores à 2.3.1.",
-    "Vulnerabilidade de injeção de código identificada como CVE-2026-134814.",
-    "Permite a execução de código arbitrário por atacantes com controlo sobre as definições."
-   ],
-   "title_original": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege aplicações contra a execução de código arbitrário e injeção através de parsers vulneráveis.",
-   "todo": "Atualize a biblioteca binary-parser para a versão 2.3.1 ou superior."
   }
  ]
 }

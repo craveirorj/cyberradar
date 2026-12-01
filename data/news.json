@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:06:44.736944+00:00",
+ "updated": "2026-12-01T08:26:23.042954+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -310,13 +310,36 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 187,
-  "unenriched": 91,
+  "pending": 188,
+  "unenriched": 92,
   "errors": [
-   "Expecting property name enclosed in double quotes: line 38 column 5 (char 3610)"
+   "Expecting ':' delimiter: line 40 column 3 (char 3338)"
   ]
  },
  "items": [
+  {
+   "id": "a9d6daf829dcd9a0",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "published": "2026-12-01T07:38:25+00:00",
+   "title": "Falha no Kernel do Linux USB2Shell Permite a Dispositivos USB Maliciosos Obter Acesso Root Sem Iniciar Sessão",
+   "summary": "Investigadores da Drivesec descobriram uma vulnerabilidade crítica no kernel do Linux denominada USB2Shell. Esta falha permite que um dispositivo USB malicioso e modificado execute comandos com privilégios de root numa máquina Linux vulnerável logo ao ser ligado. O ataque ocorre de forma totalmente silenciosa, sem necessidade de autenticação, montagem de unidades ou qualquer interação por parte do utilizador. A vulnerabilidade foi corrigida no kernel no mês de setembro.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png",
+   "points": [
+    "O quê: Uma falha no kernel do Linux (USB2Shell) permite acesso root através de dispositivos USB maliciosos.",
+    "Quem: Investigadores da Drivesec identificaram o problema que afeta máquinas Linux não atualizadas.",
+    "Como: Um dispositivo USB ligado ao sistema executa comandos automaticamente sem exigir início de sessão ou interação.",
+    "Impacto: Acesso total ao sistema (root) concedido a atacantes de forma imediata e sem autenticação."
+   ],
+   "title_original": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham controlo total de sistemas Linux apenas ao ligar um dispositivo USB malicioso, sem requerer credenciais.",
+   "todo": "Atualize o kernel do Linux para uma versão que inclua a correção para a falha USB2Shell e desative portas USB desnecessárias."
+  },
   {
    "id": "38344be554dc85bf",
    "source": "Help Net Security",
@@ -13768,29 +13791,6 @@
    "enriched": true,
    "why": "Oferece uma alternativa de código aberto para empresas que dependem do ecossistema Exchange.",
    "todo": "Avalie a compatibilidade dos seus clientes de e-mail antes de migrar e garanta que a equipa técnica domina a gestão de servidores open-source."
-  },
-  {
-   "id": "f31f66f6df8f5c30",
-   "source": "AWS Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/",
-   "published": "2026-11-24T02:52:38+00:00",
-   "title": "Conhecer a identidade por trás do papel: Autorizar e auditar com propagação de identidade fidedigna",
-   "summary": "A AWS expandiu a funcionalidade de propagação de identidade fidedigna (TIP) para a federação IAM e o AWS IAM Roles Anywhere. Esta ferramenta transporta a identidade de utilizadores ou cargas de trabalho não humanas em cada pedido na AWS. Anteriormente restrita ao AWS IAM Identity Center, agora permite um melhor controlo de acessos e auditoria no CloudTrail. O objetivo é combater a proliferação de papéis e identificar claramente quem executa cada ação.",
-   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/24/fig1-2.png",
-   "points": [
-    "A AWS expandiu a propagação de identidade fidedigna (TIP).",
-    "Agora suporta federação IAM e IAM Roles Anywhere.",
-    "Associa a identidade real do utilizador ou carga de trabalho aos pedidos.",
-    "Melhora a auditoria no CloudTrail e o controlo de acessos."
-   ],
-   "title_original": "Know the identity behind the role: Authorize and audit with trusted identity propagation",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite rastrear ações exatas de utilizadores e cargas de trabalho em papéis partilhados da AWS.",
-   "todo": "Adote a propagação de identidade fidedigna para evitar o uso excessivo de papéis genéricos e melhorar o registo de auditoria."
   }
  ]
 }

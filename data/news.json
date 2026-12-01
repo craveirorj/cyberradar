@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:05:31.023451+00:00",
+ "updated": "2026-12-01T14:26:58.431193+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -204,12 +204,12 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 8
+   "added": 9
   },
   {
    "source": "Tenable",
    "ok": true,
-   "added": 7
+   "added": 6
   },
   {
    "source": "Zero Day Initiative",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 21
+   "added": 22
   },
   {
    "source": "ACSC Austrália",
@@ -309,15 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 24,
-  "pending": 278,
-  "unenriched": 174,
-  "errors": [
-   "Expecting property name enclosed in double quotes: line 25 column 5 (char 2311)",
-   "Expecting property name enclosed in double quotes: line 44 column 5 (char 4579)"
-  ]
+  "done": 120,
+  "pending": 185,
+  "unenriched": 80,
+  "errors": []
  },
  "items": [
+  {
+   "id": "e168d8cd5d4449eb",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/",
+   "published": "2026-12-01T14:05:00+00:00",
+   "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+   "summary": "Um novo malware para Android chamado TZRat explora a funcionalidade de depuração sem fios para transmitir os ecrãs das vítimas sem o seu consentimento. Esta ameaça funciona como um RAT, permitindo o acesso não autorizado aos dispositivos. O impacto foca-se na violação da privacidade dos utilizadores afetados.",
+   "image": null,
+   "points": [
+    "O TZRat é um novo malware Android do tipo RAT.",
+    "Abusa da depuração sem fios para transmitir ecrãs.",
+    "Acede aos dispositivos das vítimas sem consentimento.",
+    "O impacto principal é a grave violação de privacidade."
+   ],
+   "title_original": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes vigiem os ecrãs dos utilizadores de forma totalmente oculta.",
+   "todo": "Evite ativar a depuração USB ou sem fios a menos que seja estritamente necessário e desative-a após o uso."
+  },
+  {
+   "id": "dfc6b41c88bff18a",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+   "published": "2026-12-01T14:02:00+00:00",
+   "title": "Raspberry Pi moves to daily OS images in the name of security",
+   "summary": "A Raspberry Pi passou a disponibilizar imagens diárias do seu sistema operativo e removeu os navegadores pré-instalados na edição de ambiente de trabalho standard. A medida surge devido à descoberta acelerada de vulnerabilidades por ferramentas de inteligência artificial por parte de atacantes. O objetivo é garantir que as novas instalações partem de uma base mais segura.",
+   "image": "https://image.theregister.com/?imageId=1681247&width=800",
+   "points": [
+    "A Raspberry Pi adota imagens diárias para o sistema operativo.",
+    "Navegadores como Chromium ou Firefox deixam de vir pré-instalados.",
+    "A mudança responde à exploração rápida de falhas auxiliada por IA.",
+    "Reduz os riscos em novas instalações face a imagens desatualizadas."
+   ],
+   "title_original": "Raspberry Pi moves to daily OS images in the name of security",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a mitigar o risco de exploração de falhas em sistemas recém-instalados.",
+   "todo": "Atualize regularmente o seu sistema operativo e instale apenas o navegador web estritamente necessário."
+  },
   {
    "id": "133a3e446d52abb6",
    "source": "Tenable",
@@ -326,14 +369,20 @@
    "link": "https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange",
    "published": "2026-12-01T14:00:00+00:00",
    "title": "How to turn legacy remediation playbooks into AI agents and share them with everyone",
-   "summary": "Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort. Key takeaways Agentic AI is ideally suited for streamlining, scaling, and accelerating remediation, especially for IaC security findings. Unlike rigid legacy remediation playbooks, AI agents can read code, deeply analyze policies, and autonomously draft fixes. When using AI agents to automate ",
+   "summary": "A Tenable propõe transformar manuais de remediação tradicionais em competências de inteligência artificial agêntica para partilha pública na CyberAgents Exchange. Esta abordagem pretende automatizar e acelerar a correção de vulnerabilidades, especialmente em configurações de Infraestrutura como Código. O impacto traduz-se na eliminação de atrasos crónicos na segurança das organizações.",
    "image": "https://www.tenable.com/sites/default/files/inline/images/Tenable%20IaC%20Finding%20to%20PR%20skill%20workflow.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Tenable converte manuais de remediação em agentes de IA.",
+    "Os agentes analisam código e corrigem falhas autonomamente.",
+    "As correções são partilhadas na plataforma CyberAgents Exchange.",
+    "Ajuda a eliminar atrasos acumulados nas equipas de segurança."
+   ],
+   "title_original": "How to turn legacy remediation playbooks into AI agents and share them with everyone",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort. Key takeaways Agentic AI is ideally suited for streamlining, scaling, and accelerating remediation, especially for IaC security findings. Unlike rigid legacy remediation playbooks, AI agents can read code, deeply analyze policies, and autonomously draft fixes. When using AI agents to automate remediation, security teams should route their fixes through standard pull requests so that humans can review and roll them back if necessary. By converting manual remediation processes into shareable AI skills and publishing them to platforms like the CyberAgents Exchange, security teams can democratize fixes and help their peers in other organizations eliminate backlogs. If AI agents can read code, reason about security policies, and use developer tools, organizations should be leveraging them to clean up chronically backlogged remediation queues. The key for eliminating these bottlenecks is to convert old remediation processes into agentic AI skills, thus automating and accelerating fixes. But you shouldn’t stop there. Historically, remediation processes have resided in the minds of engineers and in rigid, legacy playbooks. Again thanks to agentic AI, this remediation knowledge can become an asset that gets shared internally with your IT and security teams, as well as externally, for the benefit of your peers in other organizations. How can you do this? In this blog, we’ll explain how Tenable built an agentic AI skill that automates fixes of infrastructure-as-code (IaC) security"
+   "translated": true,
+   "enriched": true,
+   "why": "Democratiza e acelera a correção de falhas de segurança através de IA.",
+   "todo": "Valide sempre as correções automáticas propostas por IA através de pedidos de pull tradicionais geridos por humanos."
   },
   {
    "id": "a8b43473e1f275bb",
@@ -343,14 +392,20 @@
    "link": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
    "published": "2026-12-01T13:53:58+00:00",
    "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
-   "summary": "A 20-year-old from Sunderland who recruited leaders for a group within The Com so they could be taught to extort young girls has been sentenced to 14 years and six months in custody. Beau-Jack Mensforth was prosecuted by the UK’s Crown Prosecution Service (CPS) after an investigation by Northumbria Police. He pleaded guilty to 17 charges, among them participating in the activities of an organized crime group, three counts of blackmail, two counts of sexual … More →",
+   "summary": "Um jovem de 20 anos do Reino Unido foi condenado a mais de 14 anos de prisão por recrutar líderes para um grupo associado a 'The Com'. O indivíduo ajudou a treinar outros para extorquir jovens raparigas, enfrentando várias acusações graves. O caso resultou de uma investigação policial que culminou na sua confissão de culpa.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Um jovem de 20 anos foi condenado a 14 anos e meio de prisão.",
+    "Recrutou e treinou elementos para extorquir jovens raparigas.",
+    "Atuava num grupo criminoso organizado ligado a 'The Com'.",
+    "O caso envolveu 17 acusações, incluindo chantagem e crimes sexuais."
+   ],
+   "title_original": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "A 20-year-old from Sunderland who recruited leaders for a group within The Com so they could be taught to extort young girls has been sentenced to 14 years and six months in custody. Beau-Jack Mensforth was prosecuted by the UK’s Crown Prosecution Service (CPS) after an investigation by Northumbria Police. He pleaded guilty to 17 charges, among them participating in the activities of an organized crime group, three counts of blackmail, two counts of sexual … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Retira de circulação um elemento ativo em redes de extorsão a menores.",
+   "todo": ""
   },
   {
    "id": "bc50902c68c93efe",
@@ -360,14 +415,20 @@
    "link": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
    "published": "2026-12-01T13:51:20+00:00",
    "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” the agency said, … More →",
+   "summary": "A CISA e outras agências de cibersegurança emitiram alertas sobre o uso de frameworks ofensivas baseadas em agentes de IA, como ARTEX e Cairn. Estas ferramentas têm sido observadas em incidentes reais que afetam agências governamentais e infraestruturas críticas nos Estados Unidos. O impacto foca-se na maior velocidade e persistência dos ataques automatizados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Autoridades alertam para o uso de frameworks ofensivas de IA.",
+    "Ferramentas como ARTEX e Cairn já foram usadas em incidentes reais.",
+    "Afetam governos e organizações de infraestruturas críticas.",
+    "Aumentam drasticamente a velocidade e persistência das ameaças."
+   ],
+   "title_original": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The US Cybersecurity and Infrastructure Security Agency (CISA) has joined other national cybersecurity agencies in advising organizations on how to defend themselves against attackers using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. “As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” the agency said, … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe a crescente utilização de IA autónoma por parte de cibercriminosos.",
+   "todo": "Reveja os controlos de acesso e reforce a monitorização de comportamentos anómalos na rede."
   },
   {
    "id": "4a54a59f33d9b768",
@@ -377,14 +438,20 @@
    "link": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
    "published": "2026-12-01T13:43:57+00:00",
    "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
-   "summary": "Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend the model for each prompt. Power availability decides where AI … More →",
+   "summary": "A Traefik Labs introduziu uma nova arquitetura de referência chamada Distributed Intelligent Inference para gerir redes de inferência de IA. A solução aplica políticas uniformes e controlo de failover a pedidos em diferentes locais de infraestrutura. O impacto permite centralizar a governação e a segurança de frotas de IA distribuídas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Traefik Labs lançou a arquitetura Distributed Intelligent Inference.",
+    "Permite aplicar uma política única a múltiplos locais de IA.",
+    "Integra mecanismos de failover e trilhos de auditoria.",
+    "Facilita a gestão segura de frotas de IA distribuídas."
+   ],
+   "title_original": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power. DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend the model for each prompt. Power availability decides where AI … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Padroniza a segurança e a governação em infraestruturas de IA descentralizadas.",
+   "todo": "Garanta a auditoria constante e a aplicação rigorosa de políticas em todos os pontos de acesso de IA."
   },
   {
    "id": "ae90b90229299578",
@@ -394,14 +461,20 @@
    "link": "https://databreaches.net/2026/12/01/relax-anthropic-probably-didnt-break-encryption-but-it-could-pose-a-post-quantum-threat/",
    "published": "2026-12-01T13:42:12+00:00",
    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "summary": "Andy Greenberg and Lily Hay Newman report: AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems that humans have failed to crack for years is all fun and games, after...",
+   "summary": "A evolução recente da inteligência artificial tem gerado preocupações sobre a capacidade de quebrar sistemas de encriptação tradicionais. Embora especialistas indiquem que a Anthropic provavelmente não comprometeu a segurança atual, os avanços representam um risco potencial no contexto pós-quântico. O impacto real reside na necessidade de antecipar defesas para futuros cenários criptográficos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Avanços em IA geram debates sobre a quebra de encriptação.",
+    "Especialistas descartam falhas imediatas causadas pela Anthropic.",
+    "A tecnologia levanta preocupações para a segurança pós-quântica.",
+    "Exige preparação antecipada face a futuros riscos criptográficos."
+   ],
+   "title_original": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Andy Greenberg and Lily Hay Newman report: AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems that humans have failed to crack for years is all fun and games, after..."
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a necessidade de migrar para algoritmos resistentes a ameaças futuras.",
+   "todo": "Acompanhe as diretrizes de migração para a criptografia pós-quântica recomendadas pelas autoridades competentes."
   },
   {
    "id": "26752a98fd125cb4",
@@ -13711,50 +13784,6 @@
    "enriched": true,
    "why": "Evidencia o valor das soluções avançadas de gestão e proteção de identidades para travar ameaças modernas.",
    "todo": "Adote soluções robustas de gestão de identidade e acesso (IAM) para proteger contas de utilizadores contra compromissos."
-  },
-  {
-   "id": "78138acb2d0a1975",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/gta-vi-hacker-sentenced-seven-years-released-on-licence/",
-   "published": "2026-11-24T13:35:37+00:00",
-   "title": "Hacker do GTA 6 condenado a sete anos e libertado no mesmo dia",
-   "summary": "Arion Kurtaj, um jovem de 21 anos e membro do grupo Lapsus$ responsável por fugas de informação do Grand Theft Auto VI (GTA 6), foi condenado a sete anos de prisão por um tribunal britânico. No entanto, devido ao tempo já cumprido em prisão preventiva, foi libertado sob licença no mesmo dia da sentença. O indivíduo tinha sido considerado culpado de várias acusações, incluindo fraude e crimes de utilização indevida de computadores.",
-   "image": null,
-   "points": [
-    "Um membro do grupo Lapsus$ envolvido na fuga do GTA 6 foi condenado a sete anos de prisão.",
-    "O hacker acabou por ser libertado sob licença no mesmo dia devido ao tempo de detenção prévia.",
-    "O arguido foi condenado por várias acusações de fraude e uso indevido de computadores."
-   ],
-   "title_original": "GTA 6 hacker sentenced to seven years and released the same day",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Ilustra o desfecho judicial de um dos casos mais sonantes de fugas de propriedade intelectual na indústria dos videojogos.",
-   "todo": "Aplique o princípio do menor privilégio e monitore acessos internos para prevenir roubos de dados por grupos organizados."
-  },
-  {
-   "id": "e94ac3e9d5200e65",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-   "published": "2026-11-24T13:34:23+00:00",
-   "title": "Nova ferramenta Shirudo usa IA para proteger sistemas Linux não corrigidos contra explorações",
-   "summary": "A OpenAI e a Cisco lançaram conjuntamente uma ferramenta de segurança de código aberto para sistemas Linux chamada Shirudo. Esta solução aplica proteções temporárias em tempo de execução para bloquear explorações de vulnerabilidades enquanto os administradores preparam os patches necessários. O sistema cumpre a sua função sem exigir o reinício dos serviços.",
-   "image": null,
-   "points": [
-    "OpenAI e Cisco lançaram a ferramenta de código aberto Shirudo para Linux.",
-    "A aplicação implementa proteções temporárias em tempo de execução contra exploits.",
-    "Permite bloquear ameaças sem necessidade de reiniciar os serviços afetados."
-   ],
-   "title_original": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Oferece uma defesa imediata a sistemas Linux vulneráveis enquanto se aguarda a aplicação dos patches oficiais.",
-   "todo": "Avalie a integração de ferramentas de proteção em tempo de execução para mitigar vulnerabilidades pendentes."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T03:08:15.142321+00:00",
+ "updated": "2026-12-01T03:26:51.208291+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 8
+   "added": 7
   },
   {
    "source": "TechCrunch Security",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,9 +309,9 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 116,
-  "pending": 178,
-  "unenriched": 83,
+  "done": 115,
+  "pending": 179,
+  "unenriched": 84,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
@@ -339,6 +339,29 @@
    "enriched": true,
    "why": "Mostra como os atacantes exploram a confiança em ferramentas legítimas e ecossistemas de desenvolvimento para comprometer a cadeia de fornecimento de software.",
    "todo": "Verifique a autenticidade e a reputação de suplementos e extensões de programação antes de os instalar nos seus ambientes de desenvolvimento."
+  },
+  {
+   "id": "2f015bd83c610e4b",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "published": "2026-12-01T02:29:47+00:00",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "summary": "Modelos de inteligência artificial da Anthropic descobriram um algoritmo quântico que consegue resolver alguns dos problemas matemáticos dos padrões ML-KEM e ML-DSA mais depressa do que os métodos anteriores, à medida que o tamanho das chaves aumenta. Estes dois esquemas foram criados para proteger dados contra futuros computadores quânticos. No entanto, um grupo independente de criptógrafos avaliou os resultados e concluiu que o ataque está longe de ser prático.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png",
+   "points": [
+    "A descoberta foi feita por modelos de IA da Anthropic.",
+    "O algoritmo ataca a matemática dos padrões de segurança quântica ML-KEM e ML-DSA.",
+    "Peritos independentes concluíram que a ameaça teórica ainda não é prática.",
+    "Impacto: Mostra a necessidade de continuar a testar a resistência pós-quântica."
+   ],
+   "title_original": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a compreender os limites teóricos atuais dos novos padrões de criptografia pós-quântica perante ameaças de IA.",
+   "todo": ""
   },
   {
    "id": "a6f559f9db78f8c2",
@@ -13772,29 +13795,6 @@
    "enriched": true,
    "why": "Revela a perspetiva interna de líderes tecnológicos sobre os impactos socioeconómicos da automação por IA.",
    "todo": ""
-  },
-  {
-   "id": "ef949789e56feb86",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/23/inception-possibly-a-shinyhunters-reboot-claims-seven-victims-in-a-week/5311768",
-   "published": "2026-11-23T21:52:23+00:00",
-   "title": "Inception - possivelmente um regresso dos ShinyHunters - reivindica sete vítimas numa semana",
-   "summary": "O grupo de extorsão conhecido como Inception é apontado por investigadores de segurança como um possível renascimento da fação cibercriminosa ShinyHunters. O cluster de ameaças tem visado organizações através de campanhas de vishing e roubo de contas para exfiltração de dados e extorsão. Entre as vítimas recentes divulgadas num novo site de fugas de informação encontram-se várias empresas de grande dimensão.",
-   "image": "https://image.theregister.com/?imageId=5311772&width=800",
-   "points": [
-    "Quem: o grupo de cibercrime Inception, associado ao cluster O-UNC-053 e aos antigos ShinyHunters.",
-    "O quê: campanhas de ataques por vishing e roubo de contas que resultaram em roubo de dados e extorsão.",
-    "Como: utilizando engenharia social para roubar credenciais e aprovações de autenticação multifator (MFA).",
-    "Impacto: compromisso de dados e publicação de informações de várias empresas num novo portal de fugas."
-   ],
-   "title_original": "Inception - possibly a ShinyHunters reboot - claims seven victims in a week",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra a resiliência de grupos criminosos que mudam de identidade para continuar campanhas de extorsão.",
-   "todo": "Reforce a formação dos colaboradores para reconhecer tentativas de vishing e valide sempre pedidos inesperados de MFA."
   }
  ]
 }

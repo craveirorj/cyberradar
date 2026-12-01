@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:08:04.573736+00:00",
+ "updated": "2026-12-01T09:27:03.500648+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,17 +94,17 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "DataBreaches.net",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 15
+   "added": 16
   },
   {
    "source": "Help Net Security",
@@ -309,12 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 177,
-  "unenriched": 81,
-  "errors": []
+  "done": 72,
+  "pending": 225,
+  "unenriched": 130,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "1df0688043f64ecf",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+   "published": "2026-12-01T09:01:01+00:00",
+   "title": "Hackers exfiltram dados da JERA, gigante japonesa da energia",
+   "summary": "A JERA, maior produtora de eletricidade do Japão, confirmou que sofreu um roubo de dados por parte de piratas informáticos. Foram subtraídos quatrocentos registos, que poderão incluir endereços de correio eletrónico e dados de parceiros de negócio. Este incidente afeta diretamente uma infraestrutura crítica do setor energético asiático. As autoridades e a empresa investigam o alcance exato da exfiltração.",
+   "image": null,
+   "points": [
+    "Alvo: JERA, a maior produtora de energia do Japão.",
+    "O quê: Roubo de 400 registos com dados de contactos.",
+    "Impacto: Exposição potencial de informações de parceiros de negócios e emails."
+   ],
+   "title_original": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que as grandes empresas de energia continuam a ser alvos lucrativos para o roubo de dados confidenciais.",
+   "todo": "Reforce a monitorização de acessos e valide os controlos de segurança em bases de dados sensíveis."
+  },
   {
    "id": "2e7254246ecf87f8",
    "source": "The Record",
@@ -336,6 +361,51 @@
    "enriched": true,
    "why": "Mostra como o 'malware' de espionagem continua a ser usado contra alvos políticos e da sociedade civil.",
    "todo": "Desconfie de mensagens inesperadas com anexos ou links e utilize autenticação multifator rigorosa."
+  },
+  {
+   "id": "1ed1fff284e67dc1",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+   "published": "2026-12-01T09:00:00+00:00",
+   "title": "Hackers associados ao governo do Azerbaijão visam cônjuges de prisioneiros políticos com malware",
+   "summary": "Cibercriminosos ligados ao governo do Azerbaijão utilizaram software malicioso personalizado para espionar os cônjuges de prisioneiros políticos e um centro de reflexão regional. Os atacantes fingiram ser organizações de direitos humanos para enganar as vítimas e instalar ferramentas de escuta digital. Esta estratégia visa destruir o apoio e a privacidade das famílias que lutam pelos presos de consciência. Várias investigações conjuntas revelaram o uso destas táticas cruéis.",
+   "image": null,
+   "points": [
+    "Autores: Hackers alegadamente ligados ao governo do Azerbaijão.",
+    "Método: Falsificação de organizações de direitos humanos para entregar malware através de emails.",
+    "Alvos: Cônjuges de prisioneiros políticos e jornalistas.",
+    "Impacto: Violação grave da privacidade e desestabilização de redes de apoio a ativistas."
+   ],
+   "title_original": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia como campanhas de spyware estatal exploram laços familiares e estruturas de ativismo para silenciar a oposição.",
+   "todo": "Desconfie de contactos inesperados de supostas organizações e valide sempre a autenticidade de hiperligações antes de abrir."
+  },
+  {
+   "id": "8cf9ce2d0dd8a7b6",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4254544/devsecops-and-cross-functional-security-teams-a-new-model-for-proactive-threat-mitigation.html",
+   "published": "2026-12-01T09:00:00+00:00",
+   "title": "Equipas de segurança multifuncionais e DevSecOps: um novo modelo para a mitigação proativa de ameaças",
+   "summary": "Os modelos tradicionais de segurança colocam barreiras no final do ciclo de desenvolvimento, tornando-se lentos para o ritmo digital atual. O paradigma DevSecOps integra a segurança ao longo de todo o processo de criação de software através de equipas colaborativas. Esta abordagem junta programadores, operações e peritos de segurança para mitigar ameaças de forma proativa. O objetivo é evitar atrasos operacionais sem descurar a proteção dos sistemas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4254544-0-00570000-1796115740-austin-distel-mpN7xjKQ_Ns-unsplash.jpg?quality=50&strip=all",
+   "points": [
+    "O quê: Transição de barreiras finais de segurança para o modelo colaborativo DevSecOps.",
+    "Como: Integração de peritos de segurança, programadores e operações numa única equipa.",
+    "Impacto: Redução de gargalos e aumento da capacidade de resposta a falhas."
+   ],
+   "title_original": "DevSecOps and cross-functional security teams: A new model for proactive threat mitigation",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as organizações a acelerarem o desenvolvimento de software sem comprometerem as defesas de cibersegurança.",
+   "todo": "Adote práticas de segurança integradas desde o início do desenvolvimento de aplicações nas pequenas e médias empresas."
   },
   {
    "id": "3ae6987f192e0199",
@@ -13720,73 +13790,6 @@
    "enriched": true,
    "why": "Oferece uma defesa preventiva contra explorações enquanto os patches oficiais não são aplicados.",
    "todo": "Acompanhar o desenvolvimento de ferramentas de mitigação baseadas em IA para proteger ambientes Linux."
-  },
-  {
-   "id": "14a00d8221c42a6b",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "published": "2026-11-24T06:02:45+00:00",
-   "title": "Piratas informáticos exploram falha do N-able MailAssure enquanto agentes de IA exploram zero-day do MONAI Label",
-   "summary": "A CISA adicionou duas vulnerabilidades críticas ao seu catálogo de explorações conhecidas, após detetar sinais de ataque ativo. Entre as falhas encontra-se a CVE-2026-134624, uma vulnerabilidade de falsificação de pedidos do lado do servidor (SSRF) no N-able MailAssure. Esta situação sublinha a urgência de mitigar falhas ativamente visadas por atacantes.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrPCPwSotVSX8IYSgpSrVceRAIYqba8YSZSlNwD5RjetEhPG6vLRhk_NKkatjg1h-fulZJDm4CucsLvQrEtCO6v0NtuJGo3nZD3mXSHyKpgPrUZMpq7YNpheStYC_AqyMWRfWIFiK9bcHJNAw6pwK9JqirhO8JESKdmsI5Pl8UgtsVsRivmMmMenQ01ClW/s1600/cisa-kev.jpg",
-   "points": [
-    "Inclusão de duas falhas no catálogo KEV da CISA devido a exploração ativa.",
-    "Destaque para a CVE-2026-134624, uma vulnerabilidade SSRF no N-able MailAssure.",
-    "A vulnerabilidade possui uma pontuação CVSS elevada de 9.3."
-   ],
-   "title_original": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Indica que as falhas listadas estão a ser ativamente exploradas em ataques no terreno.",
-   "todo": "Atualizar imediatamente os softwares afetados e consultar os avisos de segurança da CISA."
-  },
-  {
-   "id": "9718616967807cce",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/cisco-openai-shirudo/",
-   "published": "2026-11-24T06:00:50+00:00",
-   "title": "Linux patches can take weeks, and OpenAI and Cisco built Shirudo to help in the meantime",
-   "summary": "A OpenAI e a Cisco lançaram o Shirudo, uma ferramenta de código aberto destinada a proteger sistemas Linux enquanto as atualizações oficiais não são aplicadas. O programa atua bloqueando comportamentos específicos de vulnerabilidades sem necessidade de reiniciar o sistema operativo. Esta solução mitiga o risco durante o período em que os administradores testam e implementam os remendos de segurança. O nome deriva da palavra japonesa para escudo e visa reduzir a janela de exposição a ataques.",
-   "image": null,
-   "points": [
-    "Lançamento da ferramenta open-source Shirudo pela OpenAI e Cisco.",
-    "Proteção temporária em sistemas Linux sem exigir reinício.",
-    "Bloqueia comportamentos maliciosos enquanto se aguarda pela correção oficial."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque reduz drasticamente o tempo de exposição a vulnerabilidades enquanto as correções oficiais demoram a ser aplicadas.",
-   "todo": "Considere o uso de ferramentas de mitigação temporária para proteger sistemas críticos enquanto valida as atualizações de segurança."
-  },
-  {
-   "id": "97b500d3a3efe809",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/passwork-enterprise-password-management/",
-   "published": "2026-11-24T05:30:07+00:00",
-   "title": "Como as TI podem delegar a gestão de palavras-passe sem perder o controlo",
-   "summary": "Muitas empresas enfrentam o desafio de departamentos que gerem as suas próprias ferramentas e acessos sem supervisão da equipa de TI. Esta descentralização cria contas desconhecidas e riscos de segurança, especialmente quando há mudanças de pessoal ou utilização de agências externas. O problema agrava-se quando contas críticas ficam ligadas a e-mails pessoais de colaboradores. É essencial que a TI estabeleça processos claros para manter a visibilidade e o controlo sobre todos os acessos corporativos.",
-   "image": null,
-   "points": [
-    "Departamentos criam acessos sem supervisão da TI",
-    "Contas partilhadas aumentam o risco de segurança",
-    "Falta de controlo em mudanças de pessoal",
-    "TI deve centralizar a gestão de identidades"
-   ],
-   "title_original": "How IT can delegate password management without losing control",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A falta de controlo sobre contas departamentais cria pontos cegos que facilitam acessos não autorizados e fugas de dados.",
-   "todo": "Implemente uma solução centralizada de gestão de acessos e estabeleça políticas rigorosas para a criação e partilha de contas."
   }
  ]
 }

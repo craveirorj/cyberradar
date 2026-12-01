@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:13:30.866637+00:00",
+ "updated": "2026-12-01T07:28:06.604138+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -310,8 +310,8 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 178,
-  "unenriched": 82,
+  "pending": 177,
+  "unenriched": 81,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
@@ -406,6 +406,51 @@
    "enriched": true,
    "why": "A velocidade da IA na exploração de vulnerabilidades supera a capacidade de resposta humana e de revogação de credenciais.",
    "todo": "Implemente ferramentas de monitorização contínua para detetar segredos expostos em repositórios e utilize cofres de gestão de segredos com rotação automática."
+  },
+  {
+   "id": "2319b562f8e886ec",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "published": "2026-12-01T06:26:48+00:00",
+   "title": "Hackers violam o sistema de licenças de exportação militar do Canadá num suspeito ataque assistido por IA",
+   "summary": "O Ministério dos Negócios Estrangeiros do Canadá detetou uma violação no seu sistema online de licenças de exportação militar e estratégica, conhecido como NEXCOL. O incidente ocorreu durante semanas de atividade não autorizada em redes federais, levantando suspeitas governamentais de que foram utilizadas ferramentas baseadas em inteligência artificial. Como resposta, o sistema foi temporariamente retirado do ar para trabalhos de recuperação antes de ser novamente restaurado.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+   "points": [
+    "O quê: Violação do sistema online de licenças de exportação NEXCOL.",
+    "Quem: Global Affairs Canada (ministério dos negócios estrangeiros).",
+    "Como: Atividade não autorizada em redes federais, alegadamente com recurso a IA.",
+    "Impacto: O sistema teve de ser desligado temporariamente para ser restaurado."
+   ],
+   "title_original": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como sistemas governamentais críticos e sensíveis estão a ser visados por ataques potencialmente impulsionados por inteligência artificial.",
+   "todo": "Monitorizar redes federais e sistemas governamentais sensíveis contra acessos não autorizados e reforçar a segurança em plataformas críticas expostas online."
+  },
+  {
+   "id": "ce6b0e4dd120da97",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "published": "2026-12-01T06:20:22+00:00",
+   "title": "Piratas informáticos visam falha crítica no WP Rocket que permite a execução remota de código sem autenticação",
+   "summary": "Os cibercriminosos estão a explorar ativamente uma vulnerabilidade de segurança crítica no plugin de cache WP Rocket para WordPress, registada sob a identificação CVE-2026-125812. Esta falha, que recebeu uma pontuação máxima de 9.8 no sistema CVSS, afeta todas as versões anteriores à 3.24.2. O plugin premium é amplamente utilizado em websites, tornando um vasto número de utilizadores vulneráveis a ataques de execução remota de código.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png",
+   "points": [
+    "O quê: Exploração ativa da falha crítica CVE-2026-125812 no plugin WP Rocket.",
+    "Como: Execução remota de código sem autenticação por atacantes.",
+    "Impacto: Afeta todas as versões do plugin anteriores à 3.24.2, colocando sites em risco."
+   ],
+   "title_original": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham controlo não autorizado de sites WordPress afetados sem necessidade de credenciais.",
+   "todo": "Atualizar imediatamente o plugin WP Rocket para a versão 3.24.2 ou posterior."
   },
   {
    "id": "9dc3b96a38a3c388",
@@ -13745,51 +13790,6 @@
    "enriched": true,
    "why": "Ajuda a identificar origens persistentes de tráfego de varrimento suspeito na internet.",
    "todo": "Monitorize os registos de perímetro e bloqueie tráfego não solicitado proveniente de sub-redes associadas a atividade maliciosa."
-  },
-  {
-   "id": "732957406cb22dd9",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33552",
-   "published": "2026-11-24T02:00:04+00:00",
-   "title": "ISC Stormcast para terça-feira, 24 de novembro de 2026",
-   "summary": "Este episódio do podcast Stormcast aborda as principais atualizações e análises de cibersegurança do dia. A rubrica foca-se nos incidentes e alertas mais recentes monitorizados pelo SANS ISC. O conteúdo serve para manter os profissionais informados sobre o panorama de ameaças atual.",
-   "image": null,
-   "points": [
-    "Podcast diário do ISC Stormcast com atualizações de segurança.",
-    "Análise de eventos e vulnerabilidades recentes pelo SANS.",
-    "Informação essencial para profissionais de cibersegurança."
-   ],
-   "title_original": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite acompanhar rapidamente as tendências e alertas diários de cibersegurança.",
-   "todo": "Subscreva e reveja regularmente os podcasts e boletins de fontes fidedignas como o SANS ISC."
-  },
-  {
-   "id": "a3dc1c3f9c0a28fb",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/24/cisco-and-openai-pitch-ebpf-kernel-plugins-as-the-way-to-tame-the-patchpocalypse/5311795",
-   "published": "2026-11-24T01:46:56+00:00",
-   "title": "Cisco e OpenAI promovem plugins de kernel eBPF como solução para a \"patchpocalypse\"",
-   "summary": "A Cisco e a OpenAI lançaram o Shirudo, uma ferramenta open-source que utiliza eBPF para implementar controlos compensatórios no kernel do Linux. O objetivo é proteger sistemas contra vulnerabilidades sem a necessidade imediata de aplicar patches, algo difícil devido ao volume massivo de falhas descobertas atualmente. A ferramenta permite criar \"escudos\" que bloqueiam explorações, sendo recomendada a supervisão humana antes da sua implementação em produção. Esta abordagem visa ajudar organizações que lutam para acompanhar o ritmo das atualizações de segurança.",
-   "image": "https://image.theregister.com/?imageId=1682068&width=800",
-   "points": [
-    "Shirudo utiliza eBPF para criar defesas no kernel Linux.",
-    "Ajuda a mitigar falhas sem necessidade de patches imediatos.",
-    "Requer revisão humana antes de aplicar os escudos gerados.",
-    "Combate o volume excessivo de vulnerabilidades de software."
-   ],
-   "title_original": "Cisco and OpenAI pitch eBPF kernel plugins as the way to tame the patchpocalypse",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite proteger infraestruturas críticas contra vulnerabilidades conhecidas quando a aplicação imediata de patches não é viável.",
-   "todo": "Avalie a implementação de controlos compensatórios em sistemas legados e mantenha uma rotina rigorosa de gestão de vulnerabilidades."
   }
  ]
 }

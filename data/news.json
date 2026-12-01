@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T22:06:53.516739+00:00",
+ "updated": "2026-12-01T22:26:18.482959+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 21
+   "added": 20
   },
   {
    "source": "SecurityWeek",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 8
+   "added": 10
   },
   {
    "source": "Ars Technica Security",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Google Threat Intelligence",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 5
+   "added": 6
   },
   {
    "source": "Zero Day Initiative",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -279,7 +279,7 @@
   {
    "source": "Check Point Research",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Securelist (Kaspersky)",
@@ -309,10 +309,11 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 115,
-  "pending": 200,
-  "unenriched": 77,
+  "done": 108,
+  "pending": 205,
+  "unenriched": 82,
   "errors": [
+   "Expecting property name enclosed in double quotes: line 54 column 5 (char 5382)",
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
@@ -338,6 +339,29 @@
    "enriched": true,
    "why": "Protege as credenciais críticas de IA contra roubo por atualizações comprometidas.",
    "todo": "Atualize as ferramentas de desenvolvimento e reveja os kits de agentes de terceiros utilizados."
+  },
+  {
+   "id": "31538d98c94cbf0c",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
+   "published": "2026-12-01T21:53:46+00:00",
+   "title": "Artigos da Anthropic sobre criptografia baseada em redes reticulares: Perguntas frequentes sobre o seu significado para a segurança pós-quântica",
+   "summary": "A Anthropic publicou quatro artigos teóricos sobre criptografia baseada em redes reticulares, a matemática subjacente aos novos padrões pós-quânticos ML-KEM e ML-DSA. O resultado divulgado é real, mas não tem qualquer impacto prático na segurança atual, sendo o novo algoritmo quântico mais lento do que os ataques existentes para os tamanhos de chave em uso. A migração para a criptografia pós-quântica deve continuar, priorizando-se a agilidade criptográfica com configurações híbridas. O trabalho foi avaliado por criptógrafos independentes e pelo governo dos EUA através do Cryptography Incident Review Group.",
+   "image": null,
+   "points": [
+    "A Anthropic publicou quatro artigos sobre criptografia baseada em redes reticulares.",
+    "O novo algoritmo quântico é demasiado lento para ameaçar as chaves atuais na prática.",
+    "Especialistas recomendam manter a migração para a criptografia pós-quântica e priorizar a agilidade.",
+    "O grupo Cryptography Incident Review Group avaliou os resultados antes da publicação."
+   ],
+   "title_original": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a esclarecer que os novos estudos teóricos não afetam a segurança atual, mas reforçam a necessidade de transição para a criptografia pós-quântica.",
+   "todo": "Adote uma estratégia de agilidade criptográfica, utilizando configurações híbridas que permitam substituir algoritmos rapidamente se necessário."
   },
   {
    "id": "f6fca8acd2d6416a",
@@ -13768,28 +13792,6 @@
    "enriched": true,
    "why": "Evidencia o risco sistémico de falhas em plataformas governamentais críticas de controlo de fronteiras.",
    "todo": "Realizar auditorias de segurança regulares e testes de intrusão em portais de serviços públicos online."
-  },
-  {
-   "id": "4266742c8a27ff93",
-   "source": "AWS Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/",
-   "published": "2026-11-24T21:30:20+00:00",
-   "title": "AWS Network Firewall introduz modo de firewall de internet automatizado (Pré-visualização)",
-   "summary": "A AWS Network Firewall lançou uma nova modalidade que aplica regras de segurança centralizadas diretamente no gateway de internet de cada nuvem privada virtual (VPC). Esta funcionalidade inclui tradução de endereços de rede (NAT) integrada para ligações de saída e dispensa a configuração manual de endpoints de firewall em cada VPC. O objetivo é simplificar a inspeção de tráfego à escala.",
-   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/24/aif-fig1-r25-r30.png",
-   "points": [
-    "AWS lança modo de firewall de internet automatizado em pré-visualização.",
-    "Aplica regras centralizadas no gateway de internet de cada VPC.",
-    "Integra NAT para tráfego de saída e simplifica arquiteturas de segurança."
-   ],
-   "title_original": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Facilita a implementação consistente de políticas de segurança em ambientes cloud complexos.",
-   "todo": "Adotar regras de segurança geridas centralmente para proteger tráfego de entrada e saída na nuvem."
   }
  ]
 }

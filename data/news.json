@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T00:07:00.217063+00:00",
+ "updated": "2026-12-01T00:26:09.355743+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "521 Server Error: <none> for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -123,8 +123,8 @@
   },
   {
    "source": "Ars Technica Security",
-   "ok": false,
-   "error": "503 Server Error: Service Temporarily Unavailable for url: https://arstechnica.com/security/feed/"
+   "ok": true,
+   "added": 5
   },
   {
    "source": "WIRED Security",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Microsoft MSRC",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -309,15 +309,59 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 109,
-  "pending": 180,
-  "unenriched": 87,
+  "done": 114,
+  "pending": 181,
+  "unenriched": 88,
   "errors": [
    "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "29bb3ee4924b8698",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/sap-security-incident-github-code-tampering/",
+   "published": "2026-12-01T00:03:17+00:00",
+   "title": "SAP Investigates Security Incident After Reports of GitHub Code Tampering",
+   "summary": "A SAP está a investigar relatos de adulteração do seu código-fonte na plataforma GitHub. A empresa afirmou publicamente que, até ao momento, não encontrou quaisquer indícios de que os hackers tenham conseguido aceder a dados de negócio dos clientes. A investigação continua a decorrer para apurar todos os detalhes do sucedido.",
+   "image": null,
+   "points": [
+    "A SAP investiga alegada adulteração de código no GitHub.",
+    "Nenhum dado de clientes foi comprometido, segundo a empresa.",
+    "A investigação interna continua em curso para apurar factos."
+   ],
+   "title_original": "SAP Investigates Security Incident After Reports of GitHub Code Tampering",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite perceber se houve exposição de ativos críticos de desenvolvimento de uma grande tecnológica.",
+   "todo": "Monitorize os repositórios de código e reforce o controlo de acessos nas plataformas de desenvolvimento."
+  },
+  {
+   "id": "d4ef4180a6116fc5",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+   "published": "2026-11-30T23:33:41+00:00",
+   "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+   "summary": "A empresa SOCRadar descobriu um servidor exposto utilizado numa campanha de ataques assistidos por inteligência artificial que comprometeu processadores de pagamentos. O incidente resultou na exposição de centenas de milhares de cartões de pagamento, incluindo códigos CVV e números válidos. Os operadores utilizaram ferramentas de IA para detetar falhas de segurança e automatizar os testes.",
+   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/11/image-71.png?resize=992%2C630&#038;ssl=1",
+   "points": [
+    "A SOCRadar descobriu dados de 737.793 cartões num servidor exposto.",
+    "Os atacantes usaram frameworks de IA para automatizar testes e descobrir falhas.",
+    "Foram atingidos três processadores de pagamentos distintos."
+   ],
+   "title_original": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Revela como os atacantes estão a usar inteligência artificial para escalar operações de roubo de dados financeiros.",
+   "todo": "Audite regularmente os servidores expostos à internet e proteja os dados financeiros contra exfiltração."
+  },
   {
    "id": "e147b32a9522940d",
    "source": "TechCrunch Security",
@@ -13753,52 +13797,6 @@
    "enriched": true,
    "why": "Redefine o panorama do mercado de cibersegurança com foco na proteção de ambientes integrados de IA.",
    "todo": "Considere a adoção de arquiteturas zero-trust para proteger o acesso a sistemas e agentes de IA na sua organização."
-  },
-  {
-   "id": "ada985c96bdeff41",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/o-que-comprar-na-black-friday-do-magazine-luiza/",
-   "published": "2026-11-23T21:15:00+00:00",
-   "title": "O que comprar na Black Friday do Magazine Luiza",
-   "summary": "A campanha promocional da Black Friday do Magazine Luiza destaca-se pela procura elevada de eletrodomésticos, eletrónicos e mobiliário. Com base em dados de pesquisa, os consumidores procuram oportunidades em artigos de alto valor, como frigoríficos e telemóveis. A retalhista aposta em condições especiais de pagamento e descontos para atrair o público no e-commerce.",
-   "image": "https://www.estadao.com.br/resizer/v2/PMIEJLHQFJDJJGS7HR462QGR54.jpg?quality=80&auth=6c50e363d6acae8286a5f12bd334eb5fdfe154d5e691ccd2a617fab438222b67&width=710",
-   "points": [
-    "Quem: a retalhista Magazine Luiza e os consumidores da Black Friday.",
-    "O quê: destaque para produtos mais procurados, como frigoríficos, guarda-roupas e telemóveis.",
-    "Como: através de campanhas de descontos e ofertas divulgadas no site e aplicação.",
-    "Impacto: aumento do volume de compras online durante o período promocional."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Ajuda os consumidores a identificar tendências de consumo e oportunidades de compra durante épocas promocionais.",
-   "todo": "Utilize apenas os canais oficiais da marca e desconfie de promoções excessivamente apelativas em sites desconhecidos."
-  },
-  {
-   "id": "f1397973b7c60ba0",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "published": "2026-11-23T20:54:51+00:00",
-   "title": "Gigante energética sul-coreana KEPCO confirma violação de dados que afeta 1,5 milhões",
-   "summary": "A Korea Electric Power Corporation (KEPCO) foi alvo de uma intrusão na sua rede interna por parte de um agente malicioso. O atacante conseguiu aceder a dois sistemas distintos que continham informações confidenciais sobre clientes, colaboradores e prestadores de serviços. O incidente resultou na exposição de dados de cerca de 1,5 milhões de afetados.",
-   "image": null,
-   "points": [
-    "Quem: a empresa de energia sul-coreana KEPCO e um grupo cibercriminoso não especificado.",
-    "O quê: violação de dados na rede interna que atingiu 1,5 milhões de pessoas.",
-    "Como: intrusão em sistemas que armazenavam dados de clientes, funcionários e parceiros.",
-    "Impacto: compromisso de informação sensível de uma grande empresa de serviços públicos."
-   ],
-   "title_original": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a vulnerabilidade de infraestruturas críticas e empresas de serviços essenciais a ataques de exfiltração de dados.",
-   "todo": "Monitore constantemente o tráfego de rede e implemente segmentação rigorosa para proteger bases de dados críticas."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:27:07.611318+00:00",
+ "updated": "2026-12-01T12:46:29.121238+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,12 +54,12 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 8
+   "added": 10
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -134,7 +134,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "SANS ISC",
@@ -224,7 +224,7 @@
   {
    "source": "NCSC UK",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CERT-EU",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 13
+   "added": 14
   },
   {
    "source": "The Register Security",
@@ -244,12 +244,12 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -311,12 +311,58 @@
   "provider": "gemini",
   "done": 108,
   "pending": 177,
-  "unenriched": 83,
+  "unenriched": 84,
   "errors": [
-   "Expecting ':' delimiter: line 37 column 3 (char 3161)"
+   "Expecting property name enclosed in double quotes: line 54 column 5 (char 4591)"
   ]
  },
  "items": [
+  {
+   "id": "360b333db51b2d35",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
+   "published": "2026-12-01T12:38:10+00:00",
+   "title": "React2Keys faz de uma exposição esquecida ao React2Shell um erro dispendioso",
+   "summary": "Quase um ano após a revelação da vulnerabilidade React2Shell, os atacantes continuam a explorar servidores Next.js expostos através da campanha React2Keys. Esta operação roubou mais de 50.000 credenciais de serviços de IA, nuvem, bases de dados, pagamentos e criptomoedas em todo o mundo. A campanha explora a falha crítica CVE-2025-55182 em componentes e frameworks como o Next.js. De acordo com a CloudSEK, a campanha comprometeu mais de 400 organizações e afetou mais de 19.000 hosts.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/05/570697-0-46841800-1778675461-worried_concern_hack.jpg?quality=50&strip=all",
+   "points": [
+    "Atacantes exploram a vulnerabilidade CVE-2025-55182 em servidores Next.js expostos.",
+    "A campanha React2Keys roubou mais de 50.000 credenciais à escala global.",
+    "Mais de 400 organizações e 19.000 hosts foram comprometidos.",
+    "Foi utilizado um sistema automatizado para monitorizar registos TLS e detetar novos domínios."
+   ],
+   "title_original": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como vulnerabilidades antigas continuam a ser ativamente exploradas à escala em servidores mal configurados.",
+   "todo": "Atualize e corrija rapidamente as aplicações Next.js e verifique regularmente a exposição de servidores na internet."
+  },
+  {
+   "id": "84253d84a83081ce",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+   "published": "2026-12-01T12:31:11+00:00",
+   "title": "Piratas informáticos obtêm dados pessoais de clientes da dm através de violação na Bazaarvoice",
+   "summary": "Os clientes da cadeia de drogarias alemã dm viram as suas informações pessoais expostas num ciberataque sofrido pela Bazaarvoice. A Bazaarvoice é um fornecedor terceirizado responsável pelas avaliações de produtos e classificações por estrelas em várias lojas online. Os atacantes acederam aos dados entre 15 e 22 de outubro de 2026. A situação afetou utilizadores que utilizaram as funcionalidades de conteúdo gerado pelo utilizador nos sites de comércio eletrónico.",
+   "image": null,
+   "points": [
+    "A empresa Bazaarvoice sofreu um ciberataque que expôs dados de clientes da dm.",
+    "O incidente ocorreu entre 15 e 22 de outubro de 2026.",
+    "A Bazaarvoice fornece software de avaliações e classificações a milhares de lojas online.",
+    "Foram acedidas informações pessoais de utilizadores de e-commerce."
+   ],
+   "title_original": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia os riscos de segurança associados a fornecedores terceiros integrados em plataformas de comércio eletrónico.",
+   "todo": "Reveja e audite regularmente os acessos e a segurança dos fornecedores terceiros ligados à sua plataforma de comércio eletrónico."
+  },
   {
    "id": "cb4e2109e48792e1",
    "source": "HackRead",
@@ -13732,52 +13778,6 @@
    "enriched": true,
    "why": "Permite que código não autorizado contorne defesas críticas do sistema operativo.",
    "todo": "Mantenha os sistemas atualizados e aplique as correções de segurança disponibilizadas pela Microsoft e fornecedores afetados."
-  },
-  {
-   "id": "bb2aa84be5114ecb",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-   "published": "2026-11-24T12:01:54+00:00",
-   "title": "Reposição de orçamento do SOC para 2027: 5 prioridades para cortar custos e reduzir o risco cibernético",
-   "summary": "As equipas de centros de operações de segurança (SOC) enfrentam perdas significativas de tempo analítico em investigações manuais e verificações repetidas. Segundo estimativas da ANY.RUN, é possível recuperar 450 horas de análise por cada 1000 alertas investigados através de uma análise de ameaças mais rápida. Esta otimização ajuda a reduzir custos operacionais e a diminuir o risco cibernético decorrente de recursos esgotados. A eficiência na resposta a incidentes surge assim como uma prioridade essencial para os orçamentos futuros.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifgNbpx-KISiy12Rp8KNb5ElWQADJtyC7fLFuLFCc7WzbOjCP5CmU2dPyuwhq5kRSQP5lOuwwFhvZovILCzeMgaSes8APbVabNVpJB71EC56WrojqqLU-tjIr2MFDPK8fMHnu-dx35G-p6btlQb1xU16c8IPrY4cs0k8t1pufSHgp74Y5HtqiAVk4A1QI/s1600/2027.jpg",
-   "points": [
-    "Quem: Equipas de SOC e estimativas da ANY.RUN.",
-    "O quê: Oportunidade para recuperar horas de análise perdidas em tarefas manuais.",
-    "Como: Através de investigações de ameaças mais rápidas e pesquisa de IOC.",
-    "Impacto: Redução de custos e diminuição do risco cibernético."
-   ],
-   "title_original": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda as empresas a otimizar recursos e a acelerar a resposta a ameaças.",
-   "todo": "Automatize processos repetitivos de triagem de alertas e invista em ferramentas de pesquisa rápida de IOC."
-  },
-  {
-   "id": "914e107a13d7e4ad",
-   "source": "NCSC UK",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-   "published": "2026-11-24T12:00:00+00:00",
-   "title": "Apresentação do CORNERSTONE: prestação de serviços externos para o NCSC",
-   "summary": "O NCSC está a recolher feedback junto da indústria sobre um novo modelo de entrega para a modernização dos seus serviços externos de cibersegurança. Esta iniciativa visa recolher opiniões e perspetivas de mercado para melhorar a eficiência operacional e a resposta face aos desafios digitais atuais. O impacto foca-se na otimização da prestação de serviços de segurança prestados a entidades externas.",
-   "image": null,
-   "points": [
-    "O NCSC procura feedback da indústria.",
-    "Novo modelo para serviços externos de cibersegurança.",
-    "Objetivo de modernizar e otimizar processos.",
-    "Impacto na melhoria da eficiência operacional."
-   ],
-   "title_original": "Introducing CORNERSTONE: delivering external services for the NCSC",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite modernizar os serviços de cibersegurança externos com base na experiência da indústria.",
-   "todo": ""
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:46:46.134233+00:00",
+ "updated": "2026-12-01T18:07:26.255034+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -143,13 +143,13 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 9
+   "added": 8
   },
   {
    "source": "Microsoft Security Blog",
@@ -243,8 +243,8 @@
   },
   {
    "source": "Help Net Security",
-   "ok": false,
-   "error": "Exceeded 30 redirects."
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -315,6 +315,50 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "45b0dd984ab14c1c",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "published": "2026-12-01T17:50:15+00:00",
+   "title": "Divulgação de criptografia da Anthropic gera polémica após pânico com o RSA",
+   "summary": "A Anthropic está a enfrentar críticas devido à forma como conduziu a sua investigação recente sobre criptografia assistida por IA. A situação gerou especulações generalizadas de que um modelo avançado de inteligência artificial teria conseguido quebrar a encriptação RSA-2048. A empresa esclareceu posteriormente o alcance da pesquisa para acalmar os receios no setor. O incidente evidenciou os desafios na comunicação de vulnerabilidades teóricas complexas.",
+   "image": null,
+   "points": [
+    "Anthropic criticada pela gestão de investigação criptográfica.",
+    "Rumores apontavam para a quebra do RSA-2048 por IA.",
+    "Empresa esclareceu que os sistemas atuais não estão em risco."
+   ],
+   "title_original": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a comunicação precipitada de investigações sobre IA pode gerar falsos alarmes de segurança a nível global.",
+   "todo": "Acompanhe os comunic oficial de fabricantes antes de reagir a rumores de vulnerabilidades em algoritmos standard."
+  },
+  {
+   "id": "0eefd6d4c4fa1c25",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-nega-quebra-de-padrao-criptografico-com-ia-mas-alerta-sobre-avancos/",
+   "published": "2026-12-01T17:35:00+00:00",
+   "title": "Anthropic nega quebra de padrão criptográfico com IA, mas alerta sobre avanços",
+   "summary": "A Anthropic esclareceu que a segurança digital não está em risco após rumores sobre a suposta quebra do RSA-2048 gerados por uma publicação ambígua de um engenheiro. A startup explicou que os seus modelos de IA conseguiram resolver parcialmente apenas equações teóricas de padrões pós-quânticos em chaves de tamanho muito superior ao real. Para os tamanhos convencionais, o método é extremamente lento e não representa qualquer ameaça prática. A investigação foi partilhada com o Grupo de Revisão de Incidentes de Criptografia e com o governo dos Estados Unidos.",
+   "image": "https://www.estadao.com.br/resizer/v2/VM63WW5Z35HNDBY4VWJ2HUITX4.jpg?quality=80&auth=4c904bc789a830f9953911c5c73a39dbf8df5408ac2326fa83eb9bd7cd30e19a&width=710",
+   "points": [
+    "Anthropic desmente quebra do algoritmo RSA-2048.",
+    "IA resolveu apenas equações teóricas em chaves experimentais.",
+    "Método atual é ineficaz contra mecanismos de segurança reais."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Demonstra que, embora a IA avance na resolução de equações, os padrões atuais de encriptação continuam seguros na prática.",
+   "todo": "Mantenha os sistemas atualizados e confie nos padrões criptográficos recomendados enquanto a transição pós-quântica é estudada."
+  },
   {
    "id": "79e5efff7a0beb61",
    "source": "The Register Security",
@@ -13744,52 +13788,6 @@
    "enriched": true,
    "why": "Importa porque ajuda as equipas a focarem-se nos alertas realmente perigosos, evitando a exaustão por falsos positivos.",
    "todo": "Implemente mecanismos de filtragem e triagem para otimizar o tempo da sua equipa de segurança."
-  },
-  {
-   "id": "1b85848040321154",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875644/",
-   "published": "2026-11-24T17:18:07+00:00",
-   "title": "OpenAI e Cisco estreiam ferramenta que permite a agentes de IA bloquear com segurança a exploração de vulnerabilidades",
-   "summary": "Foi lançado um novo framework desenvolvido em parceria que capacita agentes de inteligência artificial a bloquear temporariamente a exploração de vulnerabilidades. Esta solução serve como medida de proteção provisória enquanto as organizações testam e aplicam os patches definitivos. O impacto traduz-se numa capacidade de resposta mais rápida face a ameaças ativas, reduzindo a janela de exposição das redes empresariais.",
-   "image": "https://imgproxy.divecdn.com/CfDjkOOtIhLmrbSaqs4qjJp0TJeSFzFZJf3X1F4kTBU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTYxMzc0MzE5LmpwZw==.webp",
-   "points": [
-    "OpenAI e Cisco lançaram um framework inovador baseado em agentes de IA.",
-    "A ferramenta bloqueia temporariamente a exploração de vulnerabilidades em sistemas.",
-    "Funciona como proteção provisória durante o período de testes de patches.",
-    "O impacto reduz a janela de vulnerabilidade das organizações face a ataques."
-   ],
-   "title_original": "OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Apresenta uma nova abordagem automatizada para mitigar vulnerabilidades antes da aplicação de patches.",
-   "todo": "Avalie a integração de ferramentas de mitigação baseadas em IA para proteger temporariamente sistemas vulneráveis."
-  },
-  {
-   "id": "900fce837958a210",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/11/a-bot-tested-an-aws-key-within-8-seconds-of-exposure",
-   "published": "2026-11-24T17:08:51+00:00",
-   "title": "Um bot testou uma chave AWS menos de 8 segundos após a exposição",
-   "summary": "Investigadores descobriram que um bot automatizado testou uma chave de acesso à nuvem em apenas 7,86 segundos após esta ter sido colocada num pacote de software público. Os atacantes utilizaram cerca de 60 dólares em créditos pré-pagos de OpenAI e Anthropic. O incidente demonstra a rapidez com que as chaves expostas são exploradas para gerar custos indevidos.",
-   "image": null,
-   "points": [
-    "Investigadores da Universidade de Stony Brook publicaram uma chave AWS de propósito.",
-    "Um bot detetou e testou a chave em menos de 8 segundos.",
-    "Foram consumidos cerca de 60 dólares em créditos de serviços de IA.",
-    "A exposição rápida resulta em custos financeiros e interrupção do serviço."
-   ],
-   "title_original": "A bot tested an AWS key within 8 seconds of exposure",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra a velocidade automatizada com que os atacantes aproveitam credenciais deixadas acidentalmente públicas.",
-   "todo": "Revogue imediatamente qualquer chave exposta acidentalmente e verifique o histórico de utilização e cobranças na conta."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:28:06.604138+00:00",
+ "updated": "2026-12-01T07:48:37.949257+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "DataBreaches.net",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 14
+   "added": 15
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,11 +309,12 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 177,
-  "unenriched": 81,
+  "done": 104,
+  "pending": 193,
+  "unenriched": 97,
   "errors": [
-   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   ]
  },
  "items": [
@@ -810,6 +811,29 @@
    "enriched": true,
    "why": "Impede o acesso a contas críticas ao bloquear a autenticação de dois fatores nos telemóveis.",
    "todo": "Evite atualizar a aplicação se utilizar o iOS 27 ou aguarde por uma correção oficial da Google."
+  },
+  {
+   "id": "baac7fb13ae45756",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "published": "2026-11-30T23:02:20+00:00",
+   "title": "A aposta da Proofpoint na Varonis depende do controlo de agentes de IA",
+   "summary": "A Proofpoint e a Varonis uniram forças para combinar segurança de e-mail e de dados, visando controlar o acesso de agentes de IA a informações sensíveis. Esta abordagem baseada na intenção procura mitigar os riscos associados à autonomia destas ferramentas. Analistas do setor consideram que esta estratégia enfrentará desafios significativos na sua implementação prática. O objetivo central é garantir que a IA não ultrapasse os limites de segurança definidos pelas empresas.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Parceria entre Proofpoint e Varonis",
+    "Foco no controlo de agentes de IA",
+    "Segurança baseada na intenção",
+    "Proteção de dados e e-mail"
+   ],
+   "title_original": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "É crucial para gerir os riscos de segurança introduzidos pela crescente autonomia dos agentes de IA nas empresas.",
+   "todo": "Avalie as permissões de acesso dos seus agentes de IA e implemente políticas de privilégio mínimo."
   },
   {
    "id": "ae0634f0a74ae6c5",
@@ -13768,28 +13792,6 @@
    "enriched": true,
    "why": "Permite rastrear ações exatas de utilizadores e cargas de trabalho em papéis partilhados da AWS.",
    "todo": "Adote a propagação de identidade fidedigna para evitar o uso excessivo de papéis genéricos e melhorar o registo de auditoria."
-  },
-  {
-   "id": "74976701e7615db5",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33550",
-   "published": "2026-11-24T02:32:00+00:00",
-   "title": "Varrimento a partir da sub-rede 109.160.32.0/24",
-   "summary": "Uma sub-rede associada ao fornecedor de alojamento web e VPS BANATSYNC SRL, na Roménia, tem gerado atividade de sensores DShield. A atividade foi registada por um período prolongado de noventa dias. Esta investigação destaca a persistência de varrimentos originados nesta infraestrutura específica.",
-   "image": null,
-   "points": [
-    "Sub-rede afetada: 109.160.32.0/24 operada pela BANATSYNC SRL na Roménia.",
-    "Atividade detetada por sensores DShield ao longo de 90 dias.",
-    "O comportamento de varrimento contínuo mantém-se ativo."
-   ],
-   "title_original": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a identificar origens persistentes de tráfego de varrimento suspeito na internet.",
-   "todo": "Monitorize os registos de perímetro e bloqueie tráfego não solicitado proveniente de sub-redes associadas a atividade maliciosa."
   }
  ]
 }

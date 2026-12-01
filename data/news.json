@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:26:31.642772+00:00",
+ "updated": "2026-12-01T13:46:41.778260+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "The Record",
@@ -124,7 +124,7 @@
   {
    "source": "Ars Technica Security",
    "ok": true,
-   "added": 5
+   "added": 6
   },
   {
    "source": "WIRED Security",
@@ -134,17 +134,17 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 3
+   "added": 4
   },
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 5
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -239,17 +239,17 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 16
+   "added": 17
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,14 +309,126 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 186,
-  "unenriched": 92,
-  "errors": [
-   "Expecting ':' delimiter: line 26 column 3 (char 2215)"
-  ]
+  "done": 120,
+  "pending": 183,
+  "unenriched": 78,
+  "errors": []
  },
  "items": [
+  {
+   "id": "26752a98fd125cb4",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "published": "2026-12-01T13:37:38+00:00",
+   "title": "Violação de dados da easyDNS afeta informações de clientes",
+   "summary": "A easyDNS sofreu uma violação de dados que expôs informações confidenciais de clientes. Os dados afetados incluem chaves da AWS, nomes, contactos, dados de faturação limitados e hashes de palavras-passe de e-mail. Este incidente compromete a segurança digital dos utilizadores afetados e exige uma ação imediata.",
+   "image": null,
+   "points": [
+    "Alvo: Clientes da easyDNS.",
+    "O quê: Exposição de chaves AWS, contactos e hashes de passwords.",
+    "Impacto: Comprometimento de dados sensíveis e credenciais de utilizador."
+   ],
+   "title_original": "easyDNS Data Breach Impacts Customer Information",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de credenciais e dados pessoais coloca em risco iminente as contas e infraestruturas dos clientes afetados.",
+   "todo": "Altere imediatamente as palavras-passe das contas afetadas e revogue quaisquer chaves de acesso AWS expostas."
+  },
+  {
+   "id": "cab1d3f41c1ab061",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/",
+   "published": "2026-12-01T13:36:50+00:00",
+   "title": "Salesforce permite que agências treinem modelos de IA dentro dos seus próprios limites de segurança",
+   "summary": "A Salesforce lançou a Missionforce Foundry, uma plataforma soberana desenvolvida pela Missionforce. A ferramenta permite que organizações governamentais e de segurança nacional criem aplicações e agentes autónomos, além de treinarem os seus próprios modelos especializados utilizando os seus dados. Desta forma, as entidades reguladas mantêm o controlo total e a propriedade sobre todo o ciclo operacional e de aprendizagem dos modelos.",
+   "image": null,
+   "points": [
+    "Quem: Salesforce e organizações reguladas.",
+    "O quê: Lançamento da plataforma soberana Missionforce Foundry.",
+    "Como: Permite treinar modelos de IA e criar aplicações com os dados da própria organização.",
+    "Impacto: Garantia de controlo total sobre dados, agentes e modelos de IA."
+   ],
+   "title_original": "Salesforce lets agencies train AI models within their own security boundaries",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que entidades reguladas utilizem inteligência artificial mantendo total soberania e controlo sobre os seus dados sensíveis.",
+   "todo": "Garanta políticas rigorosas de governação de dados antes de integrar e treinar modelos de IA em ambientes corporativos."
+  },
+  {
+   "id": "486ba3128711fecb",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
+   "published": "2026-12-01T13:29:12+00:00",
+   "title": "Cobalt combina varrimento por IA com validação de especialistas entre testes de intrusão agendados",
+   "summary": "A Cobalt lançou a ferramenta Cobalt Continuous Pentest para testes de segurança ofensiva contínuos em aplicações críticas. A solução combina análises automatizadas por inteligência artificial com validação humana para cobrir lacunas entre os testes tradicionais agendados. Esta abordagem visa responder à realidade em que agentes maliciosos exploram rapidamente novas vulnerabilidades críticas.",
+   "image": null,
+   "points": [
+    "Quem: Empresa Cobalt.",
+    "O quê: Lançamento do Cobalt Continuous Pentest.",
+    "Como: Combina varrimentos por IA e validação humana contínua entre pentests agendados.",
+    "Impacto: Maior capacidade de detetar e responder a falhas numa superfície de ataque dinâmica."
+   ],
+   "title_original": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a proteger aplicações críticas de forma contínua, acompanhando a velocidade com que os atacantes exploram novas falhas.",
+   "todo": "Adote testes de segurança contínuos e combine ferramentas automatizadas com validação especializada para cobrir vulnerabilidades emergentes."
+  },
+  {
+   "id": "8113a7be409b911f",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-01T13:27:50+00:00",
+   "title": "Vulnerabilidade no CMS Typo3 explorada em ataques",
+   "summary": "Foi detetada uma vulnerabilidade no CMS Typo3 que está a ser utilizada em ataques ativos. A falha permite que indivíduos maliciosos descubram o caminho de armazenamento de ficheiros enviados através de formulários. Esta exposição pode posteriormente facilitar a execução de ataques do tipo Cross-Site Scripting (XSS).",
+   "image": null,
+   "points": [
+    "Alvo: Websites que utilizam o CMS Typo3.",
+    "O quê: Falha que revela o caminho de armazenamento de ficheiros submetidos em formulários.",
+    "Impacto: Risco potencial de ataques de XSS contra os utilizadores.",
+    "Como: Explorada ativamente por atacantes."
+   ],
+   "title_original": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração desta falha pode abrir a porta a ataques secundários, como XSS, comprometendo a segurança dos utilizadores.",
+   "todo": "Atualize o CMS Typo3 para a versão mais recente disponibilizada pelo fornecedor para corrigir a falha de segurança."
+  },
+  {
+   "id": "66345cf26b0ce5c2",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/",
+   "published": "2026-12-01T13:20:03+00:00",
+   "title": "Spectro Cloud antecipa PaletteAI Agent Launchpad para implementações de IA em ambientes isolados",
+   "summary": "A Spectro Cloud anunciou o PaletteAI Agent Launchpad, uma ferramenta em pré-visualização para gerir e governar agentes de IA em ambientes isolados e soberanos. A solução pretende responder à rápida proliferação de agentes de IA produtivos que operam sem controlos adequados de identidade e orçamento. O sistema oferece o governo necessário para agências federais e empresas reguladas.",
+   "image": null,
+   "points": [
+    "Quem: Spectro Cloud.",
+    "O quê: Anúncio do PaletteAI Agent Launchpad.",
+    "Como: Permite governar e executar agentes de IA em ambientes isolados e seguros.",
+    "Impacto: Prevenção de riscos associados a agentes de IA autónomos sem supervisão."
+   ],
+   "title_original": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as organizações a controlar os custos, identidades e ações dos agentes de IA em ambientes altamente regulados.",
+   "todo": "Implemente políticas rígidas de controlo de acessos e monitorização para qualquer agente de IA integrado em sistemas produtivos."
+  },
   {
    "id": "eb16e172a2619ad1",
    "source": "SecurityWeek",
@@ -333,9 +445,9 @@
     "O ataque é atualmente impraticável e não afeta a segurança atual.",
     "Especialistas encaram o achado como um sinal de alerta preventivo."
    ],
-   "title_original": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como a inteligência artificial poderá vir a desafiar no futuro os padrões de encriptação mais avançados.",
    "todo": "Mantenha os sistemas atualizados e acompanhe a evolução dos padrões criptográficos."
@@ -356,9 +468,9 @@
     "Será publicada uma série especial de diários durante o mês.",
     "Especialistas partilham memórias sobre a história da comunidade."
    ],
-   "title_original": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Marca a mudança de liderança numa importante referência comunitária de cibersegurança.",
    "todo": ""
@@ -378,9 +490,9 @@
     "A vulnerabilidade crítica está a ser ativamente explorada por atacantes.",
     "As agências federais têm até quinta-feira para aplicar a correção."
    ],
-   "title_original": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evita a exploração ativa de falhas críticas em servidores expostos à internet.",
    "todo": "Aplique imediatamente as atualizações de segurança disponibilizadas pelos fornecedores de software."
@@ -401,9 +513,9 @@
     "A intrusão maliciosa foi descoberta a 23 de novembro.",
     "Muitos pacientes continuam sem saber se os seus registos foram vazados."
    ],
-   "title_original": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Demonstra o impacto grave do roubo de dados de saúde em infraestruturas hospitalares.",
    "todo": "Monitore regularmente os seus dados pessoais e mantenha sistemas de deteção de intrusão ativos."
@@ -423,9 +535,9 @@
     "O incidente envolveu uma suposta fuga de 13.6 milhões de registos.",
     "O caso foi reportado ao CERT-In e às autoridades policiais."
    ],
-   "title_original": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia os riscos de segurança e extorsão na cadeia de fornecimento de software médico.",
    "todo": "Implemente controlos rigorosos de acesso a bases de dados e reporte incidentes de extorsão às autoridades."
@@ -446,9 +558,9 @@
     "Exigem-se pelo menos 500 euros de indemnização por cada vítima.",
     "A violação expôs dados de mais de 6 milhões de clientes."
    ],
-   "title_original": "NL: Foundation takes Odido to court: demands at least 500 euros in compensation per victim",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra as severas consequências legais e financeiras das grandes perdas de dados de clientes.",
    "todo": "Proteja os dados dos clientes com encriptação robusta e revise as políticas de retenção de informação."
@@ -469,9 +581,9 @@
     "Algumas organizações deixam software de proteção inativo ou passwords por defeito.",
     "O alerta decorre de uma recente vaga de ciberataques."
    ],
-   "title_original": "HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Sublinha a necessidade urgente de cumprir padrões básicos de higiene cibernética nas empresas.",
    "todo": "Altere todas as palavras-passe predefinidas e garanta que as ferramentas de segurança estão ativas e atualizadas."
@@ -492,9 +604,9 @@
     "Nomes e endereços de email de utilizadores podem ter sido consultados.",
     "A empresa já conteve e resolveu o incidente de segurança."
    ],
-   "title_original": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Alerta para o perigo de falhas em plataformas de integridade académica e o risco de exposições prolongadas.",
    "todo": "Reveja os registos de acesso aos sistemas e corrija prontamente vulnerabilidades conhecidas em plataformas digitais."
@@ -515,9 +627,9 @@
     "O ataque não representa perigo imediato para a segurança atual.",
     "O risco principal é o armazenamento preventivo de dados para o futuro."
    ],
-   "title_original": "Can AI break post-quantum encryption? Here’s what Anthropic found",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Chama a atenção para a tática de roubar dados agora para os decifrar com futuras tecnologias quânticas.",
    "todo": "Mantenha as aplicações atualizadas e adote boas práticas contra alertas de segurança falsos."
@@ -561,9 +673,9 @@
     "O malware rouba palavras-passe de navegadores, cookies e dados de jogos.",
     "A ameaça foi identificada pela empresa JFrog."
    ],
-   "title_original": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ilustra como os atacantes abusam de plataformas de desenvolvimento legítimas para distribuir malware.",
    "todo": "Evite descarregar conteúdos de fontes não verificadas e utilize soluções antivírus atualizadas."
@@ -629,9 +741,9 @@
     "Ottawa suspendeu temporariamente alguns serviços online por precaução.",
     "As investigações oficiais continuam em curso."
    ],
-   "title_original": "Canada Detects Intrusions Likely Driven by AI Tools",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Revela a utilização crescente de ferramentas automatizadas por IA em ataques direcionados a governos.",
    "todo": "Reforce a monitorização de redes críticas e aplique atualizações de segurança com a máxima urgência."
@@ -13665,117 +13777,6 @@
    "enriched": true,
    "why": "Permite que atacantes externos obtenham controlo total sobre servidores VMware vCenter vulneráveis.",
    "todo": "Aplique imediatamente as correções de segurança fornecidas pela VMware para mitigar a vulnerabilidade."
-  },
-  {
-   "id": "17faeada10e472c5",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/japan-mcdonalds-cyberattack-breach",
-   "published": "2026-11-24T13:00:00+00:00",
-   "title": "McDonald's do Japão revela violação que expôs dados de compras e localização de clientes",
-   "summary": "A cadeia de restauração rápida McDonald's no Japão sofreu um incidente de cibersegurança que resultou na exposição de dados sensíveis. Entre as informações comprometidas encontram-se o historial de compras dos clientes e dados de localização dos respetivos dispositivos móveis. A empresa divulgou publicamente a ocorrência da violação.",
-   "image": "https://cms.therecord.media/uploads/Mc_Donalds_Japan_38f4a4b801.jpg",
-   "points": [
-    "O McDonald's do Japão divulgou um incidente de cibersegurança.",
-    "A violação expôs históricos de compras e dados de localização móvel dos clientes.",
-    "Os detalhes do impacto foram tornados públicos pela própria empresa."
-   ],
-   "title_original": "McDonald’s Japan discloses breach exposing customer purchase and location data",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Ilustra como incidentes de segurança em grandes marcas podem expor dados de geolocalização e hábitos de consumo.",
-   "todo": "Monitore as comunicações oficiais da empresa afetada e mantenha a vigilância sobre potenciais fraudes associadas."
-  },
-  {
-   "id": "2f8cd8afa8069277",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/chinese-ai-models-top/",
-   "published": "2026-11-24T13:00:00+00:00",
-   "title": "Modelos de IA chineses de pesos abertos superam modelos fechados na descoberta de vulnerabilidades num novo teste",
-   "summary": "Um novo teste prático de descoberta de vulnerabilidades revelou que o modelo de inteligência artificial DeepSeek superou cinco modelos americanos de código fechado. Além de alcançar um desempenho superior na identificação de falhas, a solução chinesa destacou-se por apresentar custos de execução consideravelmente mais baixos.",
-   "image": null,
-   "points": [
-    "O modelo DeepSeek superou concorrentes americanos em testes de descoberta de vulnerabilidades.",
-    "Trata-se de um modelo de inteligência artificial de pesos abertos.",
-    "A solução apresentou custos operacionais significativamente mais baixos que os rivais."
-   ],
-   "title_original": "Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra a evolução e a competitividade crescente dos modelos de IA de código aberto na área da segurança.",
-   "todo": ""
-  },
-  {
-   "id": "f328a95c846e7631",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/suse-linux-security-advisory-av26-1198",
-   "published": "2026-11-24T12:59:47+00:00",
-   "title": "Aviso de segurança SUSE Linux (AV26-1198)",
-   "summary": "Foi publicado um alerta de segurança referente a falhas no produto NeuVector da SUSE em versões anteriores à 5.7.0, 5.5.6 e 5.6.5. O problema decorre de questões de segurança de memória no plano de dados que podem provocar o esgotamento de um buffer de pilha. Estas falhas podem ser exploradas para causar ataques de negação de serviço nas aplicações afetadas.",
-   "image": null,
-   "points": [
-    "O aviso AV26-1198 reporta vulnerabilidades no SUSE NeuVector.",
-    "As versões anteriores a 5.7.0, 5.5.6 e 5.6.5 estão afetadas.",
-    "Problemas de segurança de memória no plano de dados podem causar negação de serviço."
-   ],
-   "title_original": "SUSE Linux security advisory (AV26-1198)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Previne falhas de estabilidade e ataques de negação de serviço em ambientes de contentores protegidos pelo NeuVector.",
-   "todo": "Atualize o SUSE NeuVector para as versões corrigidas indicadas pelo fabricante."
-  },
-  {
-   "id": "c8b424af74caa488",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/when-threat-intelligence-works-against-soc-pattern/",
-   "published": "2026-11-24T12:51:04+00:00",
-   "title": "Quando a Inteligência de Ameaças Funciona Contra o Seu SOC: 3 Padrões a Vigiar",
-   "summary": "Uma inteligência de ameaças deficiente pode desacelerar o trabalho das equipas de operações de segurança (SOC). A análise identifica três problemas recorrentes que afetam a eficiência: lacunas nos dados de ameaças, atrasos nas atualizações e excesso de tarefas manuais. Corrigir estes aspetos ajuda a otimizar a resposta a incidentes nas organizações.",
-   "image": null,
-   "points": [
-    "Problema: Falhas e atrasos nos dados de inteligência de ameaças desaceleram o SOC.",
-    "Causas: Lacunas de informação, atualizações tardias e excesso de processos manuais.",
-    "Impacto: Redução da eficiência operacional na deteção e resposta a ameaças."
-   ],
-   "title_original": "When Threat Intelligence Works Against Your SOC: 3 Patterns to Watch For",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Melhorar a qualidade dos dados de ameaças evita a lentidão e o desgaste das equipas de segurança.",
-   "todo": "Reveja os fluxos de inteligência de ameaças, automatize tarefas repetitivas e garanta atualizações atempadas."
-  },
-  {
-   "id": "44f44f128f5c4a28",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/203882/hacking/u-s-cisa-adds-n-able-mailassure-and-project-monai-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-11-24T12:48:09+00:00",
-   "title": "EUA CISA adiciona falhas do N-able MailAssure e Project MONAI ao catálogo de vulnerabilidades exploradas",
-   "summary": "A agência norte-americana CISA adicionou duas falhas críticas ao seu catálogo de vulnerabilidades conhecidas exploradas. Uma delas afeta o Project MONAI e a outra o N-able MailAssure, sendo ambas alvo de exploração ativa. Estas falhas permitem ataques graves, incluindo execução remota de código e falsificação de solicitações do lado do servidor.",
-   "image": null,
-   "points": [
-    "Quem: A CISA adicionou falhas do Project MONAI e N-able MailAssure ao catálogo KEV.",
-    "O quê: Vulnerabilidades críticas de path traversal (CVE-2026-133968) e SSRF (CVE-2026-134624).",
-    "Como: Foram exploradas ativamente por atacantes, incluindo agentes de IA autónomos.",
-    "Impacto: Risco de acesso não autorizado e controlo de servidores afetados."
-   ],
-   "title_original": "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A inclusão no catálogo da CISA indica que estas falhas estão a ser ativamente exploradas por atacantes.",
-   "todo": "Atualize imediatamente o Project MONAI para a versão 0.8.6 e o N-able Mail Assure para a versão corrigida."
   }
  ]
 }

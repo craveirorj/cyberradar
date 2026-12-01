@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:08:02.704336+00:00",
+ "updated": "2026-12-01T10:26:47.020195+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Risky Bulletin",
@@ -310,10 +310,10 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 187,
-  "unenriched": 92,
+  "pending": 189,
+  "unenriched": 94,
   "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+   "Expecting property name enclosed in double quotes: line 58 column 5 (char 5003)"
   ]
  },
  "items": [
@@ -325,14 +325,63 @@
    "link": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
    "published": "2026-12-01T10:00:35+00:00",
    "title": "Exploits and vulnerabilities in Q3 2026",
-   "summary": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.",
+   "summary": "No terceiro trimestre de 2026, as ferramentas de IA banalizaram-se na descoberta e registo de vulnerabilidades, criando um desequilíbrio na segurança. Os fabricantes de software não conseguem acompanhar o volume de falhas encontradas, permitindo que os atacantes saibam delas antes dos remendos. O problema é agravado por código gerado por IA que chega à produção sem revisão adequada. Esta tendência exponencial só deverá parar quando surgirem validadores automáticos para os relatórios.",
    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/11/30112853/exploit-report-q3-2026-featured-image.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ferramentas de IA impulsionam a descoberta rápida de vulnerabilidades em massa no terceiro trimestre de 2026.",
+    "Fabricantes de software enfrentam dificuldades para acompanhar o ritmo de correções e testes.",
+    "Código gerado por IA chega à produção sem revisão, alimentando o crescimento de falhas."
+   ],
+   "title_original": "Exploits and vulnerabilities in Q3 2026",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "It is no exaggeration to say that in Q3 2026 AI tools became a routine way to find and track vulnerabilities. The vulnerability landscape is badly out of balance: software vendors cannot keep up with the volume of security issues being found, mainly due to the widespread use of AI to hunt for them. As a result, attackers can learn about vulnerabilities well before patches are released. Statistics on registered vulnerabilities This section provides statistical data on registered vulnerabilities. The data comes from the Kaspersky vulnerability knowledge base. It contains data not only from the CVE database, but also from the Russian BDU database and the GitHub Advisory Database (GHSA), so figures for previous reporting periods may differ from those published in earlier reports. In Q3 2026, we continued to see a rapid increase in the number of registered vulnerabilities worldwide. Some vendors have even paused or changed the format of their vulnerability submission programs. The reasons are obvious: reports are increasingly being generated with AI tools, and vulnerabilities are now discovered many times faster than they can be verified and fixed. The rapid growth is also still fueled by the problem we described in the previous report : AI-generated code can reach production unreviewed because there is not enough time to review it. Total published vulnerabilities per month from 2022 through 2026 ( download ) The trend in vulnerability registration is becoming exponential. It will likely stop once validators appear that automatically check what new vulnerability reports actually contain. Next, let us look at the number of new critical vulnerabilities (CVSS > 9.0) for each month from Q1 2022 through the end of Q3 2026. Total critical vulnerabilities published per month from 2"
+   "translated": true,
+   "enriched": true,
+   "why": "A utilização de IA na descoberta de falhas acelera os ataques antes de os fabricantes conseguirem aplicar correções.",
+   "todo": "Implemente revisões rigorosas de código e utilize ferramentas automatizadas para acelerar a gestão de vulnerabilidades."
+  },
+  {
+   "id": "dd9486aee87c4e04",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/",
+   "published": "2026-12-01T10:00:28+00:00",
+   "title": "TZRat Android malware turns on developer mode to spy on screens",
+   "summary": "Investigadores da Eset descobriram um novo malware para Android chamado TZRat, que ativa o modo de depuração sem fios e transmite o ecrã da vítima para os operadores. O software malicioso consegue contornar os avisos normais do Android e os ícones de gravação de ecrã. O TZRat foi detetado disfarçado de navegador Chrome em dispositivos na Roménia e nos Emirados Árabes Unidos.",
+   "image": null,
+   "points": [
+    "Malware TZRat ativa o modo de depuração sem fios em dispositivos Android infetados.",
+    "A ameaça consegue transmitir o ecrã da vítima sem exibir os avisos habituais do sistema.",
+    "Foi descoberto disfarçado de navegador Chrome na Roménia e nos Emirados Árabes Unidos."
+   ],
+   "title_original": "TZRat Android malware turns on developer mode to spy on screens",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes vigiem em tempo real o ecrã de telemóveis infetados sem que os utilizadores percebam.",
+   "todo": "Evite instalar aplicações fora das lojas oficiais e verifique regularmente as permissões e o estado das opções de programador no telemóvel."
+  },
+  {
+   "id": "5fa11eedfe838cf7",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4254567/what-does-a-cyber-breach-actually-cost-heres-what-454-public-companies-show.html",
+   "published": "2026-12-01T10:00:00+00:00",
+   "title": "What does a cyber breach actually cost? Here’s what 454 public companies show",
+   "summary": "A escala e a persistência do cibercrime elevaram a gestão do risco cibernético para as decisões de administração e conselhos de diretores. Medir o impacto técnico é simples, mas avaliar o impacto comercial exige abordagens relevantes para os líderes sénior. Vários estudos recentes demonstram uma relação estatisticamente significativa entre os anúncios de incidentes cibernéticos e o impacto nos mercados bolsistas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4254567-0-75618500-1796119385-AI-bill-comes-due-shutterstock_2651485507.jpg?quality=50&strip=all",
+   "points": [
+    "A gestão do risco cibernético tornou-se uma responsabilidade direta para os órgãos de administração.",
+    "Estudos demonstram uma relação estatística clara entre incidentes cibernéticos e o valor de mercado das empresas.",
+    "O uso do impacto bolsista ajuda a medir a resiliência cibernética organizacional."
+   ],
+   "title_original": "What does a cyber breach actually cost? Here’s what 454 public companies show",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda os líderes a compreenderem o verdadeiro custo comercial e financeiro de uma violação de dados.",
+   "todo": "Incorpore métricas de impacto comercial na avaliação de risco e envolva a administração na preparação contra incidentes."
   },
   {
    "id": "1df0688043f64ecf",
@@ -894,6 +943,27 @@
    "enriched": true,
    "why": "O malware utiliza marcas de confiança em Portugal para roubar credenciais bancárias e dados de pagamento.",
    "todo": "Instale aplicações apenas a partir da Google Play Store oficial e desconfie de ecrãs de login que surjam inesperadamente."
+  },
+  {
+   "id": "d795f34684ade4cf",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+   "published": "2026-12-01T00:00:00+00:00",
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "summary": "O primeiro-ministro britânico, Andy Burnham, revelou a uma comissão parlamentar que um ciberataque recente ao Departamento de Trabalho e Pensões foi potenciado por inteligência artificial. O incidente ocorreu na semana anterior ao anúncio oficial perante o parlamento.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_01_at_08_31_53_6d2028242a.png",
+   "points": [
+    "O governo britânico sofreu um ciberataque direcionado ao Departamento de Trabalho e Pensões.",
+    "O primeiro-ministro confirmou que o ataque foi facilitado por inteligência artificial."
+   ],
+   "title_original": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a IA está a ser ativamente utilizada por atacantes em incidentes contra entidades governamentais.",
+   "todo": "Reforce as defesas contra ameaças automatizadas por IA e monitorize comportamentos anómalos nos sistemas."
   },
   {
    "id": "d4ef4180a6116fc5",
@@ -13718,72 +13788,6 @@
    "enriched": true,
    "why": "A eventual exposição de bases de dados policiais compromete investigações em curso e a segurança de informações criminais críticas.",
    "todo": "Garantir a monitorização rigorosa de acessos a sistemas internos e reforçar a auditoria de registos de atividade."
-  },
-  {
-   "id": "d305226424f3c59e",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/chris-betz-google-agentic-ai-security/",
-   "published": "2026-11-24T07:00:16+00:00",
-   "title": "CISO do Google Cloud fala sobre segurança de IA baseada em agentes e o futuro do SOC",
-   "summary": "Numa entrevista recente, o CISO do Google Cloud, Chris Betz, discutiu os desafios de segurança trazidos pela proliferação de agentes de IA. Ele destacou que os atacantes utilizam automação rápida para navegar pelas redes, tornando obsoletos os fluxos de trabalho geridos exclusivamente por humanos. A conversa abordou o impacto destes agentes no papel dos analistas juniores, a dificuldade em detetar grupos de espionagem e conselhos para os conselhos de administração. O responsável alertou ainda para aspetos que as empresas devem reavaliar nas suas defesas atuais.",
-   "image": null,
-   "points": [
-    "Chris Betz discutiu a segurança face à expansão de agentes de IA.",
-    "Atacantes usam automação para atravessar redes em minutos.",
-    "A entrevista abordou o impacto na função de analista júnior."
-   ],
-   "title_original": "Google Cloud CISO talks agentic AI security and the future of the SOC",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a compreender como a automação por IA altera o panorama de ameaças e a defesa nas empresas.",
-   "todo": "Acompanhe a evolução das ferramentas de IA e adapte os processos de segurança para mitigar ataques automatizados rápidos."
-  },
-  {
-   "id": "0dcf600d68f6f824",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/check-point-ransomware-attacks-q3-2026-report/",
-   "published": "2026-11-24T06:30:26+00:00",
-   "title": "Gangues de ransomware continuam a multiplicar-se, apesar de menos vítimas pagarem",
-   "summary": "No terceiro trimestre de 2026, os grupos de ransomware registaram um recorde de 2.830 vítimas em sites de fugas de dados, segundo um relatório da Check Point Research. A atividade intensa foi acompanhada por uma expansão no número de marcas e operadores ativos de ransomware. Este crescimento demonstra que a escala dos ataques continua a aumentar a um ritmo acelerado.",
-   "image": null,
-   "points": [
-    "Registo de 2.830 vítimas em sites de fugas no Q3 de 2026.",
-    "O mês de agosto liderou com 1.042 vítimas registadas.",
-    "Verificou-se uma expansão significativa de novos grupos ativos."
-   ],
-   "title_original": "Ransomware gangs keep multiplying, even as fewer victims pay",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que a ameaça do ransomware continua a escalar em volume e diversidade de operadores.",
-   "todo": "Reforçar as cópias de segurança offline e implementar políticas rigorosas de gestão de acessos."
-  },
-  {
-   "id": "389c7e58bfc2b3b6",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/aws-european-sovereign-cloud-details/",
-   "published": "2026-11-24T06:15:37+00:00",
-   "title": "AWS European Sovereign Cloud: Architecture, assurance, and compliance",
-   "summary": "A Amazon Web Services apresentou uma visão detalhada da sua nova nuvem soberana europeia, focada em responder às exigências regulatórias locais. A infraestrutura foi desenhada para garantir controlo total dos dados e conformidade para organizações europeias. O projeto é liderado por especialistas em cibersegurança e soberania digital em articulação com autoridades reguladoras. O objetivo é permitir a inovação tecnológica sem comprometer a segurança e a soberania das informações na Europa.",
-   "image": null,
-   "points": [
-    "Apresentação da AWS European Sovereign Cloud para o mercado europeu.",
-    "Foco no controlo total de dados e conformidade regulatória rigorosa.",
-    "Desenvolvida em articulação com autoridades de cibersegurança e reguladores."
-   ],
-   "title_original": null,
-   "category": "Regulação",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para garantir que organizações europeias inovam mantendo total controlo regulatório e de segurança sobre os seus dados.",
-   "todo": "Avalie os requisitos de soberania e conformidade da sua organização antes de migrar dados sensíveis para serviços na nuvem."
   }
  ]
 }

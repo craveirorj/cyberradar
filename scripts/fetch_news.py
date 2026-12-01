@@ -30,7 +30,7 @@ MAX_ITEMS = 600
 MAX_AI_PER_RUN = 120          # notícias por execução
 GEMINI_BATCH = 12             # notícias por pedido
 GEMINI_PAUSE = 7              # segundos entre pedidos (plano grátis: 10 por minuto)
-GEMINI_MODELS = ["gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"]
 
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36 CyberRadar/1.0")
@@ -278,7 +278,7 @@ def translate_google(pending):
     for it in pending:
         try:
             t = tr.translate(it["title"][:1800])
-            s = tr.translate(it["summary"][:1800]) if it["summary"] else ""
+            s = "" if it.get("enriched") else (tr.translate(it["summary"][:1800]) if it["summary"] else "")
         except Exception as exc:
             fails += 1
             if fails >= 3:
@@ -390,6 +390,11 @@ def main() -> int:
         todo = by_date(i for i in items.values() if i["lang"] != "pt" and not i["translated"])[:MAX_AI_PER_RUN]
         if todo:
             provider, done = "google", translate_google(todo)
+    # reserva gratuita: se o Gemini esgotou a quota, traduz ao menos os títulos (e resumos ainda por fazer)
+    left = by_date(i for i in items.values() if i["lang"] != "pt" and not i["translated"])[:150]
+    if left:
+        extra = translate_google(left)
+        print(f"[IA] reserva Google: {extra} títulos traduzidos")
     pending = sum(1 for i in items.values() if i["lang"] != "pt" and not i["translated"])
     unenriched = sum(1 for i in items.values() if not i["enriched"])
     print(f"[IA] {provider}: {done} tratadas agora | {pending} por traduzir | {unenriched} sem resumo")

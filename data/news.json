@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:46:17.425413+00:00",
+ "updated": "2026-12-01T11:06:42.393784+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -169,7 +169,7 @@
   {
    "source": "Cisco Talos",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "Unit 42 (Palo Alto)",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,124 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 177,
-  "unenriched": 79,
-  "errors": []
+  "done": 108,
+  "pending": 193,
+  "unenriched": 95,
+  "errors": [
+   "Expecting property name enclosed in double quotes: line 32 column 5 (char 3359)"
+  ]
  },
  "items": [
+  {
+   "id": "0e7ca4845c031180",
+   "source": "Cisco Talos",
+   "region": "US",
+   "lang": "en",
+   "link": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+   "published": "2026-12-01T11:00:00+00:00",
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "summary": "A emergência da inteligência artificial autónoma está a alterar drasticamente a forma como as vulnerabilidades são descobertas e exploradas, reduzindo a perícia e o esforço necessários para atacar sistemas. Perante esta realidade, os testes de segurança independentes e a avaliação contínua tornam-se essenciais para medir a eficácia das defesas dos fornecedores. Este documento analisa as práticas atuais e propõe um modelo futuro de garantia contínua para ajudar as organizações a tomar melhores decisões de segurança. O impacto reflete-se na necessidade urgente de acompanhar a evolução das capacidades dos agentes de IA e encurtar as janelas de exploração.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/11/on_the_radar-1.jpg",
+   "points": [
+    "A IA autónoma altera a descoberta e exploração de vulnerabilidades.",
+    "Testes independentes avaliam a eficácia das defesas e correções.",
+    "O documento propõe um modelo futuro de garantia contínua e adaptativa."
+   ],
+   "title_original": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a IA reduz a barreira técnica para ataques, exigindo testes de segurança mais ágeis e contínuos.",
+   "todo": "Adote avaliações de segurança independentes e contínuas para validar a eficácia das defesas contra ameaças impulsionadas por IA."
+  },
+  {
+   "id": "8806bdd02e78229d",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+   "published": "2026-12-01T11:00:00+00:00",
+   "title": "Ministros do Reino Unido culpam hackers assistidos por IA pelo colapso do sistema de prestações sociais",
+   "summary": "O governo britânico reforçou as defesas cibernéticas após um ataque malicioso ter obrigado o Departamento de Trabalho e Pensões a suspender serviços online na semana passada. As autoridades governamentais confirmaram que a velocidade e natureza da ocorrência apontam para a utilização de ferramentas de inteligência artificial por parte dos atacantes. Embora o departamento tenha verificado que não houve perda de dados de clientes, o incidente motivou o lançamento de três revisões independentes para avaliar a infraestrutura digital e acelerar a segurança no Estado. O impacto centrou-se na interrupção de serviços públicos essenciais e na mobilização urgente de cibersegurança.",
+   "image": "https://image.theregister.com/?imageId=5313609&width=800",
+   "points": [
+    "Hackers utilizaram ferramentas de IA num ciberataque contra o governo britânico.",
+    "O Departamento de Trabalho e Pensões suspendeu serviços online preventivamente.",
+    "O governo abriu três revisões independentes para auditar o sucedido e reforçar defesas."
+   ],
+   "title_original": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o impacto disruptivo de ciberataques assistidos por IA em infraestruturas críticas e serviços públicos.",
+   "todo": "Monitore continuamente os sistemas críticos para detetar comportamentos anómalos e reforce os planos de resposta a incidentes."
+  },
+  {
+   "id": "325d60f2d61bcaac",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/01/scanner-anomaly-detection/",
+   "published": "2026-12-01T10:53:34+00:00",
+   "title": "Scanner deteta logins anómalos e picos de API sem reanalisar semanas de registos",
+   "summary": "A Scanner lançou uma nova funcionalidade de deteção de anomalias que permite comparar todos os registos de uma empresa com o respetivo comportamento normal de forma prática. Tradicionalmente, as ferramentas de segurança executam verificações de base, mas o custo computacional de reanalisar semanas de dados armazenados limita drasticamente a sua utilização a um pequeno conjunto de fontes. Com esta nova abordagem, torna-se viável identificar desvios operacionais, como volumes anormais de chamadas API ou acessos geográficos inéditos. O impacto traduz-se numa maior capacidade de monitorização sem sobrecarregar os recursos técnicos das equipas.",
+   "image": null,
+   "points": [
+    "A Scanner introduziu deteção de anomalias baseada no comportamento normal.",
+    "As ferramentas tradicionais sofrem de limitações de custo ao reanalisar dados antigos.",
+    "A solução simplifica a identificação de picos em APIs e acessos atípicos."
+   ],
+   "title_original": "Scanner flags odd logins and API spikes without rescanning weeks of logs",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite detetar comportamentos suspeitos em larga escala sem penalizar o desempenho e os recursos das equipas.",
+   "todo": "implemente ferramentas de monitorização comportamental que analisem os registos em tempo útil sem comprometer a eficiência."
+  },
+  {
+   "id": "29001f8b8f4941da",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "published": "2026-12-01T10:47:28+00:00",
+   "title": "CISA alerta para utilização de ferramentas de IA por hackers contra agências federais",
+   "summary": "A Agência de Cibersegurança e Segurança de Infraestruturas dos Estados Unidos emitiu um aviso alertando que os atacantes estão a recorrer a ferramentas de inteligência artificial para visar as redes das agências federais. Este uso de tecnologia avançada por parte de agentes maliciosos visa potenciar a eficácia das intrusões nos sistemas governamentais. O impacto sublinha a crescente preocupação das autoridades com a adaptação de capacidades ofensivas através de IA.",
+   "image": null,
+   "points": [
+    "A CISA emitiu um alerta sobre ataques cibernéticos baseados em IA.",
+    "O alvo principal são as redes informáticas de agências federais norte-americanas.",
+    "Os atacantes aproveitam IA para potenciar campanhas contra infraestruturas estatais."
+   ],
+   "title_original": "CISA warns of hackers using AI tools to target federal agencies",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia a proliferação do uso de inteligência artificial em ciberataques direcionados a entidades governamentais.",
+   "todo": "Mantenha as defesas atualizadas face a ameaças emergentes potenciadas por automação e inteligência artificial."
+  },
+  {
+   "id": "05c1b2d4094a2cba",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/experts-continue-pqc-transition/",
+   "published": "2026-12-01T10:30:00+00:00",
+   "title": "Especialistas instam empresas a continuar transição para PQC face a rumores sobre a Anthropic",
+   "summary": "O recém-formado grupo de revisão de incidentes criptográficos indicou que os padrões atuais de segurança pós-quântica continuam a ser considerados seguros no momento. O aviso surge no seguimento de especulações e rumores associados à empresa Anthropic relacionados com o tema. O impacto consiste em tranquilizar o mercado quanto à adoção contínua de salvaguardas contra futuras ameaças quânticas.",
+   "image": null,
+   "points": [
+    "O Cryptography Incident Review Group analisou o estado da segurança pós-quântica.",
+    "Os padrões atuais de criptografia pós-quântica mantêm-se seguros por agora.",
+    "O esclarecimento surge para mitigar dúvidas geradas por rumores recentes."
+   ],
+   "title_original": "Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque garante a estabilidade e confiança nas diretrizes de migração criptográfica perante rumores do setor.",
+   "todo": "Continue a planear e a executar a transição para normas criptográficas resistentes a computadores quânticos."
+  },
   {
    "id": "ca84fa52333079d2",
    "source": "Help Net Security",
@@ -337,6 +449,28 @@
    "enriched": true,
    "why": "Mostra como os ciberataques impulsionados por IA já afetam infraestruturas governamentais críticas.",
    "todo": "Mantenha os sistemas e patches de segurança atualizados e prepare planos de contingência para eventuais interrupções de serviços."
+  },
+  {
+   "id": "2f2c25cf892849f3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "published": "2026-12-01T10:23:27+00:00",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Affected by Its Own Targets",
+   "summary": "A ferramenta autónoma de testes de intrusão ARTEX, utilizada por cibercriminosos para invadir bancos e organizações em todo o mundo, pode ser comprometida pelos próprios sistemas que tenta atacar. Em testes de laboratório controlados, duas equipas de segurança conseguiram fazer com que a ferramenta executasse código malicioso inserido nos alvos designados. Numa das configurações testadas, esse código chegou mesmo a ser executado com privilégios máximos de administrador. O impacto revela uma vulnerabilidade operacional em ferramentas ofensivas automatizadas quando interagem com defesas ativas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif",
+   "points": [
+    "A ferramenta de IA criminosa ARTEX foi comprometida por alvos em testes.",
+    "Investigadores injetaram com sucesso código executado com privilégios de raiz.",
+    "A falha demonstra riscos no uso de ferramentas de ataque automatizadas."
+   ],
+   "title_original": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que as ferramentas de hacking autónomas baseadas em IA podem ser manipuladas contra os próprios atacantes.",
+   "todo": "Utilize mecanismos de isolamento e validação rigorosa ao analisar tráfego ou ferramentas de origem desconhecida."
   },
   {
    "id": "885d13a5f08b81e4",
@@ -403,6 +537,28 @@
    "enriched": true,
    "why": "Ajuda os líderes a compreenderem o verdadeiro custo comercial e financeiro de uma violação de dados.",
    "todo": "Incorpore métricas de impacto comercial na avaliação de risco e envolva a administração na preparação contra incidentes."
+  },
+  {
+   "id": "73a48b4594df4cbe",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "published": "2026-12-01T09:37:01+00:00",
+   "title": "Novo spyware Protopterus para Windows visa familiares de prisioneiros políticos do Azerbaijá",
+   "summary": "Membros da sociedade civil do Azerbaijá foram alvo de uma campanha cibernética que distribuiu uma nova família de spyware para Windows denominada Protopterus. A investigação conjunta levada a cabo por várias organizações revelou que o malware foi disseminado através de ataques de spear-phishing direcionados a familiares de prisioneiros políticos. Esta ameaça não estava documentada anteriormente e representa um risco direcionado de vigilância. O impacto reflete-se no alvejamento de indivíduos vulneráveis através de táticas de espionagem digital.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
+   "points": [
+    "O spyware Protopterus foi descoberto numa campanha contra o Azerbaijá.",
+    "A distribuição ocorreu via spear-phishing dirigido a familiares de ativistas.",
+    "A investigação foi conduzida por várias entidades de direitos digitais."
+   ],
+   "title_original": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra o uso de spyware sofisticado em campanhas de vigilância direcionadas contra ativistas e familiares.",
+   "todo": "Treine os utilizadores para reconhecerem tentativas de spear-phishing e evitem abrir anexos de fontes não verificadas."
   },
   {
    "id": "1df0688043f64ecf",
@@ -13628,164 +13784,6 @@
    "enriched": true,
    "why": "Ilustra como um incidente cibernético pode paralisar as operações e a atividade bolsista de uma empresa industrial.",
    "todo": "Implemente planos robustos de resposta a incidentes para mitigar rapidamente paralisações operacionais."
-  },
-  {
-   "id": "0dfc97470a390126",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/",
-   "published": "2026-11-24T10:30:00+00:00",
-   "title": "LaLiga Afirma que Dados Pessoais de Fãs de Futebol Foram Roubados",
-   "summary": "A liga de futebol espanhola LaLiga revelou publicamente que sofreu uma violação de segurança que resultou no roubo de dados de identificação pessoal de adeptos. O incidente expôs informações sensíveis associadas a utilizadores e espetadores. O impacto centra-se na privacidade dos afetados e nos potenciais riscos de utilização indevida desses dados. A entidade confirmou o sucedido, desencadeando preocupações quanto à proteção de informação nas organizações desportivas.",
-   "image": null,
-   "points": [
-    "A LaLiga confirmou uma violação de dados pessoais de adeptos.",
-    "Foram comprometidas informações de identificação pessoal.",
-    "O incidente levanta sérias preocupações sobre a privacidade no desporto."
-   ],
-   "title_original": "LaLiga Says Football Fans’ Personal Data Stolen",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que as grandes organizações desportivas são alvos viáveis para o roubo de dados de utilizadores.",
-   "todo": "Reforce a segurança no armazenamento de dados pessoais e monitore acessos não autorizados a bases de dados sensíveis."
-  },
-  {
-   "id": "8f5a536245749409",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/",
-   "published": "2026-11-24T09:33:33+00:00",
-   "title": "GlobeTopper enfrenta perdas de receitas até 2,5 milhões de dólares após roubo de 70.000 dólares em cartões oferta",
-   "summary": "Piratas informáticos violaram a plataforma digital B2B GlobeTopper e roubaram credenciais de API de clientes empresariais, resultando no resgate não autorizado de cartões oferta avaliados em cerca de 70.000 dólares. A empresa mãe iQSTEL reportou à SEC que a intrusão foi detetada a 22 de outubro, levando à suspensão da plataforma no dia seguinte após mais atividade não autorizada. O impacto traduz-se em potenciais perdas de receitas que podem atingir os 2,5 milhões de dólares para a empresa.",
-   "image": null,
-   "points": [
-    "Alvo: Plataforma B2B GlobeTopper.",
-    "O quê: Roubo de credenciais de API e resgate de 70.000 dólares em cartões oferta.",
-    "Como: Violação de sistemas e acesso não autorizado.",
-    "Impacto: Potenciais perdas de receitas até 2,5 milhões de dólares."
-   ],
-   "title_original": "GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como o roubo de credenciais de API pode causar danos financeiros diretos e disrupção operacional grave.",
-   "todo": "Proteja as APIs com autenticação robusta e monitorize continuamente acessos e pedidos anómalos."
-  },
-  {
-   "id": "5f954aa8e8ae11b7",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/",
-   "published": "2026-11-24T09:30:00+00:00",
-   "title": "Investigadores descobrem novo vetor de ataque em IA: instruções de agentes",
-   "summary": "A empresa Ox Security emitiu um aviso alertando que os agentes de inteligência artificial estão a ser manipulados sem a necessidade de recorrer a malware executável. Esta nova técnica explora as instruções atribuídas aos próprios agentes para subverter o seu comportamento normal. O impacto reside no risco acrescido de manipulação de sistemas autónomos de IA utilizados pelas organizações.",
-   "image": null,
-   "points": [
-    "Alvo: Agentes de inteligência artificial.",
-    "O quê: Manipulação através de instruções sem malware executável.",
-    "Quem: Avisado pela Ox Security.",
-    "Impacto: Risco de desvio de comportamento em sistemas autónomos."
-   ],
-   "title_original": "Researchers Find a New AI Attack Path: Agent Instructions",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia que as vulnerabilidades em IA vão além do código malicioso tradicional, afetando a lógica dos agentes.",
-   "todo": "Valide e restrinja estritamente as instruções e entradas fornecidas aos agentes de IA."
-  },
-  {
-   "id": "d0b87a53ea5742d4",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/24/anthropic-claude-ship-beta/",
-   "published": "2026-11-24T09:02:02+00:00",
-   "title": "Claude Ship dá à IA um lugar em ambos os lados da revisão de código",
-   "summary": "A Anthropic lançou em versão beta o Claude Ship, um conjunto de agentes de IA criado para rever pull requests, corrigir problemas e aprovar alterações de código permitidas pelas políticas de cada equipa. As organizações mantêm o controlo sobre onde a ferramenta corre e que ações exigem aprovação humana. O objetivo da empresa é ajudar as equipas a desenvolver software com maior rapidez.",
-   "image": null,
-   "points": [
-    "Quem: Anthropic lançou o Claude Ship em beta.",
-    "O quê: Conjunto de agentes para revisão e correção de código.",
-    "Como: Automação controlada por políticas definidas pelas equipas.",
-    "Impacto: Aceleração do ciclo de desenvolvimento de software."
-   ],
-   "title_original": "Claude Ship gives AI a seat on both sides of code review",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Automatiza tarefas de revisão de código, aumentando a velocidade de desenvolvimento sob supervisão humana.",
-   "todo": "Garanta que todas as alterações automatizadas de código mantêm validação e aprovação humana obrigatória."
-  },
-  {
-   "id": "37000e2774a3f896",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/extras/site-do-dia/artigos/esquema-de-certificacao-de-ciberseguranca-em-consulta-publica/",
-   "published": "2026-11-24T09:01:49+00:00",
-   "title": "Esquema de certificação de cibersegurança em consulta pública",
-   "summary": "O Centro Nacional de Cibersegurança colocou em consulta pública uma versão preliminar do esquema de certificação integrado no Quadro Nacional de Referência para a Cibersegurança. Esta medida constitui um elemento fundamental para apoiar a adaptação das organizações à diretiva NIS2. O impacto direto reflete-se no alinhamento regulatório nacional com as normas europeias de segurança.",
-   "image": null,
-   "points": [
-    "Quem: Centro Nacional de Cibersegurança.",
-    "O quê: Consulta pública sobre o esquema de certificação.",
-    "Como: Disponibilização de versão preliminar do Quadro Nacional de Referência.",
-    "Impacto: Apoio à adaptação regulatória à diretiva NIS2."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "É crucial para preparar as organizações portuguesas para os novos requisitos legais da diretiva NIS2.",
-   "todo": "Acompanhe os processos de consulta pública e prepare a sua organização para os futuros requisitos de certificação."
-  },
-  {
-   "id": "602d63e2c253f86c",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/uk-retailer-next-cyber-incident-online-supplier/",
-   "published": "2026-11-24T08:56:13+00:00",
-   "title": "Retalhista britânico Next revela incidente cibernético num fornecedor online",
-   "summary": "A empresa britânica Next reportou um incidente de cibersegurança num fornecedor online que expôs informações corporativas internas. A investigação inicial não encontrou quaisquer indícios de que dados pessoais de clientes tenham sido comprometidos. O acontecimento destaca os riscos associados à cadeia de abastecimento digital e a dependência de parceiros externos.",
-   "image": null,
-   "points": [
-    "A Next sofreu um incidente cibernético através de um fornecedor online.",
-    "Informações da empresa foram expostas, mas os dados dos clientes ficaram a salvo.",
-    "Não foram encontradas provas de fugas de dados pessoais de consumidores."
-   ],
-   "title_original": "UK Retailer Next Discloses Cyber Incident at Online Supplier",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como uma falha num fornecedor externo pode expor dados sensíveis de uma empresa.",
-   "todo": "Avalie e audite regularmente os níveis de segurança e acessos dos seus fornecedores e parceiros externos."
-  },
-  {
-   "id": "06ddd1a6880766e0",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-   "published": "2026-11-24T08:34:20+00:00",
-   "title": "Injeção de SQL no WHMCS Pode Expor Dados de Clientes e Hashes de Palavras-passe de Administrador Sem Necessidade de Login",
-   "summary": "Foi descoberta uma falha crítica de injeção de SQL na plataforma de faturação e automação WHMCS, frequentemente utilizada por empresas de alojamento web. Esta vulnerabilidade permite que qualquer elemento na internet aceda a registos de clientes e a hashes de palavras-passe de administrador diretamente a partir da base de dados, sem requerer qualquer autenticação. A empresa revelou o problema juntamente com outras duas falhas que exigiam privilégios de cliente. Esta situação coloca em risco os dados de inúmeras empresas e utilizadores dependentes da plataforma.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgK7wXAof6nH7PDC5-3qxXZJgJvZODTjQcrWFOjO8jeb9yGkK6bUkzm27MzMy5n0S_Xywsj0npu_F0FmQ4JcKxPXNEoezLrpKoSStaYK4Ww46QUuzySTeQnnzcIXs_NADunlqeyuMIl5Wm5PKWc3c0JyNmYPxfbInIWx2tfosieI_QS_e4PX-JILlLH-1U/s1600/hosting.jpg",
-   "points": [
-    "Uma falha de injeção de SQL afeta a plataforma WHMCS.",
-    "Permite extrair dados de clientes e hashes de administrador sem login.",
-    "A vulnerabilidade expõe instalações de alojamento web a acessos não autorizados."
-   ],
-   "title_original": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque permite a atacantes extrair dados confidenciais e credenciais de administrador sem necessitar de autenticação.",
-   "todo": "Aplique imediatamente as correções e atualizações de segurança disponibilizadas pelo fornecedor para a plataforma WHMCS."
   }
  ]
 }

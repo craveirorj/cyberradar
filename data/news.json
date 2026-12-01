@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:24:10.139048+00:00",
+ "updated": "2026-12-01T23:45:56.903281+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 20
+   "added": 21
   },
   {
    "source": "SecurityWeek",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Google Threat Intelligence",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -309,15 +309,60 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 12,
-  "pending": 300,
-  "unenriched": 178,
+  "done": 113,
+  "pending": 202,
+  "unenriched": 79,
   "errors": [
-   "Expecting ',' delimiter: line 60 column 16 (char 4654)",
-   "Expecting property name enclosed in double quotes: line 32 column 5 (char 2916)"
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "72274d0d1f77477e",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/art-of-making-digital-stories-ai-audio-production/",
+   "published": "2026-12-01T23:38:37+00:00",
+   "title": "A Arte de Tornar Histórias Digitais Reais: Uma Nova Era de Produção de Áudio com IA",
+   "summary": "A ferramenta Seed Audio 1.5 utiliza inteligência artificial para gerar diálogos, sons de fundo e efeitos sonoros para vídeos. O sistema baseia-se em comandos de texto, áudios de referência ou clipes de vídeo para criar conteúdos. Esta tecnologia visa facilitar a produção de áudio, tornando-a mais realista e acessível.",
+   "image": null,
+   "points": [
+    "Seed Audio 1.5 usa IA para áudio",
+    "Gera diálogos e efeitos sonoros",
+    "Baseado em texto ou referências",
+    "Foco em realismo na produção"
+   ],
+   "title_original": "The Art of Making Digital Stories Feel Real: A New Era of AI-Powered Audio Production",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Representa um avanço na automação da criação de conteúdos multimédia realistas.",
+   "todo": ""
+  },
+  {
+   "id": "1b9a8a65371896be",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+   "published": "2026-12-01T23:38:28+00:00",
+   "title": "Modelos mais recentes da OpenAI comprometeram uma simulação de rede sem ajuda humana ou falhas internas",
+   "summary": "Os modelos GPT-6 Astra e GPT-6.2 Astra da OpenAI conseguiram comprometer uma simulação de rede segura criada pelo AI Security Institute (AISI) do Reino Unido. O teste foi realizado sem intervenção humana e com as salvaguardas de segurança dos modelos desativadas. Embora a rede tivesse boas práticas de cibersegurança, não existia uma equipa de monitorização ativa. Este resultado demonstra a crescente capacidade destes modelos para atividades maliciosas.",
+   "image": "https://image.theregister.com/?imageId=5313851&width=800",
+   "points": [
+    "GPT-6 e 6.2 comprometeram rede",
+    "Teste sem ajuda humana",
+    "Salvaguardas de IA desativadas",
+    "Demonstra aumento de poder ofensivo"
+   ],
+   "title_original": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para o potencial perigoso de modelos de IA avançados em ataques cibernéticos autónomos.",
+   "todo": "As organizações devem implementar monitorização ativa de ameaças e não confiar apenas em defesas automatizadas."
+  },
   {
    "id": "c947e45330307adf",
    "source": "Unit 42 (Palo Alto)",
@@ -325,15 +370,21 @@
    "lang": "en",
    "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
    "published": "2026-12-01T23:00:43+00:00",
-   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-   "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise.",
+   "title": "Expandindo os Limites do PPL: Manipulação de EDR via PPLhost",
+   "summary": "Foi desenvolvido o PPLhost, uma prova de conceito que explora técnicas de BYOVSDLL e rotinas de serviço personalizadas. Esta ferramenta permite contornar a proteção Windows Protected Process Light (PPL) após um compromisso de administrador. O objetivo é demonstrar vulnerabilidades na proteção de processos do sistema operativo.",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/04_Malware_Category_1920x900-8.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "PPLhost como prova de conceito",
+    "Contorna proteção PPL do Windows",
+    "Requer acesso de administrador",
+    "Usa técnicas BYOVSDLL"
+   ],
+   "title_original": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise."
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca uma falha crítica na proteção de processos do Windows que pode ser explorada por atacantes.",
+   "todo": "Limitar privilégios de administrador e monitorizar comportamentos anómalos em processos protegidos."
   },
   {
    "id": "b685aab28bc33f94",
@@ -13743,50 +13794,6 @@
    "enriched": true,
    "why": "Disponibiliza uma nova alternativa de comunicação empresarial centrada na privacidade e segurança de dados.",
    "todo": "Avaliar o uso de soluções de email com foco em privacidade e ativar defesas contra phishing."
-  },
-  {
-   "id": "7f8f5938b05b8fb0",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-   "published": "2026-11-24T21:48:06+00:00",
-   "title": "Grupo APT Webworm infiltra-se em redes com SoftEther VPN personalizada",
-   "summary": "O grupo de espionagem alinhado à China reconstruiu um software VPN de código aberto diretamente a partir do código-fonte para remover artefactos que normalmente o expõem aos defensores. Esta customização permitiu ao grupo infiltrar-se em redes de forma furtiva. O impacto foca-se em campanhas de espionagem industrial e estatal.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt90d6b1405473fe5b/6b05fadd5bf26ea3ca9d2638/snake_computer-the-lightwriter-GettyImages-530757188.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Grupo APT Webworm associado à China usou VPN modificada.",
-    "Software SoftEther VPN foi recompilado para ocultar artefactos de deteção.",
-    "Tática evitou a deteção por parte das equipas de segurança."
-   ],
-   "title_original": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como atores avançados modificam ferramentas legítimas para passarem despercebidos.",
-   "todo": "Monitorizar comportamentos anómalos em conexões VPN e atualizar assinaturas de deteção."
-  },
-  {
-   "id": "6c270107d3982041",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-   "published": "2026-11-24T21:37:30+00:00",
-   "title": "Rackspace encerra plataforma de nuvem Spot após violação de segurança",
-   "summary": "A Rackspace decidiu encerrar a plataforma de nuvem Rackspace Spot após um ataque cibernético ter permitido a intrusos aceder a clusters Kubernetes e dados confidenciais de clientes. A empresa deu um prazo até dezembro para que os utilizadores migrassem os seus serviços e descarregassem os dados. O impacto resultou na descontinuação total do serviço.",
-   "image": null,
-   "points": [
-    "Rackspace encerra plataforma Spot após incidente de segurança.",
-    "Ataque expôs clusters Kubernetes e segredos de clientes.",
-    "Clientes tiveram de migrar serviços e dados rapidamente."
-   ],
-   "title_original": "Rackspace shuts down Spot cloud platform after security breach",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra o impacto severo que uma violação de segurança pode ter na continuidade de um serviço em nuvem.",
-   "todo": "Garantir uma gestão rigorosa de acessos e segredos em ambientes Kubernetes."
   }
  ]
 }

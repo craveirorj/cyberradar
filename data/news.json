@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:46:13.452210+00:00",
+ "updated": "2026-12-02T20:07:23.981535+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 7
+   "added": 6
   },
   {
    "source": "Schneier on Security",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Microsoft MSRC",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -309,14 +309,78 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 220,
-  "unenriched": 89,
-  "errors": [
-   "Expecting property name enclosed in double quotes: line 45 column 5 (char 3963)"
-  ]
+  "done": 120,
+  "pending": 198,
+  "unenriched": 74,
+  "errors": []
  },
  "items": [
+  {
+   "id": "6efc22951138a3c2",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/",
+   "published": "2026-12-02T20:02:01.169719+00:00",
+   "title": "Java4Shell (CVE-2026-114938): CrowdStrike Deteta Exposição e Atividade Pós-Exploração",
+   "summary": "A CrowdStrike identificou a exposição e atividade pós-exploração relacionada com uma vulnerabilidade recente no ecossistema Java. Este problema, catalogado com o identificador CVE-2026-114938 e apelidado de Java4Shell, tem sido alvo de monitorização por parte das autoridades de segurança. A deteção destes incidentes indica que atores maliciosos estão a tentar tirar partido da falha para comprometer sistemas vulneráveis. Como impacto, as organizações correm o risco de comprometer a integridade dos seus ambientes tecnológicos se não mitigarem a ameaça.",
+   "image": null,
+   "points": [
+    "CrowdStrike detetou exposição e pós-exploração ligada ao Java4Shell.",
+    "A vulnerabilidade recebeu o identificador CVE-2026-114938.",
+    "Atores maliciosos estão a explorar ativamente a falha em sistemas afetados."
+   ],
+   "title_original": "Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes tirem partido de falhas em ambientes Java para comprometer infraestruturas empresariais.",
+   "todo": "Consulte os alertas da CrowdStrike e aplique as correções de segurança disponíveis para o Java."
+  },
+  {
+   "id": "14033e5af0a187fc",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
+   "published": "2026-12-02T19:47:18+00:00",
+   "title": "Aviso de segurança da Red Hat (AV26-1214)",
+   "summary": "A Red Hat divulgou um aviso de segurança devido à presença de vulnerabilidades em vários produtos e versões da marca. Entre os sistemas afetados encontram-se várias edições do Red Hat Enterprise Linux, o Red Hat Build of Keycloak, o OpenShift Container Platform e outras ferramentas associadas. O Centro Cibernético aconselha os administradores a consultarem a informação técnica e a atualizarem os sistemas afetados. O impacto prende-se com a exposição a potenciais explorações nestas plataformas.",
+   "image": null,
+   "points": [
+    "Aviso AV26-1214 afeta várias versões do Red Hat Enterprise Linux e outros produtos.",
+    "O Red Hat Build of Keycloak e o OpenShift também estão vulneráveis.",
+    "O Centro Cibernético recomenda a revisão de links e aplicação de atualizações."
+   ],
+   "title_original": "Red Hat security advisory (AV26-1214)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege sistemas operativos e servidores críticos contra potenciais falhas de segurança conhecidas.",
+   "todo": "Reveja os produtos afetados na sua rede e instale as atualizações de segurança disponibilizadas pela Red Hat."
+  },
+  {
+   "id": "68b9351e93590b0f",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
+   "published": "2026-12-02T19:42:36+00:00",
+   "title": "Aviso de segurança da WatchGuard (AV26-1222)",
+   "summary": "A WatchGuard emitiu um alerta sobre uma vulnerabilidade de estouro de memória intermédia (stack buffer overflow) no parser POP3 do Endpoint Security. A falha, identificada como CVE-2026-138716, afeta as versões do produto anteriores à 8.00.26.00013. Esta vulnerabilidade pode permitir a execução remota de código por parte de atacantes. O Centro Cibernético incentiva os utilizadores a aplicarem as correções necessárias com brevidade.",
+   "image": null,
+   "points": [
+    "Aviso AV26-1222 deteta falha no WatchGuard Endpoint Security.",
+    "A vulnerabilidade CVE-2026-138716 afeta versões anteriores à 8.00.26.00013.",
+    "O problema reside num estouro de memória no parser POP3."
+   ],
+   "title_original": "WatchGuard security advisory (AV26-1222)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita que atacantes executem código remotamente através de falhas no software de segurança de endpoints.",
+   "todo": "Atualize o WatchGuard Endpoint Security para a versão 8.00.26.00013 ou superior."
+  },
   {
    "id": "6fab7c9fc0a567c3",
    "source": "TechCrunch Security",
@@ -13728,75 +13792,6 @@
    "enriched": true,
    "why": "Destaca que a automação por IA exige supervisão humana rigorosa para evitar vulnerabilidades.",
    "todo": "Implemente revisões de código rigorosas e testes de segurança em todo o software gerado por ferramentas automatizadas."
-  },
-  {
-   "id": "1c7c6dd2f39fa172",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
-   "published": "2026-11-25T18:34:43+00:00",
-   "title": "Rapid7 considerada Líder no Quadrante Mágico da Gartner de 2026 para Sistemas Integrados de SOC",
-   "summary": "A Rapid7 foi reconhecida como líder no Quadrante Mágico da Gartner de 2026 para Sistemas Integrados de Centro de Operações de Segurança (SOC). A empresa destaca a importância de unificar a gestão de exposições, SIEM e SOAR numa única plataforma para reduzir o tempo perdido pelos analistas entre consolas distintas. Esta integração visa permitir uma priorização mais rápida e eficaz das ameaças detetadas.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt2bb01d44bc984b5f/68efa6dac2504e2d2b200e2c/Card-SIEM-Gartner-Report.jpg",
-   "points": [
-    "Quem: A empresa Rapid7 e a Gartner.",
-    "O Quê: Reconhecimento como líder em sistemas integrados de SOC.",
-    "Como: Através da união de ferramentas de segurança numa única plataforma.",
-    "Impacto: Maior eficiência na resposta a incidentes e priorização de ameaças."
-   ],
-   "title_original": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra a evolução para plataformas de segurança unificadas que facilitam o trabalho das equipas.",
-   "todo": "Avaliar a consolidação de ferramentas de segurança para melhorar a visibilidade e a resposta a incidentes."
-  },
-  {
-   "id": "fc1fe5cb80de4b70",
-   "source": "Microsoft Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "published": "2026-11-25T18:09:06+00:00",
-   "title": "O que os defensores precisam de saber sobre o ARTEX, a framework de IA agentica abusada por agentes de ameaças",
-   "summary": "A framework de testes de penetração impulsada por inteligência artificial ARTEX tem sido ativamente abusada por vários grupos de ameaças estatais e motivados por lucro financeiro desde o seu lançamento. Grupos como Storm-0940 e Salt Typhoon integraram a ferramenta para acelerar tarefas como reconhecimento de redes, ataques a credenciais e exploração de aplicações web. A framework utiliza agentes de IA para automatizar várias etapas de um ataque em poucos minutos.",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/ARTEX-AI-agent-architecture.webp",
-   "points": [
-    "Quem: Vários grupos de ameaças e a Microsoft Threat Intelligence.",
-    "O Quê: Abuso da framework de testes de penetração ARTEX.",
-    "Como: Automatização de reconhecimento, acessos e exploração por agentes de IA.",
-    "Impacto: Aceleração drástica de ataques cibernéticos sofisticados."
-   ],
-   "title_original": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Alerta para a industrialização e aceleração de ataques cibernéticos através de ferramentas de IA ofensiva.",
-   "todo": "Monitorizar a rede em busca de atividade associada a ferramentas de pentesting automatizadas e proteger credenciais."
-  },
-  {
-   "id": "45ddc028c01d974d",
-   "source": "AWS Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/",
-   "published": "2026-11-25T17:50:39+00:00",
-   "title": "Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan",
-   "summary": "A Amazon atualizou o acordo de nível de serviço (SLA) para o plano Plus do Amazon Cognito, elevando a disponibilidade mensal garantida de 99,9% para 99,99%. Esta alteração aplica-se a diretórios de utilizadores em nuvem que gerem o início de sessão e o controlo de acessos em aplicações críticas. A medida visa responder às exigências de clientes com requisitos restritos de disponibilidade, como portais de saúde e pagamentos. O impacto garante uma infraestrutura de identidade mais fiável para aplicações empresariais.",
-   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/19/Amazon-Cognito-Console-Figure-1.png",
-   "points": [
-    "A Amazon elevou o SLA do Amazon Cognito Plus para 99,99% de disponibilidade mensal.",
-    "A mudança afeta diretórios de utilizadores e sistemas de autenticação.",
-    "A medida apoia aplicações com requisitos elevados de disponibilidade, como saúde e retalho.",
-    "O plano Plus recebe a nova garantia de serviço de forma automática."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Garante maior fiabilidade na camada de autenticação para aplicações empresariais críticas.",
-   "todo": "Reveja os planos dos seus serviços de identidade para garantir que cumprem os requisitos de disponibilidade do seu negócio."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:26:55.779790+00:00",
+ "updated": "2026-12-02T23:47:10.973217+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -174,12 +174,12 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 5
+   "added": 4
   },
   {
    "source": "Google Threat Intelligence",
-   "ok": false,
-   "error": "500 Server Error: Internal Server Error for url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "Google Project Zero",
@@ -310,13 +310,36 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 195,
+  "pending": 194,
   "unenriched": 77,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "b75c2c20dd59a0c4",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/vpn-proxy-e-tor-diferencas-de-seguranca-e-privacidade/",
+   "published": "2026-12-02T23:15:00+00:00",
+   "title": "Tor, VPN e proxy: entenda as diferenças de segurança e privacidade",
+   "summary": "O artigo explica as diferenças entre VPNs, proxies e a rede Tor para mascarar endereços IP e alterar o tráfego de internet. Nenhuma das três soluções garante anonimato absoluto, pois rastreadores, cookies e dados fornecidos pelo utilizador continuam a expor a identidade. Os proxies também são utilizados por empresas para gerir acessos e filtrar conteúdos. O impacto reside na escolha inadequada da ferramenta, que pode comprometer a privacidade ou a segurança dos dados se forem utilizados serviços gratuitos e desconhecidos.",
+   "image": "https://www.estadao.com.br/resizer/v2/DW5LCYGKHFOVHHSMZMSZFYPQHI.jpg?quality=80&auth=867c752f2470d1d4103e05ecfc70d75e3c891533ffc7b36d345e61e7998328d7&width=710",
+   "points": [
+    "O quê: Comparação entre VPN, proxy e Tor para mascarar endereços IP.",
+    "Como: Diferem na forma como encaminham o tráfego, criptografia e níveis de confiança necessários.",
+    "Impacto: Nenhuma das soluções garante anonimato total perante cookies e rastreadores.",
+    "Cuidados: Proxies gratuitos e desconhecidos exigem cautela devido ao controlo exercido pelo operador."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Permite escolher a ferramenta correta de privacidade e segurança para proteger o tráfego de rede.",
+   "todo": "Evite utilizar serviços de proxy ou VPN gratuitos e desconhecidos, e lembre-se de que estas ferramentas não substituem boas práticas de higiene digital."
+  },
   {
    "id": "d872f2acc57e1353",
    "source": "Unit 42 (Palo Alto)",
@@ -13773,28 +13796,6 @@
    "enriched": true,
    "why": "Permite o acesso não autorizado a dispositivos de rede críticos expostos à internet.",
    "todo": "Certifique-se de que as interfaces de gestão dos equipamentos não estão acessíveis diretamente a partir da internet e aplique as atualizações recomendadas."
-  },
-  {
-   "id": "30f310e79522c59f",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/celular-seguro-tem-media-de-mais-de-108-mil-consultas-de-imei-por-dia/",
-   "published": "2026-11-25T22:00:00+00:00",
-   "title": "Celular Seguro tem média de mais de 10,8 mil consultas de IMEI por dia",
-   "summary": "O programa federal brasileiro Celular Seguro registou mais de 1,62 milhão de consultas de IMEI nos últimos cinco meses. Esta ferramenta permite verificar se um smartphone tem restrições por roubo, furto ou extravio, ajudando a evitar a compra de produtos ilícitos. Além disso, a iniciativa facilitou a recuperação de dezenas de milhares de aparelhos desde o seu lançamento.",
-   "image": "https://www.estadao.com.br/resizer/v2/HLHOOW33VBCHZBR3MZ424Y6QGE.jpeg?quality=80&auth=af172d964c0b5ac2f9b32845b7cdae4622dc18032b58e02ce9c69134dc07d77a&width=710",
-   "points": [
-    "O quê: O programa Celular Seguro atingiu uma média superior a 10,8 mil consultas de IMEI diárias.",
-    "Como: A plataforma cruza o número de identificação do telemóvel com a base de dados policial (BNCR).",
-    "Impacto: Ajuda cidadãos a evitar compras ilícitas e permitiu recuperar milhares de dispositivos."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Combate o mercado ilegal de smartphones roubados e facilita a recuperação de aparelhos pelos legítimos donos.",
-   "todo": "Utilize ferramentas oficiais de consulta de IMEI antes de adquirir dispositivos usados para garantir a sua origem legítima."
   }
  ]
 }

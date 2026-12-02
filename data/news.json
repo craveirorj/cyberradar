@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:46:57.930641+00:00",
+ "updated": "2026-12-02T14:07:54.102861+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -33,8 +33,8 @@
   },
   {
    "source": "SAPO Tek",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tek.sapo.pt/rss"
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 7
+   "added": 6
   },
   {
    "source": "Microsoft Security Blog",
@@ -194,7 +194,7 @@
   {
    "source": "SentinelLabs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Elastic Security Labs",
@@ -204,12 +204,12 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 8
+   "added": 7
   },
   {
    "source": "Tenable",
    "ok": true,
-   "added": 3
+   "added": 4
   },
   {
    "source": "Zero Day Initiative",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -310,11 +310,79 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 194,
-  "unenriched": 65,
+  "pending": 192,
+  "unenriched": 63,
   "errors": []
  },
  "items": [
+  {
+   "id": "bad916f8e3e2c4fc",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies",
+   "published": "2026-12-02T14:00:00+00:00",
+   "title": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+   "summary": "A CISA substituiu os prazos fixos para correção de vulnerabilidades conhecidas por um modelo baseado em risco com cinco escalões, denominado BOD 26-04. A diretiva aplica-se a agências civis federais e exige o alinhamento com a cronologia de resposta a vulnerabilidades até dezembro. A exposição pública constitui a principal variável controlável pelas entidades para prolongar os prazos de correção. Esta mudança visa combater o atraso generalizado na remediação de falhas reportado em relatórios recentes.",
+   "image": "https://www.tenable.com/sites/default/files/inline/images/TenableOne%20Vuln%20Mgmt%20findings%20details_0.png",
+   "points": [
+    "A CISA introduziu a diretiva BOD 26-04 com cinco níveis de risco.",
+    "O prazo limite de conformidade para as agências federais termina a 7 de dezembro.",
+    "A remoção da exposição pública alarga o prazo de correção das vulnerabilidades.",
+    "As ferramentas da Tenable suportam os requisitos desta diretiva operacional."
+   ],
+   "title_original": "Start with exposure: a BOD 26-04 compliance playbook for federal agencies",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite priorizar a correção de falhas críticas com base no risco real e na exposição pública.",
+   "todo": "Identifique e elimine rapidamente a exposição pública dos seus ativos para mitigar riscos críticos."
+  },
+  {
+   "id": "f44e1daaaf0a5d73",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+   "published": "2026-12-02T13:39:00+00:00",
+   "title": "Aplicações de transporte público alemão afetadas por interrupção de uma semana após suspeita de ciberataque",
+   "summary": "A empresa tecnológica INIT Cloud Solutions confirmou a ocorrência de um incidente de segurança que afetou os seus serviços de bilhética. A falha provocou perturbações nas aplicações de transporte público na Alemanha durante uma semana. O impacto repercutiu-se na utilização dos serviços de mobilidade por parte dos passageiros. A confirmação oficial surgiu na sequência de suspeitas de um ciberataque.",
+   "image": "https://cms.therecord.media/uploads/berlin_transit_birk_enwald_Uyc_e_Sj_CVF_8_unsplash_90a6f52353.jpg",
+   "points": [
+    "A INIT Cloud Solutions confirmou um incidente de segurança nos seus sistemas.",
+    "O ataque causou perturbações em aplicações de transporte público na Alemanha.",
+    "A interrupção dos serviços prolongou-se por um período de uma semana."
+   ],
+   "title_original": "German public transportation apps disrupted for week after suspected cyberattack",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a interrupção de fornecedores tecnológicos essenciais paralisa serviços públicos fundamentais.",
+   "todo": "Diversifique os fornecedores críticos e implemente planos de contingência robustos para falhas em serviços externos."
+  },
+  {
+   "id": "7442f7f29ee57bd0",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/21-critical-vulnerabilities-in-the-latest-chrome-update",
+   "published": "2026-12-02T13:30:46+00:00",
+   "title": "21 vulnerabilidades críticas na atualização mais recente do Chrome",
+   "summary": "A Google lançou uma atualização de segurança para o navegador Chrome destinada aos sistemas operativos Windows, macOS, Linux e Android. O pacote corrige um total de 229 falhas de segurança, sendo 21 delas classificadas com o nível máximo de gravidade. A distribuição está a ser feita de forma gradual através dos canais oficiais e da Google Play. Os utilizadores devem verificar e aplicar a atualização para proteger os seus dispositivos.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/up_to_date_December_1.png",
+   "points": [
+    "A Google corrigiu 229 vulnerabilidades no navegador Chrome.",
+    "Foram identificadas 21 falhas de segurança com o nível de gravidade crítico.",
+    "A atualização abrange computadores e dispositivos móveis com o sistema Android.",
+    "A instalação deve ser efetuada reiniciando o navegador ou através da loja oficial."
+   ],
+   "title_original": "21 critical vulnerabilities in the latest Chrome update",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege os dispositivos contra explorações ativas de falhas críticas recentemente descobertas.",
+   "todo": "Atualize o Google Chrome para a versão mais recente e reinicie a aplicação imediatamente."
+  },
   {
    "id": "5dc9c8a18f17026b",
    "source": "HackRead",
@@ -13721,74 +13789,6 @@
    "enriched": true,
    "why": "Revela falhas na gestão de segredos informáticos que deixam portas abertas a acessos indevidos prolongados.",
    "todo": "Fazer auditorias regulares de segredos expostos e priorizar a revogação com base no risco potencial."
-  },
-  {
-   "id": "c9c094cf81ce1e8e",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/203965/uncategorized/u-s-cisa-adds-drupal-core-idunno-anticsrf-and-optimizely-web-experimentation-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-11-25T11:46:54+00:00",
-   "title": "A CISA adicionou falhas do Drupal Core, Idunno AntiCsrf e Optimizely Web Experimentation ao seu catálogo de vulnerabilidades exploradas",
-   "summary": "A agência norte-americana CISA integrou três novas vulnerabilidades no seu catálogo de explorações conhecidas. Entre as falhas destacam-se a CVE-2026-131914 na biblioteca Idunno AntiCsrf e a CVE-2026-132165 no Drupal Core, ambas com pontuação máxima de gravidade. Estas falhas permitem a execução remota de código e estão a ser ativamente exploradas por atacantes. As organizações afetadas devem adotar as soluções recomendadas, uma vez que algumas bibliotecas já não recebem manutenção oficial.",
-   "image": null,
-   "points": [
-    "A CISA adicionou falhas do Drupal Core, Idunno AntiCsrf e Optimizely Web Experimentation ao catálogo KEV.",
-    "A falha CVE-2026-131914 afeta a biblioteca obsoleta Idunno AntiCsrf e permite execução de código.",
-    "A vulnerabilidade CVE-2026-132165 no Drupal Core possibilita a reinstalação indevida do website.",
-    "A Mandiant confirmou a exploração ativa da falha no Idunno AntiCsrf em ataques no terreno."
-   ],
-   "title_original": "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A inclusão destas falhas críticas no catálogo da CISA indica que estão a ser ativamente exploradas para comprometer servidores e aplicações web.",
-   "todo": "Remova bibliotecas obsoletas como o Idunno AntiCsrf e aplique imediatamente as atualizações de segurança disponíveis para o Drupal Core."
-  },
-  {
-   "id": "2b3b00025b682204",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/us-treasury-cyber-incident/",
-   "published": "2026-11-25T11:45:00+00:00",
-   "title": "Tesouro dos EUA investiga incidente cibernético no meio de relatórios de violações em agências federais",
-   "summary": "A Rede de Execução de Crimes do Tesouro norte-americano encontra-se a investigar um incidente cibernético recente. Devido a esta ocorrência, alguns serviços oficiais foram temporariamente colocados offline. O acontecimento surge no seguimento de notícias sobre várias violações de segurança em agências federais do país. As autoridades continuam a apurar a extensão do impacto nas operações.",
-   "image": null,
-   "points": [
-    "A investigação foi aberta pela Rede de Execução de Crimes do Tesouro dos EUA.",
-    "O incidente resultou na desativação temporária de determinados serviços governamentais.",
-    "O caso ocorre num período marcado por notícias de ataques a agências federais."
-   ],
-   "title_original": "US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Incidentes em entidades financeiras governamentais elevam o risco de exposição de dados sensíveis e afetam a prestação de serviços públicos.",
-   "todo": "Monitore os sistemas internos quanto a acessos anómalos e assegure planos de resposta a incidentes atualizados."
-  },
-  {
-   "id": "d52cc031d711c026",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "published": "2026-11-25T11:23:26+00:00",
-   "title": "Detalhes do exploit Fail2Install do Drupal emergem enquanto falha crítica de RCE enfrenta exploração ativa",
-   "summary": "A CISA adicionou ao seu catálogo uma falha crítica no Drupal Core, exigindo a aplicação de correções por parte das agências federais. A vulnerabilidade, identificada como CVE-2026-132165 e apelidada de Fail2Install, possui uma pontuação CVSS de 9.8. Trata-se de um problema de execução remota de código que afeta os scripts de instalação. Os administradores devem implementar as correções necessárias com urgência.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbChdPRqvJHt9cIG4Z1W9o12tl4thtxIDNNcntDjmIytSIC1PWvOytT0JjY0OJtnba6UVJcEmqNxgOMuWxX2pvNJzjQ70-CIeruqZEDdgaDG66Lv2T6lLMv8cEhrXRie1gcaLz6OoNw6f2822s2yz8jl958kok6WpHmZ7p_n3TRWTdEWSpr1le5T28kFQO/s1600/drupal.gif",
-   "points": [
-    "A CISA adicionou a falha Fail2Install ao catálogo de vulnerabilidades exploradas (KEV).",
-    "A vulnerabilidade possui uma pontuação de gravidade de 9.8 no sistema CVSS.",
-    "O problema afeta o núcleo do Drupal e permite a execução remota de código.",
-    "As agências federais foram instruídas a aplicar as correções até 27 de novembro de 2026."
-   ],
-   "title_original": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Esta vulnerabilidade de execução remota de código apresenta risco máximo e já está a ser explorada ativamente por atacantes.",
-   "todo": "Atualize o Drupal Core de imediato para a versão segura recomendada pelo fabricante."
   }
  ]
 }

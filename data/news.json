@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:46:56.178120+00:00",
+ "updated": "2026-12-02T17:08:03.921211+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 10
+   "added": 11
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 24
+   "added": 22
   },
   {
    "source": "ACSC Austrália",
@@ -310,10 +310,10 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 210,
-  "unenriched": 81,
+  "pending": 211,
+  "unenriched": 80,
   "errors": [
-   "Expecting property name enclosed in double quotes: line 45 column 5 (char 3680)"
+   "Expecting property name enclosed in double quotes: line 66 column 5 (char 5589)"
   ]
  },
  "items": [
@@ -333,9 +333,9 @@
     "Como: Necessidade de consulta de avisos e aplicação de atualizações.",
     "Impacto: Risco potencial em sistemas de controlo se não forem aplicadas correções."
    ],
-   "title_original": "[Control systems] Advantech security advisory (AV26-1221)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa para garantir a integridade dos sistemas de controlo afetados através da aplicação atempada de correções.",
    "todo": "Consulte os avisos de segurança oficiais e aplique as atualizações disponíveis para o produto WISE-6610."
@@ -356,9 +356,9 @@
     "Como: Aplicação de atualizações disponibilizadas pela marca.",
     "Impacto: Exposição de infraestruturas de rede a falhas de segurança."
    ],
-   "title_original": "HPE security advisory (AV26-1220)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa para evitar a exploração de falhas em plataformas de gestão de redes empresariais.",
    "todo": "Reveja os boletins de segurança da HPE e atualize o software Central On-Premises para mitigar as vulnerabilidades."
@@ -539,6 +539,29 @@
    "enriched": true,
    "why": "A aplicação destas correções evita a exploração de falhas conhecidas que comprometem a segurança das aplicações baseadas em Django.",
    "todo": "Reveja o ecossistema Django utilizado na sua infraestrutura e atualize prontamente para as versões seguras mais recentes."
+  },
+  {
+   "id": "a3ec891cb2cd13a0",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "published": "2026-12-02T15:30:43+00:00",
+   "title": "Google corrige falhas de vídeo e IMS no Android que permitem execução remota de código",
+   "summary": "A Google corrigiu três falhas de segurança no Android 17 QPR2 que permitem a execução de código num dispositivo sem qualquer ação por parte do utilizador. Estas vulnerabilidades fazem parte de um conjunto de 85 falhas divulgadas nas notas de segurança trimestrais da empresa. Os dispositivos ficam protegidos assim que executam a versão QPR2 com o nível de atualização de segurança de 2026-12-01 ou posterior.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
+   "points": [
+    "Quem: Google corrigiu falhas no Android 17 QPR2.",
+    "O quê: Três vulnerabilidades permitiam execução remota de código sem interação do utilizador.",
+    "Impacto: Risco de comprometer o dispositivo de forma totalmente silenciosa.",
+    "Como resolver: Instalar o patch de segurança com data de 2026-12-01 ou posterior."
+   ],
+   "title_original": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes controlem dispositivos vulneráveis sem que o utilizador faça absolutamente nada.",
+   "todo": "Atualize o sistema operativo Android para a versão QPR2 com o nível de segurança mais recente."
   },
   {
    "id": "748239a9b1896d83",
@@ -1412,6 +1435,29 @@
    "enriched": true,
    "why": "Importa porque antecipa a necessidade de adaptação criptográfica para proteger dados contra futuros ataques quânticos.",
    "todo": "Considere as recomendações e cronogramas do NCSC para planear a atualização das defesas criptográficas da organização."
+  },
+  {
+   "id": "22432daf09911222",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "published": "2026-12-02T12:00:00+00:00",
+   "title": "Guia de Coordenação para Comunidades de Infraestruturas Críticas de Defesa",
+   "summary": "O Exército dos EUA, a CISA e parceiros federais desenvolveram um guia para melhorar a coordenação entre instalações militares e os operadores de infraestruturas críticas. O documento foca-se na preparação preventiva antes de ocorrerem crises, delineando um modelo de cinco passos que inclui identificar partes interessadas e mapear dependências. O objetivo é fortalecer a resiliência e garantir uma resposta coordenada a eventuais perturbações.",
+   "image": null,
+   "points": [
+    "Quem: Exército dos EUA e CISA desenvolveram um guia conjunto.",
+    "O quê: Um quadro de cinco passos para a preparação e resiliência de infraestruturas críticas.",
+    "Como: Mapeando dependências, estabelecendo relações prévias e realizando exercícios regulares.",
+    "Impacto: Melhora a capacidade de resposta e a recuperação perante perturbações operacionais."
+   ],
+   "title_original": "Defense Critical Infrastructure Community Coordination Guide",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a blindar infraestruturas essenciais contra falhas e perturbações antes que os problemas acontençam.",
+   "todo": "Adote quadros de preparação preventiva e estabeleça planos de resiliência e comunicação com parceiros locais."
   },
   {
    "id": "61f11d43d08bbb08",
@@ -13752,50 +13798,6 @@
    "enriched": true,
    "why": "Importa para preparar as organizações contra a crescente sofisticação dos ataques potenciados por inteligência artificial.",
    "todo": "Estabeleça linhas de base de comportamento de rede rigorosas e aceleri os processos de resposta a incidentes."
-  },
-  {
-   "id": "57a9de6dd6412718",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "published": "2026-11-25T15:00:00+00:00",
-   "title": "Seguradoras de cibersegurança identificam nova divisão entre empresas com e sem IA defensiva",
-   "summary": "As seguradoras de cibersegurança estão a analisar o impacto do panorama de ameaças impulsionado pela inteligência artificial. Os crescentes desafios estão a colocar pressão em ambos os lados das apólices de seguro. Esta dinâmica está a criar uma divisão evidente entre as organizações que possuem defesas baseadas em IA e as que não as têm. Atualmente, o modelo de apólices vigente é considerado insustentável pelas seguradoras.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Seguradoras enfrentam um panorama de ameaças impulsionado por inteligência artificial.",
-    "Criação de uma divisão entre empresas com e sem defesa por IA.",
-    "Modelo atual de apólices de seguros de cibersegurança torna-se insustentável."
-   ],
-   "title_original": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a evolução das ameaças por IA está a alterar a sustentabilidade e os critérios dos seguros de cibersegurança.",
-   "todo": "Avalie o investimento em ferramentas de defesa baseadas em inteligência artificial para cumprir os novos critérios de risco das seguradoras."
-  },
-  {
-   "id": "7920d805fc06a1e5",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/",
-   "published": "2026-11-25T15:00:00+00:00",
-   "title": "Palo Alto corrige falha de kernel Fragnesia encadeada com PHP2Shell em ataques a firewalls",
-   "summary": "A Palo Alto corrigiu a vulnerabilidade Fragnesia, que estava a ser explorada por atacantes em conjunto com a falha PHP2Shell para obter privilégios de root em firewalls. Esta cadeia de exploração permitia aos cibercriminosos assumirem o controlo total dos equipamentos afetados. O impacto direto consistia no comprometimento crítico da segurança perimétrica das redes.",
-   "image": null,
-   "points": [
-    "A Palo Alto corrigiu a vulnerabilidade de kernel Fragnesia.",
-    "A falha foi encadeada com o PHP2Shell para obter controlo total.",
-    "Os ataques visavam comprometer firewalls com privilégios de root."
-   ],
-   "title_original": "Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque os firewalls são a primeira linha de defesa das redes e o seu compromisso expõe toda a organização.",
-   "todo": "Aplique de imediato as atualizações de firmware e patches de segurança disponibilizados pela Palo Alto."
   }
  ]
 }

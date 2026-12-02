@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:06:57.400453+00:00",
+ "updated": "2026-12-02T23:26:55.779790+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -174,12 +174,12 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "Google Threat Intelligence",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"
   },
   {
    "source": "Google Project Zero",
@@ -310,13 +310,59 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 193,
-  "unenriched": 75,
+  "pending": 195,
+  "unenriched": 77,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "d872f2acc57e1353",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+   "published": "2026-12-02T23:00:38+00:00",
+   "title": "Perspetivas sobre o horizonte de ameaças criptográficas",
+   "summary": "A preparação para a computação quântica exige a superação de sistemas de encriptação baseados num único algoritmo. Com os cibercriminosos já a prepararem-se para o futuro, a adoção operacional de agilidade criptográfica tornou-se essencial. Esta mudança mitiga riscos futuros decorrentes da evolução tecnológica e da quebra de algoritmos tradicionais. As organizações devem assim atualizar as suas estratégias de segurança para proteger dados sensíveis a longo prazo.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/09_Listicle_Category_1505x922-1.jpg",
+   "points": [
+    "Ameaças quânticas exigem abandonar a encriptação de algoritmo único.",
+    "Cibercriminosos já preparam ataques adaptados a esta transição tecnológica.",
+    "A agilidade criptográfica torna-se essencial para a segurança operacional.",
+    "Organizações devem modernizar as suas defesas contra futuros riscos."
+   ],
+   "title_original": "Perspectives on the Cryptographic Threat Horizon",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A evolução tecnológica e quântica tornará obsoletos os métodos de encriptação atuais se não forem atualizados a tempo.",
+   "todo": "Adote estratégias de agilidade criptográfica e planeie a migração para algoritmos resistentes a ameaças quânticas."
+  },
+  {
+   "id": "b5d977b2c552038a",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/hospital-albert-einstein-investiga-vazamento-de-dados-sensiveis-que-expos-pacientes/",
+   "published": "2026-12-02T23:00:00+00:00",
+   "title": "Hospital Albert Einstein investiga vazamento de dados sensíveis que expôs pacientes",
+   "summary": "O Hospital Albert Einstein foi alvo de um suposto ataque cibernético reivindicado pelo grupo 'WhiteArmor', que alega ter roubado 164 GB de dados. O incidente expôs cerca de 225 mil registos médicos, dados de funcionários e informações financeiras na Dark Web. Os atacantes afirmam que a operação foi coordenada inteiramente por Inteligência Artificial para fins de extorsão. A instituição confirmou estar a apurar o caso após análise técnica de uma amostra dos ficheiros.",
+   "image": "https://www.estadao.com.br/resizer/v2/AMGVNNDGJVFXZEQ7ZAJU2JDXSY.png?quality=80&auth=d31210802ecd9017d2ae204f74a716d9e57a5a5150f291713e953d2c60cafab3&width=710",
+   "points": [
+    "Grupo WhiteArmor alega ter roubado 164 GB de dados do hospital.",
+    "Foram expostos mais de 225 mil registos médicos e dados de funcionários.",
+    "Cibercriminosos afirmam ter utilizado Inteligência Artificial no ataque.",
+    "A instituição investiga a veracidade e extensão da fuga de informação."
+   ],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": true,
+   "why": "A exposição de dados médicos e financeiros compromete a privacidade dos pacientes e abre porta a fraudes e extorsão.",
+   "todo": "Reforce a monitorização de acessos a bases de dados sensíveis e valide a segurança dos sistemas contra ameaças automatizadas."
+  },
   {
    "id": "2ac7b8431027f163",
    "source": "BleepingComputer",
@@ -13749,51 +13795,6 @@
    "enriched": true,
    "why": "Combate o mercado ilegal de smartphones roubados e facilita a recuperação de aparelhos pelos legítimos donos.",
    "todo": "Utilize ferramentas oficiais de consulta de IMEI antes de adquirir dispositivos usados para garantir a sua origem legítima."
-  },
-  {
-   "id": "70f66acc3de798b1",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-   "published": "2026-11-25T21:33:33+00:00",
-   "title": "1Password customer data stolen after employee GitHub account breach",
-   "summary": "A 1Password sofreu uma violação de dados depois de a conta GitHub de um colaborador ter sido comprometida. Os atacantes utilizaram o acesso para implementar código malicioso nos serviços de backend da empresa. O incidente resultou no roubo de dados de clientes.",
-   "image": null,
-   "points": [
-    "Quem: A 1Password e um colaborador.",
-    "O quê: Conta GitHub comprometida e código malicioso implementado.",
-    "Como: Através do acesso indevido à conta do funcionário no GitHub.",
-    "Impacto: Roubo de dados de clientes."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra que a segurança de contas individuais de colaboradores pode comprometer toda a infraestrutura e os dados dos clientes de uma empresa.",
-   "todo": "Ative a autenticação multifator (MFA) em todas as contas de colaboradores e monitorize acessos anómalos a repositórios de código."
-  },
-  {
-   "id": "1a0018bfd634dd1e",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/1password-attacker-copied-customer-account-data-vaults/",
-   "published": "2026-11-25T21:19:49+00:00",
-   "title": "1Password Afirma que um Pirata Informático Copiou Dados de Contas de Clientes, Cofres Intactos",
-   "summary": "Um atacante conseguiu aceder a uma conta GitHub de um colaborador da 1Password e copiou nomes, endereços de email e alguns tokens de recuperação. A empresa garantiu que os cofres dos clientes não foram afetados pelo incidente. Este acesso indevido comprometeu dados confidenciais geridos pela equipa interna. A investigação decorre para apurar todas as circunstâncias.",
-   "image": null,
-   "points": [
-    "Quem: Um atacante obteve acesso não autorizado.",
-    "O quê: Copiou nomes, emails e tokens de recuperação através do GitHub.",
-    "Impacto: Dados de colaboradores e contas foram expostos, mas os cofres ficaram seguros."
-   ],
-   "title_original": "1Password Says Hacker Copied Customer Account Data, Vaults Unaffected",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que mesmo empresas de segurança robustas podem sofrer violações através de acessos internos comprometidos.",
-   "todo": "Ative a autenticação multifator em todas as contas e monitorize o acesso a repositórios de código e ferramentas de desenvolvimento."
   }
  ]
 }

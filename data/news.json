@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:09:14.317830+00:00",
+ "updated": "2026-12-02T05:28:18.923452+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -309,15 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 199,
-  "unenriched": 76,
+  "done": 113,
+  "pending": 195,
+  "unenriched": 72,
   "errors": [
-   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "95563ffd336e2b33",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+   "published": "2026-12-02T05:00:11+00:00",
+   "title": "Dois tipos de dispositivos representam mais de 93% dos ataques direcionados a IoT",
+   "summary": "Um relatório da ThreatLabz revelou que, entre setembro de 2025 e agosto de 2026, foram bloqueadas mais de 7,4 milhões de transações de malware em dispositivos IoT. Os routers e as câmaras de vigilância foram os principais alvos, concentrando a grande maioria dos ataques. O malware Mirai continua a ser a ameaça dominante, sendo responsável por quase 93% das cargas úteis maliciosas detetadas. Apesar de esforços anteriores para desmantelar esta rede, o Mirai permanece ativo e continua a comprometer dispositivos.",
+   "image": null,
+   "points": [
+    "Routers e câmaras são os alvos principais",
+    "Mirai é o malware mais utilizado",
+    "Mais de 7,4 milhões de transações bloqueadas",
+    "Ameaça persistente há uma década"
+   ],
+   "title_original": "Two device types account for more than 93% of targeted IoT attacks",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "A segurança em dispositivos IoT é crítica, pois estes equipamentos são frequentemente usados para criar redes de bots em larga escala.",
+   "todo": "Altere as credenciais padrão dos dispositivos IoT e mantenha o firmware sempre atualizado."
+  },
   {
    "id": "6a8b5bbd49fb8d19",
    "source": "SANS ISC",
@@ -13775,29 +13797,6 @@
    "enriched": true,
    "why": "Falhas críticas em plataformas de virtualização podem conceder acesso total a redes empresariais.",
    "todo": "Instale urgentemente os patches de segurança disponibilizados pela Broadcom para todos os produtos VMware afetados."
-  },
-  {
-   "id": "5a7ed17eceba38be",
-   "source": "Unit 42 (Palo Alto)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-   "published": "2026-11-24T23:00:14+00:00",
-   "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-   "summary": "Analistas de cibersegurança divulgaram detalhes técnicos sobre a vulnerabilidade CVE-2026-123633, uma falha do tipo use-after-free que afeta o servidor NGINX no protocolo HTTP/2. A análise inclui as versões que se encontram vulneráveis, testes com ferramentas de desinfeção e orientações essenciais para a aplicação de correções. Esta descoberta surge no âmbito da monitorização contínua de falhas críticas em infraestruturas web amplamente utilizadas. O impacto foca-se na potencial exploração da falha por agentes maliciosos para comprometer sistemas se não forem atualizados.",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/06_Security-Technology_Category_1920x900.jpg",
-   "points": [
-    "Falha CVE-2026-123633 identificada no NGINX HTTP/2.",
-    "Vulnerabilidade do tipo use-after-free detalhada por investigadores.",
-    "Análise inclui versões afetadas e testes de correção.",
-    "Mitigação requer aplicação de patches de segurança."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Permite corrigir falhas críticas em servidores web antes que sejam exploradas.",
-   "todo": "Atualize o NGINX para a versão mais recente disponibilizada pelo fabricante."
   }
  ]
 }

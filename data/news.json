@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:27:36.803968+00:00",
+ "updated": "2026-12-02T15:46:34.632691+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -84,7 +84,7 @@
   {
    "source": "Krebs on Security",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Dark Reading",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Google Threat Intelligence",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,80 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 197,
-  "unenriched": 67,
-  "errors": []
+  "done": 108,
+  "pending": 207,
+  "unenriched": 79,
+  "errors": [
+   "Expecting property name enclosed in double quotes: line 69 column 5 (char 6018)"
+  ]
  },
  "items": [
+  {
+   "id": "90ae60b961fd480e",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219",
+   "published": "2026-12-02T15:36:41+00:00",
+   "title": "Django security advisory (AV26-1219)",
+   "summary": "O Django foi afetado por vulnerabilidades críticas que exigem atenção imediata por parte dos utilizadores e administradores. As falhas foram identificadas em versões anteriores à 5.2.20, 6.0.11 e 6.1.4. O Centro de Cibernética aconselha a consulta dos links oficiais para a aplicação rápida das atualizações disponíveis. Foram lançadas versões de segurança específicas para colmatar estas falhas.",
+   "image": null,
+   "points": [
+    "O quê: Vulnerabilidades descobertas em várias versões do Django.",
+    "Quem: Afeta utilizadores e administradores de sistemas com versões anteriores à 5.2.20, 6.0.11 e 6.1.4.",
+    "Ação: Aplicar imediatamente os lançamentos de segurança 6.1.4, 6.0.11 e 5.2.20."
+   ],
+   "title_original": "Django security advisory (AV26-1219)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A aplicação destas correções evita a exploração de falhas conhecidas que comprometem a segurança das aplicações baseadas em Django.",
+   "todo": "Reveja o ecossistema Django utilizado na sua infraestrutura e atualize prontamente para as versões seguras mais recentes."
+  },
+  {
+   "id": "748239a9b1896d83",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
+   "published": "2026-12-02T15:20:42+00:00",
+   "title": "pCloud diz que violação da semana passada expôs cofres de palavras-passe encriptados",
+   "summary": "A pCloud notificou os seus utilizadores de que atacantes conseguiram aceder aos sistemas do pCloud Pass a 27 de novembro. Durante o incidente, foram visualizados endereços de email de contas e cópias encriptadas dos cofres de palavras-passe. A empresa garantiu que as palavras-passe mestras dos utilizadores não foram afetadas, embora ainda não tenha esclarecido se os dados encriptados foram descarregados.",
+   "image": null,
+   "points": [
+    "O quê: Acesso não autorizado a sistemas do pCloud Pass com exposição de dados e cofres encriptados.",
+    "Quem: Afeta os utilizadores do serviço pCloud Pass.",
+    "Impacto: Divulgação de emails e cópias encriptadas de palavras-passe, sem comprometer as palavras-passe mestras."
+   ],
+   "title_original": "pCloud says last week’s breach exposed encrypted password vaults",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que os utilizadores compreendam os riscos para os seus cofres de palavras-passe e fiquem atentos a potenciais tentativas de phishing.",
+   "todo": "Fique atento a comunicações adicionais da pCloud e altere a palavra-passe mestra ou utilize autenticação multifator se suspeitar de atividade anormal."
+  },
+  {
+   "id": "90ac76e5f96e3e84",
+   "source": "Krebs on Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "published": "2026-12-02T15:17:48+00:00",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "summary": "Legisladores norte-americanos iniciaram uma investigação às práticas de segurança e privacidade de empresas líderes em verificação de identidade. A medida surge na sequência de uma violação de dados na IDScan.net que expôs exames digitais de mais de 153 milhões de cartas de condução. Um estudo recente revelou também que muitos fornecedores de quiosques de verificação não publicam políticas de tratamento de imagem, deixando essas decisões a cargo de clientes comerciais.",
+   "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png",
+   "points": [
+    "O quê: Investigação parlamentar a empresas de verificação de identidade devido a falhas graves de segurança.",
+    "Quem: Envolve legisladores dos EUA e empresas como IDScan.net, Clear Secure, Intellicheck, ID.me e Persona Identities.",
+    "Impacto: Exposição massiva de dados de identificação pessoal e escrutínio sobre práticas de retenção de dados."
+   ],
+   "title_original": "Lawmakers Probe Data Security at ID Verification Firms",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca a necessidade urgente de arquiteturas zero-trust e de uma menor retenção de informações de identificação pessoal por parte dos fornecedores.",
+   "todo": "Minimize a partilha de documentos de identificação sensíveis e verifique as políticas de retenção de dados dos fornecedores com quem trabalha."
+  },
   {
    "id": "5ff0b7e6e14b44a1",
    "source": "Unit 42 (Palo Alto)",
@@ -13725,72 +13793,6 @@
    "enriched": true,
    "why": "Evidencia o risco global para cadeias de abastecimento e operações físicas derivado de ataques a infraestruturas industriais.",
    "todo": "Segregue as redes de tecnologia operacional (OT) das redes de TI corporativas e garanta monitorização contínua."
-  },
-  {
-   "id": "425c4a1ba1c04310",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
-   "published": "2026-11-25T13:48:40+00:00",
-   "title": "As nossas previsões de cibersegurança para 2026: O que acertámos, o que falhámos e o que mudou",
-   "summary": "A análise anual da Rapid7 sobre o panorama de ameaças confirmou que as tensões geopolíticas redesenharam o cibercenário, expondo empresas comerciais juntamente com governos e infraestruturas críticas. Conflitos regionais impulsionaram operações estatais de espionagem e disrupção abaixo do limiar de guerra aberta. Além disso, a empresa detetou cadeias de atividade em que atores estatais canalizavam dados roubados para grupos de hacktivistas realizarem fugas de informação públicas.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt5919f41d6ecd6f49/6b06e84232e91e016175e10c/Webinar-_Organic_Socials_(1).png",
-   "points": [
-    "Tensões geopolíticas moldaram o ciberataque a empresas e governos em 2026.",
-    "Atores estatais utilizaram operações cibernéticas para espionagem e disrupção.",
-    "Dados roubados por estados foram por vezes entregues a hacktivistas para publicação."
-   ],
-   "title_original": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a compreender como a geopolítica e a colaboração entre estados e hacktivistas aumentam o risco para as organizações.",
-   "todo": "Implemente uma estratégia de defesa em profundidade e prepare planos de resposta a incidentes focados em roubo de dados."
-  },
-  {
-   "id": "55a04ecbb2dbf7c5",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-   "published": "2026-11-25T13:41:16.559427+00:00",
-   "title": "CrowdStrike Acelera a Transição para o SOC Baseado em Agentes",
-   "summary": "A CrowdStrike anunciou iniciativas para acelerar a transição da indústria para centros de operações de segurança baseados em agentes autónomos de IA. Esta abordagem visa otimizar a deteção de ameaças e reduzir o tempo de resposta face a incidentes cibernéticos complexos.",
-   "image": null,
-   "points": [
-    "A CrowdStrike está a impulsionar a adoção de SOCs baseados em agentes de IA.",
-    "A tecnologia pretende automatizar e acelerar a resposta a ameaças.",
-    "O objetivo é lidar com a crescente complexidade dos ataques modernos."
-   ],
-   "title_original": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra a evolução tecnológica na gestão de operações de segurança através de automação avançada.",
-   "todo": "Avalie soluções de segurança que utilizem automação e inteligência artificial para otimizar a triagem de alertas."
-  },
-  {
-   "id": "bb4d635f16b764f2",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-   "published": "2026-11-25T13:39:21+00:00",
-   "title": "FinCEN do Tesouro dos EUA desliga sistemas após incidente cibernético",
-   "summary": "A FinCEN (Financial Crimes Enforcement Network), pertencente ao Departamento do Tesouro dos Estados Unidos, foi forçada a desligar os seus sistemas na sequência de um incidente cibernético. Devido a esta interrupção operacional, a entidade alargou os prazos de entrega para as entidades obrigadas a reportar.",
-   "image": null,
-   "points": [
-    "A FinCEN sofreu um incidente cibernético que exigiu o desligamento de sistemas.",
-    "Prazos de submissão de relatórios foram prolongados devido às falhas.",
-    "As autoridades estão a investigar a ocorrência."
-   ],
-   "title_original": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que até organismos financeiros governamentais de topo enfrentam interrupções severas devido a incidentes de segurança.",
-   "todo": "Tenha planos de continuidade de negócio e procedimentos de contingência preparados para falhas repentinas de sistemas críticos."
   }
  ]
 }

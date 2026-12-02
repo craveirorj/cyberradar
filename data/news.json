@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:06:50.139544+00:00",
+ "updated": "2026-12-02T00:26:35.639052+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Microsoft MSRC",
@@ -309,14 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 115,
-  "pending": 197,
-  "unenriched": 74,
+  "done": 120,
+  "pending": 194,
+  "unenriched": 71,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "7ee22a4c57178ec6",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/tzrat-novo-malware-para-android-espiona-tela-camera-e-microfone-de-celulares/",
+   "published": "2026-12-02T00:00:00+00:00",
+   "title": "TZRat: novo malware para Android espiona tela, câmera e microfone de celulares",
+   "summary": "Um novo Trojan de Acesso Remoto (RAT) chamado TZRat foi descoberto pela ESET a disfarçar-se de uma versão legítima do navegador Chrome. O malware engana os utilizadores ao pedir acesso aos Serviços de Acessibilidade, permitindo-lhe ler ecrãs, registar credenciais e controlar o dispositivo remotamente. Os dados roubados são organizados e enviados para servidores controlados por criminosos. Esta ameaça compromete a privacidade dos utilizadores e coloca em risco contas pessoais e corporativas.",
+   "image": "https://www.estadao.com.br/resizer/v2/FTAXRP2K2FAK7PSTZ4JQYN66GY.png?quality=80&auth=d7dd013984948d231b61ef75506c59c611ecf3a9915eb84acf735c52a84f166c&width=710",
+   "points": [
+    "Descoberto o TZRat, um malware RAT para Android disfarçado de Google Chrome.",
+    "O malware usa Serviços de Acessibilidade para ler ecrãs e recolher credenciais.",
+    "Dados roubados são armazenados localmente e enviados para servidores maliciosos.",
+    "O impacto inclui o roubo de dados sensíveis e o acesso indevido a contas."
+   ],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque permite o controlo total e silencioso do telemóvel, roubando credenciais bancárias e corporativas.",
+   "todo": "Descarregue aplicações apenas de lojas oficiais e evite conceder permissões de acessibilidade a aplicações desconhecidas."
+  },
   {
    "id": "72274d0d1f77477e",
    "source": "HackRead",
@@ -385,6 +408,29 @@
    "enriched": true,
    "why": "Destaca uma falha crítica na proteção de processos do Windows que pode ser explorada por atacantes.",
    "todo": "Limitar privilégios de administrador e monitorizar comportamentos anómalos em processos protegidos."
+  },
+  {
+   "id": "29de21c8d61be55e",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "published": "2026-12-01T22:34:57+00:00",
+   "title": "Atores de ameaças utilizam framework assistida por IA para atacar sistemas Linux",
+   "summary": "A Microsoft investigou uma intrusão num fornecedor de serviços de internet onde atividades rápidas em sistemas Linux foram associadas a uma ferramenta de IA chamada CyberStrikeAI. Os invasores consultaram registos e carregaram shells PHP em poucos minutos, demonstrando um comportamento altamente adaptativo. Embora a IA tenha auxiliado partes da operação, a Microsoft não encontrou provas de autonomia total. Foram detetadas pelo menos sete outras intrusões com padrões semelhantes de comandos.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/cyberstrikeai-figure-1-high-resolution-1024x595.webp",
+   "points": [
+    "A Microsoft detetou intrusões em sistemas Linux orquestradas com ajuda de IA.",
+    "Ataques rápidos consultaram dados de subscritores e instalaram shells PHP em minutos.",
+    "Foram identificadas pelo menos sete operações com padrões de comandos semelhantes.",
+    "O impacto foca-se no acesso rápido a dados empresariais e sistemas internos."
+   ],
+   "title_original": "Threat actors use AI-assisted framework to target Linux systems",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela a utilização de ferramentas de inteligência artificial por atacantes para acelerar e automatizar ataques a servidores.",
+   "todo": "contenha rapidamente atividades de shell suspeitas e faça a rotação de credenciais e tokens expostos."
   },
   {
    "id": "b685aab28bc33f94",
@@ -13750,50 +13796,6 @@
    "enriched": true,
    "why": "Mostra que a segurança espacial depende fortemente da proteção das infraestruturas terrestres.",
    "todo": "Auditar e reforçar a segurança física e lógica dos sistemas terrestres de suporte a operações."
-  },
-  {
-   "id": "f52a74730bc13a7a",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/cia-odni-osint-data-breach/",
-   "published": "2026-11-24T22:01:23+00:00",
-   "title": "Sistema de inteligência não classificado foi atacado por hackers, afetando a CIA e a ODNI",
-   "summary": "A CIA e o Gabinete do Diretor de Inteligência Nacional detetaram uma violação de dados num sistema de análise de inteligência de código aberto. Embora os dados expostos não fossem confidenciais, o incidente revelou quais os tópicos e prioridades que os analistas estavam a seguir. A investigação indicou que redes OSINT são difíceis de proteger devido à necessidade de permanecerem ligadas à internet pública.",
-   "image": null,
-   "points": [
-    "CIA e ODNI afetadas por violação de dados num sistema OSINT.",
-    "Informação exposta não era classificada, mas revelava prioridades analíticas.",
-    "Redes de código aberto são difíceis de proteger por estarem ligadas à internet pública."
-   ],
-   "title_original": "Unclassified intel system hit by hackers, affecting CIA, ODNI",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia que dados não classificados podem revelar informações estratégicas valiosas para adversários.",
-   "todo": "Restringir o acesso a redes de recolha de informação aberta e monitorizar padrões de pesquisa atípicos."
-  },
-  {
-   "id": "354cd6c9eefc16bd",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/kagi-mail-rival-do-gmail-estreia-com-foco-em-privacidade-recursos-de-ia-e-teste-gratuito/",
-   "published": "2026-11-24T22:00:00+00:00",
-   "title": "Kagi Mail: rival do Gmail estreia com foco em privacidade, recursos de IA e teste gratuito",
-   "summary": "A Kagi lançou a versão beta pública do seu serviço de correio eletrónico pago, posicionado como uma alternativa focada na privacidade e sem anúncios. A plataforma suporta padrões abertos, domínios próprios e calendários integrados, oferecendo 50 GB de armazenamento. Conta ainda com ferramentas de IA, bloqueio de pixéis de rastreamento e proteção contra phishing.",
-   "image": "https://www.estadao.com.br/resizer/v2/7INOE72VMZESDCQXFAMVCYDO64.jpg?quality=80&auth=c0d86c779a4985c6d7fe228b31e740671188967c4c89f4e14cb624321a0213b5&width=710",
-   "points": [
-    "Kagi lança serviço de email pago com foco em privacidade.",
-    "Plataforma inclui padrões abertos, domínios próprios e 50 GB de armazenamento.",
-    "Oferece bloqueio de rastreio, ferramentas de IA e proteção contra phishing."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Disponibiliza uma nova alternativa de comunicação empresarial centrada na privacidade e segurança de dados.",
-   "todo": "Avaliar o uso de soluções de email com foco em privacidade e ativar defesas contra phishing."
   }
  ]
 }

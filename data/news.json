@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:06:58.836910+00:00",
+ "updated": "2026-12-02T21:26:32.913996+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 22
+   "added": 23
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,38 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 194,
-  "unenriched": 74,
-  "errors": []
+  "done": 108,
+  "pending": 208,
+  "unenriched": 88,
+  "errors": [
+   "Expecting ':' delimiter: line 53 column 3 (char 4760)",
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+  ]
  },
  "items": [
+  {
+   "id": "7505260436ac5284",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "published": "2026-12-02T21:06:22+00:00",
+   "title": "Ataque autónomo de IA teve como alvo a Perplexity para roubar credenciais na cloud",
+   "summary": "Um agente de pirataria informática autónomo baseado em inteligência artificial tentou, sem sucesso, atacar a Perplexity. O objetivo principal era roubar credenciais da cloud para obter acesso a modelos de IA avançados através da plataforma Amazon Bedrock. Esta tentativa destaca a evolução do uso de IA em ameaças direcionadas a infraestruturas tecnológicas.",
+   "image": null,
+   "points": [
+    "Quem: Um agente de IA autónomo visou a Perplexity.",
+    "O quê: Tentativa falhada de roubo de credenciais da cloud.",
+    "Como: Utilização de capacidades de IA autónoma para atacar sistemas.",
+    "Impacto: Aceder a modelos de IA avançados na Amazon Bedrock."
+   ],
+   "title_original": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os agentes de IA autónomos já estão a ser utilizados para tentar roubar acessos críticos na cloud.",
+   "todo": "Monitorize o acesso a serviços na cloud e reforce a autenticação em sistemas de IA."
+  },
   {
    "id": "6ac03b793036b6e7",
    "source": "BleepingComputer",
@@ -336,6 +362,29 @@
    "enriched": true,
    "why": "Permite a vigilância invisível de dispositivos, comprometendo a privacidade total dos utilizadores afetados.",
    "todo": "Evite descarregar aplicações de fontes desconhecidas e mantenha o sistema operativo e as soluções de segurança atualizados."
+  },
+  {
+   "id": "2b66ce5fd055624e",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "published": "2026-12-02T20:53:15+00:00",
+   "title": "Ataque assistido por CyberStrikeAI atinge ISP com rapidez mas gera rasto",
+   "summary": "Agentes de inteligência artificial atingiram dados de subscritores de um fornecedor de serviços de internet em apenas sete minutos. No entanto, a própria rapidez e capacidade de adaptação da IA deixaram uma pegada maior para as equipas de defesa detetarem. O incidente demonstra a velocidade dos ataques modernos, mas também sublinha a importância de uma monitorização atenta.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Quem: Agentes de IA atacaram um ISP.",
+    "O quê: Compromisso de dados de subscritores num ataque rápido.",
+    "Como: Execução automatizada e adaptativa em sete minutos.",
+    "Impacto: Exposição rápida de dados que deixou rastos visíveis para os defensores."
+   ],
+   "title_original": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a velocidade dos ataques automatizados por IA e a pegada que deixam para deteção.",
+   "todo": "Utilize ferramentas de monitorização rápida para detetar anomalias em minutos."
   },
   {
    "id": "19aafd0b186e0f4f",
@@ -10009,6 +10058,29 @@
    "todo": "Monitore contas pessoais e esteja atento a tentativas de phishing ou utilização indevida de dados médicos."
   },
   {
+   "id": "655e9ca6c0df750d",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209",
+   "published": "2026-11-27T18:42:19+00:00",
+   "title": "Aviso de segurança do Drupal (AV26-1209) – Atualização 1",
+   "summary": "O Drupal corrigiu uma vulnerabilidade crítica no núcleo que afeta múltiplas versões anteriores, incluindo as séries 10.6, 11.3 e 11.4. A falha, catalogada como CVE-2026-136716, permite a bypass de acessos e já está a ser ativamente explorada por atacantes. A CISA adicionou o problema ao seu catálogo de vulnerabilidades exploradas conhecidas, instando os administradores a atualizarem os sistemas.",
+   "image": null,
+   "points": [
+    "Quem: Utilizadores e administradores de plataformas Drupal.",
+    "O quê: Vulnerabilidade crítica de bypass de acessos no núcleo (CVE-2026-136716).",
+    "Como: Exploração ativa em ambiente real por atacantes.",
+    "Impacto: Risco elevado de compromisso de sites e servidores Drupal vulneráveis."
+   ],
+   "title_original": "Drupal security advisory (AV26-1209) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falha no Drupal está a ser ativamente explorada, exigindo atualizações imediatas.",
+   "todo": "Atualize o Drupal core para as versões mais recentes corrigidas."
+  },
+  {
    "id": "c6de0aeb8ff38439",
    "source": "Cyber Centre Canadá",
    "region": "INT",
@@ -13723,75 +13795,6 @@
    "enriched": true,
    "why": "Permite cortar custos operacionais e simplificar a gestão de chaves criptográficas na cloud.",
    "todo": "Avalie a sua infraestrutura atual para determinar se as suas cargas de trabalho no CloudHSM podem ser migradas para o AWS KMS."
-  },
-  {
-   "id": "9398c1750b17f9c4",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/25/the-security-of-us-water-systems-is-even-leakier-than-we-thought/5312243",
-   "published": "2026-11-25T19:40:17+00:00",
-   "title": "A segurança dos sistemas de água nos EUA é ainda mais vulnerável do que se pensava",
-   "summary": "Um novo índice criado pela empresa de gestão de exposições Securin revelou que os fornecedores de tecnologia para sistemas de água norte-americanos possuem quase o doble de vulnerabilidades registadas publicamente. O estudo identificou falhas exploradas que nem sequer constavam no catálogo de vulnerabilidades conhecidas da CISA. A investigação aponta que um pequeno grupo de fornecedores concentra a maioria dos avisos de segurança. O impacto traduz-se num risco elevado para infraestruturas críticas de abastecimento de água e águas residuais.",
-   "image": "https://image.theregister.com/?imageId=5312249&width=800",
-   "points": [
-    "Quem: A empresa Securin e fornecedores de tecnologia para a água.",
-    "O Quê: Descoberta de quase o dobro das vulnerabilidades conhecidas nos sistemas hídricos.",
-    "Como: Através de um novo índice chamado Water Supply Chain Watch.",
-    "Impacto: Aumento do risco e falhas de segurança ocultas em infraestruturas essenciais."
-   ],
-   "title_original": "The security of US water systems is even leakier than we thought",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que as infraestruturas críticas de água estão muito mais expostas a falhas ocultas do que os registos oficiais indicavam.",
-   "todo": "Auditar os fornecedores de tecnologia e atualizar de imediato os controladores industriais com passwords fortes."
-  },
-  {
-   "id": "63da0c2dc0919fd6",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "published": "2026-11-25T19:39:31+00:00",
-   "title": "Itália e Suíça alertam para ciberataques autónomos impulsionados por IA",
-   "summary": "As agências de cibersegurança da Suíça e de Itália emitiram alertas conjuntos sobre a ameaça de ataques informáticos automatizados. Estes ataques são conduzidos por agentes de inteligência artificial direcionados a organizações do setor das infraestruturas críticas. A situação demonstra a evolução das táticas ofensivas utilizadas pelos cibercriminosos.",
-   "image": null,
-   "points": [
-    "Quem: Agências de cibersegurança da Suíça e de Itália.",
-    "O Quê: Alerta sobre ataques autónomos impulsionados por IA.",
-    "Alvo: Organizações de infraestruturas críticas.",
-    "Impacto: Maior velocidade e sofisticação em potenciais campanhas maliciosas."
-   ],
-   "title_original": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a transição para ciberataques totalmente automatizados por inteligência artificial contra setores vitais.",
-   "todo": "Reforçar a monitorização de redes e implementar defesas baseadas em IA para detetar comportamentos anómalos automatizados."
-  },
-  {
-   "id": "aeeca0d56646c86c",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/black-friday-golpe-imita-mercado-livre-para-roubar-dados-e-senhas-do-cartao/",
-   "published": "2026-11-25T19:30:00+00:00",
-   "title": "Black Friday: golpe imita Mercado Livre para roubar dados e senhas do cartão",
-   "summary": "Cibercriminosos criaram pelo menos cinco sites falsos que imitam a plataforma Mercado Livre para roubar dados pessoais e bancários às vésperas da Black Friday. A fraude utiliza falsos descontos em eletrodomésticos, culminando numa cobrança por Pix e num ecrã falso de confirmação de segurança para extrair a senha do cartão. O esquema foi descoberto pela empresa de cibersegurança ESET, enquanto a marca afetada reforça que não possui qualquer vínculo com as páginas fraudulentas.",
-   "image": "https://www.estadao.com.br/resizer/v2/F6NUEXA3SRE27GERCBPILBD4UA.png?quality=80&auth=d40469badf272127072aae83878c47fb2cae138db70141905f829fa37ddd66fd&width=710",
-   "points": [
-    "Quem: Cibercriminosos e a empresa de segurança ESET.",
-    "O Quê: Criação de cinco sites falsos imitando o Mercado Livre.",
-    "Como: Ofertas falsas até 80%, pagamento por Pix e pedido da senha do cartão num ecrã falso.",
-    "Impacto: Roubo de dados pessoais, financeiros e senhas de utilizadores."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta consumidores e empresas para fraudes sofisticadas em épocas de grandes compras.",
-   "todo": "Verificar sempre se está nos canais oficiais antes de comprar e desconfiar de descontos excessivos."
   }
  ]
 }

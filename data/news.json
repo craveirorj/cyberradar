@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:09:33.834099+00:00",
+ "updated": "2026-12-03T18:28:30.438974+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 2
   },
   {
    "source": "Malwarebytes Labs",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "Google Threat Intelligence",
@@ -269,12 +269,12 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,14 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 192,
-  "unenriched": 80,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 120,
+  "pending": 176,
+  "unenriched": 67,
+  "errors": []
  },
  "items": [
+  {
+   "id": "0a0908e811bba0a4",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/03/thailand-confirms-cyberattack-on-prime-ministers-office-and-consular-data/",
+   "published": "2026-12-03T18:04:46+00:00",
+   "title": "Tailândia confirma ciberataque ao Gabinete do Primeiro-Ministro e a dados consulares",
+   "summary": "O governo da Tailândia confirmou um incidente de cibersegurança que afetou os sistemas de informação do Gabinete do Primeiro-Ministro e os dados do Departamento de Assuntos Consulares. As autoridades iniciaram uma investigação urgente para apurar se houve roubo de dados e impedir novas divulgações não autorizadas. O impacto direto incide sobre a integridade da informação governamental e consular nestes serviços. A situação foi divulgada após alertas recentes sobre o caso.",
+   "image": null,
+   "points": [
+    "O quê: Ciberataque a sistemas governamentais e consulares.",
+    "Quem: Gabinete do Primeiro-Ministro e Departamento de Assuntos Consulares da Tailândia.",
+    "Como: Incidente detetado em sistemas de informação, motivando investigação urgente.",
+    "Impacto: Risco de roubo de dados e divulgações não autorizadas."
+   ],
+   "title_original": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como infraestruturas governamentais críticas e dados diplomáticos continuam a ser alvos diretos de ciberataques.",
+   "todo": "Reforçar a monitorização de acessos e rever os registos de auditoria em sistemas de alta sensibilidade."
+  },
   {
    "id": "70ecd838af931cb4",
    "source": "HackRead",
@@ -339,6 +360,52 @@
    "enriched": true,
    "why": "Importa porque demonstra como campanhas direcionadas conseguem roubar credenciais corporativas e pessoais no setor do turismo.",
    "todo": "Utilize gestores de palavras-passe seguros e ative a autenticação multifator (MFA) em todas as contas críticas."
+  },
+  {
+   "id": "ef73653ede8cc4c8",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/driver-antigo-pode-impedir-inicializacao-do-windows-11-saiba-como-resolver/",
+   "published": "2026-12-03T18:00:00+00:00",
+   "title": "Driver antigo pode impedir inicialização do Windows 11; saiba como resolver",
+   "summary": "A Microsoft confirmou que atualizações recentes do Windows 11 causam falhas de inicialização devido à incompatibilidade com um driver antigo de gravação de CDs e DVDs. O problema afeta a versão 3.1.16 ou anterior do driver PxHlpa64.sys, instalado por programas como o Adobe Photoshop Elements 9 e ferramentas da Roxio, Corel ou Sonic, quando a segurança baseada em virtualização está ativa. Os utilizadores enfrentam reinicializações contínuas, ecrãs de recuperação ou falhas no arranque do sistema. A empresa disponibilizou soluções temporárias via Prompt de Comando e recomenda a atualização ou remoção do software causador.",
+   "image": "https://www.estadao.com.br/resizer/v2/OBQ7WFIMNZEH3OFCOWP4A522KA.jpeg?quality=80&auth=a39d3bd9b18b9e3107b1f32c53a74955b337c8dfc3f3644ed7fa043f49607bb0&width=710",
+   "points": [
+    "O quê: Falha de inicialização no Windows 11 devido a driver incompatível.",
+    "Quem: Computadores com Windows 11 e versões antigas de software de gravação.",
+    "Como: Incompatibilidade entre recursos de segurança do sistema e o driver PxHlpa64.sys.",
+    "Impacto: Reinicializações contínuas, travamentos e inacessibilidade ao sistema operativo."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Evita que computadores fiquem inutilizáveis após atualizações de segurança do sistema operativo.",
+   "todo": "Desinstale softwares de gravação obsoletos e mantenha os controladores e o sistema operativo atualizados."
+  },
+  {
+   "id": "6bbd2b79b66b2391",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
+   "published": "2026-12-03T17:51:48+00:00",
+   "title": "Atualização do Android 17 corrige falhas que não exigem interação do utilizador",
+   "summary": "A Google corrigiu várias vulnerabilidades no Android 17 através da atualização QPR2, incluindo uma falha crítica e três de alta gravidade. Estas falhas permitiam que atacantes executassem código em telemóveis vulneráveis sem exigir qualquer ação por parte do utilizador. O acesso a estas correções depende do fabricante e do modelo de cada dispositivo. O impacto abrange a integridade e a segurança de diversos smartphones no ecossistema Android.",
+   "image": null,
+   "points": [
+    "O quê: Correção de falhas graves no sistema Android.",
+    "Quem: Google e utilizadores de dispositivos Android.",
+    "Como: Lançamento da atualização Android 17 QPR2 para mitigar vulnerabilidades.",
+    "Impacto: Prevenção da execução remota de código sem necessidade de interação."
+   ],
+   "title_original": "Android 17 update fixes flaws that require no user interaction",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege os dispositivos contra ataques de execução de código que operam de forma totalmente silenciosa.",
+   "todo": "Verifique regularmente as definições do sistema e instale as atualizações de segurança assim que estiverem disponíveis."
   },
   {
    "id": "a343d4849828a53b",
@@ -408,6 +475,29 @@
    "enriched": true,
    "why": "Importa porque revela táticas avançadas de cadeia de fornecimento de software direcionadas a programadores.",
    "todo": "Valide cuidadosamente as dependências de código e utilize ferramentas de análise estática para detetar pacotes comprometidos."
+  },
+  {
+   "id": "6b41fa1ab464a355",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/03/do-not-ignore-this-big-tech-warns-world-to-adopt-advanced-encryption-as-ai-advances/",
+   "published": "2026-12-03T17:14:05+00:00",
+   "title": "‘Não ignore isto’: Grandes tecnológicas alertam o mundo para a adoção de encriptação avançada com o avanço da IA",
+   "summary": "Uma coligação de empresas tecnológicas norte-americanas, incluindo OpenAI, Anthropic, Cloudflare e a Google da Alphabet, emitiu um apelo urgente para que as organizações adotem formas avançadas de encriptação o mais rapidamente possível. Os responsáveis sublinharam a gravidade da situação perante os avanços tecnológicos atuais. O alerta visa preparar o ecossistema digital para riscos crescentes associados a novas capacidades computacionais. A mensagem foi transmitida de forma coordenada pelas várias entidades.",
+   "image": null,
+   "points": [
+    "O quê: Apelo urgente para a adoção de encriptação avançada.",
+    "Quem: OpenAI, Anthropic, Cloudflare e Google.",
+    "Como: Emissão de mensagens públicas coordenadas por líderes tecnológicos.",
+    "Impacto: Necessidade de reforçar a proteção de dados face aos riscos da evolução tecnológica."
+   ],
+   "title_original": "‘Do Not Ignore This’: Big Tech Warns World To Adopt Advanced Encryption As AI Advances",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Antecipa ameaças complexas ao exigir padrões de segurança mais elevados na proteção de dados sensoriais e empresariais.",
+   "todo": "Implemente protocolos de encriptação de ponta e reveja as políticas de segurança de dados na sua organização."
   },
   {
    "id": "e1d559ef09a52fd4",
@@ -6206,6 +6296,29 @@
    "enriched": true,
    "why": "Alerta para a necessidade de evoluir as defesas empresariais face a ataques automatizados por IA.",
    "todo": "Invista em ferramentas de segurança automatizadas e soluções de defesa suportadas por inteligência artificial."
+  },
+  {
+   "id": "e6e36879327c176a",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+   "published": "2026-12-01T21:45:59+00:00",
+   "title": "Resposta a incidentes num ponto de viragem: porque é que os ataques agênticos exigem decisões mais rápidas",
+   "summary": "A Unit 42 analisou o impacto da inteligência artificial no aumento da velocidade e do volume de ciberataques. Perante esta realidade, a entidade insta as organizações a adotarem defesas baseadas em IA e mecanismos de contenção autónoma. O objetivo é contrariar a rapidez com que as ameaças modernas operam. A falta de automatização defensiva coloca as redes empresariais sob forte risco de compromisso célere.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/03_Interview_Category_1505x922-1.jpg",
+   "points": [
+    "O quê: Aceleração dos ciberataques impulsionados por inteligência artificial.",
+    "Quem: Unit 42 e organizações em geral.",
+    "Como: Utilização de ataques mais rápidos que exigem novas dinâmicas de resposta.",
+    "Impacto: Necessidade urgente de transição para defesas automatizadas e autónomas."
+   ],
+   "title_original": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que os métodos tradicionais de resposta a incidentes já não acompanham a velocidade dos ataques modernos.",
+   "todo": "Adote ferramentas de segurança baseadas em IA e automatize processos de resposta e contenção de ameaças."
   },
   {
    "id": "0e2edf667d8db465",
@@ -13671,120 +13784,6 @@
    "enriched": true,
    "why": "Ignorar vulnerabilidades conhecidas e ativamente exploradas expõe as organizações a ataques informáticos graves.",
    "todo": "Monitorizar os alertas da CISA e aplicar patches de segurança prioritários em softwares afetados."
-  },
-  {
-   "id": "4895aa5a5bc0ae74",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "published": "2026-11-27T11:49:34+00:00",
-   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-   "summary": "Investigadores de cibersegurança descobriram um ciberataque em que os atacantes utilizaram uma aplicação na Microsoft Store para distribuir o cavalo de Troia de acesso remoto Vinci RAT. A intrusão começa com o redirecionamento para um site falso de uma ferramenta de recorte, onde os utilizadores descarregam um instalador assinado pela Microsoft chamado 'Snipping-Tool.exe'. Esta ameaça dá aos atacantes a capacidade de controlar remotamente os sistemas infetados.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png",
-   "points": [
-    "Quem foi o vetor: Uma aplicação maliciosa alojada na Microsoft Store.",
-    "O que aconteceu: Foi distribuído o trojan Vinci RAT através de um instalador falso assinado.",
-    "Impacto: Permite o controlo remoto completo dos sistemas infetados por atacantes.",
-    "Como opera: Redireciona vítimas para sites falsos de ferramentas de recorte."
-   ],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra que os atacantes conseguem abusar de lojas de aplicações oficiais e de assinaturas legítimas para distribuir malware.",
-   "todo": "Descarregue apenas software de fontes estritamente fidedignas e valide sempre a autenticidade dos instaladores e ferramentas."
-  },
-  {
-   "id": "963228c15b1d2e3e",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/",
-   "published": "2026-11-27T11:41:20.263733+00:00",
-   "title": "Oculto nos Pesos: Risco na Cadeia de Abastecimento com Modelos LoRA com Portas Traseiras",
-   "summary": "Investigadores alertaram para um novo vetor de risco na cadeia de abastecimento de inteligência artificial através da introdução maliciosa de portas traseiras em modelos LoRA. Esta ameaça permite que atacantes comprometam sistemas de IA diretamente nos pesos dos modelos utilizados pelas organizações. O impacto traduz-se na potencial execução de código malicioso e compromisso de dados sensíveis nas empresas que adotam estes componentes.",
-   "image": null,
-   "points": [
-    "O que aconteceu: Modelos LoRA foram descobertos com portas traseiras ocultas nos seus pesos.",
-    "Quem foi afetado: Organizações e criadores que integram estes modelos de IA nos seus fluxos.",
-    "Como funciona: A manipulação dos pesos permite a execução de comandos não autorizados.",
-    "Impacto: Risco grave de segurança na cadeia de abastecimento de inteligência artificial."
-   ],
-   "title_original": "Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a cadeia de abastecimento de IA pode ser comprometida de forma silenciosa através de componentes reutilizados.",
-   "todo": "Valide a proveniência dos modelos de IA de fontes externas e utilize ambientes isolados para testes antes da implementação em produção."
-  },
-  {
-   "id": "71d573bc8f0a3f35",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204121/data-breach/sap-security-incident-stolen-tokens-raise-supply-chain-concerns.html",
-   "published": "2026-11-27T11:39:20+00:00",
-   "title": "Incidente de Segurança na SAP: Tokens Roubados geram Preocupações na Cadeia de Abastecimento",
-   "summary": "A SAP confirmou um incidente de segurança após relatórios indicarem o roubo de tokens do GitHub e a alteração de código-fonte. A investigação interna, apelidada de Project Granite, analisa se foram utilizados sistemas de inteligência artificial pelos atacantes. A empresa declarou que os dados comerciais dos clientes não foram comprometidos e implementou medidas de proteção. Contudo, os detalhes conhecidos provêm maioritariamente da imprensa e a situação continua sob investigação.",
-   "image": null,
-   "points": [
-    "A SAP confirmou um incidente de segurança com tokens do GitHub roubados.",
-    "Atacantes poderão ter usado sistemas de IA para alterar código-fonte.",
-    "A empresa assegura que os dados dos clientes não foram afetados.",
-    "A investigação interna decorre sob a designação Project Granite."
-   ],
-   "title_original": "SAP Security Incident: Stolen Tokens Raise Supply Chain Concerns",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como o roubo de credenciais de acesso a repositórios de código pode ameaçar a integridade de grandes fabricantes de software.",
-   "todo": "Monitore o acesso aos repositórios de código e reforce a segurança e validade dos tokens de autenticação."
-  },
-  {
-   "id": "7b714952d08e1b2f",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-   "published": "2026-11-27T11:18:36+00:00",
-   "title": "Microsoft remove a função de servidor WSUS no Windows Server 2028",
-   "summary": "A Microsoft anunciou a remoção da função de servidor WSUS (Windows Server Update Services) na próxima versão principal do seu sistema operativo, o Windows Server 2028. Esta decisão marca o fim do suporte a uma ferramenta tradicional de gestão de atualizações empresarial. As organizações que dependem desta funcionalidade terão de transitar para soluções alternativas de gestão de patches.",
-   "image": null,
-   "points": [
-    "O quê: A Microsoft vai remover a função WSUS no Windows Server 2028.",
-    "Quem: Afeta administradores de sistemas e empresas utilizadoras da ferramenta.",
-    "Impacto: Obriga as empresas a adotarem novos métodos para gerir atualizações de software.",
-    "Como mitigar: Planear a migração para plataformas alternativas de gestão de updates."
-   ],
-   "title_original": "Microsoft removes WSUS server role in Windows Server 2028",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Altera profundamente a estratégia de gestão de atualizações para muitas infraestruturas empresariais.",
-   "todo": "Avalie soluções alternativas de gestão de patches e planeie a transição atempadamente antes da descontinuação."
-  },
-  {
-   "id": "8cbae16fd0fae885",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/",
-   "published": "2026-11-27T11:15:00+00:00",
-   "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
-   "summary": "Os serviços online do DWP foram desativados preventivamente na sequência de um incidente informático. O departamento governamental confirmou que os pagamentos regulares de pensões e subsídios não sofreram qualquer tipo de afetação. A medida teve caráter de precaução para salvaguardar a operação perante a ameaça detetada. Não foram avançados pormenores adicionais sobre a origem ou a natureza exata do incidente.",
-   "image": null,
-   "points": [
-    "DWP suspendeu serviços online por precaução devido a incidente informático.",
-    "Pagamentos regulares de pensões e subsídios mantêm-se inalterados.",
-    "Autoridades britânicas agiram preventivamente para proteger os sistemas."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como entidades públicas suspendem serviços de forma preventiva para conter potenciais ameaças cibernéticas.",
-   "todo": "Manter planos de contingência atualizados e testar procedimentos de interrupção preventiva de serviços."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:07:53.070781+00:00",
+ "updated": "2026-12-03T07:26:26.630412+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "source": "Risky Bulletin",
@@ -310,13 +310,36 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 193,
-  "unenriched": 75,
+  "pending": 194,
+  "unenriched": 76,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "85687e72b8a432ea",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+   "published": "2026-12-03T07:00:00+00:00",
+   "title": "De EAGERBEE a PhantomNet 2026: rastreio das ligações entre backdoors e a campanha HelloNet em ataques na Rússia",
+   "summary": "Investigadores descobriram novas ligações entre várias ferramentas de ciberespionagem, incluindo o backdoor modular EAGERBEE e o implante ShadowRelay, utilizados em ataques na Rússia e Bielorrússia. A análise revelou um novo plugin do EAGERBEE, denominado HiveMind, e a utilização do backdoor PhantomNet na campanha HelloNet. Estes grupos utilizam sistemas de atualização legítimos, como o ViPNet, para comprometer organizações. O impacto é significativo, com a evolução paralela destas ferramentas a demonstrar uma coordenação sofisticada entre agentes de ameaças.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/02205342/eagerbee-phantomnet-backdoors-hellonet_securelist-featured_1200x600_x2.jpg",
+   "points": [
+    "EAGERBEE e ShadowRelay usados em espionagem.",
+    "Novo plugin HiveMind detetado em julho de 2024.",
+    "Ataques exploram sistemas de atualização legítimos.",
+    "Campanha HelloNet liga múltiplos backdoors modulares."
+   ],
+   "title_original": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "A descoberta revela como grupos de ameaças evoluem e interligam ferramentas modulares para manter o acesso persistente em redes alvo.",
+   "todo": "Monitorize o tráfego de rede em busca de comunicações anómalas com servidores de atualização e mantenha os sistemas de gestão de software estritamente controlados."
+  },
   {
    "id": "f6f7fcdada17bb3c",
    "source": "CrowdStrike Blog",
@@ -13779,29 +13802,6 @@
    "enriched": true,
    "why": "Permite realizar alterações arriscadas em ambientes de produção com uma rede de segurança fiável.",
    "todo": "Atualize para a versão 9.3 e valide a configuração dos seus volumes LVM antes de implementar snapshots em produção."
-  },
-  {
-   "id": "faeb2678652eaf77",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-11-26T06:05:09+00:00",
-   "title": "CISA adiciona vulnerabilidades da HPE, Danfoss, Mitel MiCollab e Vates Xen Orchestra ao catálogo de explorações conhecidas",
-   "summary": "A CISA, agência de cibersegurança dos EUA, incluiu várias falhas críticas no seu catálogo de Vulnerabilidades Exploradas Conhecidas (KEV). Entre os sistemas afetados estão equipamentos de refrigeração da Danfoss, routers da HPE, a plataforma Mitel MiCollab e o Vates Xen Orchestra. Estas vulnerabilidades permitem, em certos casos, a execução remota de comandos ou o acesso indevido a ficheiros sensíveis. Até ao momento, não existem relatos confirmados de exploração ativa destas falhas por agentes maliciosos.",
-   "image": null,
-   "points": [
-    "CISA atualizou catálogo KEV com novas falhas.",
-    "Afeta produtos da HPE, Danfoss, Mitel e Vates.",
-    "Falhas permitem acesso a ficheiros ou execução de comandos.",
-    "Nenhum ataque confirmado publicamente até à data."
-   ],
-   "title_original": "U.S. CISA adds HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A inclusão no catálogo KEV indica que estas falhas são alvos prioritários e devem ser corrigidas imediatamente para evitar ataques.",
-   "todo": "Verifique se utiliza os produtos mencionados e aplique as atualizações de segurança disponibilizadas pelos fabricantes o mais rapidamente possível."
   }
  ]
 }

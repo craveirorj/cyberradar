@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:47:15.554731+00:00",
+ "updated": "2026-12-03T22:06:55.061478+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -49,7 +49,7 @@
   {
    "source": "Tecnoblog Segurança",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='tecnoblog.net', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://tecnoblog.net/categoria/seguranca/feed/"
   },
   {
    "source": "Tecmundo",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 23
+   "added": 25
   },
   {
    "source": "SecurityWeek",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -310,8 +310,8 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 168,
-  "unenriched": 59,
+  "pending": 170,
+  "unenriched": 61,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
@@ -338,6 +338,28 @@
    "enriched": true,
    "why": "Demonstra como ataques automatizados por IA podem paralisar organizações durante períodos prolongados.",
    "todo": "Implemente sistemas de monitorização de tráfego e defesas baseadas em análise comportamental para detetar anomalias."
+  },
+  {
+   "id": "6107bed1cb4b6bcf",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "published": "2026-12-03T21:23:04+00:00",
+   "title": "Reino Unido vai proibir o pagamento de resgates e tornar obrigatória a comunicação de incidentes",
+   "summary": "O Reino Unido prepara-se para ser o primeiro país a testar se a proibição legal de pagamentos de resgates é eficaz. A medida surge após um longo período em que esta abordagem era considerada apenas uma boa ideia teórica. Esta iniciativa pretende alterar o panorama de resposta a ataques de ransomware no território britânico.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "O Reino Unido será pioneiro na proibição de pagamentos de resgates.",
+    "A medida visa testar a eficácia desta restrição contra o ransomware.",
+    "Será também tornada obrigatória a comunicação de incidentes de segurança."
+   ],
+   "title_original": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque pode criar um precedente regulatório global para desincentivar os ataques de ransomware.",
+   "todo": "Reveja os seus planos de resposta a incidentes e reforce cópias de segurança para nunca depender do pagamento de resgates."
   },
   {
    "id": "f72d655b248d10e2",
@@ -772,6 +794,28 @@
    "todo": ""
   },
   {
+   "id": "bfc8b50758ad7c26",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "published": "2026-12-03T18:23:43+00:00",
+   "title": "Falha crítica de há 21 anos no kernel do Linux permite a atacantes contornar firewalls com pacotes IPv6 adulterados",
+   "summary": "Uma vulnerabilidade crítica no rastreamento de conexões Netfilter do kernel do Linux afeta o tráfego IPv6 fragmentado. Identificada como CVE-2026-139281, a falha recebeu uma pontuação de gravidade de 9.1 em 10 pela Red Hat. Permite que atacantes remotos enviem pacotes manipulados para contornar regras de firewall estaduais sem necessitar de credenciais.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg",
+   "points": [
+    "Uma falha crítica no Netfilter do kernel Linux afeta o tráfego IPv6 fragmentado.",
+    "A vulnerabilidade CVE-2026-139281 tem uma pontuação de gravidade de 9.1.",
+    "Atacantes remotos conseguem contornar regras de firewall sem autenticação ou interação do utilizador."
+   ],
+   "title_original": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe serviços protegidos a acessos remotos não autorizados através de firewalls.",
+   "todo": "Atualize o kernel do Linux para as versões corrigidas e monitorize o tráfego IPv6 fragmentado."
+  },
+  {
    "id": "0a0908e811bba0a4",
    "source": "DataBreaches.net",
    "region": "US",
@@ -862,6 +906,28 @@
    "enriched": true,
    "why": "Protege os dispositivos contra ataques de execução de código que operam de forma totalmente silenciosa.",
    "todo": "Verifique regularmente as definições do sistema e instale as atualizações de segurança assim que estiverem disponíveis."
+  },
+  {
+   "id": "8ec3d30069e3d515",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "published": "2026-12-03T17:45:35+00:00",
+   "title": "ThreatsDay: Ataques de IA atingem mais de 100 empresas, exploit de root em GPU e mais",
+   "summary": "Criminosos estão a utilizar ferramentas de inteligência artificial para recolher e ordenar credenciais roubadas a empresas de forma rápida. Enquanto as empresas demoram meses a construir confiança, os bots exploram servidores vulneráveis em minutos. A vaga recente de incidentes inclui ainda a ocultação de código malicioso e o aproveitamento de verificações de segurança como engodo.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
+   "points": [
+    "Ataques baseados em IA afetaram mais de 100 empresas na recolha de credenciais.",
+    "Os criminosos automatizam a descoberta de servidores vulneráveis através de bots.",
+    "O ecossistema enfrenta ameaças variadas, incluindo exploits de GPU e código oculto."
+   ],
+   "title_original": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a automação e a inteligência artificial estão a acelerar a escala dos ataques.",
+   "todo": "Implemente monitorização automatizada de ameaças e mantenham os servidores rigorosamente atualizados."
   },
   {
    "id": "a343d4849828a53b",
@@ -13713,75 +13779,6 @@
    "enriched": true,
    "why": "A exploração ativa destas falhas em produtos open-source expõe os sistemas a compromissos imediatos.",
    "todo": "Atualize o GeoServer para as versões corrigidas recomendadas o mais rapidamente possível."
-  },
-  {
-   "id": "987a46c01e4f1497",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/informacao/ciberataques-com-ia-na-suica/",
-   "published": "2026-11-27T17:59:14+00:00",
-   "title": "Suíça confirma primeiros ciberataques com IA a infraestruturas críticas",
-   "summary": "A Suíça confirmou cinco ciberataques que utilizaram agentes de inteligência artificial, tendo os atacantes conseguido comprometer sistemas informáticos em quatro ocasiões. Três destes ataques visaram especificamente operadores de infraestruturas críticas, resultando em duas intrusões sem causar perturbações significativas nos serviços. Os dados foram revelados a 26 de novembro por Florian Schütz, diretor do Centro Nacional de Cibersegurança.",
-   "image": null,
-   "points": [
-    "O Centro Nacional de Cibersegurança da Suíça confirmou cinco ciberataques com inteligência artificial.",
-    "Quatro dos ataques comprometeram sistemas informáticos e três visaram infraestruturas críticas.",
-    "Houve duas intrusões confirmadas, mas sem perturbações significativas nos serviços prestados.",
-    "Os dados foram divulgados publicamente a 26 de novembro por Florian Schütz."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra a evolução real da ameaça com o uso ofensivo de inteligência artificial em alvos críticos.",
-   "todo": "Monitorize rigorosamente os acessos e adote defesas automatizadas baseadas em IA para detetar comportamentos anómalos precocemente."
-  },
-  {
-   "id": "8b62149719af4472",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-   "published": "2026-11-27T17:06:13+00:00",
-   "title": "Zero-day não corrigido no Cacti com PoC pública permite execução remota de código",
-   "summary": "Foi revelada publicamente uma vulnerabilidade zero-day na plataforma de monitorização de rede Cacti, acompanhada de um exploit do tipo proof-of-concept. Esta falha permite que atacantes não autenticados executem comandos diretamente em servidores vulneráveis. O impacto afeta a segurança e a integridade dos sistemas que utilizam esta ferramenta.",
-   "image": null,
-   "points": [
-    "Alvo: Plataforma de monitorização de rede Cacti.",
-    "O quê: Vulnerabilidade zero-day com PoC pública para execução de comandos.",
-    "Como: Atacantes não autenticados exploram a falha para executar código nos servidores.",
-    "Impacto: Risco de execução remota de código e compromisso dos servidores afetados."
-   ],
-   "title_original": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes não autenticados assumam o controlo remoto de servidores vulneráveis através de uma falha zero-day.",
-   "todo": "Verifique a disponibilidade de correções oficiais junto do fabricante e aplique-as de imediato, ou restrinja o acesso à plataforma."
-  },
-  {
-   "id": "923ef4280fd2f2cd",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/noticias/ciencia/artigos/neuralink-recebe-luz-verde-para-testes-decisivos-com-implantes-cerebrais-em-pessoas-com-ela/",
-   "published": "2026-11-27T16:50:06+00:00",
-   "title": "Neuralink recebe “luz verde” para testes decisivos com implantes cerebrais em pessoas com ELA",
-   "summary": "A Neuralink obteve a autorização da reguladora FDA para realizar novos testes com o seu implante cerebral em pacientes com Esclerose Lateral Amiotrófica (ELA). Este ensaio clínico visa testar a segurança, a fiabilidade a longo prazo e a capacidade da tecnologia para controlar dispositivos digitais através do pensamento. A iniciativa representa um passo importante no desenvolvimento de interfaces cérebro-computador.",
-   "image": null,
-   "points": [
-    "Quem: Neuralink e a entidade reguladora FDA.",
-    "O quê: Aprovação para novos testes de implantes cerebrais em doentes com ELA.",
-    "Como: Ensaio clínico para avaliar o controlo de equipamentos digitais por pensamento.",
-    "Impacto: Avanço tecnológico na neurotecnologia e melhoria potencial da autonomia dos pacientes."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Demonstra o avanço regulatório e clínico de tecnologias de interface cérebro-computador para fins médicos.",
-   "todo": ""
   }
  ]
 }

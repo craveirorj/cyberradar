@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:48:04.543588+00:00",
+ "updated": "2026-12-03T19:07:55.126291+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 7
+   "added": 8
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -134,7 +134,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "source": "SANS ISC",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Microsoft MSRC",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 172,
-  "unenriched": 65,
-  "errors": []
+  "done": 108,
+  "pending": 185,
+  "unenriched": 78,
+  "errors": [
+   "Expecting ':' delimiter: line 25 column 3 (char 1923)"
+  ]
  },
  "items": [
+  {
+   "id": "3630b576233fce33",
+   "source": "Cisco Talos",
+   "region": "US",
+   "lang": "en",
+   "link": "https://blog.talosintelligence.com/the-good-chocolate/",
+   "published": "2026-12-03T19:00:00+00:00",
+   "title": "The Good Chocolate",
+   "summary": "A equipa da Talos analisou os desafios de implementar defesas baseadas em agentes autónomos contra ameaças volumétricas. O especialista Nick Biasini partilhou recomendações práticas para melhorar a vantagem defensiva. Entre as sugestões destacam-se a priorização de barreiras de proteção e a implementação de táticas de deceção. Estas medidas ajudam a detetar atacantes mais cedo e a monitorizar as ações dos agentes.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source.jpg",
+   "points": [
+    "A Talos analisou os desafios das defesas baseadas em agentes autónomos.",
+    "O especialista Nick Biasini partilhou três recomendações práticas para defensores.",
+    "O foco inclui priorizar barreiras e usar táticas de deceção para deteção precoce."
+   ],
+   "title_original": "The Good Chocolate",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as organizações a melhorarem as suas defesas automatizadas face a ataques volumétricos.",
+   "todo": "Priorize barreiras de proteção adequadas e implemente táticas de deceção para detetar intrusos mais depressa."
+  },
+  {
+   "id": "182c13588595839b",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+   "published": "2026-12-03T18:43:38+00:00",
+   "title": "Mitel security advisory (AV26-1227)",
+   "summary": "A Mitel emitiu um aviso de segurança devido a vulnerabilidades ativamente exploradas nos produtos MiCollab e MiVoice Business Solution Virtual Instance. Estas falhas afetam versões específicas do software e já estão a ser usadas em ataques reais. O Centro Cibernético recomenda aos administradores que revejam os links fornecidos e apliquem as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "Produtos Mitel MiCollab e MiVoice afetados por vulnerabilidades.",
+    "As falhas estão a ser exploradas ativamente no terreno.",
+    "Administradores devem aplicar atualizações urgentes para mitigar o risco."
+   ],
+   "title_original": "Mitel security advisory (AV26-1227)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita a exploração ativa de falhas críticas em sistemas de comunicação empresariais.",
+   "todo": "Reveja os avisos de segurança da Mitel e aplique imediatamente as atualizações necessárias nos produtos afetados."
+  },
   {
    "id": "169096ff3e80fdec",
    "source": "CrowdStrike Blog",
@@ -337,6 +383,28 @@
    "enriched": true,
    "why": "Importa para antecipar ameaças futuras decorrentes da evolução da computação quântica.",
    "todo": "Inventarie os algoritmos criptográficos usados na sua organização e acompanhe as diretrizes oficiais de migração para normas pós-quânticas."
+  },
+  {
+   "id": "fa819d6d411e3932",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
+   "published": "2026-12-03T18:38:52+00:00",
+   "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+   "summary": "O primeiro-ministro polaco, Donald Tusk, afirmou que a NSO Group teve acesso total a informações recolhidas através de escutas ilegais. Segundo Tusk, o proprietário israelítico do sistema Pegasus acedeu aos dados obtidos pelos serviços durante o governo anterior. A NSO Group tem negado repetidamente qualquer acesso aos dados recolhidos pelos clientes.",
+   "image": null,
+   "points": [
+    "Donald Tusk alega que a NSO Group acedeu a dados de escutas na Polónia.",
+    "A acusação visa os serviços do antigo partido governativo.",
+    "A NSO Group continua a negar que tenha acesso aos dados dos clientes."
+   ],
+   "title_original": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe alegações graves sobre o controlo e acesso a dados de espionagem por fornecedores de spyware.",
+   "todo": ""
   },
   {
    "id": "0a0908e811bba0a4",
@@ -13716,75 +13784,6 @@
    "enriched": true,
    "why": "Importa porque demonstra que órgãos de comunicação social globais são alvos frequentes de interrupções maliciosas.",
    "todo": "Tenha planos de contingência operacionais para desligar sistemas afetados e mitigar impactos de ataques."
-  },
-  {
-   "id": "5551d7471f25120b",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/27/korea-scientists-and-engineers-mutual-aid-association-hit-by-hack-210000-records-leaked/",
-   "published": "2026-11-27T13:01:43+00:00",
-   "title": "Associação Mútua de Cientistas e Engenheiros da Coreia atingida por ataque informático com 210.000 registos vazados",
-   "summary": "Uma associação coreana detetou uma intrusão nos seus sistemas no início do mês, tendo recorrido a peritos externos para investigar o sucedido. A auditoria confirmou que cerca de 210.000 registos de membros foram indevidamente divulgados. Entre a informação comprometida encontram-se números de associados e mais de uma dezena de códigos de identificação interna.",
-   "image": null,
-   "points": [
-    "Quem: Associação Mútua de Cientistas e Engenheiros da Coreia.",
-    "O quê: Vazamento de 210.000 registos de membros.",
-    "Como: Detetado e investigado por uma agência externa especializada.",
-    "Impacto: Divulgação de dados de identificação e números de membros."
-   ],
-   "title_original": "Korea Scientists and Engineers Mutual-aid Association Hit by Hack, 210,000 Records Leaked",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o roubo massivo de dados de identificação interna aumenta o risco de burlas e engenharia social direcionada.",
-   "todo": "Audite regularmente bases de dados sensíveis e restrinja acessos para conter fugas de informação."
-  },
-  {
-   "id": "fc16d60c1f9758a8",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/sap-investiga-ciberataque-apos-hackers-acederem-ao-github/",
-   "published": "2026-11-27T12:47:04+00:00",
-   "title": "SAP investiga ciberataque após hackers acederem ao GitHub",
-   "summary": "A SAP identificou atividade suspeita e implementou medidas de mitigação após indícios de um ciberataque. A imprensa local avança que os atacantes utilizaram credenciais roubadas a colaboradores para aceder, copiar e alterar código-fonte na plataforma GitHub. Até ao momento, a fabricante alemã de software assegura não possuir provas de que tenham sido comprometidos dados de negócio dos seus clientes.",
-   "image": null,
-   "points": [
-    "Quem: A fabricante alemã de software SAP.",
-    "O quê: Acesso não autorizado a repositórios de código no GitHub.",
-    "Como: Utilização presumida de credenciais de colaboradores roubadas.",
-    "Impacto: Modificação e cópia de código-fonte sem dados de clientes afetados até agora."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque evidencia os riscos associados ao roubro de credenciais de trabalhadores para acesso a repositórios de desenvolvimento.",
-   "todo": "Implemente autenticação multifator rigorosa e monitorize o acesso a repositórios de código-fonte."
-  },
-  {
-   "id": "03428b46424a84a2",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension",
-   "published": "2026-11-27T12:09:14+00:00",
-   "title": "Malware roupa mensagens do Gmail através de uma falsa extensão do Google Sheets",
-   "summary": "Uma nova investigação revelou que o infostealer Remus utiliza uma extensão do Google Chrome disfarçada de Google Sheets para roubar mensagens do Gmail. Esta extensão maliciosa mantém-se instalada mesmo após a alteração da palavra-passe e retoma a leitura das caixas de correio quando o utilizador volta a iniciar sessão. Os criadores do malware tinham anunciado anteriormente esta capacidade de acesso persistente, que foi agora associada a este componente do navegador. O impacto afeta a privacidade dos utilizadores, cujas mensagens de correio eletrónico continuam acessíveis após tentativas de mitigação.",
-   "image": null,
-   "points": [
-    "O infostealer Remus utiliza uma extensão falsa do Google Sheets para roubar mensagens do Gmail.",
-    "A extensão maliciosa persiste após a alteração da palavra-passe e volta a monitorizar o correio.",
-    "A descoberta foi feita por investigadores da Gen Threat Labs, ligada a uma alegada zero-day do Gmail.",
-    "O impacto resulta no acesso continuado à caixa de correio da vítima sem o seu consentimento."
-   ],
-   "title_original": "Malware steals Gmail messages using a fake Google Sheets extension",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes mantêm o acesso a contas de email infetadas mesmo após a mudança de credenciais.",
-   "todo": "Verifique as extensões instaladas no Google Chrome e proteja a sua Conta Google a partir de um dispositivo limpo."
   }
  ]
 }

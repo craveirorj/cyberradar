@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:28:14.561090+00:00",
+ "updated": "2026-12-03T19:48:19.722274+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -124,12 +124,12 @@
   {
    "source": "Ars Technica Security",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 7
+   "added": 6
   },
   {
    "source": "Schneier on Security",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 18
+   "added": 17
   },
   {
    "source": "Help Net Security",
@@ -309,12 +309,84 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 175,
-  "unenriched": 65,
-  "errors": []
+  "done": 72,
+  "pending": 224,
+  "unenriched": 114,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)",
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "8a75a1e1860bbc93",
+   "source": "Ars Technica Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "published": "2026-12-03T19:28:02+00:00",
+   "title": "NSA aconselha transição imediata para criptografia resistente a quânticos. O que deve saber.",
+   "summary": "A Agência de Segurança Nacional dos Estados Unidos emitiu um comunicado a aconselhar a transição imediata para a criptografia pós-quântica. O evento conhecido como Q-day poderá acontecer mais cedo do que o esperado, ameaçando sistemas como RSA e Curvas Elípticas. A falta de detalhes da agência e o pânico exagerado dificultam a perceção exata do impacto. Contudo, as recomendações mantêm-se, mas com uma urgência reforçada.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+   "points": [
+    "A NSA recomendou uma transição imediata para a criptografia pós-quântica.",
+    "Computadores quânticos futuros poderão quebrar sistemas de encriptação atuais como RSA.",
+    "A agência não forneceu detalhes aprofundados sobre prazos exatos.",
+    "O aviso aumenta a urgência em adotar novas defesas de segurança."
+   ],
+   "title_original": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque os futuros computadores quânticos ameaçam quebrar os sistemas de segurança digital atuais.",
+   "todo": "Avalie o inventário criptográfico da sua organização e planeie a migração para padrões resistentes a quânticos."
+  },
+  {
+   "id": "13f39e10910aca65",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "published": "2026-12-03T19:21:39+00:00",
+   "title": "Falha crítica com 21 anos no Linux permite a atacantes contornar regras de firewall",
+   "summary": "Uma vulnerabilidade crítica com quase 21 anos no kernel do Linux foi descoberta. Esta falha pode permitir que atacantes remotos contornem regras de firewall. O problema é explorado através da utilização de pacotes IPv6 especialmente criados para o efeito.",
+   "image": null,
+   "points": [
+    "Uma vulnerabilidade com 21 anos afeta o kernel do Linux.",
+    "Permite a contornação de regras de firewall por atacantes remotos.",
+    "A exploração é feita com recurso a pacotes IPv6 maliciosos."
+   ],
+   "title_original": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe infraestruturas antigas e atuais a acessos não autorizados e bypass de firewalls.",
+   "todo": "Atualize o kernel do Linux para a versão mais recente disponibilizada pelo fornecedor."
+  },
+  {
+   "id": "0321f102a1c1a405",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/voxel/rockstar-derruba-do-github-quase-8-mil-ports-nao-oficiais-de-gta-6-para-pc/",
+   "published": "2026-12-03T19:15:00+00:00",
+   "title": "Rockstar derruba quase 8 mil ports não oficiais de GTA 6 para PC",
+   "summary": "A Take-Two iniciou uma campanha para travar adaptações não oficiais de GTA 6 para PC criadas por modders. A empresa emitiu notificações de violação de direitos autorais no GitHub, visando projetos baseados em arquivos vazados. A ação resultou na remoção de cerca de 7,9 mil repositórios e projetos derivados, constituindo um obstáculo para a comunidade de modding.",
+   "image": "https://www.estadao.com.br/resizer/v2/SOWJ3WMJ5NGNRLUQAN6LLN36NA.jpg?quality=80&auth=57f83665c924e53723c0c2c8dbf35ffbce9c2a5a73c9c7cf8846a67d6a6d50e2&width=710",
+   "points": [
+    "A Take-Two removeu cerca de 7,9 mil repositórios de ports de GTA 6 para PC.",
+    "Foram emitidas notificações DMCA por violação de direitos de autor no GitHub.",
+    "A medida atingiu projetos como o VIctory e vários forks associados.",
+    "A ação travou temporariamente o avanço das adaptações não oficiais."
+   ],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra a proteção rigorosa de propriedade intelectual por parte das grandes produtoras de videojogos.",
+   "todo": ""
+  },
   {
    "id": "32d471e9df6b1166",
    "source": "The Register Security",
@@ -13713,75 +13785,6 @@
    "enriched": true,
    "why": "Demonstra que grandes organizações desportivas continuam a ser alvos lucrativos para roubo de dados.",
    "todo": "Monitore acessos a redes internas, reforce a autenticação multifator e mantenha planos de resposta a incidentes atualizados."
-  },
-  {
-   "id": "9a79f6f175dbf801",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/sap-germany-cyberattack-github",
-   "published": "2026-11-27T13:15:00+00:00",
-   "title": "Gigante do software SAP confirma incidente cibernético no seguimento de notícias sobre violação de código-fonte",
-   "summary": "A empresa alemã SAP confirmou um incidente de cibersegurança após surgirem relatos de que atacantes conseguiram infiltrar-se na sua infraestrutura de desenvolvimento. O acesso não autorizado poderá ter permitido aos cibercriminosos consultar o código-fonte da organização. Até ao momento, a situação está a ser analisada para apurar a totalidade do impacto na segurança da gigante do software.",
-   "image": "https://cms.therecord.media/uploads/SAP_HQ_d46716f5d4.jpg",
-   "points": [
-    "Quem: A empresa de software SAP.",
-    "O quê: Infiltração na infraestrutura com potencial acesso a código-fonte.",
-    "Como: Através de um incidente de cibersegurança confirmado pela empresa.",
-    "Impacto: Risco potencial de exposição de propriedades intelectuais e internas."
-   ],
-   "title_original": "Software giant SAP confirms cyber incident amid reports of source code breach",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a comprometimento do código-fonte de um fornecedor de software global pode expor vulnerabilidades a larga escala.",
-   "todo": "Monitorize os alertas de segurança oficiais da SAP e reforce a autenticação e o controlo de acessos internos."
-  },
-  {
-   "id": "cddc861b361e3240",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/hackers-invadiram-uma-das-maiores-plataformas-militares-dos-eua/",
-   "published": "2026-11-27T13:11:45+00:00",
-   "title": "Hackers invadiram uma das maiores plataformas militares dos EUA",
-   "summary": "A Cloud One, uma das principais plataformas de computação em nuvem das forças armadas norte-americanas, foi alvo de uma intrusão informática. O ataque afetou várias operações militares e gerou apreensão sobre a segurança de dados sensíveis. A Força Aérea dos Estados Unidos da América optou por não prestar declarações oficiais sobre o sucedido.",
-   "image": null,
-   "points": [
-    "Quem: Forças armadas norte-americanas e plataforma Cloud One.",
-    "O quê: Intrusão informática numa infraestrutura em nuvem militar.",
-    "Como: Ataque descoberto recentemente durante trabalhos de atualização do sistema.",
-    "Impacto: Interrupção de operações e risco para dados táticos e de pessoal."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra a vulnerabilidade de infraestruturas governamentais e militares críticas perante ataques cibernéticos.",
-   "todo": ""
-  },
-  {
-   "id": "27c49f7e317fe65b",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/",
-   "published": "2026-11-27T13:02:10+00:00",
-   "title": "Hackers violam plataforma Cloud One da Força Aérea dos EUA, colocando dados militares em risco",
-   "summary": "A plataforma de computação em nuvem Cloud One, pertencente à Força Aérea dos EUA, sofreu uma violação de segurança descoberta durante processos recentes de atualização. Fontes familiarizadas com o tema indicam que o incidente pode comprometer um vasto volume de dados logísticos, de pessoal e táticos sensíveis. O acesso não autorizado levanta sérias preocupações quanto à proteção de informações estratégicas da defesa norte-americana.",
-   "image": null,
-   "points": [
-    "Quem: Força Aérea dos EUA e atacantes desconhecidos.",
-    "O quê: Acesso não autorizado à plataforma em nuvem Cloud One.",
-    "Como: Intrusão detetada durante trabalhos de manutenção no sistema.",
-    "Impacto: Exposição potencial de dados logísticos, táticos e de pessoal."
-   ],
-   "title_original": "Hackers breach US Air Force Cloud One platform, putting military data at risk",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe falhas críticas na segurança de redes informáticas de âmbito militar e governamental.",
-   "todo": ""
   }
  ]
 }

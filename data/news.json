@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:26:40.159970+00:00",
+ "updated": "2026-12-03T05:46:10.773001+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 17
+   "added": 18
   },
   {
    "source": "Cisco Talos",
@@ -309,14 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 116,
-  "pending": 198,
-  "unenriched": 79,
+  "done": 120,
+  "pending": 195,
+  "unenriched": 76,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "0ba856e8574e74f0",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/03/chinese-orb-proxy-network-rebuilt/",
+   "published": "2026-12-03T05:30:24+00:00",
+   "title": "Rede de proxy chinesa reaparece após ser exposta duas vezes",
+   "summary": "Uma rede de proxy chinesa, conhecida como LapDogs, voltou a operar em novos servidores menos de um mês após ter sido desativada. Investigadores da Dakota State University identificaram a rede pela terceira vez ao detetar a reutilização de nomes de ficheiros em servidores anteriormente comprometidos. Esta infraestrutura é utilizada por hackers estatais chineses como uma rede de relés operacionais (ORB). O caso demonstra a persistência destes grupos na manutenção das suas capacidades de ataque.",
+   "image": null,
+   "points": [
+    "Rede LapDogs reativada rapidamente",
+    "Hackers estatais chineses utilizam ORB",
+    "Investigadores detetaram reutilização de ficheiros",
+    "Infraestrutura persistente e resiliente"
+   ],
+   "title_original": "Twice-exposed Chinese proxy network resurfaces and leaves familiar clues behind",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A rápida recuperação de redes de proxy por atores estatais sublinha a dificuldade em erradicar permanentemente ameaças persistentes.",
+   "todo": "Monitorize logs de rede para identificar tráfego anómalo e reforce a segurança em servidores expostos à internet."
+  },
   {
    "id": "905f3d1b942465d4",
    "source": "Help Net Security",
@@ -13774,29 +13797,6 @@
    "enriched": true,
    "why": "Afeta um fornecedor crítico de gestão de credenciais e segurança digital.",
    "todo": "Mantenha a monitorização das suas contas e ative sempre a autenticação multifator (MFA) em todos os serviços essenciais."
-  },
-  {
-   "id": "98bf0c432201829a",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-   "published": "2026-11-26T03:48:52+00:00",
-   "title": "13 pacotes NuGet maliciosos transformam falsas avaliações de emprego .NET em armadilhas de malware",
-   "summary": "Investigadores de cibersegurança detetaram 13 pacotes NuGet maliciosos que visam programadores .NET no Windows. Estes pacotes disfarçam-se de componentes legítimos de interface, como botões WinUI 3 e WPF, sendo distribuídos através de falsos processos de recrutamento. Ao executar ou compilar estes pacotes, o malware é instalado no sistema da vítima. O objetivo é comprometer os dispositivos dos programadores que tentam realizar testes técnicos de emprego.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt0w3YJQrn6VoUVUTTj46NLfeL_JJE-sDoxKsuBe-_OxBtQ3iX8AZTZ1CEn39-N5TGKYd-0ZKdOT43UwAWUbpIXlFdDwhyphenhyphenEKpkQVVJYJVodQRHyz0pJeKEvJIJgUpAEQqXizajmrriq9Mj1aqioeK1Zug__X26Ra4HwzFg8ImTajGc6b7Ck9LW2OCIpPoa/s1600/dotnet.jpg",
-   "points": [
-    "Alvo: Programadores .NET no Windows",
-    "Método: Pacotes NuGet maliciosos disfarçados",
-    "Vetor: Falsas avaliações de competências técnicas",
-    "Impacto: Infeção por malware no sistema"
-   ],
-   "title_original": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Os atacantes estão a explorar a confiança dos programadores em processos de recrutamento para distribuir código malicioso diretamente nos seus ambientes de desenvolvimento.",
-   "todo": "Verifique sempre a proveniência de pacotes de código e evite executar bibliotecas de fontes não verificadas, especialmente em contextos de testes de recrutamento."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:09:02.908120+00:00",
+ "updated": "2026-12-03T10:27:50.639252+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 5
+   "added": 4
   },
   {
    "source": "TechCrunch Security",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 7
+   "added": 8
   },
   {
    "source": "Microsoft Security Blog",
@@ -239,17 +239,17 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 15
+   "added": 16
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -309,12 +309,11 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 96,
-  "pending": 229,
-  "unenriched": 105,
+  "done": 108,
+  "pending": 219,
+  "unenriched": 92,
   "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+   "Expecting value: line 48 column 7 (char 4998)"
   ]
  },
  "items": [
@@ -339,6 +338,29 @@
    "enriched": true,
    "why": "Importa porque a evolução rápida da criptografia exige adaptação contínua para evitar vulnerabilidades.",
    "todo": "Avalie a flexibilidade dos seus sistemas criptográficos atuais e planeie a transição para normas pós-quânticas."
+  },
+  {
+   "id": "52f54d8d9db38679",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "published": "2026-12-03T10:20:08+00:00",
+   "title": "Microsoft: Atualizações de novembro do Windows interrompem a sincronização na cloud da Autodesk",
+   "summary": "A Microsoft confirmou que os utilizadores da Autodesk estão a enfrentar erros de sincronização na cloud após instalarem a atualização de segurança do Windows 11 de novembro de 2026 ou o hotpatch correspondente. Este problema afeta diretamente a produtividade dos utilizadores que dependem destas ferramentas no seu dia a dia. A falha decorre de alterações introduzidas nestes pacotes de atualização oficiais da Microsoft.",
+   "image": null,
+   "points": [
+    "Afeta utilizadores do software Autodesk no Windows 11.",
+    "Causado pelas atualizações de novembro de 2026 (KB5132061 ou KB5132043).",
+    "Provoca erros inesperados de sincronização na cloud.",
+    "A Microsoft já reconheceu publicamente a falha."
+   ],
+   "title_original": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Interrompe fluxos de trabalho essenciais de empresas e profissionais que utilizam ferramentas da Autodesk.",
+   "todo": "Acompanhe os comunicados da Microsoft e da Autodesk para obter uma correção oficial ou instruções de mitigação temporária."
   },
   {
    "id": "1c8534d0a57faa89",
@@ -377,9 +399,9 @@
     "O foco é combater a fraude em anúncios online.",
     "As novas regras entram em vigor em 2027."
    ],
-   "title_original": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra a evolução regulatória para responsabilizar as plataformas pelas burlas online.",
    "todo": "Mantenha-se atento às futuras regulamentações e eduque a equipa para reconhecer anúncios fraudulentos."
@@ -399,12 +421,35 @@
     "A função está ativa por defeito na interface gráfica.",
     "Ficheiros partilhados podem expor dados internos do sistema."
    ],
-   "title_original": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+   "title_original": null,
    "category": "Ataque/APT",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evita a fuga acidental de dados internos sensíveis ao partilhar ficheiros de diagnóstico de rede.",
    "todo": "Desative a opção de registo de processos na interface gráfica do Wireshark antes de partilhar capturas de rede."
+  },
+  {
+   "id": "5c44196dc2fb0b17",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html",
+   "published": "2026-12-03T09:50:15+00:00",
+   "title": "Atualização do Android 17 corrige falhas de execução remota de código sem interação do utilizador",
+   "summary": "A Google lançou correções de segurança no âmbito do Android 17 QPR2 para resolver 85 vulnerabilidades, destacando-se falhas graves que permitem a execução remota de código. Estas vulnerabilidades residem em componentes de processamento de vídeo e redes móveis, permitindo que atacantes comprometam dispositivos sem qualquer ação por parte do utilizador. Entre as falhas corrigidas estão problemas críticos como o CVE-2026-59024 e o CVE-2026-59039.",
+   "image": null,
+   "points": [
+    "A Google corrigiu 85 vulnerabilidades na atualização de dezembro para o Android 17.",
+    "Inclui falhas de execução remota de código (RCE) sem interação do utilizador.",
+    "Afeta componentes de descodificação de vídeo MPEG-2 e comunicações móveis.",
+    "Inclui as vulnerabilidades críticas CVE-2026-59024, CVE-2026-59039 e CVE-2026-49928."
+   ],
+   "title_original": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem código malicioso remotamente nos smartphones sem que a vítima tenha de clicar em nada.",
+   "todo": "Instale imediatamente as atualizações de segurança mais recentes disponibilizadas pela Google nos dispositivos Android compatíveis."
   },
   {
    "id": "99d1231dd6a7e78b",
@@ -421,9 +466,9 @@
     "O ataque utilizou milhares de pedidos e dezenas de proxies para iludir deteções.",
     "Os controlos de segurança bloquearam o acesso e evitaram a invasão."
    ],
-   "title_original": "Perplexity caught an AI attacker casing its cloud",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Demonstra a emergência de ataques automatizados por IA contra infraestruturas na nuvem.",
    "todo": "Implemente monitorização avançada e limites de taxa rigorosos nas rotas de API e serviços na nuvem."
@@ -515,6 +560,29 @@
    "enriched": true,
    "why": "Importa porque introduz novas regras de privacidade e segurança para motoristas e passageiros no setor dos TVDE.",
    "todo": "Verifique as definições da aplicação e esteja atento aos avisos de gravação ao solicitar uma viagem TVDE."
+  },
+  {
+   "id": "32afdf53b92150ee",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204574/uncategorized/update-your-iphone-now-whatsapp-will-log-out-vulnerable-users.html",
+   "published": "2026-12-03T09:25:34+00:00",
+   "title": "Atualize o seu iPhone agora: WhatsApp vai terminar a sessão de utilizadores vulneráveis",
+   "summary": "O WhatsApp e o Telegram emitiram alertas urgentes para que os utilizadores de iPhone atualizem o iOS, devido a ataques de malware que exploram vulnerabilidades em versões desatualizadas. Os atacantes conseguem infetar os dispositivos simplesmente através da visita a sites maliciosos, sem exigir o descarregamento de aplicações ou cliques adicionais. Como medida de proteção, o WhatsApp vai terminar a sessão de contas com sinais de compromisso e exigir uma versão atualizada do iOS para voltar a entrar.",
+   "image": null,
+   "points": [
+    "O malware infeta iPhones vulneráveis apenas ao visitar sites maliciosos.",
+    "Não requer o descarregamento de aplicações ou cliques por parte da vítima.",
+    "O WhatsApp vai terminar a sessão de utilizadores com versões desatualizadas do iOS.",
+    "As empresas apontam para falhas estruturais em versões antigas do iOS."
+   ],
+   "title_original": "Update Your iPhone Now: WhatsApp Will Log Out Vulnerable Users",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Versões antigas do iOS expõem todo o telemóvel e dados das aplicações a infeções automáticas por malware.",
+   "todo": "Atualize o sistema operativo do seu iPhone para a versão mais recente o mais rapidamente possível."
   },
   {
    "id": "1d57e0dd38fe28fb",
@@ -13726,74 +13794,6 @@
    "enriched": true,
    "why": "Evita que crianças sejam expostas a conteúdos impróprios ou conselhos perigosos gerados por brinquedos inteligentes insuficientemente regulados.",
    "todo": "Antes de adquirir brinquedos com componentes conectados, consulte avaliações de segurança independentes e verifique se é possível desativar as funções de IA."
-  },
-  {
-   "id": "c01f0716c009d410",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html",
-   "published": "2026-11-26T11:51:11+00:00",
-   "title": "Violação de dados no Flight Centre na Austrália expõe registos de clientes e detalhes de passaportes",
-   "summary": "O Flight Centre Travel Group está a investigar uma violação de segurança num sistema de reservas de alojamento de terceiros utilizado por várias marcas de lazer. O incidente comprometeu registos de clientes, incluindo nomes e, num número muito reduzido de casos, detalhes de passaportes, contactos e datas de nascimento. As reservas de voos e de viagens corporativas não foram afetadas por esta falha. A empresa já está a analisar a extensão do acesso não autorizado e a apurar o número exato de registos afetados.",
-   "image": null,
-   "points": [
-    "O quê: Incidente de cibersegurança num sistema de reservas de alojamento de terceiros.",
-    "Quem: Flight Centre Travel Group e marcas de viagens afetadas.",
-    "Impacto: Exposição de nomes de clientes e, raramente, de passaportes e dados sensíveis.",
-    "Como: Atividade atípica detetada numa plataforma de reservas externa."
-   ],
-   "title_original": "Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a exposição de dados pessoais e de passaportes coloca os clientes em risco de phishing e roubo de identidade.",
-   "todo": "Monitore os seus dados pessoais e de viagem com atenção redobrada e desconfie de contactos inesperados a solicitar informações adicionais."
-  },
-  {
-   "id": "23ec231ca044747f",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-   "published": "2026-11-26T11:50:17+00:00",
-   "title": "Malware SYS010 abusa da gestão de navegadores para espionar Gmail e Outlook",
-   "summary": "Uma nova variante do infostealer SYS01 está a ser distribuída através de anúncios na plataforma Meta. Esta ameaça inscreve os navegadores dos utilizadores num modo de gestão empresarial para forçar a instalação de extensões maliciosas. O objetivo principal é roubar dados confidenciais, com especial foco no acesso a caixas de correio eletrónico do Gmail e Outlook.",
-   "image": null,
-   "points": [
-    "O quê: Nova versão do infostealer SYS01 distribuída via anúncios da Meta.",
-    "Como: Abuso da gestão de navegadores para forçar extensões maliciosas.",
-    "Impacto: Roubo de dados sensíveis e espionagem de e-mails do Gmail e Outlook."
-   ],
-   "title_original": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque utiliza canais legítimos de publicidade para infetar sistemas e comprometer credenciais de correio eletrónico.",
-   "todo": "Reveja regularmente as extensões instaladas no seu navegador e utilize bloqueadores de anúncios fidedignos."
-  },
-  {
-   "id": "84f25e4640741573",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-   "published": "2026-11-26T11:35:25+00:00",
-   "title": "Vulnerabilidades Zero-Day do Mitel MiCollab exploradas em alegados ataques assistidos por IA",
-   "summary": "A empresa Accenture reportou que piratas informáticos exploraram falhas no Mitel MiCollab antes da publicação do aviso oficial da Mitel. Os ataques aparentam ter sido auxiliados por inteligência artificial e inserem-se numa campanha de extorsão suspeita. A situação demonstra como os atacantes tiram partido de vulnerabilidades desconhecidas para comprometer alvos rapidamente.",
-   "image": null,
-   "points": [
-    "Hackers exploraram falhas no Mitel MiCollab antes dos avisos oficiais.",
-    "Ataques aparentam ter sido facilitados por inteligência artificial.",
-    "A campanha suspeita está associada a objetivos de extorsão.",
-    "A Accenture detetou e reportou a exploração destas vulnerabilidades zero-day."
-   ],
-   "title_original": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a IA pode acelerar a exploração de vulnerabilidades zero-day por parte de atacantes em campanhas de extorsão.",
-   "todo": "Monitorize os alertas de segurança dos fornecedores e aplique atualizações ou correções provisórias logo que sejam disponibilizadas."
   }
  ]
 }

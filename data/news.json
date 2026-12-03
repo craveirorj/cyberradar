@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:24:53.431906+00:00",
+ "updated": "2026-12-03T09:47:50.608056+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 7
+   "added": 6
   },
   {
    "source": "Rapid7",
@@ -224,7 +224,7 @@
   {
    "source": "NCSC UK",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "source": "CERT-EU",
@@ -234,17 +234,17 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 12
+   "added": 11
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 14
+   "added": 15
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -309,15 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 313,
-  "unenriched": 196,
+  "done": 96,
+  "pending": 224,
+  "unenriched": 107,
   "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+   "Expecting property name enclosed in double quotes: line 31 column 5 (char 3030)",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "931929c42e41df18",
+   "source": "NCSC UK",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+   "published": "2026-12-03T12:00:00+00:00",
+   "title": "Cryptographic agility: part of your PQC migration",
+   "summary": "A criptografia está a evoluir rapidamente, exigindo que as abordagens de segurança acompanhem este ritmo acelerado. As organizações precisam de adaptar as suas defesas perante as novas exigências tecnológicas. Esta mudança é essencial para manter a proteção dos dados sensíveis contra ameaças futuras. A falta de agilidade criptográfica pode deixar os sistemas vulneráveis.",
+   "image": null,
+   "points": [
+    "A criptografia desenvolve-se mais depressa do que o habitual.",
+    "As abordagens de segurança precisam de acompanhar o ritmo.",
+    "A agilidade criptográfica é essencial na migração para a PQC."
+   ],
+   "title_original": "Cryptographic agility: part of your PQC migration",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a evolução rápida da criptografia exige adaptação contínua para evitar vulnerabilidades.",
+   "todo": "Avalie a flexibilidade dos seus sistemas criptográficos atuais e planeie a transição para normas pós-quânticas."
+  },
   {
    "id": "1c8534d0a57faa89",
    "source": "Elastic Security Labs",
@@ -326,14 +348,107 @@
    "link": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
    "published": "2026-12-03T10:17:36+00:00",
    "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
-   "summary": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
+   "summary": "A equipa de operações de segurança da Elastic implementou agentes de inteligência artificial para encerrar de forma autónoma 12% dos casos de alertas. Esta automatização aplica-se exclusivamente a alertas de média severidade com veredito benigno, elevada confiança da IA e tipos comuns. O objetivo é aliviar os analistas humanos, mantendo a supervisão através de critérios rigorosos. Nenhum caso fechado pela IA conta para o histórico de outros casos, preservando as decisões humanas.",
    "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9fefb29d6eec9df2/6b0ff0649759baec9070e99c/image5.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A IA da Elastic fecha autonomamente 12% dos alertas no SOC.",
+    "O processo exige cinco condições estritas, incluindo 90% de confiança.",
+    "Os analistas mantêm o controlo e validam o histórico de decisões."
+   ],
+   "title_original": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
    "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a automação inteligente pode otimizar a triagem de segurança sem perder o controlo humano.",
+   "todo": "Defina critérios de validação rigorosos antes de permitir que ferramentas automatizadas fechem incidentes de segurança."
+  },
+  {
+   "id": "7314e865e7f2cbe8",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published": "2026-12-03T09:33:45+00:00",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "summary": "Foi descoberto um exploit público para uma falha crítica no vBulletin, identificada como CVE-2026-137330 e designada por vBulletin2Shell. A vulnerabilidade permite que qualquer utilizador sem conta execute comandos no sistema operativo num servidor de fórum alojado autonomamente. A falha foi corrigida numa atualização lançada a 19 de novembro, após a análise detalhada de um investigador de segurança. Até ao momento, não existem ataques confirmados a explorar esta vulnerabilidade.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg",
+   "points": [
+    "Falha crítica no vBulletin permite execução remota de código.",
+    "O exploit afeta servidores de fóruns autoalojados sem exigir autenticação.",
+    "Foi publicada uma correção oficial de segurança em novembro."
+   ],
+   "title_original": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a atacantes sem autenticação assumirem o controlo de servidores de fóruns vulneráveis.",
+   "todo": "Atualize imediatamente os seus servidores vBulletin para a versão mais recente disponibilizada pelo fabricante."
+  },
+  {
+   "id": "5747370b7bdc2244",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
+   "published": "2026-12-03T09:32:55+00:00",
+   "title": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+   "summary": "Os criadores do CrushFTP lançaram o CrushMFT 27, um servidor de transferência gerida de ficheiros reconstruído com foco na segurança, substituindo uma versão anterior. O CrushFTP 11 continuará a receber correções de segurança até 1 de dezembro de 2028, oferecendo um prazo de dois anos para a transição. Os clientes continuam a ligar-se através dos mesmos clientes SFTP e mantêm as respetivas contas. Um assistente de migração facilita a cópia de definições das versões anteriores para a nova instalação.",
+   "image": null,
+   "points": [
+    "O CrushMFT 27 substitui o CrushFTP com foco na segurança.",
+    "Existe um prazo até dezembro de 2028 para migrar a partir da versão 11.",
+    "Contas e clientes SFTP mantêm-se compatíveis na nova versão."
+   ],
+   "title_original": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque oferece uma arquitetura mais segura para a transferência de ficheiros, garantindo a continuidade do serviço.",
+   "todo": "Planeie a migração para a nova versão utilizando o assistente oficial antes do fim do suporte às versões antigas."
+  },
+  {
+   "id": "b67296f0dd90eb41",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "published": "2026-12-03T09:29:48+00:00",
+   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "summary": "A empresa belga Aikido Security angariou 370 milhões de dólares numa nova ronda de financiamento, elevando a sua avaliação para 4 mil milhões de dólares. Este investimento surge menos de um ano após a empresa ter alcançado o estatuto de unicórnio com uma ronda anterior. A injeção de capital reflete o crescimento rápido da empresa no setor da cibersegurança. Este desenvolvimento demonstra o interesse contínuo dos investidores em ferramentas de segurança modernas.",
+   "image": null,
+   "points": [
+    "A Aikido Security angariou 370 milhões de dólares em financiamento.",
+    "A avaliação da empresa belga atingiu os 4 mil milhões de dólares.",
+    "O crescimento ocorre menos de um ano após alcançar o estatuto de unicórnio."
+   ],
+   "title_original": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia o forte investimento e valorização de mercado das empresas focadas em inovação em cibersegurança.",
+   "todo": ""
+  },
+  {
+   "id": "7e14d6521dac3e5b",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/uber-ja-permite-gravar-viagens-tvde-em-portugal-saiba-o-que-muda/",
+   "published": "2026-12-03T09:28:58+00:00",
+   "title": "Uber já permite gravar viagens TVDE em Portugal. Saiba o que muda!",
+   "summary": "A partir de 1 de dezembro, os motoristas de TVDE em Portugal passaram a poder gravar em vídeo as viagens realizadas com passageiros, de acordo com as recentes alterações legais. As gravações são estritamente visuais, não incluindo captação de áudio para proteger a privacidade. Os passageiros que não concordem com a gravação podem cancelar a viagem sem incorrer em penalizações. Esta medida resulta de novas regras aprovadas pelo Parlamento para o setor.",
+   "image": null,
+   "points": [
+    "Motoristas de TVDE em Portugal podem gravar vídeo das viagens.",
+    "As gravações não incluem áudio para respeitar a privacidade.",
+    "Passageiros podem recusar a gravação e cancelar sem penalização."
+   ],
+   "title_original": null,
+   "category": "Regulação",
    "translated": false,
-   "enriched": false,
-   "raw": "Our AI alert triage agents now close 12% of security operations center (SOC) cases without an analyst, and analysts clear another 16% with a single click. A case auto-closes only if it’s medium severity, has a benign verdict, carries 90% or higher AI confidence, is a common alert type, and has similarities to a case that an analyst already closed by hand. All five conditions must be met every time. Plus, auto-closed cases never count as history for later cases, so every auto-closure traces back to a human decision. In Part 1 of our series on Elastic’s agentic SOC , we covered how we took AI alert triage from 60% to 92% accuracy, and we explain the agents and case custom fields in more detail. In today’s post, we go through the confidence scale that we wrote into the agent prompt and the 30 days of accuracy data that set the 90% threshold. We also cover the Elasticsearch Query Language (ES|QL) Investigation Trail, which adds every query that an agent ran to the case comments, and the workflow condition that does the threshold check. Running Elastic Agent Builder in our own SOC as Customer Zero At Elastic, our internal SOC operates as Customer Zero, meaning that we’re the first and most demanding user of every feature we ship. We run the newest versions of Elastic Security and Elastic Agent Builder in our production environment, often before they reach general availability (GA), across a globally distributed fleet of laptops and servers, as well as cloud workloads. The workflows and agent configurations shown in this post reflect our setup as of version 9.5.5. How we set the AI confidence scale for alert triage An important part of the auto-closure step is making sure that the AI confidence guidance inside our L1 Investigation Agent was clear. If a medium-severity alert h"
+   "enriched": true,
+   "why": "Importa porque introduz novas regras de privacidade e segurança para motoristas e passageiros no setor dos TVDE.",
+   "todo": "Verifique as definições da aplicação e esteja atento aos avisos de gravação ao solicitar uma viagem TVDE."
   },
   {
    "id": "1d57e0dd38fe28fb",
@@ -343,14 +458,19 @@
    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
    "published": "2026-12-03T09:08:34+00:00",
    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "summary": "A Autoridade do Porto de Roterdão divulgou a ocorrência de uma violação de dados na sequência de um recente ciberataque. Os atacantes conseguiram obter acesso a informações de carácter pessoal pertencentes aos funcionários da instituição. O incidente foi tornado público pela própria entidade gestora do porto. As autoridades competentes estão a avaliar o impacto da intrusão.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Autoridade do Porto de Roterdão sofreu um ciberataque.",
+    "O incidente resultou numa violação de dados pessoais de colaboradores.",
+    "A entidade confirmou publicamente o acesso não autorizado."
+   ],
+   "title_original": "Port of Rotterdam Authority discloses data breach after cyberattack",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como infraestruturas críticas continuam a ser alvo de ataques que comprometem dados internos.",
+   "todo": "Reforce a monitorização de acessos e garanta controlos rigorosos sobre bases de dados com informações de colaboradores."
   },
   {
    "id": "f4fccf13d75fd26f",
@@ -383,14 +503,41 @@
    "link": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/",
    "published": "2026-12-03T09:00:00+00:00",
    "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
-   "summary": "The NSA urges national security system providers to accelerate their PQC plans",
+   "summary": "A Agência de Segurança Nacional dos Estados Unidos instou os fornecedores de sistemas de segurança nacional a acelerarem de imediato os seus planos de transição. O objetivo é adotar com urgência a criptografia pós-quântica para proteger dados governamentais e críticos. Esta recomendação sublinha a necessidade urgente de antecipar futuras ameaças computacionais. A transição é vista como indispensável para salvaguardar a segurança a longo prazo.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A NSA exige uma transição imediata para a criptografia pós-quântica.",
+    "O apelo dirige-se aos fornecedores de sistemas de segurança nacional.",
+    "A medida visa proteger infraestruturas contra futuras capacidades computacionais."
+   ],
+   "title_original": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The NSA urges national security system providers to accelerate their PQC plans"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque alerta para a urgência de preparar sistemas críticos contra futuras ameaças de computadores quânticos.",
+   "todo": "Inicie o planeamento estratégico para a adoção de algoritmos de criptografia resistentes a ataques quânticos."
+  },
+  {
+   "id": "b504084c2aeb5af3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "published": "2026-12-03T08:56:46+00:00",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "summary": "A empresa de inteligência artificial Perplexity foi alvo de um ataque sem sucesso conduzido por um agente autónomo baseado num modelo linguístico de grande escala. O ataque, ocorrido entre o final de outubro e o início de novembro de 2026, teve como meta roubar credenciais de serviços em nuvem e de IA. Para tentar iludir os sistemas, o agente malicioso utilizou contas descartáveis e proxies rotativos. Relatórios indicam que o mesmo tipo de agente autónomo conseguiu comprometer outras duas empresas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+   "points": [
+    "Um agente de IA autónomo atacou a infraestrutura da Perplexity.",
+    "O objetivo principal era o roubo de credenciais de nuvem e IA.",
+    "O atacante utilizou contas descartáveis e proxies para ocultar a atividade."
+   ],
+   "title_original": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra a utilização emergente de inteligência artificial autónoma por atacantes para realizar intrusões em empresas.",
+   "todo": "Implemente autenticação multifator robusta e monitorize comportamentos anómalos em acessos a serviços em nuvem."
   },
   {
    "id": "447922ab92181e05",
@@ -13653,140 +13800,6 @@
    "enriched": true,
    "why": "Mesmo serviços de segurança robustos podem ser alvo de ataques, reforçando a necessidade de vigilância constante.",
    "todo": "Mantenha o software sempre atualizado e ative a autenticação de dois fatores (2FA) em todas as contas críticas."
-  },
-  {
-   "id": "82568982e7fbcf68",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
-   "published": "2026-11-26T10:46:47+00:00",
-   "title": "905.672 carateres sob retângulos pretos: porque é que uma assinatura qualificada não valida uma exportação do RGPD",
-   "summary": "Uma exportação de dados ao abrigo do RGPD devidamente assinada continha mais de 900 mil carateres legíveis escondidos sob tarjas pretas. Este caso demonstrou que a existência de uma assinatura digital válida num documento PDF não serve para comprovar a eficácia de tarjas de anonimização ou a integridade total do conteúdo ocultado. A falha expõe os riscos de confiar apenas em assinaturas eletrónicas para garantir a proteção de dados sensíveis.",
-   "image": null,
-   "points": [
-    "Um documento de exportação do RGPD continha centenas de milhares de carateres ocultos de forma ineficaz.",
-    "As informações sensíveis continuavam legíveis por baixo de tarjas pretas.",
-    "Uma assinatura digital válida num PDF não garante a correta anonimização dos dados.",
-    "O caso demonstra falhas graves na validação de documentos confidenciais."
-   ],
-   "title_original": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
-   "category": "Regulação",
-   "translated": true,
-   "enriched": true,
-   "why": "Alerta para o facto de que assinar digitalmente um documento não assegura que os dados ocultados foram efetivamente eliminados.",
-   "todo": "Remova permanentemente os metadados e o texto subjacente ao mascarar dados sensíveis, em vez de aplicar apenas formas visuais por cima."
-  },
-  {
-   "id": "64d50fdadf543716",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/",
-   "published": "2026-11-26T10:30:00+00:00",
-   "title": "Home Office repreendido após falha do RGPD na fronteira",
-   "summary": "O ICO emitiu uma repreensão formal ao Home Office devido a falhas na integridade de dados que provocaram situações de angústia junto da fronteira. O incidente esteve relacionado com deficiências no tratamento de informação pessoal regulada pelo RGPD. Esta medida punitiva reforça a necessidade de rigor na gestão de dados por parte de entidades governamentais.",
-   "image": null,
-   "points": [
-    "O ICO repreendeu o Home Office britânico.",
-    "O motivo esteve associado a falhas de integridade de dados na fronteira.",
-    "A situação causou transtornos e angústia aos cidadãos afetados.",
-    "A infração violou as normas de proteção de dados do RGPD."
-   ],
-   "title_original": "Home Office Reprimanded After GDPR Failure at the Border",
-   "category": "Regulação",
-   "translated": true,
-   "enriched": true,
-   "why": "Sublinha que as entidades públicas estão sujeitas a sanções severas quando falham na proteção de dados dos cidadãos.",
-   "todo": "Audite regularmente os processos de tratamento de dados pessoais para garantir o cumprimento estrito das normas de privacidade."
-  },
-  {
-   "id": "2fb0ec0a35f100b4",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/maior-fuga-de-credenciais-base-de-dados-aberta-expos-2-mil-milhoes-de-acessos-e-sessoes/",
-   "published": "2026-11-26T10:05:00+00:00",
-   "title": "Fuga de credenciais? Base de dados aberta expôs 2 mil milhões de acessos e sessões",
-   "summary": "Uma base de dados pública sem encriptação nem palavra-passe expôs cerca de dois mil milhões de credenciais e dados de sessão de contas online. A descoberta foi anunciada por um investigador de cibersegurança num relatório publicado recentemente. Este enorme volume de dados colocou em risco a privacidade e a segurança de utilizadores em todo o mundo. O achado supera largamente outras fugas detetadas anteriormente.",
-   "image": null,
-   "points": [
-    "Uma base de dados pública continha dois mil milhões de acessos e sessões sem proteção.",
-    "A falha foi descoberta e reportada por um investigador de cibersegurança.",
-    "A exposição massiva ameaça a segurança das contas online afetadas."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Expor milhões de credenciais sem proteção facilita o acesso indevido a contas e sistemas por parte de atacantes.",
-   "todo": "Altere regularmente as suas palavras-passe e utilize a autenticação multifator (MFA) em todas as contas importantes."
-  },
-  {
-   "id": "9fef03c442c03373",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/",
-   "published": "2026-11-26T09:59:07+00:00",
-   "title": "Co-fundador de empresa de recuperação de dados acusado de lucrar com vítimas de ransomware",
-   "summary": "O co-fundador de uma empresa de recuperação de dados baseada na Florida foi acusado de pagar secretamente a gangues de ransomware enquanto garantia aos clientes que a sua empresa nunca o fazia. O cidadão colombiano foi detido em Las Vegas e enfrenta várias acusações de fraude eletrónica por um grande júri federal. Esta conduta ilícita explorava o desespero das vítimas afetadas por ataques de extorsão digital.",
-   "image": null,
-   "points": [
-    "Um responsável por empresa de recuperação pagava em segredo a grupos de ransomware.",
-    "O suspeito foi detido e acusado de fraude eletrónica por um júri federal.",
-    "A conduta enganava clientes que procuravam ajuda legítima para recuperar dados."
-   ],
-   "title_original": "Data recovery firm co-founder accused of cashing in on ransomware victims",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Alimenta o ecossistema do ransomware e defrauda empresas vulneráveis que confiam em serviços de recuperação.",
-   "todo": "Consulte organismos oficiais e especialistas certificados antes de negociar ou pagar resgates por dados bloqueados."
-  },
-  {
-   "id": "08c2500833e62b37",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204031/cyber-crime/1password-hacked-customer-names-and-emails-copied-vaults-untouched.html",
-   "published": "2026-11-26T09:42:47+00:00",
-   "title": "1Password Hacked: Customer Names and Emails Copied, Vaults Untouched",
-   "summary": "A empresa de segurança 1Password confirmou que um atacante comprometeu a conta de um colaborador no GitHub para aceder a sistemas internos. O incidente resultou na cópia de nomes e endereços de correio eletrónico de alguns clientes, embora os cofres de palavras-passe tenham permanecido seguros. O acesso não autorizado começou a ser investigado após a deteção de atividade suspeita no repositório corporativo. A empresa sublinha que os dados mestres e as chaves de encriptação dos utilizadores não foram afetados.",
-   "image": null,
-   "points": [
-    "Atacantes usaram a conta GitHub de um colaborador para aceder a sistemas internos da 1Password.",
-    "Foram copiados nomes e emails de um subconjunto de utilizadores.",
-    "Os cofres de palavras-passe e as chaves de encriptação mantiveram-se seguros."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como o comprometimento de uma única conta de colaborador pode expor dados administrativos de clientes.",
-   "todo": "Proteja contas de desenvolvimento com autenticação forte e reforce a monitorização de acessos a repositórios de código."
-  },
-  {
-   "id": "a0100a52ea63eb06",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/1password-github-account-backend/",
-   "published": "2026-11-26T09:32:00+00:00",
-   "title": "1Password alvo de intrusão no sistema central através de conta GitHub de colaborador comprometida",
-   "summary": "Um atacante conseguiu aceder a dados de clientes da 1Password utilizando a conta de GitHub de um colaborador. A plataforma confirmou o incidente, embora tenha assegurado que os cofres cifrados dos utilizadores não foram comprometidos. O ataque demonstra os riscos associados ao sequestro de contas internas de colaboradores por parte de cibercriminosos.",
-   "image": null,
-   "points": [
-    "Atacante comprometeu conta GitHub de um funcionário da 1Password.",
-    "Dados de clientes foram acedidos sem comprometer os cofres (vaults).",
-    "A intrusão ocorreu ao nível da infraestrutura de backend."
-   ],
-   "title_original": "1Password Hit by Backend Breach via Hijacked Employee GitHub Account",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que as contas de acesso interno de colaboradores continuam a ser um vetor crítico para comprometer plataformas de segurança.",
-   "todo": "Ative a autenticação multifator (MFA) resistente a phishing em todas as contas de desenvolvimento e controlo de versões."
   }
  ]
 }

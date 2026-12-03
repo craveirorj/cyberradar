@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T05:46:10.773001+00:00",
+ "updated": "2026-12-03T06:07:18.525091+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -138,13 +138,13 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -178,8 +178,8 @@
   },
   {
    "source": "Google Threat Intelligence",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/"
   },
   {
    "source": "Google Project Zero",
@@ -238,13 +238,13 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 14
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -310,13 +310,36 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 195,
-  "unenriched": 76,
+  "pending": 180,
+  "unenriched": 61,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "7713251e8a62058a",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "published": "2026-12-03T05:44:47+00:00",
+   "title": "Hackers ligados ao Irão intensificam ataques a sistemas de água e energia nos EUA e Reino Unido",
+   "summary": "Um grupo de ameaças apoiado pelo Estado iraniano, identificado como TGR-STA-1128, está a realizar uma campanha persistente contra sistemas de controlo industrial expostos à internet. Os ataques visam organizações dos setores da água, águas residuais e energia nos Estados Unidos e no Reino Unido. O grupo utiliza vários nomes, incluindo Cyber Av3ngers e GreenJuliett, para conduzir estas operações. O impacto direto é a ameaça à integridade de infraestruturas críticas essenciais para o funcionamento destas sociedades.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+   "points": [
+    "Grupo TGR-STA-1128 ligado ao Irão",
+    "Alvos: infraestruturas de água e energia",
+    "Ataques a sistemas de controlo industrial",
+    "Risco elevado para serviços essenciais"
+   ],
+   "title_original": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Ataques a sistemas de controlo industrial podem comprometer serviços públicos vitais e a segurança nacional.",
+   "todo": "Isolar sistemas de controlo industrial da internet pública e implementar autenticação robusta para acesso remoto."
+  },
   {
    "id": "0ba856e8574e74f0",
    "source": "Help Net Security",
@@ -13775,28 +13798,6 @@
    "enriched": true,
    "why": "A utilização descontrolada de IA por colaboradores aumenta a superfície de ataque e o risco de fuga de dados sensíveis.",
    "todo": "Implemente políticas de utilização aceitável e utilize soluções de segurança que permitam monitorizar e controlar o acesso a ferramentas de IA."
-  },
-  {
-   "id": "420627cd7e6f59c1",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "published": "2026-11-26T04:20:22+00:00",
-   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "summary": "A empresa de gestão de palavras-passe 1Password sofreu um incidente de segurança que comprometeu os seus sistemas internos e uma conta do GitHub. Os atacantes conseguiram aceder a informações de alguns clientes e roubar código-fonte após uma intrusão não autorizada. A empresa implementou medidas imediatas para conter a brecha e assegurou que os cofres de palavras-passe e outros dados sensíveis dos utilizadores não foram afetados. O impacto limitou-se ao acesso a sistemas de suporte e a dados limitados de clientes.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
-   "points": [
-    "A 1Password detetou uma intrusão em sistemas internos através de uma conta do GitHub.",
-    "Atacantes roubaram código-fonte e acederam a dados de alguns clientes.",
-    "Os cofres com as palavras-passe dos utilizadores não foram acedidos nem comprometidos."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Afeta um fornecedor crítico de gestão de credenciais e segurança digital.",
-   "todo": "Mantenha a monitorização das suas contas e ative sempre a autenticação multifator (MFA) em todos os serviços essenciais."
   }
  ]
 }

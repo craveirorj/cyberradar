@@ -101,8 +101,15 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
 .srcs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .srcs .chip{font-size:12px;padding:4px 10px}
 .srcs .chip.hidden{opacity:.4;text-decoration:line-through}
+.soc{display:flex;align-items:center;gap:8px}
+.soc a{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--muted);transition:transform .15s,color .15s,border-color .15s,box-shadow .15s}
+.soc a svg{width:18px;height:18px;fill:currentColor}
+.soc a:hover,.soc a:focus-visible{transform:translateY(-2px);color:var(--c,var(--accent));border-color:var(--c,var(--accent));box-shadow:0 6px 18px rgba(34,211,238,.15);outline:none}
+.soc.sm a{width:30px;height:30px}.soc.sm a svg{width:16px;height:16px}
+#socTop{margin:0 auto 0 18px}
+#socStrip{display:none;justify-content:center;padding:10px 0 0}
+@media(max-width:760px){#socTop{display:none}#socStrip{display:flex}}
 .foot{margin:40px 0 24px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted)}
-.foot .soc{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin-bottom:10px}
 .foot a{color:var(--muted);text-decoration:none}.foot a:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
@@ -111,12 +118,14 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
 <body>
 <canvas id="bg"></canvas>
 <div class="wrap">
+  <div class="soc" id="socStrip"></div>
   <header>
     <div class="top">
       <div class="logo">
         <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" stroke="#22d3ee" stroke-width="2" opacity=".5"/><circle cx="16" cy="16" r="7" stroke="#7c5cff" stroke-width="2" opacity=".8"/><path d="M16 16 L26 8" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" class="sweep"/><circle cx="16" cy="16" r="2" fill="#22d3ee"/></svg>
         <span>Cyber<b>Radar</b></span>
       </div>
+      <div class="soc" id="socTop"></div>
       <div class="live"><span class="dot" id="dot"></span><span id="upd">a carregar…</span>
         <button class="iconbtn" id="refresh" title="Atualizar agora">⟳</button>
         <button class="iconbtn" id="gear" title="Fontes e definições">⚙</button>
@@ -132,15 +141,8 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" style="display:none">Nada encontrado com estes filtros.</div>
   <footer class="foot">
-    <div class="soc">
-      <a href="https://www.instagram.com/cyberatlas.pt" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/cyberatlas.pt" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.youtube.com/@cyberatlas-pt" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.linkedin.com/company/cyberatlas-pt" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://wa.me/351964626388" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="mailto:geral@cyberatlas.pt">geral@cyberatlas.pt</a>
-    </div>
-    <div>© CyberAtlas · <a href="privacidade.html">Política de Privacidade</a></div>
+    <div class="soc sm" id="socFoot" style="justify-content:center;margin-bottom:10px"></div>
+    <div><a href="mailto:geral@cyberatlas.pt">geral@cyberatlas.pt</a> · © CyberAtlas · <a href="privacidade.html">Política de Privacidade</a></div>
   </footer>
 </div>
 
@@ -436,6 +438,19 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){closePost();$('#setModal').c
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 load(true);
+
+// ---- redes sociais da CyberAtlas (ícones)
+(()=>{
+const L=[
+['Instagram','https://www.instagram.com/cyberatlas.pt','#e1306c','<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.2 5.8a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/>'],
+['Facebook','https://www.facebook.com/cyberatlas.pt','#1877f2','<path d="M13.5 22v-8.2h2.8l.5-3.4h-3.3V8.3c0-1 .4-1.7 1.8-1.7h1.6V3.6A20 20 0 0 0 14.6 3.5c-2.5 0-4.2 1.5-4.2 4.3v2.6H7.6v3.4h2.8V22h3.1z"/>'],
+['YouTube','https://www.youtube.com/@cyberatlas-pt','#ff0033','<path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/>'],
+['LinkedIn','https://www.linkedin.com/company/cyberatlas-pt','#0a66c2','<path d="M4.5 3a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM3 8.5h3V21H3V8.5zm5.2 0H11v1.7c.5-.9 1.7-2 3.6-2 3.4 0 4.1 2.2 4.1 5.1V21h-3v-6.8c0-1.6 0-3.2-2-3.2s-2.5 1.500-2.5 3.100V21H8.200V8.500z"/>'],
+['WhatsApp','https://wa.me/351964626388','#25d366','<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.100 14.900l-.3-.2-2.900.8.8-2.800-.2-.3A8 8 0 0 1 12 4zm-3 3.800c-.2 0-.5.100-.7.400-.3.300-.9.900-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.800 2.200.8 2.600.7 3.100.6.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200l-.4-.2-1.600-.8c-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-1.700-.8-2.800-1.500-3.800-3.100-.1-.2 0-.4.100-.5l.5-.6.2-.4v-.4l-.7-1.800c-.2-.4-.4-.4-.6-.4z"/>']
+];
+const h=L.map(([n,u,c,d])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${n}" title="${n}" style="--c:${c}"><svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg></a>`).join('');
+for(const id of ['socTop','socStrip','socFoot']){const e=document.getElementById(id);if(e)e.innerHTML=h}
+})();
 </script>
 </body>
 </html>

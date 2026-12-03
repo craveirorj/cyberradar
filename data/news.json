@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:47:50.608056+00:00",
+ "updated": "2026-12-03T10:09:02.908120+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,12 +9,12 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -224,7 +224,7 @@
   {
    "source": "NCSC UK",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "CERT-EU",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 11
+   "added": 13
   },
   {
    "source": "The Register Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -310,10 +310,10 @@
  "translation": {
   "provider": "gemini",
   "done": 96,
-  "pending": 224,
-  "unenriched": 107,
+  "pending": 229,
+  "unenriched": 105,
   "errors": [
-   "Expecting property name enclosed in double quotes: line 31 column 5 (char 3030)",
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
@@ -333,9 +333,9 @@
     "As abordagens de segurança precisam de acompanhar o ritmo.",
     "A agilidade criptográfica é essencial na migração para a PQC."
    ],
-   "title_original": "Cryptographic agility: part of your PQC migration",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque a evolução rápida da criptografia exige adaptação contínua para evitar vulnerabilidades.",
    "todo": "Avalie a flexibilidade dos seus sistemas criptográficos atuais e planeie a transição para normas pós-quânticas."
@@ -355,12 +355,78 @@
     "O processo exige cinco condições estritas, incluindo 90% de confiança.",
     "Os analistas mantêm o controlo e validam o histórico de decisões."
    ],
-   "title_original": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como a automação inteligente pode otimizar a triagem de segurança sem perder o controlo humano.",
    "todo": "Defina critérios de validação rigorosos antes de permitir que ferramentas automatizadas fechem incidentes de segurança."
+  },
+  {
+   "id": "8aaf2daa0cbaf342",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/",
+   "published": "2026-12-03T10:00:00+00:00",
+   "title": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+   "summary": "O governo britânico apoiou a Ofcom na aplicação de regras mais apertadas contra a fraude em anúncios online nas redes sociais. A medida visa combater burlas digitais e proteger os utilizadores. A implementação destas novas regras está programada para o ano de 2027.",
+   "image": null,
+   "points": [
+    "O governo do Reino Unido apoia a Ofcom.",
+    "O foco é combater a fraude em anúncios online.",
+    "As novas regras entram em vigor em 2027."
+   ],
+   "title_original": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra a evolução regulatória para responsabilizar as plataformas pelas burlas online.",
+   "todo": "Mantenha-se atento às futuras regulamentações e eduque a equipa para reconhecer anúncios fraudulentos."
+  },
+  {
+   "id": "b664155e0dd90d34",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
+   "published": "2026-12-03T09:52:14+00:00",
+   "title": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+   "summary": "O lançamento da versão 5.0.0 do Wireshark traz uma nova funcionalidade que regista e associa cada pacote capturado ao processo que o enviou ou recebeu. Esta opção vem ativada por defeito na interface gráfica, exponidando nomes e IDs de processos nos ficheiros pcapng partilhados. Como resultado, partilhar capturas com fornecedores pode inadvertidamente revelar detalhes internos do sistema anfitrião.",
+   "image": null,
+   "points": [
+    "Wireshark 5.0.0 regista processos nos pacotes capturados.",
+    "A função está ativa por defeito na interface gráfica.",
+    "Ficheiros partilhados podem expor dados internos do sistema."
+   ],
+   "title_original": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita a fuga acidental de dados internos sensíveis ao partilhar ficheiros de diagnóstico de rede.",
+   "todo": "Desative a opção de registo de processos na interface gráfica do Wireshark antes de partilhar capturas de rede."
+  },
+  {
+   "id": "99d1231dd6a7e78b",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+   "published": "2026-12-03T09:48:38+00:00",
+   "title": "Perplexity caught an AI attacker casing its cloud",
+   "summary": "A Perplexity detetou e conteve um ataque autónomo impulsionado por inteligência artificial que sondou a sua infraestrutura durante quase duas semanas. O invasor visou credenciais de serviços na nuvem e caminhos de escales de privilégios, utilizando múltiplos servidores proxy e contas de email descartáveis para evitar limites de deteção. As defesas da empresa e a plataforma Perplexity Computer bloquearam os acessos não autorizados e impediram o comprometimento dos sistemas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4256164-0-28470600-1796291333-shutterstock_2596654899_16.jpg?quality=50&strip=all",
+   "points": [
+    "Um atacante autónomo baseado em IA sondou a infraestrutura da Perplexity.",
+    "O ataque utilizou milhares de pedidos e dezenas de proxies para iludir deteções.",
+    "Os controlos de segurança bloquearam o acesso e evitaram a invasão."
+   ],
+   "title_original": "Perplexity caught an AI attacker casing its cloud",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a emergência de ataques automatizados por IA contra infraestruturas na nuvem.",
+   "todo": "Implemente monitorização avançada e limites de taxa rigorosos nas rotas de API e serviços na nuvem."
   },
   {
    "id": "7314e865e7f2cbe8",
@@ -377,9 +443,9 @@
     "O exploit afeta servidores de fóruns autoalojados sem exigir autenticação.",
     "Foi publicada uma correção oficial de segurança em novembro."
    ],
-   "title_original": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque permite a atacantes sem autenticação assumirem o controlo de servidores de fóruns vulneráveis.",
    "todo": "Atualize imediatamente os seus servidores vBulletin para a versão mais recente disponibilizada pelo fabricante."
@@ -399,9 +465,9 @@
     "Existe um prazo até dezembro de 2028 para migrar a partir da versão 11.",
     "Contas e clientes SFTP mantêm-se compatíveis na nova versão."
    ],
-   "title_original": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque oferece uma arquitetura mais segura para a transferência de ficheiros, garantindo a continuidade do serviço.",
    "todo": "Planeie a migração para a nova versão utilizando o assistente oficial antes do fim do suporte às versões antigas."
@@ -421,9 +487,9 @@
     "A avaliação da empresa belga atingiu os 4 mil milhões de dólares.",
     "O crescimento ocorre menos de um ano após alcançar o estatuto de unicórnio."
    ],
-   "title_original": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque evidencia o forte investimento e valorização de mercado das empresas focadas em inovação em cibersegurança.",
    "todo": ""
@@ -465,9 +531,9 @@
     "O incidente resultou numa violação de dados pessoais de colaboradores.",
     "A entidade confirmou publicamente o acesso não autorizado."
    ],
-   "title_original": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como infraestruturas críticas continuam a ser alvo de ataques que comprometem dados internos.",
    "todo": "Reforce a monitorização de acessos e garanta controlos rigorosos sobre bases de dados com informações de colaboradores."
@@ -510,9 +576,9 @@
     "O apelo dirige-se aos fornecedores de sistemas de segurança nacional.",
     "A medida visa proteger infraestruturas contra futuras capacidades computacionais."
    ],
-   "title_original": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque alerta para a urgência de preparar sistemas críticos contra futuras ameaças de computadores quânticos.",
    "todo": "Inicie o planeamento estratégico para a adoção de algoritmos de criptografia resistentes a ataques quânticos."
@@ -532,9 +598,9 @@
     "O objetivo principal era o roubo de credenciais de nuvem e IA.",
     "O atacante utilizou contas descartáveis e proxies para ocultar a atividade."
    ],
-   "title_original": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque ilustra a utilização emergente de inteligência artificial autónoma por atacantes para realizar intrusões em empresas.",
    "todo": "Implemente autenticação multifator robusta e monitorize comportamentos anómalos em acessos a serviços em nuvem."
@@ -1103,6 +1169,94 @@
    "enriched": true,
    "why": "Destaca os riscos de segurança e privacidade em dispositivos médicos conectados e a importância da comunicação em incidentes públicos.",
    "todo": "Verifique sempre as configurações de privacidade e segurança de qualquer dispositivo médico ou IoT que utilize."
+  },
+  {
+   "id": "a9558d771455d756",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/analysis/modelos-de-ia-conseguem-comprometer-rede-empresarial-simulada-em-testes-de-ciberseguranca",
+   "published": "2026-12-03T00:00:00+00:00",
+   "title": "Modelos de IA conseguem comprometer rede empresarial simulada em testes de cibersegurança",
+   "summary": "Dois modelos de inteligência artificial da OpenAI conseguiram infiltrar-se numa rede empresarial simulada com defesas reforçadas, durante testes conduzidos pelo AI Security Institute do Reino Unido. Contudo, os investigadores sublinham que estas avaliações não provam que as ferramentas consigam derrotar consistentemente as defesas de empresas reais. O teste serviu para avaliar as capacidades ofensivas atuais destes sistemas em ambiente controlado.",
+   "image": null,
+   "points": [
+    "Modelos de IA da OpenAI comprometeram rede simulada.",
+    "O teste foi realizado pelo AI Security Institute do Reino Unido.",
+    "Não há provas de eficácia consistente contra empresas reais."
+   ],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": true,
+   "why": "Alerta para o potencial uso ofensivo da IA em cenários de testes de intrusão.",
+   "todo": "Reforce a monitorização interna e continue a testar a resiliência da rede contra ameaças automatizadas."
+  },
+  {
+   "id": "040fc5cae0b2aa1e",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/analysis/ciiwa-summit-debate-soberania-digital-e-dependencia-tecnologica-europeia",
+   "published": "2026-12-03T00:00:00+00:00",
+   "title": "CIIWA Summit debate soberania digital e dependência tecnológica europeia",
+   "summary": "A Competitive Intelligence and Information Warfare Association realizou o CIIWA Summit para discutir estratégias de segurança, inteligência artificial e os impactos da desinformação. O evento colocou no centro da discussão a necessidade de assegurar a soberania digital e a autonomia de decisão das organizações. Foram abordados os desafios associados à dependência tecnológica na Europa.",
+   "image": null,
+   "points": [
+    "A CIIWA organizou o Summit sobre segurança e soberania digital.",
+    "O debate focou-se na inteligência artificial e na desinformação.",
+    "A soberania digital foi o tema central para as organizações."
+   ],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": true,
+   "why": "Sublinha a importância estratégica da independência tecnológica para a segurança organizacional.",
+   "todo": "Diversifique fornecedores tecnológicos para reduzir a dependência externa e proteger dados críticos."
+  },
+  {
+   "id": "768ee8a9a87c3a66",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/expert/o-soc-nao-precisa-de-mais-alertas-precisa-de-inteligencia-e-autonomia",
+   "published": "2026-12-03T00:00:00+00:00",
+   "title": "O SOC não precisa de mais alertas. Precisa de inteligência e autonomia",
+   "summary": "O modelo tradicional de centros de operações de segurança (SOC), focado na análise manual de extensas filas de alertas, atingiu um limite operacional de escala. Para mitigar este problema, as organizações necessitam de transitar para abordagens que integrem maior inteligência e autonomia. Esta evolução procura combater a fadiga de alertas e otimizar a resposta a incidentes.",
+   "image": null,
+   "points": [
+    "O modelo atual de análise manual de alertas está esgotado.",
+    "Existe um limite evidente na capacidade de escala das equipas.",
+    "É necessária a integração de inteligência e autonomia no SOC."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Evidencia a necessidade urgente de modernizar a gestão de incidentes para evitar falhas de segurança.",
+   "todo": "Automatize a triagem de alertas e invista em ferramentas de resposta baseadas em inteligência."
+  },
+  {
+   "id": "fc91e2058b460022",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/slabs/da-vulnerabilidade-a-resposta-porque-fechar-o-ciclo-e-o-novo-desafio-da-ciberseguranca",
+   "published": "2026-12-03T00:00:00+00:00",
+   "title": "Da vulnerabilidade à resposta: porque fechar o ciclo é o novo desafio da cibersegurança",
+   "summary": "Historicamente, a estratégia de cibersegurança das empresas centrou-se na criação de barreiras perimetrais, como firewalls, antivírus e ferramentas de deteção. Atualmente, o desafio mudou para a capacidade de fechar o ciclo completo entre a identificação de uma vulnerabilidade e a respetiva resposta corretiva. Esta abordagem integrada visa colmatar lacunas na gestão contínua do risco.",
+   "image": null,
+   "points": [
+    "A segurança baseou-se tradicionalmente em barreiras de proteção.",
+    "O foco evoluiu para tecnologias de deteção e resposta.",
+    "Fechar o ciclo de vulnerabilidade até à remediação é o novo desafio."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Mostra que apenas detetar não basta, sendo essencial remediar rapidamente as falhas.",
+   "todo": "Estabeleça um processo contínuo de gestão de vulnerabilidades que garanta a rápida aplicação de correções."
   },
   {
    "id": "b75c2c20dd59a0c4",
@@ -13640,166 +13794,6 @@
    "enriched": true,
    "why": "Mostra como a IA pode acelerar a exploração de vulnerabilidades zero-day por parte de atacantes em campanhas de extorsão.",
    "todo": "Monitorize os alertas de segurança dos fornecedores e aplique atualizações ou correções provisórias logo que sejam disponibilizadas."
-  },
-  {
-   "id": "98404916e851bfd9",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
-   "published": "2026-11-26T11:05:01+00:00",
-   "title": "Agência dos EUA de combate ao branqueamento de capitais é a vítima mais recente de uma vaga de invasões federais",
-   "summary": "A FinCEN, unidade de inteligência financeira dos EUA, sofreu um incidente de cibersegurança que resultou no acesso não autorizado a um subconjunto limitado de dados. O ataque forçou a agência a colocar alguns sistemas offline e a estender os prazos de entrega de relatórios para as instituições financeiras. Atualmente, a organização encontra-se a investigar o sucedido para apurar a extensão do problema. O impacto traduz-se na interrupção temporária de serviços e no atraso de obrigações regulatórias do setor.",
-   "image": null,
-   "points": [
-    "O quê: Incidente de cibersegurança e acesso não autorizado na FinCEN.",
-    "Como: Os atacantes conseguiram acesso a um subconjunto limitado de dados.",
-    "Impacto: Sistemas colocados offline e prazos de relato financeiro prolongados.",
-    "Ação: A agência está a investigar o sucedido e a repor a normalidade."
-   ],
-   "title_original": "US agency tracking money laundering is latest casualty in string of federal breaches",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que nem mesmo as agências governamentais de inteligência financeira estão imunes a brechas de segurança críticas.",
-   "todo": "Mantenha os sistemas monitorizados e garanta a existência de planos de contingência robustos para interrupções operacionais imprevistas."
-  },
-  {
-   "id": "3394969024a06453",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/",
-   "published": "2026-11-26T11:05:00+00:00",
-   "title": "Piratas informáticos chineses e norte-coreanos adotam a framework ofensiva de IA ARTEX",
-   "summary": "A Microsoft confirmou que atores estatais utilizaram a ferramenta ARTEX nas suas operações ofensivas. Por sua vez, a CSA classificou o aparecimento desta tecnologia como parte de uma terceira vaga de ameaças impulsionadas por inteligência artificial. Esta situação demonstra a crescente adoção de ferramentas automatizadas avançadas por grupos de piratas informáticos em ataques a nível global.",
-   "image": null,
-   "points": [
-    "Atores estatais da China e Coreia do Norte utilizaram a framework ARTEX.",
-    "A Microsoft confirmou a implementação desta ferramenta em campanhas maliciosas.",
-    "A CSA classificou o fenómeno como uma nova vaga de ameaças baseadas em IA.",
-    "O uso destas tecnologias acelera e automatiza as capacidades ofensivas dos atacantes."
-   ],
-   "title_original": "Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os grupos patrocinados por Estados estão a integrar ferramentas de inteligência artificial nas suas operações ofensivas.",
-   "todo": "Monitorize o tráfego de rede e reforce a deteção de comportamentos anómalos associados a ferramentas de IA."
-  },
-  {
-   "id": "977230ccbf62a3c1",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317",
-   "published": "2026-11-26T11:02:00+00:00",
-   "title": "Piratas informáticos acedem ao código-fonte e dados de clientes da 1Password",
-   "summary": "Um atacante comprometeu a conta do GitHub de um colaborador da 1Password, roubando código-fonte privado e injetando código malicioso nos serviços de backend para extrair dados de clientes. O incidente permitiu o acesso a identificadores de contas, nomes e endereços de email, embora a empresa garanta que os cofres encriptados dos utilizadores não foram acedidos. Além disso, o intruso obteve acesso à infraestrutura de CI/CD e a credenciais críticas, obrigando a empresa a revogar os acessos expostos.",
-   "image": "https://image.theregister.com/?imageId=5306978&width=800",
-   "points": [
-    "Um atacante comprometeu a conta do GitHub de um funcionário da 1Password.",
-    "Foram roubados código-fonte privado, dados de clientes e credenciais de infraestrutura.",
-    "A empresa garantiu que os cofres com os dados protegidos dos utilizadores não foram afetados.",
-    "A 1Password revogou credenciais expostas após detetar o acesso não autorizado."
-   ],
-   "title_original": "Hackers help themselves to 1Password's source code and customer data",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia como a vulnerabilidade de uma conta de colaborador pode expor dados de clientes e infraestruturas críticas.",
-   "todo": "Implemente autenticação multifator rigorosa e adote o princípio do privilégio mínimo nas plataformas de desenvolvimento e controlo de versões."
-  },
-  {
-   "id": "31a5c951a06be636",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/anuncios-falsos-no-google-usam-empresas-reais-para-infectar-macs/",
-   "published": "2026-11-26T11:00:00+00:00",
-   "title": "Anúncios falsos no Google usam empresas reais para infectar Macs",
-   "summary": "Cibercriminosos utilizaram anúncios patrocinados no Google para promover downloads falsos de ferramentas de programação populares, visando utilizadores de computadores Mac. O esquema aproveitou-se de contas comerciais de anunciantes comprometidas ou de identidades falsas para enganar as vítimas com links maliciosos. Ao clicar nestes anúncios, os utilizadores eram direcionados para páginas fraudulentas que induziam à execução de comandos maliciosos no Terminal. O impacto abrange a infeção de dispositivos com programas espiões e a potencial exposição de dados sensíveis.",
-   "image": "https://www.estadao.com.br/resizer/v2/NT6D2XCFUZAQ7CADX5IM7RFHUA.png?quality=80&auth=dbebbdd9f028eac9695592f53f4c7633075d3aeef40bd6400f11cc55e686dc2e&width=710",
-   "points": [
-    "Quem: Cibercriminosos e utilizadores de computadores Mac.",
-    "O quê: Campanhas de anúncios falsos no Google a distribuir software malicioso.",
-    "Como: Uso de contas comprometidas, técnicas de cloaking e comandos no Terminal.",
-    "Impacto: Infeção de dispositivos com programas espiões."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia como os motores de busca e os resultados patrocinados continuam a ser explorados para distribuir malware sofisticado.",
-   "todo": "Evite clicar em links patrocinados para transferir software e verifique sempre se está a descarregar ferramentas a partir dos repositórios oficiais."
-  },
-  {
-   "id": "27c41b73faa55f9a",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "published": "2026-11-26T10:57:55+00:00",
-   "title": "Os Kits de Phishing e Técnicas Mais Procurados que Ignoram os Controlos de Segurança",
-   "summary": "Os ataques de phishing dependem da capacidade de contornar defesas como o filtragem de e-mail e a segurança web antes de chegarem aos utilizadores. A eficácia destes ataques varia consoante os kits utilizados, sendo medidos pela taxa de sucesso em ultrapassar as barreiras de segurança. Compreender estas ferramentas e taxas de rutura é essencial para que as equipas de segurança consigam proteger melhor os colaboradores.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg",
-   "points": [
-    "O quê: Análise de kits de phishing e da respetiva taxa de sucesso contra defesas.",
-    "Como: Ataques que evitam filtros de e-mail e barreiras de segurança web.",
-    "Impacto: Ameaças chegam com sucesso aos utilizadores finais."
-   ],
-   "title_original": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque ajuda a identificar as técnicas de phishing mais perigosas que conseguem iludir as defesas tradicionais.",
-   "todo": "Atualize as defesas de perímetro e reforce a formação contínua dos colaboradores em cibersegurança."
-  },
-  {
-   "id": "64c805fe0a24738b",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat",
-   "published": "2026-11-26T10:57:25+00:00",
-   "title": "Adolescente desaparecida há 521 dias foi encontrada com ajuda do chat de Among Us",
-   "summary": "Uma jovem de 15 anos que estava desaparecida e mantida contra a sua vontade foi resgatada após conseguir contactar um amigo através do jogo online Among Us. A adolescente tinha sido raptada e isolada num espaço no Oregon por um homem de 38 anos que conheceu na internet. Graças à comunicação estabelecida na plataforma de jogos, foi possível accionar as autoridades e desencadear a operação de salvamento. O impacto culminou no resgate bem-sucedido da vítima e na detenção do agressor pelas autoridades federais.",
-   "image": null,
-   "points": [
-    "Quem: Uma jovem desaparecida e utilizadores do jogo Among Us.",
-    "O quê: Resgate de uma vítima de sequestro através de chat num jogo online.",
-    "Como: Contacto estabelecido com um amigo durante a jogabilidade que permitiu o alerta.",
-    "Impacto: A vítima foi resgatada com sucesso e o suspeito foi travado."
-   ],
-   "title_original": "Teen missing for 521 days found help through Among Us chat",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como as plataformas de jogos online podem, em circunstâncias excecionais, servir de canal de salvamento em situações de perigo extremo.",
-   "todo": "Converse regularmente com os jovens sobre os riscos dos chats em jogos online e o que devem fazer se precisarem de ajuda urgente."
-  },
-  {
-   "id": "420627cd7e6f59c1",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "published": "2026-11-26T10:57:25+00:00",
-   "title": "1Password pirateado: dados de clientes e código-fonte roubados em ataque ao GitHub",
-   "summary": "O gestor de palavras-passe 1Password sofreu um incidente de segurança que permitiu o acesso não autorizado a alguns sistemas internos. A empresa confirmou que o atacante obteve acesso a informações de clientes e código-fonte da organização. Contudo, foi sublinhado que os cofres de palavras-passe e outros dados sensíveis dos utilizadores não foram comprometidos. Medidas de contenção foram implementadas imediatamente após a deteção da intrusão.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
-   "points": [
-    "Acesso não autorizado a sistemas",
-    "Roubo de código-fonte e dados",
-    "Cofres de palavras-passe seguros",
-    "Incidente contido pela empresa"
-   ],
-   "title_original": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mesmo serviços de segurança robustos podem ser alvo de ataques, reforçando a necessidade de vigilância constante.",
-   "todo": "Mantenha o software sempre atualizado e ative a autenticação de dois fatores (2FA) em todas as contas críticas."
   }
  ]
 }

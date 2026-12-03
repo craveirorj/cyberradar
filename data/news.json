@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:06:44.768955+00:00",
+ "updated": "2026-12-03T03:26:22.110805+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -139,12 +139,12 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 3
+   "added": 4
   },
   {
    "source": "Microsoft MSRC",
@@ -310,13 +310,57 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 189,
-  "unenriched": 73,
+  "pending": 193,
+  "unenriched": 77,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "667fa7253ffc5db1",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33546",
+   "published": "2026-12-03T03:17:01+00:00",
+   "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+   "summary": "Este diário de convidado foi redigido por Trevor Renner, um estagiário da ISC integrado no programa BACS da SANS.edu. O texto aborda a identificação de potenciais impressões digitais de honeypots através de análises de sondas em consolas de comandos (shell). A análise fornece contexto técnico sobre a forma como estas armadilhas de cibersegurança podem ser detetadas na perspetiva de um investigador em formação. O impacto reside na compreensão acrescida dos mecanismos de deteção de honeypots por parte de analistas e profissionais de segurança.",
+   "image": null,
+   "points": [
+    "Autor: Trevor Renner, estagiário da ISC (SANS.edu BACS).",
+    "O quê: Análise de sondas de shell que expõem impressões digitais de honeypots.",
+    "Impacto: Melhoria no conhecimento sobre deteção e comportamento de honeypots."
+   ],
+   "title_original": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a compreender como os atacantes ou investigadores identificam honeypots na rede.",
+   "todo": ""
+  },
+  {
+   "id": "f5564ed99065f507",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
+   "published": "2026-12-03T03:05:09+00:00",
+   "title": "Daixin starts to leak data from Florida hospice and home health care network breach",
+   "summary": "O grupo de ransomware Daixin adicionou as entidades Trustbridge e Empath Health ao seu site de fugas de informação a 16 de novembro. Juntas, estas organizações constituem a maior rede de cuidados paliativos e de saúde domiciliária sem fins lucrativos da Florida. O grupo publicou dados exfiltrados destas entidades, que prestam diversos serviços de apoio médico, social e de demência na região. O impacto consiste na potencial divulgação pública de dados sensíveis de doentes e da própria organização de saúde.",
+   "image": null,
+   "points": [
+    "Quem: Grupo de ransomware Daixin, Trustbridge e Empath Health.",
+    "O quê: Vazamento de dados após violação da maior rede de cuidados paliativos da Florida.",
+    "Impacto: Exposição pública de dados sensíveis de uma organização de saúde sem fins lucrativos."
+   ],
+   "title_original": "Daixin starts to leak data from Florida hospice and home health care network breach",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como o setor da saúde continua a ser um alvo prioritário de grupos de ransomware.",
+   "todo": "Reforçar a segurança dos backups e implementar autenticação multifator rigorosa para mitigar ataques de ransomware."
+  },
   {
    "id": "8236f5eb74b094df",
    "source": "CrowdStrike Blog",
@@ -338,6 +382,29 @@
    "enriched": true,
    "why": "Permite mitigar exposições críticas em servidores web antes de serem exploradas.",
    "todo": "Implemente as diretrizes de deteção da CrowdStrike e mantenha os componentes NGINX atualizados."
+  },
+  {
+   "id": "63a9d84153c98879",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+   "published": "2026-12-03T02:34:26+00:00",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "summary": "A Microsoft Threat Intelligence investigou, a partir de 9 de novembro de 2026, um ataque à cadeia de fornecimento de software que afetou as aplicações Q-Dir e DesktopOK da SoftwareOK. Os atacantes comprometeram os instaladores oficiais e atualizadores destas ferramentas legítimas para descarregar silenciosamente o DeviceSync, um RAT em Python focado na descoberta de sistemas e ferramentas de IA. Adicionalmente, foi instalado um backdoor nativo nalguns dispositivos para manter o acesso persistente. O impacto afeta os utilizadores que descarregaram atualizações oficiais nestes canais comprometidos.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-1-1024x576.webp",
+   "points": [
+    "Quem: Microsoft Threat Intelligence e criadores de SoftwareOK.",
+    "O quê: Comprometimento de instaladores legítimos para instalar um RAT em Python e um backdoor.",
+    "Como: Alteração de canais de atualização oficiais para injetar payload malicioso durante a instalação padrão.",
+    "Impacto: Injsseção de sistemas e roubo de dados em utilizadores de utilitários como Q-Dir e DesktopOK."
+   ],
+   "title_original": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia os riscos graves dos ataques à cadeia de fornecimento de software em utilitários populares.",
+   "todo": "Remover pacotes afetados, isolar dispositivos comprometidos, eliminar mecanismos de persistência e substituir os instaladores corrompidos."
   },
   {
    "id": "4009f383d57b14a4",
@@ -13731,72 +13798,6 @@
    "enriched": true,
    "why": "Ilustra como ameaças híbridas e falhas de visibilidade em ferramentas de IA colocam dados empresariais em risco.",
    "todo": "Reveja as permissões de partilha de documentos antigos em ferramentas de IA e produtividade para evitar exposições acidentais."
-  },
-  {
-   "id": "c0ff4a7ff77afe9e",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-   "published": "2026-11-26T00:00:00+00:00",
-   "title": "Plano de Ação Nacional de Cibersegurança do Reino Unido adiado para dezembro",
-   "summary": "As autoridades britânicas adiaram a publicação do seu esperado Plano de Ação Nacional de Cibersegurança, inicialmente prevista para meados de novembro. O documento estratégico, desenhado para defender a economia do país contra hackers estatais e criminosos, tem agora lançamento apontado para 9 de dezembro. O atraso retarda as diretrizes oficiais para o reforço da resiliência económica.",
-   "image": "https://cms.therecord.media/uploads/westminster_alexander_martin_the_record_133745e9ba.jpg",
-   "points": [
-    "O governo do Reino Unido adiou a publicação do plano de cibersegurança.",
-    "O documento visa defender a economia contra ataques estatais e criminosos.",
-    "A nova data prevista para o lançamento é 9 de dezembro."
-   ],
-   "title_original": "UK’s long-awaited National Cyber Action Plan delayed until December",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Reflete os desafios governamentais na preparação de estratégias abrangentes de defesa económica contra cibercrime.",
-   "todo": ""
-  },
-  {
-   "id": "8c94cafaa19ea4c5",
-   "source": "IT Security",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://www.itsecurity.pt/news/threats/microsoft-declara-code-red-apos-falha-global",
-   "published": "2026-11-26T00:00:00+00:00",
-   "title": "Microsoft declara Code Red após falha global",
-   "summary": "A Microsoft elevou o seu nível de alerta interno para o grau máximo, conhecido como Code Red, na sequência de uma interrupção nos serviços do Microsoft 365. Com esta medida, a empresa pretende otimizar os seus processos para conseguir reduzir o tempo de recuperação perante futuras falhas globais. O objetivo fixado é garantir que a normalização ocorra em menos de uma hora.",
-   "image": null,
-   "points": [
-    "A Microsoft ativou o nível máximo de prioridade interna (Code Red).",
-    "A decisão decorre da interrupção recente nos serviços do Microsoft 365.",
-    "A empresa quer baixar o tempo de recuperação de falhas globais para menos de uma hora."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque evidencia a vulnerabilidade de plataformas em nuvem amplamente utilizadas e as medidas de resposta da tecnológica.",
-   "todo": "Mantenha planos de continuidade de negócio atualizados para mitigar o impacto de falhas repentinas em serviços de colaboração na nuvem."
-  },
-  {
-   "id": "dcbb00e142313166",
-   "source": "IT Security",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://www.itsecurity.pt/news/threats/cncs-alerta-para-falhas-no-drupal-e-apache-roller",
-   "published": "2026-11-26T00:00:00+00:00",
-   "title": "CNCS alerta para falhas no Drupal e Apache Roller",
-   "summary": "O Centro Nacional de Cibersegurança (CNCS) emitiu um alerta devido a duas vulnerabilidades críticas que afetam o Drupal e o Apache Roller. Estas falhas permitem que atacantes comprometam servidores e sites sem necessidade de autenticação prévia. Perante indícios de exploração ativa no terreno, a entidade recomenda a aplicação urgente de atualizações de segurança.",
-   "image": null,
-   "points": [
-    "O CNCS alertou para vulnerabilidades em servidores Drupal e Apache Roller.",
-    "As falhas permitem o compromisso de sites sem exigir autenticação.",
-    "Existem registos de exploração ativa destas vulnerabilidades."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque explora sistemas de gestão de conteúdos e aplicações web comuns, permitindo acesso total a atacantes.",
-   "todo": "Atualize de imediato os softwares afetados para as versões mais recentes disponibilizadas pelos fabricantes."
   }
  ]
 }

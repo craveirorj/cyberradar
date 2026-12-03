@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:07:07.965361+00:00",
+ "updated": "2026-12-03T09:24:53.431906+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 26
+   "added": 25
   },
   {
    "source": "SecurityWeek",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 6
+   "added": 7
   },
   {
    "source": "Rapid7",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -309,12 +309,49 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 193,
-  "unenriched": 76,
-  "errors": []
+  "done": 0,
+  "pending": 313,
+  "unenriched": 196,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "1c8534d0a57faa89",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
+   "published": "2026-12-03T10:17:36+00:00",
+   "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+   "summary": "The post breaks down our AI alert triage accuracy at every confidence level and includes the ES|QL query that produced it, ready to run against your own cases.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9fefb29d6eec9df2/6b0ff0649759baec9070e99c/image5.png",
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Our AI alert triage agents now close 12% of security operations center (SOC) cases without an analyst, and analysts clear another 16% with a single click. A case auto-closes only if it’s medium severity, has a benign verdict, carries 90% or higher AI confidence, is a common alert type, and has similarities to a case that an analyst already closed by hand. All five conditions must be met every time. Plus, auto-closed cases never count as history for later cases, so every auto-closure traces back to a human decision. In Part 1 of our series on Elastic’s agentic SOC , we covered how we took AI alert triage from 60% to 92% accuracy, and we explain the agents and case custom fields in more detail. In today’s post, we go through the confidence scale that we wrote into the agent prompt and the 30 days of accuracy data that set the 90% threshold. We also cover the Elasticsearch Query Language (ES|QL) Investigation Trail, which adds every query that an agent ran to the case comments, and the workflow condition that does the threshold check. Running Elastic Agent Builder in our own SOC as Customer Zero At Elastic, our internal SOC operates as Customer Zero, meaning that we’re the first and most demanding user of every feature we ship. We run the newest versions of Elastic Security and Elastic Agent Builder in our production environment, often before they reach general availability (GA), across a globally distributed fleet of laptops and servers, as well as cloud workloads. The workflows and agent configurations shown in this post reflect our setup as of version 9.5.5. How we set the AI confidence scale for alert triage An important part of the auto-closure step is making sure that the AI confidence guidance inside our L1 Investigation Agent was clear. If a medium-severity alert h"
+  },
+  {
+   "id": "1d57e0dd38fe28fb",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "published": "2026-12-03T09:08:34+00:00",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]"
+  },
   {
    "id": "f4fccf13d75fd26f",
    "source": "Dark Reading",
@@ -337,6 +374,23 @@
    "enriched": true,
    "why": "Mostra como a incerteza e ameaças baseadas em IA podem desestabilizar o setor financeiro de um país.",
    "todo": "Reforçar a monitorização de ameaças avançadas e estabelecer canais de comunicação transparentes para incidentes."
+  },
+  {
+   "id": "2718ac42750b97ca",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/",
+   "published": "2026-12-03T09:00:00+00:00",
+   "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
+   "summary": "The NSA urges national security system providers to accelerate their PQC plans",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "The NSA urges national security system providers to accelerate their PQC plans"
   },
   {
    "id": "447922ab92181e05",
@@ -13733,73 +13787,6 @@
    "enriched": true,
    "why": "Mostra que as contas de acesso interno de colaboradores continuam a ser um vetor crítico para comprometer plataformas de segurança.",
    "todo": "Ative a autenticação multifator (MFA) resistente a phishing em todas as contas de desenvolvimento e controlo de versões."
-  },
-  {
-   "id": "76edafc19f9cbb7b",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-   "published": "2026-11-26T09:30:00+00:00",
-   "title": "Governo britânico avançou com sistema de fronteiras sem correção funcional para dados incorretos",
-   "summary": "O Gabinete do Comissário de Informação do Reino Unido repreendeu o Ministério do Interior britânico por lançar o sistema de fronteiras Helios sem uma forma eficaz de corrigir dados pessoais inexatos. A falha corre o risco de resultar em detenções erróneas de cidadãos para verificações adicionais nas fronteiras, gerando preocupações de conformidade. A plataforma entrou em funcionamento apesar de os operadores não conseguirem alterar registos incorretos em tempo real.",
-   "image": "https://image.theregister.com/?imageId=252762&width=800",
-   "points": [
-    "O ICO repreendeu o Ministério do Interior do Reino Unido.",
-    "O sistema de fronteiras Helios foi lançado sem correção de dados funcional.",
-    "Funcionários operacionais não conseguiam alterar registos erróneos em tempo real.",
-    "A falha expõe pessoas ao risco de detenções incorretas."
-   ],
-   "title_original": "UK Home Office waved through border system without a working fix for bad data",
-   "category": "Regulação",
-   "translated": true,
-   "enriched": true,
-   "why": "Sublinha os perigos de implementar sistemas críticos de tratamento de dados públicos sem mecanismos adequados de correção e salvaguarda.",
-   "todo": "Garanta que qualquer novo sistema de dados inclua mecanismos validados para auditoria, correção e tratamento de erros antes da sua implementação."
-  },
-  {
-   "id": "3759815b9ec056fd",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/black-friday-psp-deixa-alerta-sobre-burlas-nas-compras-online-saiba-como-se-proteger/",
-   "published": "2026-11-26T09:30:00+00:00",
-   "title": "Black Friday: PSP deixa alerta sobre burlas nas compras online. Saiba como se proteger",
-   "summary": "A Polícia de Segurança Pública emitiu recomendações para prevenir burlas nas compras online durante a época da Black Friday. As autoridades aconselham os consumidores a desconfiarem de preços anormalmente baixos face aos valores habituais de mercado. Qualquer suspeita de fraude deve ser imediatamente comunicada à polícia, independentemente do valor do prejuízo financeiro. O objetivo é mitigar o impacto dos esquemas fraudulentos típicos desta altura comercial.",
-   "image": null,
-   "points": [
-    "A PSP alertou para o aumento de esquemas fraudulentos nas compras online na Black Friday.",
-    "Recomenda-se desconfiança perante descontos excessivos ou preços muito abaixo do mercado.",
-    "As autoridades pedem a denúncia imediata de qualquer suspeita de burla."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Ajuda os consumidores a evitarem perdas financeiras em campanhas de grandes descontos.",
-   "todo": "Compre apenas em sites de confiança e desconfie de propostas com preços demasiado baixos para serem verdade."
-  },
-  {
-   "id": "ecfd160b2eed585b",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
-   "published": "2026-11-26T09:28:59+00:00",
-   "title": "Piratas informáticos usaram criador de sites de IA da Hugging Face para criar páginas falsas de início de sessão da Microsoft",
-   "summary": "Investigadores descobriram dezenas de páginas de phishing alojadas na plataforma Hugging Face Spaces, muitas construídas com recurso à aplicação de IA DeepSite. Os sites fraudulentos imitavam marcas conhecidas, incluindo a Microsoft e o PayPal, para enganar os utilizadores. Este uso malicioso evidencia como ferramentas legítimas de inteligência artificial podem ser reaproveitadas por cibercriminosos.",
-   "image": null,
-   "points": [
-    "Foram encontradas 42 páginas de phishing em Hugging Face Spaces.",
-    "29 páginas foram criadas com a aplicação de IA DeepSite.",
-    "Os ataques impersonaram marcas como Microsoft e PayPal."
-   ],
-   "title_original": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Ilustra como os atacantes exploram ferramentas de IA acessíveis ao público para automatizar e acelerar campanhas de phishing.",
-   "todo": "Eduque os colaboradores para verificarem rigorosamente os URLs de autenticação antes de introduzirem credenciais corporativas."
   }
  ]
 }

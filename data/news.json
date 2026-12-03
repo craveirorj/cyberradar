@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:50:38.578546+00:00",
+ "updated": "2026-12-03T17:06:58.404113+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 8
+   "added": 7
   },
   {
    "source": "BleepingComputer",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "CSO Online",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 12
+   "added": 11
   },
   {
    "source": "Ars Technica Security",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 19
+   "added": 17
   },
   {
    "source": "Help Net Security",
@@ -264,12 +264,12 @@
   {
    "source": "Graham Cluley",
    "ok": true,
-   "added": 6
+   "added": 5
   },
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,14 +309,59 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 108,
-  "pending": 196,
-  "unenriched": 82,
+  "done": 24,
+  "pending": 275,
+  "unenriched": 162,
   "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "741f2fcbf5c6852b",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
+   "published": "2026-12-03T17:00:00+00:00",
+   "title": "Lunex Stealer Alvo da Hotelaria Europeia com Nova Cadeia de Scripts",
+   "summary": "A empresa ThreatDown descobriu uma campanha maliciosa que visa o setor hoteleiro na Europa utilizando o infostealer Lunex Stealer. Os atacantes estão a substituir instaladores MSI legítimos por uma cadeia complexa de cinco etapas para infetar os sistemas. Esta estratégia permite aos cibercriminosos contornar as defesas tradicionais e comprometer os computadores das vítimas com maior eficácia. O impacto traduz-se no roubo de dados sensíveis e credenciais de utilizadores na indústria do turismo.",
+   "image": null,
+   "points": [
+    "O Lunex Stealer visa o setor da hotelaria na Europa.",
+    "Atacantes substituem instaladores MSI por uma cadeia de cinco scripts.",
+    "A ameaça foi descoberta e divulgada pela ThreatDown."
+   ],
+   "title_original": "Lunex Stealer Targets European Hospitality With New Script Chain",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ameaças direcionadas utilizam novos vetores de engenharia social para contornar defesas em setores específicos.",
+   "todo": "Verifique a autenticidade dos instaladores de software e reforce a monitorização dos terminais contra executáveis desconhecidos."
+  },
+  {
+   "id": "bc8757e404d2053e",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "published": "2026-12-03T16:51:28+00:00",
+   "title": "Foxconn Confirma Pirataria de Servidores em Meio a Tentativa de Extorsão de 15 Milhões de Dólares",
+   "summary": "O grupo de ransomware WhiteArmor afirmou ter roubado registos de funcionários e de recrutamento da empresa Foxconn. Em resposta, a gigante tecnológica confirmou a ocorrência do ataque informático aos seus servidores. Os criminosos estão a exigir um resgate avultado de 15 milhões de dólares para não divulgarem a informação. O incidente expõe dados internos e demonstra a pressão contínua que o ransomware exerce sobre grandes cadeias de abastecimento.",
+   "image": null,
+   "points": [
+    "O grupo WhiteArmor assumiu a autoria do roubo de dados na Foxconn.",
+    "Foram roubados registos de recrutamento e de funcionários.",
+    "Os atacantes exigem um resgate de 15 milhões de dólares."
+   ],
+   "title_original": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra o risco financeiro e reputacional extremo associado a ataques de extorsão em grandes corporações industriais.",
+   "todo": "Implemente cópias de segurança offline e isoladas, e reforce os controlos de acesso aos servidores críticos."
+  },
   {
    "id": "d464b8d10a57c40d",
    "source": "HackRead",
@@ -542,6 +587,28 @@
    "todo": "Aplique a correção correspondente no Operations Agent para a versão segura mais recente."
   },
   {
+   "id": "91e9a15e3c67a759",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+   "published": "2026-12-03T15:47:02+00:00",
+   "title": "Reino Unido vai decretar proibição de pagamentos de resgates para o setor público e infraestruturas críticas",
+   "summary": "O governo britânico decidiu avançar com uma proibição legal para o pagamento de resgates por parte de entidades públicas e operadores de infraestruturas críticas. Paralelamente, a nova legislação vai obrigar as empresas de média e grande dimensão a reportarem obrigatoriamente os ataques cibernéticos que sofram. Com estas medidas, as autoridades pretendem cortar o financiamento aos cibercriminosos e aumentar a transparência no combate ao ransomware. A iniciativa visa proteger os serviços essenciais da pressão direta exercida pelos grupos criminosos.",
+   "image": "https://imgproxy.divecdn.com/3tytE4F2Hg2jaguKL8Tm123QQLI2Ge8VON9kfxpfMic/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BQkdfSlNfYWRqdXN0ZWRfLV8xLmpwZWc=.webp",
+   "points": [
+    "O governo do Reino Unido proíbe pagamentos de resgates no setor público e infraestruturas críticas.",
+    "Grandes e médias empresas passam a ter obrigatoriedade legal de reportar ataques.",
+    "A medida visa cortar fontes de financiamento do cibercrime."
+   ],
+   "title_original": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Reflete a tendência regulatória global de penalizar o pagamento de resgates para desencorajar o cibercrime organizado.",
+   "todo": "Estabeleça planos de resposta a incidentes robustos que priorizem a recuperação sem recurso ao pagamento de resgates."
+  },
+  {
    "id": "83a90eff1cbad6b0",
    "source": "Graham Cluley",
    "region": "EU",
@@ -608,6 +675,28 @@
    "enriched": true,
    "why": "Ajuda as empresas a antecipar tendências de risco associadas ao uso de inteligência artificial e novas táticas de ataque.",
    "todo": ""
+  },
+  {
+   "id": "85d4829df298a815",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/",
+   "published": "2026-12-03T15:19:01+00:00",
+   "title": "Peritos em cibersegurança apelam à calma enquanto avisos governamentais sobre encriptação geram confusão",
+   "summary": "Avisos recentes emitidos pelo governo sobre a encriptação provocaram dúvidas e confusão junto do tecido empresarial. Peritos na matéria vieram público esclarecer que não existe qualquer evidência de que a inteligência artificial tenha conseguido quebrar os sistemas modernos de cifra. Contudo, os especialistas recomendam que as organizações continuem a atualizar-se rapidamente para novos algoritmos. O objetivo é mitigar vulnerabilidades futuras perante a evolução contínua das capacidades tecnológicas.",
+   "image": "https://imgproxy.divecdn.com/EtpiLUdaLumxbuI6TWrFsO9E1R0Yw4-m2dJbW2HiJHg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTgyMjI2NDUxLmpwZw==.webp",
+   "points": [
+    "Avisos governamentais sobre encriptação geraram confusão nas empresas.",
+    "Não há provas de que a IA tenha quebrado os métodos atuais de cifra.",
+    "Especialistas aconselham a adoção célere de novos algoritmos de segurança."
+   ],
+   "title_original": "Cybersecurity experts urge calm as government encryption warnings spark confusion",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca a necessidade de as empresas manterem a resiliência criptográfica sem ceder ao pânico gerado por alarmismos.",
+   "todo": "Reveja os padrões de encriptação utilizados na sua organização e planeie a transição para algoritmos resistentes."
   },
   {
    "id": "dbeb687fabb4fee1",
@@ -13693,94 +13782,6 @@
    "enriched": true,
    "why": "Sublinha que métricas de segurança desatualizadas e cosméticas deixam as organizações cegas perante ameaças modernas.",
    "todo": "Implementar métricas de segurança dinâmicas e baseadas em dados em tempo real em vez de relatórios estáticos."
-  },
-  {
-   "id": "ae06ba599eea8d5e",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/",
-   "published": "2026-11-27T10:30:00+00:00",
-   "title": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised",
-   "summary": "A FIFA foi alvo de um ciberataque que resultou na exposição de um conjunto limitado de dados pessoais e de negócio. Este incidente levanta preocupações sobre a segurança das informações geridas pela organização desportiva. O impacto exato e a identidade dos autores ainda não foram totalmente detalhados publicamente.",
-   "image": null,
-   "points": [
-    "Alvo: FIFA foi atingida por um ciberataque.",
-    "O quê: Exposição de dados pessoais e empresariais limitados.",
-    "Impacto: Comprometimento da confidencialidade de informações geridas pela organização."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra que entidades desportivas globais são alvos atrativos para ciberataques.",
-   "todo": "Monitorizar acessos e garantir políticas rigorosas de proteção de dados internos."
-  },
-  {
-   "id": "30a43f231a877acd",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-   "published": "2026-11-27T10:10:15+00:00",
-   "title": "Drupal alerta para nova falha de apropriação de sites explorada em ataques",
-   "summary": "A equipa de segurança da Drupal informou que agentes maliciosos estão a explorar ativamente uma segunda vulnerabilidade crítica. Esta falha permite violar e assumir o controlo de websites que ainda não foram atualizados. Os ataques colocam em risco a integridade das páginas afetadas. É fundamental aplicar as correções disponíveis para mitigar o risco.",
-   "image": null,
-   "points": [
-    "A equipa de segurança da Drupal detetou ataques ativos.",
-    "Uma nova vulnerabilidade crítica afeta sites não corrigidos.",
-    "Os atacantes conseguem invadir e assumir o controlo de páginas web."
-   ],
-   "title_original": "Drupal warns of new site takeover flaw exploited in attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes tomem o controlo total de sites vulneráveis sem remediação.",
-   "todo": "Atualize o Drupal e os seus componentes de imediato para a versão mais recente."
-  },
-  {
-   "id": "cd9144b6b215ec37",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
-   "published": "2026-11-27T10:07:13+00:00",
-   "title": "Ferramentas falsas de diagnóstico de carros no GitHub visam oficinas com malware",
-   "summary": "Foram descobertos dezasseis repositórios falsos na plataforma GitHub que utilizavam código automóvel genuíno e descrições criadas por inteligência artificial. O objetivo era atrair técnicos de reparação para descarregarem software malicioso. Esta ameaça tem a capacidade de roubar credenciais de acesso de construtores de automóveis. A campanha representa um risco direto para o setor de reparação automóvel.",
-   "image": null,
-   "points": [
-    "Dezasseis repositórios falsos foram descobertos no GitHub.",
-    "Técnicos de reparação foram visados com código malicioso e IA.",
-    "O malware visa roubar dados de início de sessão de fabricantes de automóveis."
-   ],
-   "title_original": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Compromete as credenciais de profissionais do setor automóvel através de ferramentas de trabalho falsas.",
-   "todo": "Verifique a autenticidade do software de diagnóstico e descarregue apenas de fontes oficiais."
-  },
-  {
-   "id": "902d6957376bbec6",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
-   "published": "2026-11-27T10:01:00+00:00",
-   "title": "Serviços tecnológicos do sistema de segurança social britânico desligados após incidente cibernético",
-   "summary": "O principal departamento do governo britânico responsável por pensões e subsídios desativou temporariamente alguns serviços online. A medida preventiva ocorreu após a deteção de um incidente cibernético que afetou os sistemas internos. As autoridades estão a investigar o sucedido em colaboração com o Centro Nacional de Cibersegurança. Os pagamentos regulares de pensões e subsídios não foram afetados pela ocorrência.",
-   "image": "https://image.theregister.com/?imageId=249560&width=800",
-   "points": [
-    "O Departamento de Trabalho e Pensões britânico sofreu um incidente cibernético.",
-    "Serviços online foram desligados temporariamente por precaução.",
-    "Os pagamentos de pensões e subsídios continuam a funcionar normalmente."
-   ],
-   "title_original": "British social security system techies yank services offline following 'cyber incident'",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Afeta a disponibilidade de serviços públicos essenciais de apoio social.",
-   "todo": "Desconfie de contactos inesperados a pedir dados bancários e siga as recomendações oficiais."
   }
  ]
 }

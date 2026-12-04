@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:07:05.208175+00:00",
+ "updated": "2026-12-04T13:26:57.355656+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 7
+   "added": 8
   },
   {
    "source": "Schneier on Security",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -310,13 +310,35 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 162,
-  "unenriched": 60,
+  "pending": 165,
+  "unenriched": 62,
   "errors": [
-   "Expecting value: line 5 column 10 (char 119)"
+   "Invalid \\escape: line 29 column 138 (char 1954)"
   ]
  },
  "items": [
+  {
+   "id": "a2bf04cb1348a148",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T13:05:24+00:00",
+   "title": "Falhas no software de saúde OpenEMR exploradas para roubo de credenciais",
+   "summary": "Várias vulnerabilidades no sistema OpenEMR de registos médicos eletrónicos de código aberto começaram a ser exploradas por agentes maliciosos menos de 24 horas após a sua divulgação pública. Os ataques visam o roubo de credenciais de acesso, colocando em risco a confidencialidade de dados de saúde sensíveis. Este incidente demonstra a rapidez com que os atacantes aproveitam falhas recém-descobertas em software médico. As organizações que utilizam esta plataforma ficaram imediatamente expostas a tentativas de intrusão.",
+   "image": null,
+   "points": [
+    "Alvo: Sistema de código aberto OpenEMR para registos médicos.",
+    "O quê: Exploração rápida de vulnerabilidades para roubo de credenciais.",
+    "Impacto: Exposição imediata de dados de saúde e risco de acessos não autorizados."
+   ],
+   "title_original": "OpenEMR healthcare software bugs exploited for credential theft",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra a urgência com que os atacantes exploram novas falhas em software de saúde logo após a sua revelação pública.",
+   "todo": "Atualize o OpenEMR para as versões corrigidas mais recentes e monitorize os acessos à procura de atividade anómala."
+  },
   {
    "id": "254471629b87bdd0",
    "source": "Help Net Security",
@@ -324,15 +346,21 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
    "published": "2026-12-04T12:41:06+00:00",
-   "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
-   "summary": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More →",
+   "title": "Hackers colocam dispositivos falsos no Microsoft Entra ID em 305 organizações",
+   "summary": "Uma campanha de phishing baseada em códigos de dispositivo registou 468 aparelhos Windows controlados por atacantes nos inquilinos Microsoft Entra ID de 305 organizações. A investigação da Huntress detetou que os registos ocorreram em novembro, afetando 326 identidades de utilizadores com uma nomenclatura específica iniciada pelo prefixo \"MH-\". O método abusou de um sistema de início de sessão da Microsoft direcionado a dispositivos que lidam dificilmente com palavras-passe, como impressoras e smart TVs. O impacto abrangeu centenas de entidades cujos ambientes corporativos foram comprometidos por estes dispositivos falsos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Campanha de phishing com códigos de dispositivo no Microsoft Entra ID.",
+    "Quem: 305 organizações afetadas e 468 dispositivos falsos registados.",
+    "Como: Abuso de métodos de login destinados a equipamentos sem gestão fácil de passwords.",
+    "Impacto: Infiltração de identidades e tenants corporativos por agentes maliciosos."
+   ],
+   "title_original": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia como os atacantes exploram mecanismos de autenticação secundários para invadir ambientes em nuvem de centenas de empresas.",
+   "todo": "Reveja e restrinja as políticas de registo de dispositivos e reforce a formação dos colaboradores contra o phishing de códigos."
   },
   {
    "id": "2509c8ae4dbf0b55",
@@ -342,14 +370,19 @@
    "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/ciberataques-contra-sistemas-de-ia-aumentaram-800-em-2026-revela-pesquisa/",
    "published": "2026-12-04T12:30:00+00:00",
    "title": "Ciberataques contra sistemas de IA aumentaram 800% em 2026, revela pesquisa",
-   "summary": "AWS usou servidores-isca em levantamento de capacidade de ataques usando IA.",
+   "summary": "As tentativas de explorar vulnerabilidades conhecidas em ferramentas de inteligência artificial dispararam cerca de 800% ao longo de 2026, segundo um relatório da Amazon Web Services baseado na rede MadPot. Os ataques em ambientes de gestão de modelos de IA saltaram de centenas de milhares para milhões de ocorrências entre o primeiro e o terceiro trimestre, superando largamente o crescimento noutras tecnologias. Além disso, a maioria das técnicas observadas era inédita ou mirava brechas recentes, enquanto agentes autônomos já executam invasões completas em poucos minutos. O impacto reflete um ecossistema digital sob forte pressão de ameaças automatizadas e velozes.",
    "image": "https://www.estadao.com.br/resizer/v2/K3YPMPTL7RDIFPJXJKBJBSOOFY.jpeg?quality=80&auth=f0869ca6c87751d09766aa4e9bac3dfbfd5f3935837d34697cc6a4be0a6ff01d&width=710",
-   "points": [],
+   "points": [
+    "O quê: Crescimento de 800% nos ataques a sistemas de inteligência artificial em 2026.",
+    "Como: Uso de técnicas inéditas, exploração rápida de falhas e agentes de IA autónomos.",
+    "Impacto: Milhões de ocorrências de ataques e redução drástica no tempo de invasão."
+   ],
    "title_original": null,
    "category": "Vulnerabilidade",
    "translated": false,
-   "enriched": false,
-   "raw": "Tentativas de explorar vulnerabilidades conhecidas em ferramentas de inteligência artificial (IA) aumentaram aproximadamente 800% ao longo de 2026 . A conclusão é de um relatório publicado pela Amazon Web Services (AWS). O estudo foi conduzido a partir da MadPot, a rede global de sensores da AWS, e revela um cenário que já é considerado preocupante. Os dados reforçam o avanço de mecanismos de invasão em plataformas digitais e trazem evidências da velocidade com que esses ataques acontecem . Só entre o primeiro e o terceiro trimestre deste ano, as tentativas de explorar vulnerabilidades em ambientes de gestão de modelos de IA passaram de 680 mil para 6,2 milhões de ocorrências. Para ter ideia da diferença, o volume de ataques contra outras tecnologias tradicionais, como aplicações web e Internet das Coisas (IoT), subiu apenas 80%. Além disso, a pesquisa aponta que mais de 70% das técnicas observadas pela AWS em 2026 “ eram inéditas na base de dados da companhia ”, enquanto quase metade “mirava vulnerabilidades recém-divulgadas no próprio ano”. Isso significa que os cibercriminosos estão atualizados sobre novas brechas e têm buscado formas de acesso talvez ainda não atualizadas. Uso de agentes também impressiona A IA também tem sido utilizada nas próprias invasões de forma cada vez eficiente. De acordo com o levantamento: agentes autônomos já são capazes de executar invasões completas (em uma tentativa com 94 ações consecutivas) em menos de 13 minutos; o tempo para encontrar novos alvos conectados à internet caiu de 19,5 horas (em 2024) para 107 minutos em 2026, com o recorde detectado sendo de apenas 87 segundos ; ataques já envolvem um operador coordenando uma “equipe” de agentes de IA que conversavam entre si em um canal de chat em tempo real, dividindo entre si ações "
+   "enriched": true,
+   "why": "Revela que os cibercriminosos estão a adotar IA e a visar ferramentas modernas a uma velocidade sem precedentes.",
+   "todo": "Audite regularmente as ferramentas de IA utilizadas na sua empresa e aplique patches de segurança com a máxima celeridade."
   },
   {
    "id": "d8ca24b0685ee777",
@@ -1664,6 +1697,28 @@
    "enriched": true,
    "why": "O uso indevido de ferramentas de IA pode resultar em consequências legais graves e prejuízos financeiros avultados.",
    "todo": ""
+  },
+  {
+   "id": "fd6efd20b3ef8b57",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "published": "2026-12-03T21:47:22+00:00",
+   "title": "AWS Anuncia Novas Capacidades Continuum para Impulsionar a Segurança de IA",
+   "summary": "Durante o evento AWS Re:Invent, a Amazon Web Services revelou funcionalidades de segurança que anteriormente estavam limitadas a organizações nas iniciativas Glasswing ou Daybreak. Estas ferramentas passam agora a estar acessíveis a um leque mais amplo de empresas. A medida visa reforçar a proteção dos ambientes tecnológicos empresariais contra ameaças emergentes. Com esta expansão, mais organizações podem beneficiar de capacidades avançadas de defesa em nuvem.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Quem: Amazon Web Services (AWS).",
+    "O quê: Abertura de recursos de segurança avançados a todas as empresas.",
+    "Impacto: Maior acesso a ferramentas de proteção em nuvem anteriormente restritas."
+   ],
+   "title_original": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Facilita o acesso a defesas cibernéticas avançadas para proteger o tecido empresarial contra riscos modernos.",
+   "todo": "Considere adotar e configurar as novas ferramentas de segurança disponibilizadas pelo seu fornecedor de nuvem."
   },
   {
    "id": "7545287f0d708230",
@@ -13735,52 +13790,6 @@
    "enriched": true,
    "why": "Mostra como infraestruturas governamentais críticas continuam vulneráveis a paralisações por ataques cibernéticos.",
    "todo": "Assegure planos de resposta a incidentes robustos e cópias de segurança isoladas para mitigar paragens forçadas."
-  },
-  {
-   "id": "93e8cb33f729ed51",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
-   "published": "2026-11-30T08:01:00+00:00",
-   "title": "Uma semana na segurança (23 de novembro a 29 de novembro)",
-   "summary": "A plataforma Malwarebytes Labs relatou diversos incidentes de cibersegurança ao longo da semana, incluindo falhas exploradas em sites Drupal e bases de dados expostas com milhares de milhões de registos. Verificou-se também a utilização de extensões falsas para roubar mensagens do Gmail e o uso de agentes de Inteligência Artificial para descobrir vulnerabilidades. Além disso, foram detetados ciberataques com malware como o OXLoader e bases de dados comprometidas, afetando a segurança de utilizadores e empresas.",
-   "image": null,
-   "points": [
-    "Várias plataformas e bases de dados foram expostas ou alvo de ataques recentes.",
-    "Criminosos usaram extensões falsas e agentes de IA para roubar dados e explorar falhas.",
-    "O malware OXLoader foi utilizado para distribuir diferentes ameaças.",
-    "O impacto inclui exposição massiva de dados e riscos de roubo de informação sensível."
-   ],
-   "title_original": "A week in security (November 23 – November 29)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite monitorizar o panorama semanal de ameaças e compreender as novas táticas utilizadas pelos atacantes.",
-   "todo": "Mantenha os sistemas e softwares atualizados e utilize soluções de segurança fiáveis em todos os dispositivos."
-  },
-  {
-   "id": "8c5505528b755bdb",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/google/malware-remus-falsa-extensao-google-sheets-rouba-gmail-chrome/",
-   "published": "2026-11-30T08:00:21+00:00",
-   "title": "Cuidado com o Chrome: malware lê o Gmail mesmo após mudar a palavra-passe",
-   "summary": "Análises independentes desmentiram a existência de uma falha zero-day no Gmail, esclarecendo que o perigo reside numa extensão maliciosa instalada silenciosamente no navegador Chrome. A ameaça, associada aos criadores do malware Remus, consegue roubar mensagens de correio eletrónico mesmo depois de o utilizador alterar a palavra-passe e terminar as sessões ativas. O impacto afeta os utilizadores do serviço de email que mantêm extensões comprometidas instaladas nos seus navegadores.",
-   "image": null,
-   "points": [
-    "Uma extensão maliciosa no Google Chrome rouba mensagens do Gmail.",
-    "O ataque continua a funcionar mesmo após a alteração da palavra-passe.",
-    "Não existe falha de segurança nos servidores da Google.",
-    "O impacto resulta no acesso indevido a caixas de correio eletrónico por atacantes."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra que alterar a palavra-passe não protege contra extensões de navegador maliciosas.",
-   "todo": "Reveja regularmente as extensões instaladas no seu navegador e remova todas as que sejam desconhecidas ou suspeitas."
   }
  ]
 }

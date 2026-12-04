@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:26:40.341771+00:00",
+ "updated": "2026-12-04T17:46:26.351315+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,12 +99,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 17
+   "added": 16
   },
   {
    "source": "Cisco Talos",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 10
+   "added": 9
   },
   {
    "source": "Help Net Security",
@@ -309,15 +309,82 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 24,
-  "pending": 251,
-  "unenriched": 142,
+  "done": 36,
+  "pending": 240,
+  "unenriched": 131,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "b9a0c6b61ce81135",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+   "published": "2026-12-04T17:40:19+00:00",
+   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+   "summary": "O National Institute for Standards and Technology (NIST) está a ponderar um plano mais agressivo para a transição para a criptografia pós-quântica. A decisão surge após uma empresa de IA ter apontado fragilidades teóricas em dois algoritmos recomendados pela agência, embora o NIST mantenha a confiança nos seus padrões. O impacto prende-se com a necessidade de mitigar o roubo preventivo de dados encriptados por potências estrangeiras, que esperam pelo desenvolvimento de computadores quânticos para os decifrar.",
+   "image": null,
+   "points": [
+    "O NIST avalia acelerar a migração para a criptografia pós-quântica.",
+    "Pesquisas indicam fragilidades teóricas em algoritmos aprovados (ML-KEM e ML-DSA).",
+    "Governos estrangeiros armazenam dados atuais para os decifrar no futuro com computadores quânticos.",
+    "A agência mantém a confiança nos padrões atuais, mas antecipa a depreciação de ativos antigos."
+   ],
+   "title_original": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a evolução quântica poderá quebrar a criptografia clássica que protege os dados atuais.",
+   "todo": "Acompanhe as diretrizes do NIST e planeie a migração antecipada para algoritmos de criptografia pós-quântica."
+  },
+  {
+   "id": "d5b6592f6215bbb0",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "published": "2026-12-04T17:30:00+00:00",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of its deployment",
+   "summary": "O Departamento de Justiça (DOJ) dos EUA emitiu novas orientações sobre a forma como as empresas devem gerir a utilização de inteligência artificial e cumprir a legislação em vigor. No documento, a entidade esclarece que não atuará como um regulador geral do desenvolvimento ou implementação de IA. O impacto desta medida define os limites da supervisão governamental sobre a tecnologia nas organizações.",
+   "image": "https://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png",
+   "points": [
+    "O DOJ publicou orientações de conformidade para o uso empresarial de IA.",
+    "A entidade esclarece que não será um regulador geral da tecnologia.",
+    "As empresas devem garantir que o uso da IA cumpre as leis existentes."
+   ],
+   "title_original": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of its deployment",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque clarifica as responsabilidades legais das empresas na utilização de ferramentas de inteligência artificial.",
+   "todo": "Garanta que a utilização de IA na sua organização cumpre estritamente a legislação aplicável e as normais legais vigentes."
+  },
+  {
+   "id": "8d50f433820ea2af",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33576",
+   "published": "2026-12-04T17:26:31+00:00",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "summary": "Um investigador expôs deliberadamente um servidor Keycloak vulnerável à internet para analisar os ataques recebidos na sequência da vulnerabilidade 'Java4Shell' (CVE-2026-114938). Esta falha afeta o descodificador BASE64 do Java e pode ser explorada através de strings maliciosas em aplicações web. O impacto demonstra os riscos imediatos a que os servidores vulneráveis ficam expostos quando ligados publicamente.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-114938 afeta o descodificador BASE64 do Java.",
+    "O Keycloak foi identificado como uma aplicação vulnerável a esta falha.",
+    "Um servidor vulnerável foi exposto online para monitorizar a atividade de ataque."
+   ],
+   "title_original": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o perigo real e imediato de expor servidores com falhas por corrigir à internet.",
+   "todo": "Aplique imediatamente as atualizações de segurança e correções disponíveis para mitigar vulnerabilidades em servidores expostos."
+  },
   {
    "id": "7acaf8edf1f7a744",
    "source": "The Register Security",
@@ -13708,74 +13775,6 @@
    "enriched": true,
    "why": "Mostra como ferramentas de ofuscação baseadas em IA estão a evoluir para dificultar o trabalho dos analistas de cibersegurança.",
    "todo": "Utilize ferramentas de análise preparadas para lidar com táticas de exaustão de analisadores e orçamento de tokens."
-  },
-  {
-   "id": "6723a06857325266",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
-   "published": "2026-11-30T14:00:00+00:00",
-   "title": "CVE-2026-125958: Elevação de privilégios no N-able N-central através de pacotes de atualização não assinados",
-   "summary": "A Rapid7 descobriu uma vulnerabilidade crítica de execução remota de código no N-able N-central, identificada como CVE-2026-125958. Esta falha, que envolve pacotes de atualização não assinados (CWE-494), pode ser encadeada com outras duas falhas anteriores para permitir que um atacante remoto e não autenticado execute código arbitrário com privilégios de root. O N-able N-central é uma plataforma de monitorização e gestão remota amplamente utilizada por prestadores de serviços geridos. O impacto permite o controlo total de sistemas afetados por atacantes.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltcbf09ec3af35e28e/6a15c63f08221ed5144dbf77/webinar-rapid7-logo.jpg",
-   "points": [
-    "A vulnerabilidade CVE-2026-125958 afeta a plataforma N-able N-central.",
-    "Permite execução remota de código com privilégios de root através de pacotes não assinados.",
-    "Pode ser encadeada com CVE-2026-86206 e CVE-2026-86207 por atacantes não autenticados.",
-    "O impacto resulta num risco crítico de exploração de sistemas empresariais."
-   ],
-   "title_original": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes externos assumam o controlo total de servidores de gestão remota empresarial.",
-   "todo": "Aplicar imediatamente as correções de segurança disponibilizadas pelo fabricante e verificar o estado das atualizações."
-  },
-  {
-   "id": "4de0291cd7ca7ce3",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/japan-jera-cyberattack-energy",
-   "published": "2026-11-30T13:30:00+00:00",
-   "title": "Empresa de energia japonesa JERA afirma ter sofrido um ciberataque",
-   "summary": "A JERA, a maior empresa de geração de energia do Japão, anunciou publicamente que foi alvo de um incidente de cibersegurança. Uma entidade não autorizada conseguiu aceder aos sistemas informáticos da companhia. O acontecimento coloca em destaque os riscos enfrentados pelas infraestruturas críticas no setor energético.",
-   "image": "https://cms.therecord.media/uploads/JERA_thermal_plant_8135922d11.jpg",
-   "points": [
-    "A JERA, maior geradora de energia do Japão, sofreu um acesso não autorizado.",
-    "Entidades externas acederam aos sistemas informáticos da empresa.",
-    "O incidente afeta uma infraestrutura crítica do setor energético."
-   ],
-   "title_original": "Japan’s JERA power company says it was hacked",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a vulnerabilidade contínua das infraestruturas críticas e empresas de energia a acessos não autorizados.",
-   "todo": "Reforce a monitorização de acessos e implemente controlos rigorosos de autenticação em redes industriais e corporativas."
-  },
-  {
-   "id": "9f0ae831b308f0d2",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/irao-tera-usado-a-starlink-para-guiar-ataques-com-drones-contra-os-eua/",
-   "published": "2026-11-30T13:20:00+00:00",
-   "title": "Irão terá usado a Starlink para guiar ataques com drones contra os EUA",
-   "summary": "Um relatório classificado dos Estados Unidos indica que as forças armadas do Irão utilizaram a Starlink, o serviço de internet por satélite da SpaceX, durante o conflito com os EUA. A notícia foi inicialmente avançada pelo Washington Post com base num documento oficial secreto. Em resposta, a empresa liderada por Elon Musk rejeitou categoricamente as acusações. O impacto foca-se na potencial utilização civil de tecnologias comerciais em operações militares sensíveis.",
-   "image": null,
-   "points": [
-    "As forças armadas do Irão usaram a Starlink da SpaceX.",
-    "O caso foi revelado num relatório classificado dos EUA divulgado pelo Washington Post.",
-    "A SpaceX rejeitou por completo todas as acusações.",
-    "A tecnologia comercial foi alegadamente desviada para guiar ataques com drones."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como a tecnologia civil e de satélites pode ser indevidamente integrada em contextos de conflito geopolítico e militar.",
-   "todo": ""
   }
  ]
 }

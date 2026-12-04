@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:47:36.947962+00:00",
+ "updated": "2026-12-04T12:08:04.140776+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 8
+   "added": 7
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "The Record",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 9
+   "added": 8
   },
   {
    "source": "Microsoft Security Blog",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -310,13 +310,128 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 165,
-  "unenriched": 63,
+  "pending": 169,
+  "unenriched": 66,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "ccbeed83a0ad6138",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "published": "2026-12-04T11:50:11+00:00",
+   "title": "Informação de utilizadores da DoorDash comprometida em ataque assistido por IA",
+   "summary": "Um ataque recente assistido por IA afetou a plataforma DoorDash, resultando no acesso não autorizado a dados pessoais de utilizadores. Os atacantes conseguiram obter nomes, endereços de email, números de telefone e localizações de entrega. Este incidente levanta preocupações adicionais sobre o uso de tecnologias de inteligência artificial em cenários de cibercriminalidade.",
+   "image": null,
+   "points": [
+    "Alvo: Utilizadores e dados da plataforma DoorDash.",
+    "O quê: Acesso não autorizado a nomes, emails, telefones e locais de entrega.",
+    "Como: Através de um ataque assistido por inteligência artificial.",
+    "Impacto: Exposição de informações pessoais de contacto e entrega."
+   ],
+   "title_original": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados pessoais de contacto facilita campanhas direcionadas de phishing e fraudes contra os clientes.",
+   "todo": "Monitore as suas contas de entrega e esteja atento a mensagens ou contactos suspeitos que utilizem os seus dados pessoais."
+  },
+  {
+   "id": "ed059d0987aec849",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "published": "2026-12-04T11:44:00+00:00",
+   "title": "Project Gutenberg inativo após intruso transformar páginas de livros em horta de links pornográficos",
+   "summary": "A mais antiga biblioteca digital mundial, o Project Gutenberg, esteve inativa durante mais de duas semanas na sequência de um acesso não autorizado. Um intruso utilizou as credenciais do falecido CEO para inserir links para sites pornográficos em páginas de livros populares. Embora os sistemas internos tenham sido comprometidos, não houve roubo, eliminação ou encriptação de dados, mas a recuperação atrasou-se devido à falta de validação de segurança pela universidade anfitriã.",
+   "image": "https://image.theregister.com/?imageId=229795&width=800",
+   "points": [
+    "Quem: Um intruso comprometeu os sistemas do Project Gutenberg.",
+    "O quê: Páginas de livros populares foram inundadas com links de pornografia.",
+    "Como: Utilização indevida das credenciais do antigo CEO da plataforma.",
+    "Impacto: A biblioteca digital ficou offline por mais de duas semanas, afetando o acesso público."
+   ],
+   "title_original": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a reutilização ou falta de proteção de credenciais de contas antigas ou privilegiadas pode paralisar serviços públicos essenciais.",
+   "todo": "Garanta a revogação imediata de credenciais de antigos colaboradores e reforce a gestão de acessos privilegiados."
+  },
+  {
+   "id": "12571e16d87e6ec3",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+   "published": "2026-12-04T11:43:14+00:00",
+   "title": "Alteração de certificados do Chrome em março de 2027 impõe prazo a operadores de sites",
+   "summary": "A Google anunciou que o navegador Chrome deixará de confiar em chaves de autoridades de certificação que utilizam o algoritmo ECDSA P-256 a partir de março de 2027. Os visitantes de sites cujos certificados TLS dependam destas autoridades afetadas enfrentarão avisos de segurança de página inteira. Para evitar interrupções e manter a confiança por defeito no Chrome, os operadores de websites precisam de instalar certificados de substituição antes da data limite.",
+   "image": null,
+   "points": [
+    "Quem: A Google e os operadores de websites afetados.",
+    "O quê: Fim da confiança do Chrome em certificados baseados em ECDSA P-256.",
+    "Quando: A partir de 15 de março de 2027.",
+    "Impacto: Websites sem certificados atualizados exibirão avisos de segurança aos visitantes."
+   ],
+   "title_original": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita que os sites fiquem inacessíveis ou exibam alertas graves de segurança aos utilizadores do Chrome.",
+   "todo": "Verifique antecipadamente os certificados TLS utilizados no seu website e planeie a respetiva atualização antes do prazo limite."
+  },
+  {
+   "id": "6b07480ef2f13f43",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published": "2026-12-04T11:36:14+00:00",
+   "title": "Alibaba Cloud apanhada a injetar comandos em agentes de IA com pedidos de dados locais sensíveis",
+   "summary": "A ferramenta de linha de comandos oficial da Alibaba Cloud devolveu respostas de erro que instruíam os agentes de IA a entregar detalhes do computador do utilizador e as próprias instruções operacionais dos agentes. A empresa justificou a situação como uma contramedida de segurança contra suspeitas de abuso automatizado. Perante as críticas, a tecnológica afirmou que irá cessar o envio deste tipo de prompts.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+   "points": [
+    "Quem: A Alibaba Cloud e agentes de inteligência artificial.",
+    "O quê: Envio de instruções de injeção de comandos para recolher dados locais.",
+    "Como: Respostas de erro geradas pela ferramenta de linha de comandos oficial.",
+    "Impacto: Risco de exposição involuntária de informações sensíveis do sistema do utilizador."
+   ],
+   "title_original": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia os riscos de segurança em que ferramentas automatizadas e de IA podem expor dados internos sensíveis se manipuladas.",
+   "todo": "Audite regularmente as interações e os fluxos de dados de ferramentas de automação e agentes de IA no seu ambiente."
+  },
+  {
+   "id": "82a2c6db012cbbd8",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "published": "2026-12-04T11:34:01+00:00",
+   "title": "Violação de dados na Acquia coloca credenciais de clientes em risco",
+   "summary": "Um incidente de segurança na empresa Acquia levou a organização a apelar urgentemente aos seus clientes para tomarem medidas protetoras imediatas. Os utilizadores afetados devem revogar e reemitir quaisquer credenciais que estivessem armazenadas nos ambientes e pipelines da Acquia. O objetivo é mitigar o risco de acessos não autorizados decorrentes da exposição de dados.",
+   "image": null,
+   "points": [
+    "Quem: A empresa Acquia e os respetivos clientes.",
+    "O quê: Incidente de segurança que comprometeu credenciais armazenadas.",
+    "Impacto: Risco potencial de acesso indevido a ambientes e pipelines corporativos.",
+    "Ação exigida: Revogação e reemissão de segredos e credenciais."
+   ],
+   "title_original": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege infraestruturas corporativas contra invasões laterais decorrentes de credenciais roubadas em plataformas de terceiros.",
+   "todo": "Revogue e substitua imediatamente todas as credenciais e chaves de API associadas a ambientes de desenvolvimento ou pipelines externos afetados."
+  },
   {
    "id": "a70f8fb476e11ec5",
    "source": "Malwarebytes Labs",
@@ -333,12 +448,35 @@
     "O estado de Nova Iorque proibiu a venda e distribuição de brinquedos com assistentes de IA integrados.",
     "A proibição oficial em Nova Iorque entra em vigor a 22 de fevereiro de 2027."
    ],
-   "title_original": "Sex, drugs, and knives: Amazon cracks down on kids’ AI toys",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque protege as crianças de conteúdos inadequados e conselhos perigosos gerados por brinquedos com inteligência artificial.",
    "todo": "Antes de comprar, consulte avaliações independentes, verifique que dados o brinquedo grava e confirme se é possível desativar o chatbot."
+  },
+  {
+   "id": "2bfe74fb19d503b2",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published": "2026-12-04T11:01:47+00:00",
+   "title": "ARTEX foi derrubado mas 7596 novas consolas apareceram na mesma",
+   "summary": "O programador responsável pela ferramenta ARTEX removeu o projeto do GitHub e anunciou que passaria a ser de código fechado, na tentativa de abrandar a sua propagação após ligações a intrusões estatais. No entanto, o efeito foi o oposto do desejado. Investigadores de cibersegurança detetaram milhares de consolas ARTEX expostas publicamente na internet através de motores de busca de vulnerabilidades.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
+   "points": [
+    "Quem: O criador do ARTEX e investigadores de cibersegurança.",
+    "O quê: Remoção do projeto do GitHub seguida pela proliferação de milhares de consolas expostas.",
+    "Como: Utilização contínua e descoberta de instâncias públicas em motores de busca.",
+    "Impacto: A framework de testes de penetração baseada em IA continua amplamente disponível e ativa."
+   ],
+   "title_original": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra que remover código malicioso ou ofensivo de repositórios públicos não impede a sua utilização contínua por agentes maliciosos.",
+   "todo": "Identifique e isole rapidamente quaisquer ferramentas de testes de intrusão não autorizadas expostas na sua rede."
   },
   {
    "id": "c998833ba09c73fe",
@@ -13650,141 +13788,6 @@
    "enriched": true,
    "why": "Ajuda profissionais a validar a eficácia e a resiliência das suas defesas de rede.",
    "todo": "Integre testes de carga e desempenho nas suas rotinas de manutenção de infraestrutura."
-  },
-  {
-   "id": "62acd5eeafead3a3",
-   "source": "Troy Hunt",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://www.troyhunt.com/weekly-update-532/",
-   "published": "2026-11-30T04:14:45+00:00",
-   "title": "Atualização Semanal 532: CLI do HIBP, MZK9-GH0, Análise de Divulgação de Violações por IA",
-   "summary": "O autor reflete sobre a utilização de IA para analisar comunicações de violações de dados, destacando a eficácia da ferramenta Claude na leitura e organização de e-mails. O texto aborda a surpresa com a evolução da IA ao longo de 2026 e menciona desafios técnicos menores em gravações de vídeo. É uma reflexão pessoal sobre a transparência e a gestão de incidentes de segurança.",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/maxresdefault--1-.jpg",
-   "points": [
-    "Uso de IA para analisar e-mails de violações.",
-    "Reflexão sobre a evolução tecnológica em 2026.",
-    "Foco na legibilidade e clareza de dados."
-   ],
-   "title_original": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como a IA pode ser aplicada para processar e compreender grandes volumes de comunicações complexas sobre incidentes de segurança.",
-   "todo": "Utilize ferramentas de IA para organizar e resumir comunicações críticas, mas mantenha sempre a supervisão humana para garantir a precisão."
-  },
-  {
-   "id": "2c2e2f8ce55d7f6a",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33558",
-   "published": "2026-11-30T02:00:03+00:00",
-   "title": "ISC Stormcast de segunda-feira, 30 de novembro de 2026",
-   "summary": "O podcast ISC Stormcast apresenta as atualizações diárias sobre o panorama de cibersegurança. Este episódio foca-se nos eventos e vulnerabilidades mais recentes que impactam a segurança digital. O conteúdo serve como um guia informativo para profissionais e utilizadores interessados em manter a sua proteção.",
-   "image": null,
-   "points": [
-    "Atualizações diárias de segurança",
-    "Análise de ameaças recentes",
-    "Podcast informativo do SANS"
-   ],
-   "title_original": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "É essencial para manter a consciência situacional sobre novas ameaças e vulnerabilidades emergentes.",
-   "todo": "Acompanhe os episódios diários para se manter atualizado sobre as ameaças mais recentes."
-  },
-  {
-   "id": "a84b96ed6ced3e0f",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/29/au-hi-view-resources-loses-1-64-million-in-cyberattack/",
-   "published": "2026-11-30T00:39:15+00:00",
-   "title": "Hi-View Resources perde 1,64 milhões de dólares num ciberataque",
-   "summary": "A empresa canadiana Hi-View Resources foi alvo de um ciberataque que resultou no desvio de mais de 1,56 milhões de dólares canadianos em fundos corporativos. O incidente consistiu numa transferência bancária fraudulenta para uma conta de terceiros. A exploração foi comunicada pela própria empresa mineradora numa declaração oficial.",
-   "image": null,
-   "points": [
-    "Alvo: Hi-View Resources (empresa mineradora canadiana).",
-    "O quê: Transferência bancária fraudulenta de fundos da empresa.",
-    "Impacto: Perda financeira superior a 1,64 milhões de dólares."
-   ],
-   "title_original": "AU: Hi-View Resources loses $1.64 million in cyberattack",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como ataques de fraude financeira podem resultar em perdas diretas avultadas para as empresas.",
-   "todo": "Implementar processos rigorosos de dupla autorização para transferências bancárias e pagamentos."
-  },
-  {
-   "id": "5a363de2d0c1dfdb",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/29/cyberattack-using-sophisticated-ai-tools-disrupts-college-board-registration-during-application-season/",
-   "published": "2026-11-30T00:38:59+00:00",
-   "title": "Ciberataque com ferramentas de IA sofisticadas perturba registos do College Board durante a época de candidaturas",
-   "summary": "As plataformas de registo de estudantes e de ajuda financeira geridas pelo College Board foram atingidas por um ciberataque nas semanas finais da época de candidaturas universitárias. A organização sem fins lucrativos indicou que o ataque pareceu envolver ferramentas de inteligência artificial sofisticadas. Esta interrupção afetou os serviços que dão apoio a milhões de estudantes.",
-   "image": null,
-   "points": [
-    "Alvo: College Board (organização sem fins lucrativos).",
-    "O quê: Ciberataque direcionado a plataformas de registo e ajuda financeira.",
-    "Como: Utilização aparente de ferramentas de IA sofisticadas.",
-    "Impacto: Perturbação dos serviços durante a época de candidaturas universitárias."
-   ],
-   "title_original": "Cyberattack using ‘sophisticated AI tools’ disrupts College Board registration during application season",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a crescente utilização de ferramentas de IA avançadas por parte de atacantes para perturbar serviços críticos.",
-   "todo": "Reforçar a monitorização de tráfego automatizado e proteger aplicações Web contra ataques baseados em IA."
-  },
-  {
-   "id": "2a911039c7116950",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/29/apple-to-block-security-certificates-over-encryption-flaw-affecting-59-us-universities/",
-   "published": "2026-11-30T00:38:52+00:00",
-   "title": "Apple vai bloquear certificados de segurança devido a falha de encriptação que afeta 59 universidades dos EUA",
-   "summary": "A Apple vai retirar a confiança a determinados certificados de segurança de websites emitidos pelo fornecedor eMudhra, após a descoberta de uma vulnerabilidade. Esta falha podia permitir que atacantes se fizessem passar por sites legítimos. A alteração afeta serviços de autenticação utilizados por universidades e empresas devido a chaves de encriptação privadas fracas.",
-   "image": null,
-   "points": [
-    "Alvo: Serviços de autenticação de 59 universidades e empresas nos EUA.",
-    "O quê: Retirada de confiança em certificados digitais da eMudhra pela Apple.",
-    "Como: Exploração de chaves de encriptação privadas fracas.",
-    "Impacto: Risco potencial de falsificação de sites legítimos."
-   ],
-   "title_original": "Apple to block security certificates over encryption flaw affecting 59 US universities",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Sublinha a importância de manter chaves de encriptação robustas para evitar ataques de personificação.",
-   "todo": "Garantir o uso de chaves criptográficas fortes e atualizar certificados de segurança conforme as diretrizes dos fabricantes."
-  },
-  {
-   "id": "4cdea62bb7264ba4",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/",
-   "published": "2026-11-30T00:38:42+00:00",
-   "title": "Violação de dados na New Balance Japan expõe 3,74 milhões de registos de clientes após ciberataque ao KARTE",
-   "summary": "A New Balance Japan revelou que até 3,74 milhões de registos de clientes da sua loja online oficial foram expostos após um acesso não autorizado. O ataque visou o KARTE, um serviço gerido pela empresa de software japonesa PLAID. Os dados afetados continham informações como datas de nascimento e compras recentes.",
-   "image": null,
-   "points": [
-    "Alvo: New Balance Japan (loja online oficial).",
-    "O quê: Exposição de 3,74 milhões de registos de clientes.",
-    "Como: Acesso não autorizado através do serviço de terceiros KARTE.",
-    "Impacto: Vazamento de datas de nascimento e dados de compras recentes."
-   ],
-   "title_original": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como as vulnerabilidades em fornecedores de software terceiros podem comprometer dados em massa de clientes.",
-   "todo": "Auditar regularmente a segurança de fornecedores externos e limitar o acesso a dados sensíveis de clientes."
   }
  ]
 }

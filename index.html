@@ -109,6 +109,8 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
 #socTop{margin:0 auto 0 18px}
 #socStrip{display:none;justify-content:center;padding:10px 0 0}
 @media(max-width:760px){#socTop{display:none}#socStrip{display:flex}}
+.more{display:block;margin:22px auto 0;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
+.more:hover{border-color:var(--accent)}
 .foot{margin:40px 0 24px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted)}
 .foot a{color:var(--muted);text-decoration:none}.foot a:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -140,6 +142,7 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <button class="newbar" id="newbar"></button>
   <div class="grid" id="grid"></div>
   <div class="empty" id="empty" style="display:none">Nada encontrado com estes filtros.</div>
+  <button class="more" id="more" style="display:none"></button>
   <footer class="foot">
     <div class="soc sm" id="socFoot" style="justify-content:center;margin-bottom:10px"></div>
     <div><a href="mailto:geral@cyberatlas.pt">geral@cyberatlas.pt</a> · © CyberAtlas · <a href="privacidade.html">Política de Privacidade</a></div>
@@ -208,9 +211,11 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
 <div class="toast" id="toast"></div>
 
 <script>
+try{history.scrollRestoration='manual'}catch(e){}
+scrollTo(0,0);
 const $ = s => document.querySelector(s);
 const LS = {get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const state = {items:[], sources:[], updated:null, region:'Todas', cat:'Todas', q:'', hidden:new Set(LS.get('hidden',[])), seen:new Set(LS.get('seen',[])), pending:null, cur:null, tab:'linkedin', variant:0};
+const state = {limit:60, items:[], sources:[], updated:null, region:'Todas', cat:'Todas', q:'', hidden:new Set(LS.get('hidden',[])), seen:new Set(LS.get('seen',[])), pending:null, cur:null, tab:'linkedin', variant:0};
 const REGIONS = ['Todas','PT','BR','US','EU','INT'];
 const REGION_NAMES = {Todas:'Todas',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brasil',US:'🇺🇸 EUA',EU:'🇪🇺 Europa',INT:'🌍 Resto do mundo'};
 const creatorOn = () => !!LS.get('creator',false);
@@ -269,10 +274,10 @@ function chips(){
   $('#catChips').innerHTML=cats.map(c=>`<div class="chip ${state.cat===c?'on':''}" data-c="${esc(c)}">${esc(c)}</div>`).join('');
 }
 document.addEventListener('click',e=>{
-  const r=e.target.closest('[data-r]');if(r){state.region=r.dataset.r;render()}
-  const c=e.target.closest('[data-c]');if(c){state.cat=c.dataset.c;render()}
+  const r=e.target.closest('[data-r]');if(r){state.region=r.dataset.r;state.limit=60;render()}
+  const c=e.target.closest('[data-c]');if(c){state.cat=c.dataset.c;state.limit=60;render()}
 });
-$('#q').oninput=e=>{state.q=e.target.value.toLowerCase();render()};
+$('#q').oninput=e=>{state.q=e.target.value.toLowerCase();state.limit=60;render()};
 
 function visible(){
   return state.items.filter(i=>!state.hidden.has(i.source)
@@ -287,7 +292,7 @@ function render(){
   const tr=state.translation;
   $('#banner').innerHTML=demo?'<div class="banner">Estas são notícias de <b>exemplo</b>. As reais aparecem depois da primeira atualização automática (ver README).</div>'
     :(tr&&tr.pending>0?`<div class="banner">${tr.pending} notícias ainda em inglês (etiqueta EN). ${tr.provider==='gemini'?'Vão sendo traduzidas nas próximas atualizações.':'A tradução automática está bloqueada: falta configurar a chave Gemini (ver README).'}</div>`:'');
-  $('#grid').innerHTML=v.slice(0,150).map((i,n)=>`
+  $('#grid').innerHTML=v.slice(0,state.limit).map((i,n)=>`
     <article class="card ${state.seen.has(i.id)?'':'fresh'}" data-id="${i.id}" style="animation-delay:${Math.min(n,12)*45}ms">
       <div class="meta"><span>${esc(i.source)}</span><span>·</span><span>${ago(i.published)}</span><span class="tag ${esc(i.category)}">${esc(i.category)}</span>${i.translated?'<span class="tag">traduzido</span>':(i.lang!=='pt'?'<span class="tag">EN</span>':'')}</div>
       ${i.image?`<img class="thumb" src="${esc(i.image)}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`:''}
@@ -296,7 +301,11 @@ function render(){
       <div class="cta"><a class="src" href="${esc(i.link)}" target="_blank" rel="noopener">Ler na fonte ↗</a>${creatorOn()?'<button class="btn mk">✍️ Criar post</button>':''}</div>
     </article>`).join('');
   $('#empty').style.display=v.length?'none':'block';
+  const more=$('#more'),left=v.length-state.limit;
+  more.style.display=left>0?'block':'none';
+  if(left>0)more.textContent=`Mostrar mais notícias (${left} anteriores)`;
 }
+$('#more').onclick=()=>{state.limit+=60;render()};
 $('#grid').onclick=e=>{
   if(e.target.closest('a.src'))return;
   const mk=e.target.closest('.mk');

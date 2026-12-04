@@ -25,8 +25,8 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 FEEDS = ROOT / "feeds.json"
 OUT = ROOT / "data" / "news.json"
-MAX_AGE_DAYS = 14
-MAX_ITEMS = 600
+MAX_AGE_DAYS = 5
+MAX_ITEMS = 1800
 MAX_AI_PER_RUN = 120          # notícias por execução
 GEMINI_BATCH = 12             # notícias por pedido
 GEMINI_PAUSE = 7              # segundos entre pedidos (plano grátis: 10 por minuto)

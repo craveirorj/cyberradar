@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:25:42.478804+00:00",
+ "updated": "2026-12-04T15:48:27.124278+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -23,8 +23,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Computerworld Portugal",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 7
+   "added": 9
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "TechCrunch Security",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 13
+   "added": 14
   },
   {
    "source": "The Register Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 22
+   "added": 21
   },
   {
    "source": "ACSC Austrália",
@@ -309,15 +309,59 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 12,
-  "pending": 270,
-  "unenriched": 166,
+  "done": 60,
+  "pending": 214,
+  "unenriched": 111,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "ad4f1c4226a74fa9",
+   "source": "SAPO Tek",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://tek.sapo.pt/noticias/computadores/artigos/de-ameaca-teorica-a-risco-real-novos-alertas-colocam-pressao-na-migracao-para-criptografia-pos-quantica/",
+   "published": "2026-12-04T15:25:21+00:00",
+   "title": "De ameaça teórica a risco real? Novos alertas colocam pressão na migração para criptografia pós-quântica",
+   "summary": "Uma nova descoberta criptográfica validada por autoridades de cibersegurança levou o NCSC a apelar a uma transição urgente para a criptografia pós-quântica. O organismo esclarece contudo que, para já, não existe um perigo imediato para os dados e as contas bancárias.",
+   "image": null,
+   "points": [
+    "O NCSC reforçou os apelos à transição para a criptografia pós-quântica.",
+    "A medida surge após uma nova descoberta criptográfica validada pelas autoridades.",
+    "Não existe um risco imediato para dados e contas bancárias."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque antecipa a necessidade de proteger sistemas contra futuras ameaças quânticas, embora sem perigo imediato.",
+   "todo": "Acompanhar a evolução das diretrizes de segurança e preparar a migração futura para a criptografia pós-quântica."
+  },
+  {
+   "id": "a9b98b135ed1f393",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
+   "published": "2026-12-04T15:18:38+00:00",
+   "title": "Google security advisory (AV26-1231)",
+   "summary": "A Google emitiu um aviso de segurança devido a uma vulnerabilidade que afeta o navegador Chrome para computador. O problema atinge versões anteriores à 158.0.8127.107 e .108 no Windows e Mac, e à 158.0.8127.107 no Linux. As autoridades de cibersegurança aconselham os utilizadores e administradores a atualizarem o software.",
+   "image": null,
+   "points": [
+    "A Google reportou uma vulnerabilidade no Chrome para Desktop.",
+    "Afeta versões anteriores a 158.0.8127.107/.108 no Windows/Mac e 158.0.8127.107 no Linux.",
+    "O Cyber Centre incentiva a aplicação imediata de atualizações."
+   ],
+   "title_original": "Google security advisory (AV26-1231)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque falhas em navegadores web são frequentemente exploradas para comprometer os dispositivos dos utilizadores.",
+   "todo": "Atualizar o Google Chrome para a versão mais recente disponível."
+  },
   {
    "id": "4edf83fff5e5c78c",
    "source": "SecurityWeek",
@@ -13737,51 +13781,6 @@
    "enriched": true,
    "why": "Importa porque alerta para a necessidade de orientar o desenvolvimento da IA para o bem público em vez de servir apenas interesses corporativos.",
    "todo": ""
-  },
-  {
-   "id": "8a658780d3dc38b3",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
-   "published": "2026-11-30T12:00:12+00:00",
-   "title": "Boston Scientific alvo de ataque de vishing que afeta 177.789 pessoas",
-   "summary": "A empresa de dispositivos médicos Boston Scientific sofreu um ataque informático após intrusos violarem as suas aplicações empresariais na nuvem. O incidente resultou no roubo de dados pessoais e médicos de 177.789 pessoas. Após detetar o acesso não autorizado, a empresa ativou os protocolos de resposta a incidentes e iniciou uma investigação.",
-   "image": null,
-   "points": [
-    "Quem: A fabricante de dispositivos médicos Boston Scientific.",
-    "O quê: Ataque de vishing com intrusão em aplicações na nuvem.",
-    "Como: Roubo de dados após acesso não autorizado a sistemas cloud.",
-    "Impacto: Exposição de dados pessoais e médicos de 177.789 afetados."
-   ],
-   "title_original": "Boston Scientific hit by vishing attack impacting 177,789 people",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque evidencia os riscos de segurança na nuvem para empresas de setores críticos como a saúde.",
-   "todo": "Implemente autenticação multifator (MFA) rigorosa em todas as contas e aplicações baseadas na nuvem."
-  },
-  {
-   "id": "ca4672140bbbae46",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-   "published": "2026-11-30T12:00:00+00:00",
-   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-   "summary": "A computação quântica surge como uma tecnologia inovadora com potencial para trazer grandes benefícios, mas também acarreta riscos consideráveis para a encriptação atual. A evolução desta tecnologia ameaça diretamente os métodos de segurança digital tradicionais utilizados por organizações e indivíduos. O impacto principal reside na futura vulnerabilidade dos sistemas de cifra atuais face ao poder de processamento quântico. Trata-se de um desafio emergente que exige preparação e adaptação por parte do setor da cibersegurança.",
-   "image": null,
-   "points": [
-    "O que é: A computação quântica como tecnologia emergente.",
-    "O risco: Potencial ameaça significativa à encriptação atual.",
-    "O impacto: Enfraquecimento dos métodos tradicionais de segurança digital."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a computação quântica poderá tornar obsoletos os atuais padrões de encriptação de dados.",
-   "todo": "Acompanhe as orientações sobre criptografia pós-quântica e prepare uma estratégia de migração para algoritmos resistentes a ataques quânticos."
   }
  ]
 }

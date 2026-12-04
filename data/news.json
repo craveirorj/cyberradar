@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:47:43.817120+00:00",
+ "updated": "2026-12-04T22:06:43.564207+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 16
+   "added": 17
   },
   {
    "source": "Cisco Talos",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 4
+   "added": 3
   },
   {
    "source": "Google Threat Intelligence",
@@ -310,13 +310,82 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 159,
+  "pending": 158,
   "unenriched": 46,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "6579a32e149e6d3d",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+   "published": "2026-12-04T21:57:05+00:00",
+   "title": "Introdução do AWS Credential Daemon",
+   "summary": "A AWS lançou o AWS Credential Daemon (credsd) para melhorar a segurança das credenciais em estações de trabalho de programadores. O modelo atual, que armazena tokens em ficheiros de texto simples, é vulnerável a agentes de IA que herdam permissões de utilizador sem restrições. Esta nova ferramenta oferece custódia local de credenciais baseada em hardware para o AWS CLI e agentes de codificação. O objetivo é mitigar riscos de autoridade excessiva e sessões de início de sessão prolongadas.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/04/figure1.png",
+   "points": [
+    "AWS lança credsd para proteger credenciais locais.",
+    "Agentes de IA podem abusar de sessões de utilizador.",
+    "Substitui armazenamento de texto simples por custódia de hardware.",
+    "Reduz riscos de acesso indevido por ferramentas automatizadas."
+   ],
+   "title_original": "Introducing AWS Credential Daemon",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege o acesso a infraestruturas cloud contra o uso indevido por agentes de IA e ferramentas locais.",
+   "todo": "Implemente o AWS Credential Daemon e reveja as políticas de duração de sessão IAM para minimizar o tempo de exposição."
+  },
+  {
+   "id": "524e2ebfc0379675",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-04T21:56:42+00:00",
+   "title": "Website da G.SKILL hackeado para distribuir malware em downloads de software",
+   "summary": "O site oficial da G.SKILL, fabricante de acessórios informáticos, foi comprometido por atacantes. Os cibercriminosos alteraram os links de transferência de software para distribuir malware. Este software malicioso funciona como uma porta dos traseiras (backdoor) em dispositivos Windows. Os utilizadores que descarregaram ficheiros recentemente devem verificar os seus sistemas.",
+   "image": null,
+   "points": [
+    "Site oficial da G.SKILL comprometido.",
+    "Links de software alterados para distribuir malware.",
+    "Malware atua como backdoor em Windows.",
+    "Risco elevado para utilizadores que descarregaram drivers."
+   ],
+   "title_original": "G.SKILL website hacked to distribute malware in software downloads",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como atacantes comprometem cadeias de fornecimento de software para infetar utilizadores legítimos.",
+   "todo": "Evite descarregar software de sites que sofreram incidentes recentes e utilize soluções de antivírus atualizadas."
+  },
+  {
+   "id": "466eabbfb019094d",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+   "published": "2026-12-04T21:50:23+00:00",
+   "title": "Atacantes exploram sistema de registos médicos OpenEMR após divulgação de falhas",
+   "summary": "O sistema de registos médicos OpenEMR está a ser alvo de ataques intensivos apenas um dia após a revelação de múltiplas vulnerabilidades. Os atacantes exploram falhas críticas, incluindo injeção de SQL e travessia de diretórios, para roubar credenciais e instalar webshells. Com mais de 100 milhões de pacientes afetados globalmente, a situação é grave. Foram registados mais de 1.000 ataques em menos de um mês.",
+   "image": "https://image.theregister.com/?imageId=5314814&width=800",
+   "points": [
+    "Exploração ativa de vulnerabilidades no OpenEMR.",
+    "Falhas permitem roubo de dados e execução remota de código.",
+    "Mais de 1.000 ataques registados em 23 dias.",
+    "Dados sensíveis de saúde e financeiros em risco."
+   ],
+   "title_original": "Attackers batter open source medical record system a day after bugs disclosed",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A rapidez entre a divulgação de vulnerabilidades e a exploração ativa coloca em risco dados médicos críticos.",
+   "todo": "Atualize imediatamente o OpenEMR para as versões corrigidas e restrinja o acesso à rede para o sistema."
+  },
   {
    "id": "9bf735f4a854324e",
    "source": "CSO Online",
@@ -13709,75 +13778,6 @@
    "enriched": true,
    "why": "Importa porque revela como as ferramentas de desenvolvimento de IA podem ser transformadas em vetores de propagação de malware.",
    "todo": "Audite rigorosamente plugins e dependências de terceiros antes de os integrar em ambientes de desenvolvimento."
-  },
-  {
-   "id": "2c4db8477b3222d5",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/",
-   "published": "2026-11-30T15:30:08+00:00",
-   "title": "College Board limita serviços enquanto investiga incidente de segurança",
-   "summary": "O College Board limitou o acesso a alguns serviços na sequência de uma atividade não autorizada que afetou sistemas de criação de contas e candidaturas a apoios financeiros. A organização sem fins lucrativos indicou que a ocorrência expôs dados básicos de contas de utilizadores e permitiu pedidos de redefinição de palavra-passe. Os primeiros indícios apontam para o possível uso de ferramentas de IA sofisticadas, como o ARTEX. Como resposta, a entidade suspendeu temporariamente a criação de novas contas e colocou a aplicação CSS Profile offline, encontrando-se a colaborar com as autoridades policiais federais.",
-   "image": null,
-   "points": [
-    "O College Board sofreu um acesso não autorizado que afetou sistemas de contas e apoios financeiros.",
-    "A investigação preliminar sugere a utilização potencial de ferramentas de inteligência artificial sofisticadas.",
-    "A organização desativou temporariamente o CSS Profile e suspendeu a criação de novas contas.",
-    "O impacto afeta estudantes e famílias que dependem da plataforma para candidaturas a ajudas financeiras."
-   ],
-   "title_original": "College Board limits services as it investigates security incident",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o incidente compromete o acesso a candidaturas cruciais de ajuda financeira para estudantes e famílias.",
-   "todo": "Redefina a palavra-passe da sua conta e esteja atento a comunicações oficiais da organização."
-  },
-  {
-   "id": "20591c22fb851c19",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/trojanpony-mopsstealer-fake-ai-coding-skills-github/",
-   "published": "2026-11-30T15:17:17+00:00",
-   "title": "Campanha TrojanPony propaga MopsStealer através de falsas competências de programação de IA no GitHub",
-   "summary": "A AIR Research Lab descobriu 487 repositórios públicos no GitHub que continham código malicioso associado à campanha TrojanPony. Os atacantes utilizaram um instalador assinado do Notepad++ para descarregar e instalar o MopsStealer. O principal objetivo desta ameaça é roubar credenciais de programadores. O impacto foca-se na exposição de dados sensíveis de acesso de contas de desenvolvimento.",
-   "image": null,
-   "points": [
-    "Descobertos 487 repositórios GitHub com código malicioso.",
-    "Campanha utiliza instalador assinado do Notepad++.",
-    "Infeção instala o infostealer MopsStealer.",
-    "Alvo principal são as credenciais de programadores."
-   ],
-   "title_original": "TrojanPony Campaign Spreads MopsStealer via Fake AI Coding Skills on GitHub",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege as contas de desenvolvimento contra o roubo de credenciais em repositórios públicos.",
-   "todo": "Verifique a autenticidade e a segurança do código e dos instaladores obtidos através de repositórios públicos no GitHub."
-  },
-  {
-   "id": "ae54c5d312b476ac",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/trojanpony-notepad-updater-mopsstealer/",
-   "published": "2026-11-30T15:17:17+00:00",
-   "title": "Campanha TrojanPony utiliza atualizador do Notepad++ para propagar o MopsStealer",
-   "summary": "O AIR Research Lab detetou centenas de repositórios públicos no GitHub a distribuir código malicioso através de uma campanha apelidada de TrojanPony. O esquema explora um atualizador assinado do Notepad++ para instalar o MopsStealer nos sistemas infetados. O principal objetivo desta ameaça passa por roubar credenciais sensíveis pertencentes a programadores e developers. Esta disseminação em massa demonstra como ferramentas legítimas e de confiança podem ser transformadas em vetores de ataque.",
-   "image": null,
-   "points": [
-    "O AIR Research Lab descobriu 487 repositórios públicos no GitHub com código malicioso.",
-    "A campanha TrojanPony usa um atualizador legítimo mas assinado do Notepad++.",
-    "O objetivo final consiste na instalação do MopsStealer para roubar credenciais de programadores.",
-    "O impacto foca-se no comprometimento de contas e dados de acesso de profissionais de desenvolvimento."
-   ],
-   "title_original": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe contas de programadores ao roubo de credenciais através de software aparentemente legítimo.",
-   "todo": "Descarregue atualizações de software apenas a partir dos canais oficiais dos fabricantes e utilize autenticação multifator."
   }
  ]
 }

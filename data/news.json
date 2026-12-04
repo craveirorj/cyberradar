@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:29:29.623000+00:00",
+ "updated": "2026-12-04T16:48:50.658136+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -309,15 +309,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 60,
-  "pending": 213,
-  "unenriched": 109,
+  "done": 108,
+  "pending": 165,
+  "unenriched": 61,
   "errors": [
-   "Expecting ',' delimiter: line 2 column 650 (char 651)",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "e97c56b5593ab9c2",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
+   "published": "2026-12-04T15:52:15+00:00",
+   "title": "Gangue de extorsão envia e-mails a pacientes da LifeStance com links para dados vazados",
+   "summary": "Um grupo de extorsão autodenominado Redwire enviou e-mails diretamente a alguns pacientes da LifeStance Health com links para descarregar dados roubados. A empresa confirmou que ocorreu uma violação de segurança num fornecedor terceiro, que continha dados de cerca de 2,1 milhões de pacientes. Os registos comprometidos incluem contactos e, em alguns casos, datas de consultas e nomes de prestadores de serviços. A LifeStance continua a investigar o incidente para apurar o número exato de pessoas afetadas.",
+   "image": null,
+   "points": [
+    "O grupo Redwire enviou e-mails de extorsão a pacientes da LifeStance.",
+    "Cerca de 2,1 milhões de registos de pacientes foram roubados através de um fornecedor.",
+    "O incidente expôs contactos, datas de consultas e nomes de médicos.",
+    "A LifeStance confirmou o acesso não autorizado e mantém a investigação em curso."
+   ],
+   "title_original": "Extortion gang emails LifeStance patients a link to leaked data",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como um ataque a um fornecedor terceiro pode expor diretamente dados sensíveis de clientes ou pacientes.",
+   "todo": "Nunca responda a e-mails de extorsão, não clique em links suspeitos nem descarregue ficheiros associados."
+  },
   {
    "id": "a7370d096dcb37dd",
    "source": "HackRead",
@@ -361,6 +383,29 @@
    "enriched": true,
    "why": "Importa para ajudar as organizações a protegerem plataformas de comunicação e colaboração muito utilizadas contra ameaças ativas.",
    "todo": "Instale as atualizações e correções de segurança disponibilizadas pelos respetivos fornecedores de forma célere."
+  },
+  {
+   "id": "45d36b9443346eb6",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+   "published": "2026-12-04T15:30:00+00:00",
+   "title": "Quatro fluxos de trabalho de contenção AWS que executam com a aprovação de um analista",
+   "summary": "A ferramenta Elastic Workflows passou a assinar os seus próprios pedidos à API da AWS de forma nativa, eliminando a necessidade de implementar funções Lambda. Foram publicados quatro novos modelos de remediação para desativar chaves IAM comprometidas, colocar em quarentena interfaces de rede EC2, reiniciar o CloudTrail e aplicar controlos S3 Block Public Access. Cada ação retira o alvo diretamente do alerta e aguarda a validação explícita de um analista humano antes de ser executada. Após a aprovação, o sistema verifica o estado real na AWS para garantir que a operação foi bem-sucedida.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt008a33403fa82c54/6b10ee87775a31337f24ba13/image10.png",
+   "points": [
+    "Elastic Workflows assina pedidos AWS diretamente sem usar funções Lambda.",
+    "Lançados quatro modelos para gerir chaves IAM, interfaces EC2, CloudTrail e S3.",
+    "Exige sempre aprovação de um analista humano (HITL) antes de alterar o ambiente.",
+    "Executa verificações de leitura na AWS para confirmar o sucesso das alterações."
+   ],
+   "title_original": "Four AWS containment workflows that run on one analyst approval",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite automatizar respostas a incidentes na cloud mantendo um controlo humano rigoroso sobre as alterações críticas.",
+   "todo": "Adote mecanismos de aprovação humana e princípios de privilégio mínimo em todas as automações de segurança na cloud."
   },
   {
    "id": "ad4f1c4226a74fa9",
@@ -13734,51 +13779,6 @@
    "enriched": true,
    "why": "Evidencia a sensibilidade das brechas em plataformas de desenvolvimento e a gestão de comunicação de incidentes por grandes fornecedores.",
    "todo": "Monitorize de perto os ambientes de desenvolvimento e mantenha controlos de acesso rigorosos em repositórios de código."
-  },
-  {
-   "id": "e8786a8927fc2dd3",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "published": "2026-11-30T12:39:54+00:00",
-   "title": "Campanha \"React2Keys\" impulsionada por IA rouba segredos de 400 organizações",
-   "summary": "Uma campanha automatizada de roubo de credenciais baseada em inteligência artificial, denominada \"React2Keys\", comprometeu mais de 50.000 credenciais em 19.000 anfitriões. O ataque afetou diretamente 400 organizações em todo o mundo. O incidente expõe riscos significativos para a segurança das empresas afetadas.",
-   "image": null,
-   "points": [
-    "Campanha automatizada chamada \"React2Keys\".",
-    "Utilização de inteligência artificial para roubo de credenciais.",
-    "Mais de 50.000 credenciais roubadas em 19.000 anfitriões.",
-    "Atingiu um total de 400 organizações."
-   ],
-   "title_original": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes usam automação por IA para escalar ataques de roubo de credenciais a nível empresarial.",
-   "todo": "Monitorize acessos suspeitos e altere imediatamente credenciais comprometidas em sistemas expostos."
-  },
-  {
-   "id": "b831fe007cf6ea92",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "published": "2026-11-30T12:23:02+00:00",
-   "title": "Falha crítica de OAuth2 no RabbitMQ pode conceder acesso de administrador sem credenciais",
-   "summary": "Foi descoberta uma vulnerabilidade crítica no message broker RabbitMQ que afeta as implementações que utilizam o início de sessão OAuth2 do plugin de gestão. Um atacante com acesso à porta de gestão consegue gerar tokens de acesso privilegiado sem necessitar de credenciais. Os responsáveis já divulgaram a falha e disponibilizaram versões corrigidas.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
-   "points": [
-    "Quem: Os criadores do RabbitMQ e utilizadores afetados.",
-    "O quê: Uma falha crítica de segurança no OAuth2 que permite criar tokens sem credenciais.",
-    "Como: Através do acesso à porta de gestão nas implementações vulneráveis."
-   ],
-   "title_original": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes obtenham controlo administrativo total sem autenticação em sistemas de mensagens vulneráveis.",
-   "todo": "Atualizar imediatamente o RabbitMQ para as versões corrigidas disponibilizadas e restringir o acesso às portas de gestão."
   }
  ]
 }

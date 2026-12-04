@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:26:32.151912+00:00",
+ "updated": "2026-12-04T21:47:43.817120+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 15
+   "added": 16
   },
   {
    "source": "The Register Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 20
+   "added": 21
   },
   {
    "source": "ACSC Austrália",
@@ -317,6 +317,29 @@
   ]
  },
  "items": [
+  {
+   "id": "9bf735f4a854324e",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
+   "published": "2026-12-04T21:38:13+00:00",
+   "title": "Falha no JetBrains TeamCity explorada ativamente para roubar credenciais de programadores",
+   "summary": "Uma falha crítica de contorno de autenticação no servidor JetBrains TeamCity está a ser ativamente explorada por atacantes para intercetar credenciais de desenvolvimento e tokens de acesso. A vulnerabilidade, rastreada como CVE-2026-136858, permite que atacantes não autenticados finjam ser agentes de compilação autorizados. Isto possibilita o roubo de segredos enviados aos agentes, a falsificação de resultados de compilação e a publicação de artefactos adulterados. A empresa de segurança watchTowr detetou tentativas de exploração menos de um dia após a publicação das correções pela JetBrains. O problema afeta todas as versões locais do TeamCity.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4203872-0-76252800-1785494803-shutterstock_2580529625.jpg?quality=50&strip=all",
+   "points": [
+    "Alvo: Servidores JetBrains TeamCity locais.",
+    "O quê: Exploração ativa da falha CVE-2026-136858.",
+    "Como: Atacantes fazem-se passar por agentes de compilação para roubar credenciais.",
+    "Impacto: Roubo de dados sensíveis e manipulação de artefactos de software."
+   ],
+   "title_original": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam fluxos de integração contínua e roubem credenciais críticas de desenvolvimento quase imediatamente após a divulgação de falhas.",
+   "todo": "Atualize imediatamente os servidores TeamCity para as versões corrigidas ou instale o plugin de segurança disponibilizado pela JetBrains."
+  },
   {
    "id": "bad1ff8f8e4f5561",
    "source": "The Record",
@@ -13755,29 +13778,6 @@
    "enriched": true,
    "why": "Importa porque expõe contas de programadores ao roubo de credenciais através de software aparentemente legítimo.",
    "todo": "Descarregue atualizações de software apenas a partir dos canais oficiais dos fabricantes e utilize autenticação multifator."
-  },
-  {
-   "id": "159ce0fc46d88fb5",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "published": "2026-11-30T15:16:38+00:00",
-   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "summary": "O panorama recente de cibersegurança foi marcado por múltiplos incidentes, incluindo uma violação na 1Password, ataques a iPhones e explorações em plataformas como o Drupal. Os cibercriminosos continuam a explorar vulnerabilidades antigas e contas de programadores para entrar em sistemas empresariais. A complexidade dos ataques atuais torna cada vez mais difícil distinguir ameaças de interações legítimas no trabalho diário.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
-   "points": [
-    "O quê: Resumo semanal de incidentes e vulnerabilidades de cibersegurança.",
-    "Âmbito: Casos como a violação da 1Password, ataques a iPhones e falhas no Drupal.",
-    "Como: Através do aproveitamento de falhas persistentes e contas de programadores.",
-    "Impacto: Aumento das dificuldades na deteção de esquemas maliciosos em ambientes corporativos."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque resume as principais ameaças semanais que desafiam a segurança de utilizadores e empresas.",
-   "todo": "Mantenha todo o software atualizado e reforce os controlos de acesso a contas com privilégios."
   }
  ]
 }

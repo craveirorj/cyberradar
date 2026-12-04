@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:27:52.644727+00:00",
+ "updated": "2026-12-04T19:47:58.986427+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
@@ -234,12 +234,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 14
+   "added": 15
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 9
+   "added": 10
   },
   {
    "source": "Help Net Security",
@@ -283,8 +283,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -310,11 +310,59 @@
  "translation": {
   "provider": "gemini",
   "done": 120,
-  "pending": 161,
-  "unenriched": 49,
-  "errors": []
+  "pending": 159,
+  "unenriched": 47,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+  ]
  },
  "items": [
+  {
+   "id": "c39e46167c29bf48",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
+   "published": "2026-12-04T19:26:37+00:00",
+   "title": "Aviso de segurança da Microsoft (AV26-1232)",
+   "summary": "A Microsoft foi afetada por uma vulnerabilidade crítica no produto Azure API Management. A falha, identificada como CVE-2026-139934, consiste numa vulnerabilidade de elevação de privilégios. A Cybersecurity and Infrastructure Security Agency (CISA) adicionou esta falha ao seu catálogo de vulnerabilidades exploradas conhecidas. As autoridades encorajam os administradores a consultarem os links oficiais e a aplicarem as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "O quê: Vulnerabilidade de elevação de privilégios no Azure API Management (CVE-2026-139934).",
+    "Quem: A Microsoft e a CISA, que adicionou a falha ao catálogo KEV.",
+    "Como: Através da exploração ativa da vulnerabilidade em sistemas afetados.",
+    "Impacto: Risco potencial de segurança em ambientes que utilizam o produto afetado."
+   ],
+   "title_original": "Microsoft security advisory (AV26-1232)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite mitigar falhas de elevação de privilégios ativamente exploradas em serviços de gestão de API.",
+   "todo": "Verifique os avisos de segurança da Microsoft e aplique as atualizações de correção de imediato."
+  },
+  {
+   "id": "a186e1bc7bb48715",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+   "published": "2026-12-04T19:21:23+00:00",
+   "title": "Atacantes exploram rapidamente falhas no OpenEMR, ferramenta de código aberto usada por 200 milhões de pacientes",
+   "summary": "Piratas informáticos começaram a explorar vulnerabilidades na plataforma de registos médicos OpenEMR poucas horas após a sua divulgação pública. A VulnCheck detetou ataques direcionados com ferramentas construídas para roubar credenciais de bases de dados e implementar webshells. Embora existam mais de cem CVEs publicados, estas falhas não constam no catálogo KEV da CISA. O impacto afeta prestadores médicos que utilizam a ferramenta gratuita para agendamentos, prescrições e faturação.",
+   "image": null,
+   "points": [
+    "O quê: Exploração rápida de mais de 100 vulnerabilidades no OpenEMR por atacantes.",
+    "Quem: Detetado pela VulnCheck, afetando prestadores médicos e milhões de pacientes.",
+    "Como: Utilização de ferramentas direcionadas para roubar credenciais e instalar webshells.",
+    "Impacto: Comprometimento de dados médicos e sistemas de gestão de saúde."
+   ],
+   "title_original": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes exploram falhas em software de código aberto antes de estas surgirem em listas oficiais de priorização.",
+   "todo": "Atualize o OpenEMR para as versões mais recentes e monitorize os sistemas contra acessos não autorizados."
+  },
   {
    "id": "53cd409a3d55a833",
    "source": "BleepingComputer",
@@ -13729,51 +13777,6 @@
    "enriched": true,
    "why": "Evidencia a vulnerabilidade de grandes organizações e plataformas globais a ataques e roubo de dados por diversos vetores.",
    "todo": "Reveja regularmente as permissões de acesso dos colaboradores e assegure a aplicação atempada de correções de segurança."
-  },
-  {
-   "id": "0664359482601578",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html",
-   "published": "2026-11-30T14:43:50+00:00",
-   "title": "Tecnologia Godfather: Um kit de ferramentas Android com 182 bancos no alvo",
-   "summary": "Investigadores da CloudSEK descobriram um kit de ferramentas de fraude para Android, denominado Godfather Tech, após um workspace de desenvolvimento ter ficado publicamente acessível. O material continha mais de 149.000 ficheiros, incluindo código-fonte, construtores de aplicações, páginas de phishing para 182 bancos e 38 plataformas de criptomoedas, além de um RAT para Android. Os dados apontam para uma marca baseada no Telegram com contactos comerciais ativos.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/11/image-70.png?resize=1024%2C536&#038;ssl=1",
-   "points": [
-    "Kit de fraude para Android descoberto por investigadores.",
-    "Workspace exposto continha mais de 149.000 ficheiros.",
-    "Inclui telas falsas para 182 bancos e 38 plataformas cripto.",
-    "Operação ligada a uma conta do Telegram."
-   ],
-   "title_original": "Godfather Tech: One Android Toolkit, 182 Banks on the Menu",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Expõe uma operação criminosa organizada que comercializa ferramentas massivas de fraude bancária móvel.",
-   "todo": "Proteja os dados internos configurando adequadamente as permissões de acesso a repositórios e servidores de desenvolvimento."
-  },
-  {
-   "id": "17d9c02171bd1ced",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-   "published": "2026-11-30T14:41:31.551733+00:00",
-   "title": "No AWS re:Invent, a CrowdStrike liga a construção ao tempo de execução para proteger a IA na cloud",
-   "summary": "A CrowdStrike apresentou no evento AWS re:Invent novas soluções destinadas a ligar a fase de construção à fase de execução para proteger a infraestrutura em nuvem onde a inteligência artificial opera. A iniciativa visa reforçar a segurança das aplicações e ambientes de IA em execução na cloud. O impacto traduz-se numa maior proteção contra ameaças direcionadas a cargas de trabalho baseadas em inteligência artificial. A empresa procura assim mitigar os riscos associados ao desenvolvimento e implementação de IA na nuvem.",
-   "image": null,
-   "points": [
-    "A CrowdStrike apresentou novas ferramentas no AWS re:Invent.",
-    "O foco é proteger o ambiente de IA e a nuvem.",
-    "A solução liga a construção ao tempo de execução."
-   ],
-   "title_original": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite proteger as infraestruturas e aplicações de inteligência artificial na cloud contra potenciais ataques.",
-   "todo": "Avalie e reforce a segurança dos ambientes de nuvem onde executa cargas de trabalho de IA."
   }
  ]
 }

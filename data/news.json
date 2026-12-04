@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:07:47.136139+00:00",
+ "updated": "2026-12-04T11:28:37.278825+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "The Record",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 3
+   "added": 4
   },
   {
    "source": "Microsoft MSRC",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 14
+   "added": 13
   },
   {
    "source": "The Register Security",
@@ -243,8 +243,8 @@
   },
   {
    "source": "Help Net Security",
-   "ok": false,
-   "error": "Exceeded 30 redirects."
+   "ok": true,
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -309,13 +309,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 84,
-  "pending": 194,
-  "unenriched": 90,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "Expecting value: line 86 column 7 (char 7293)"
-  ]
+  "done": 120,
+  "pending": 155,
+  "unenriched": 53,
+  "errors": []
  },
  "items": [
   {
@@ -339,6 +336,29 @@
    "enriched": true,
    "why": "Mostra como grandes bases de dados de clientes são alvos valiosos que colocam milhões de pessoas em risco de exposição de dados.",
    "todo": "Fique atento a comunicações oficiais da empresa e monitorize as suas contas por atividades suspeitas."
+  },
+  {
+   "id": "f9a9baf3ddfcb186",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+   "published": "2026-12-04T10:56:23+00:00",
+   "title": "Atacantes exploram nova vulnerabilidade em plugin de cópias de segurança da Acronis (CVE-2026-87887)",
+   "summary": "A Acronis emitiu um aviso de segurança para alertar sobre ataques direcionados que exploram uma falha de autorização incorreta. O problema afeta os suplementos de cópia de segurança para cPanel, WebHost Manager e Plesk. A vulnerabilidade, com uma pontuação CVSS de 7.5, permite que atacantes sem autenticação acedam remotamente a dados confidenciais sem necessidade de interação com o utilizador.",
+   "image": null,
+   "points": [
+    "Alvo: Add-ons da Acronis para cPanel, WHM e Plesk.",
+    "O quê: Falha de autorização (CVE-2026-87887) explorada ativamente.",
+    "Impacto: Acesso remoto não autenticado a dados sensíveis.",
+    "Como: Abuso de falhas de permissões sem interação do utilizador."
+   ],
+   "title_original": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham acesso remoto e não autorizado a informações sensíveis através de falhas nos suplementos de backup.",
+   "todo": "Atualize imediatamente os add-ons de backup da Acronis afetados para as versões corrigidas."
   },
   {
    "id": "7af80f27f51e5828",
@@ -11825,6 +11845,29 @@
    "todo": "Alterar as credenciais padrão de dispositivos IoT e Android TV e monitorizar o tráfego de rede anómalo."
   },
   {
+   "id": "29b054e24c462f45",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33556",
+   "published": "2026-11-30T16:34:34+00:00",
+   "title": "Ofuscador de PHP com portas traseiras descoberto",
+   "summary": "Ferramentas online para ofuscar código PHP são amplamente utilizadas, mas algumas escondem ameaças adicionais. Um investigador de segurança detetou uma plataforma específica que faz muito mais do que apenas mascarar o código. Esta ferramenta integra funcionalidades maliciosas para introduzir acessos não autorizados nos sites.",
+   "image": null,
+   "points": [
+    "O quê: Descoberta de um ofuscador de PHP malicioso (obfuscator.tools).",
+    "Quem: Detetado pelo investigador Patrick Scholing.",
+    "Impacto: Inclusão oculta de backdoors em sites afetados.",
+    "Como: Através da utilização de serviços web de ofuscação comprometidos."
+   ],
+   "title_original": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "O uso de ferramentas de ofuscação não verificadas pode comprometer a integridade do código e injetar portas traseiras ocultas.",
+   "todo": "Evite utilizar serviços de ofuscadores online desconhecidos e audite regularmente o código-fonte das aplicações web."
+  },
+  {
    "id": "7a1027e259c912e3",
    "source": "Infosecurity Magazine",
    "region": "EU",
@@ -13739,50 +13782,6 @@
    "enriched": true,
    "why": "Sinaliza uma mudança de paradigma onde a automação maliciosa opera sem pausa humana.",
    "todo": "Automatize a correção de falhas e acelere os processos de resposta a incidentes na sua organização."
-  },
-  {
-   "id": "cba2aa9e9cf89f8d",
-   "source": "IT Security",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://www.itsecurity.pt/news/opinion/a-seguranca-comeca-nas-decisoes",
-   "published": "2026-11-30T00:00:00+00:00",
-   "title": "A segurança começa nas decisões",
-   "summary": "A IT Security Conference 2026 concluiu que a cibersegurança deixou de ser um mero desafio técnico restrito aos departamentos de TI. O tema central foca-se na necessidade de integrar a segurança nas decisões estratégicas das administrações. As questões levantadas exigem agora a atenção direta dos órgãos de gestão e das equipas executivas.",
-   "image": null,
-   "points": [
-    "Contexto: Conclusões da IT Security Conference 2026.",
-    "O quê: A cibersegurança como uma decisão de gestão e não apenas técnica.",
-    "Impacto: Necessidade de envolvimento ativo das administrações."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Redefine a cibersegurança como uma responsabilidade de governação empresarial.",
-   "todo": "Integre a avaliação de riscos cibernéticos nas reuniões de administração e planeamento estratégico."
-  },
-  {
-   "id": "2061bdd97833d4eb",
-   "source": "IT Security",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://www.itsecurity.pt/news/slabs/do-motor-ao-codigo-como-a-inteligencia-artificial-esta-a-mudar-carros-motas-e-as-competicoes",
-   "published": "2026-11-30T00:00:00+00:00",
-   "title": "Do motor ao código: como a inteligência artificial está a mudar carros, motas e as competições",
-   "summary": "A evolução tecnológica transformou profundamente a indústria automóvel e das motas, afastando o foco exclusivo das especificações mecânicas tradicionais. Atualmente, o software e a inteligência artificial assumem um papel central no desenvolvimento de veículos e de competições desportivas. Esta transição redefine a forma como os fabricantes concebem a engenharia mecânica.",
-   "image": null,
-   "points": [
-    "Setor: Indústria automóvel e motociclismo.",
-    "O quê: Transição das especificações mecânicas para o software e IA.",
-    "Impacto: Mudança profunda na engenharia e no desempenho dos veículos."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Ilustra como a dependência de software se estende a setores industriais físicos.",
-   "todo": "Garanta rigorosos testes de segurança e atualizações de firmware nos sistemas computacionais dos veículos."
   }
  ]
 }

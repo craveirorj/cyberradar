@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:48:27.124278+00:00",
+ "updated": "2026-12-04T16:10:52.745282+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 4
+   "added": 5
   },
   {
    "source": "Tenable",
@@ -213,8 +213,8 @@
   },
   {
    "source": "Zero Day Initiative",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "502 Server Error: Proxy Error for url: https://www.zerodayinitiative.com/blog?format=rss"
   },
   {
    "source": "The DFIR Report",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 21
+   "added": 20
   },
   {
    "source": "ACSC Austrália",
@@ -309,15 +309,59 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 60,
-  "pending": 214,
-  "unenriched": 111,
+  "done": 72,
+  "pending": 202,
+  "unenriched": 99,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "a7370d096dcb37dd",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+   "published": "2026-12-04T15:45:17+00:00",
+   "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+   "summary": "A Woolworths confirmou uma violação numa base de dados que continha cerca de 14 milhões de registos de clientes e membros australianos. O incidente afetou dados sensíveis cuja extensão total ainda está a ser avaliada pelas autoridades competentes. Esta falha expôs um volume massivo de informação pessoal, aumentando os riscos para os consumidores afetados.",
+   "image": null,
+   "points": [
+    "A Woolworths confirmou o acesso não autorizado a uma base de dados.",
+    "Foram expostos cerca de 14 milhões de registos de clientes australianos.",
+    "A empresa ainda se encontra a avaliar a dimensão total do impacto."
+   ],
+   "title_original": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de milhões de registos de clientes aumenta drasticamente o risco de fraudes e roubo de identidade.",
+   "todo": ""
+  },
+  {
+   "id": "8bd7b2454b821030",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+   "published": "2026-12-04T15:31:28+00:00",
+   "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+   "summary": "Foi lançada uma nova atualização composta por 15 módulos com cobertura de resposta a ameaças para vários produtos. A iniciativa abrange tecnologias amplamente utilizadas de fornecedores como a Cisco, Atlassian e Zimbra. Esta ronda visa mitigar riscos associados a vulnerabilidades nestas plataformas empresariais.",
+   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltf1bd6b0a359bc348/683ddad35619a17effc6e8d8/metasploit-logo.png",
+   "points": [
+    "Lançamento de um pacote com 15 módulos de cobertura de ameaças.",
+    "Foco em falhas e riscos associados a ferramentas da Cisco, Atlassian e Zimbra.",
+    "Destina-se a reforçar a segurança em ambientes empresariais."
+   ],
+   "title_original": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa para ajudar as organizações a protegerem plataformas de comunicação e colaboração muito utilizadas contra ameaças ativas.",
+   "todo": "Instale as atualizações e correções de segurança disponibilizadas pelos respetivos fornecedores de forma célere."
+  },
   {
    "id": "ad4f1c4226a74fa9",
    "source": "SAPO Tek",
@@ -355,9 +399,9 @@
     "Afeta versões anteriores a 158.0.8127.107/.108 no Windows/Mac e 158.0.8127.107 no Linux.",
     "O Cyber Centre incentiva a aplicação imediata de atualizações."
    ],
-   "title_original": "Google security advisory (AV26-1231)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque falhas em navegadores web são frequentemente exploradas para comprometer os dispositivos dos utilizadores.",
    "todo": "Atualizar o Google Chrome para a versão mais recente disponível."
@@ -737,6 +781,28 @@
    "enriched": true,
    "why": "Reduz o risco de exposição a falhas criptográficas, mas pode quebrar o acesso a serviços legados.",
    "todo": "Garanta que os serviços web geridos pela sua organização utilizam padrões criptográficos modernos e atualizados."
+  },
+  {
+   "id": "6f73840d4b32a13a",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
+   "published": "2026-12-04T14:00:00+00:00",
+   "title": "Piratas informáticos ligados ao Irão renovam ataques a infraestruturas de água e energia",
+   "summary": "Um grupo de agentes de ameaça prolífico expandiu as suas capacidades operacionais e representa agora um perigo acrescido. Investigadores apontam que estes atacantes voltaram a direcionar os seus esforços para utilities dos setores da água e da energia. Esta campanha demonstra uma persistência preocupante na mira de infraestruturas críticas.",
+   "image": "https://imgproxy.divecdn.com/Ll4WnSpYU4VKAuc2F-yRICm_Uz8yIqQg1cxJbccm5jA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzE5NzU4MTE2LmpwZw==.webp",
+   "points": [
+    "Atores de ameaça ligados ao Irão intensificaram campanhas maliciosas.",
+    "O alvo principal são as infraestruturas críticas de água e energia.",
+    "Os atacantes expandiram as suas capacidades técnicas, elevando o risco global."
+   ],
+   "title_original": "Iran-linked hackers renew targeting of water, energy utilities",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque visa infraestruturas essenciais para a sociedade, cujo funcionamento é vital para a segurança pública e económica.",
+   "todo": "Reforce a monitorização de redes industriais e adote práticas rigorosas de segmentação e autenticação."
   },
   {
    "id": "225570f23e97481d",
@@ -3646,6 +3712,28 @@
    "enriched": true,
    "why": "Ajuda as empresas a identificar fornecedores de segurança de referência no mercado.",
    "todo": ""
+  },
+  {
+   "id": "04161675e605193e",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "published": "2026-12-03T14:14:58+00:00",
+   "title": "Pressão aumenta para migração PQC enquanto a IA encontra falhas em barreiras criptográficas",
+   "summary": "Agências governamentais dos EUA, empresas tecnológicas e peritos em cibersegurança emitiram alertas sobre novas fragilidades detetadas em padrões de encriptação amplamente utilizados. Embora os detalhes técnicos específicos permaneçam por esclarecer, o avanço da inteligência artificial está a expor debilidades nas defesas criptográficas atuais. Este cenário acelera a necessidade urgente de transição para a criptografia pós-quântica.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "IA descobre novas fragilidades em padrões de encriptação comuns.",
+    "Governos e peritos alertam para a urgência da transição para a criptografia pós-quântica.",
+    "Os detalhes específicos sobre as falhas descobertas continuam por detalhar."
+   ],
+   "title_original": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque antevê a obsolescência iminente dos métodos de encriptação atuais perante o avanço tecnológico.",
+   "todo": "Acompanhe os desenvolvimentos sobre criptografia pós-quântica e planeie a futura atualização dos sistemas de cifragem."
   },
   {
    "id": "aee3105fdb0ad521",
@@ -13691,96 +13779,6 @@
    "enriched": true,
    "why": "Permite que atacantes obtenham controlo administrativo total sem autenticação em sistemas de mensagens vulneráveis.",
    "todo": "Atualizar imediatamente o RabbitMQ para as versões corrigidas disponibilizadas e restringir o acesso às portas de gestão."
-  },
-  {
-   "id": "5a4f049b3e426870",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/android-telegram-fake-screens-steal-bank-logins/",
-   "published": "2026-11-30T12:20:33+00:00",
-   "title": "Malware para Android vendido no Telegram usa ecrãs falsos para roubar credenciais bancárias",
-   "summary": "Pesquisadores da CloudSEK descobriram um malware para Android comercializado através do Telegram que utiliza ecrãs bancários falsos para roubar códigos PIN aos utilizadores. Esta ameaça concede ainda aos compradores o controlo remoto dos telemóveis infetados. O impacto afeta diretamente os titulares dos dispositivos comprometidos, cujas contas bancárias podem ser acedidas indevidamente.",
-   "image": null,
-   "points": [
-    "O quê: Malware para Android comercializado no Telegram.",
-    "Como: Usa ecrãs bancários falsos e dá controlo remoto.",
-    "Impacto: Roubo de PINs e acesso a contas bancárias."
-   ],
-   "title_original": "Android Malware Sold on Telegram Uses Fake Screens to Steal Bank Logins",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe utilizadores móveis a fraudes financeiras graves através de ferramentas de acesso remoto.",
-   "todo": "Descarregue aplicações apenas de lojas oficiais e evite ficheiros APK desconhecidos partilhados em plataformas de mensagens."
-  },
-  {
-   "id": "538c30b3c88e9967",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
-   "published": "2026-11-30T12:16:32+00:00",
-   "title": "Piratas informáticos acionam redefinições de palavra-passe em violação do College Board",
-   "summary": "Alunos norte-americanos começaram a receber emails a indicar que as suas palavras-passe tinham sido alteradas sem que o tivessem pedido, o que revelou uma falha de segurança no College Board. A instituição sem fins lucrativos confirmou que atacantes acederam a nomes e endereços de email, utilizando ferramentas de inteligência artificial sofisticadas semelhantes a incidentes noutras grandes organizações. O perfil CSS encontrou-se temporariamente offline e vários estudantes ficaram impedidos de aceder às contas ou de repor as credenciais.",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/11/image_a0de0d.jpg",
-   "points": [
-    "Piratas informáticos acederam a dados de utilizadores e alteraram palavras-passe no College Board.",
-    "O incidente foi detetado após estudantes receberem avisos de alteração de credenciais não solicitadas.",
-    "O ataque utilizou ferramentas avançadas de IA para contornar sistemas de segurança.",
-    "O serviço CSS Profile ficou temporariamente indisponível."
-   ],
-   "title_original": "Hackers trigger password resets in College Board breach",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como ataques sofisticados com recurso a IA podem comprometer dados pessoais de estudantes em plataformas educativas.",
-   "todo": "Ative a autenticação multifator (MFA) sempre que disponível e utilize palavras-passe fortes e únicas."
-  },
-  {
-   "id": "f4a18e057393d37e",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "published": "2026-11-30T12:04:14+00:00",
-   "title": "ThreatBook descontinua versão open-source do CyberStrikeAI após ataques automatizados por hackers",
-   "summary": "A empresa de cibersegurança ThreatBook decidiu descontinuar imediatamente a ferramenta de testes de penetração de inteligência artificial CyberStrikeAI, que tinha adquirido no final de setembro de 2026. A decisão surgiu após piratas informáticos começarem a abusar da plataforma para automatizar ataques. Como resultado, o projeto foi permanentemente removido de comunidades de código aberto como o GitHub.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
-   "points": [
-    "Quem: A empresa ThreatBook.",
-    "O quê: Remoção definitiva da plataforma CyberStrikeAI.",
-    "Como: A ferramenta foi abusada por atacantes para automatizar ataques.",
-    "Impacto: Fim da disponibilidade pública da versão open-source."
-   ],
-   "title_original": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como ferramentas de IA destinadas à segurança podem ser rapidamente weaponizadas por cibercriminosos.",
-   "todo": ""
-  },
-  {
-   "id": "b9185c6623af1243",
-   "source": "Schneier on Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-   "published": "2026-11-30T12:03:29+00:00",
-   "title": "Reclaiming AI for the Public Good",
-   "summary": "Este ensaio aborda o impacto da inteligência artificial na democracia e na agência humana, sublinhando que a tecnologia não é neutra e depende do sistema económico onde se insere. A IA pode apoiar a justiça, facilitar a participação cívica e ajudar legisladores, mas também pode fortalecer o autoritarismo e diminuir a autonomia dos trabalhadores. As grandes empresas tecnológicas desempenham um papel determinante na escolha de como estas ferramentas são implementadas na sociedade.",
-   "image": null,
-   "points": [
-    "O quê: O impacto ambivalente da IA na democracia e na sociedade.",
-    "Como: Dependendo do design tecnológico e do modelo económico, pode reforçar ou enfraquecer a agência humana.",
-    "Impacto: Determina o futuro da governação e dos direitos dos cidadãos."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque alerta para a necessidade de orientar o desenvolvimento da IA para o bem público em vez de servir apenas interesses corporativos.",
-   "todo": ""
   }
  ]
 }

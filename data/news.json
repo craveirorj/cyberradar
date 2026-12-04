@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:06:43.564207+00:00",
+ "updated": "2026-12-04T22:13:03.878853+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -309,14 +309,36 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 158,
-  "unenriched": 46,
+  "done": 119,
+  "pending": 159,
+  "unenriched": 47,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
   ]
  },
  "items": [
+  {
+   "id": "d341a5302e6ec2c4",
+   "source": "Schneier on Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "published": "2026-12-04T22:03:12+00:00",
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "summary": "Esta publicação semanal utiliza a temática de lulas gigantes para abrir espaço à moderação do blogue e a conversas sobre cibersegurança. O autor recorda a longa história destes animais marinhos na região de Terra Nova. O artigo serve como ponto de partida para abordar notícias de segurança não cobertas noutros artigos recentes. Não são apontados impactos negativos diretos nem incidentes de segurança específicos.",
+   "image": null,
+   "points": [
+    "Lula gigante avistada em Terra Nova.",
+    "Espaço dedicado à moderação do blogue e avisos de segurança.",
+    "Artigo recorrente sobre atualidades e atualizações da comunidade."
+   ],
+   "title_original": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite manter a comunidade informada e canalizar discussões sobre atualidades de cibersegurança num espaço moderado.",
+   "todo": ""
+  },
   {
    "id": "6579a32e149e6d3d",
    "source": "AWS Security Blog",
@@ -324,21 +346,21 @@
    "lang": "en",
    "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
    "published": "2026-12-04T21:57:05+00:00",
-   "title": "Introdução do AWS Credential Daemon",
-   "summary": "A AWS lançou o AWS Credential Daemon (credsd) para melhorar a segurança das credenciais em estações de trabalho de programadores. O modelo atual, que armazena tokens em ficheiros de texto simples, é vulnerável a agentes de IA que herdam permissões de utilizador sem restrições. Esta nova ferramenta oferece custódia local de credenciais baseada em hardware para o AWS CLI e agentes de codificação. O objetivo é mitigar riscos de autoridade excessiva e sessões de início de sessão prolongadas.",
+   "title": "Apresentação do AWS Credential Daemon",
+   "summary": "A AWS lançou em código aberto o AWS Credential Daemon para proteger as credenciais de programadores em estações de trabalho. Historicamente, ferramentas como a AWS CLI guardavam chaves e tokens em ficheiros de texto simples, criando riscos. Com o uso de agentes de IA locais e sessões alargadas até 90 dias, estes ficheiros tornaram-se vulneráveis a acessos indevidos. A nova ferramenta traz custódia local de credenciais protegida por hardware.",
    "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/04/figure1.png",
    "points": [
-    "AWS lança credsd para proteger credenciais locais.",
-    "Agentes de IA podem abusar de sessões de utilizador.",
-    "Substitui armazenamento de texto simples por custódia de hardware.",
-    "Reduz riscos de acesso indevido por ferramentas automatizadas."
+    "A AWS lançou o AWS Credential Daemon em código aberto.",
+    "As estações de trabalho de programadores guardavam credenciais em texto simples.",
+    "Agentes de IA locais herdavam acessos totais dos utilizadores.",
+    "A ferramenta introduz custódia de credenciais baseada em hardware."
    ],
    "title_original": "Introducing AWS Credential Daemon",
    "category": "Vulnerabilidade",
    "translated": true,
    "enriched": true,
-   "why": "Protege o acesso a infraestruturas cloud contra o uso indevido por agentes de IA e ferramentas locais.",
-   "todo": "Implemente o AWS Credential Daemon e reveja as políticas de duração de sessão IAM para minimizar o tempo de exposição."
+   "why": "Protege as credenciais sensíveis dos programadores contra roubo por agentes de IA ou malware local.",
+   "todo": "Adote soluções de armazenamento de credenciais baseadas em hardware e reveja regularmente as permissões de acesso e sessões ativas dos programadores."
   },
   {
    "id": "524e2ebfc0379675",
@@ -347,21 +369,21 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
    "published": "2026-12-04T21:56:42+00:00",
-   "title": "Website da G.SKILL hackeado para distribuir malware em downloads de software",
-   "summary": "O site oficial da G.SKILL, fabricante de acessórios informáticos, foi comprometido por atacantes. Os cibercriminosos alteraram os links de transferência de software para distribuir malware. Este software malicioso funciona como uma porta dos traseiras (backdoor) em dispositivos Windows. Os utilizadores que descarregaram ficheiros recentemente devem verificar os seus sistemas.",
+   "title": "Website da G.SKILL comprometido para distribuir malware",
+   "summary": "O sítio web oficial da marca de acessórios de computador G.SKILL foi alvo de um ataque cibernético. Os atacantes modificaram os links de transferência de software para infetar os utilizadores com malware do tipo backdoor. Esta ameaça afeta diretamente os dispositivos Windows que descarregam aplicações a partir da página oficial. O incidente expõe os clientes a riscos graves de comprometimento dos seus computadores.",
    "image": null,
    "points": [
-    "Site oficial da G.SKILL comprometido.",
-    "Links de software alterados para distribuir malware.",
-    "Malware atua como backdoor em Windows.",
-    "Risco elevado para utilizadores que descarregaram drivers."
+    "O site oficial da G.SKILL foi comprometido.",
+    "Os atacantes alteraram os links de transferência de software.",
+    "O malware atua como um backdoor em sistemas Windows.",
+    "Os clientes correm o risco de infetar os seus dispositivos."
    ],
    "title_original": "G.SKILL website hacked to distribute malware in software downloads",
    "category": "Malware",
    "translated": true,
    "enriched": true,
-   "why": "Demonstra como atacantes comprometem cadeias de fornecimento de software para infetar utilizadores legítimos.",
-   "todo": "Evite descarregar software de sites que sofreram incidentes recentes e utilize soluções de antivírus atualizadas."
+   "why": "Permite que atacantes controlem remotamente os computadores de utilizadores desprevenidos através de software legítimo falsificado.",
+   "todo": "Evite descarregar software de sites de fabricantes se houver suspeitas de compromisso e valide sempre as assinaturas ou hashes dos ficheiros."
   },
   {
    "id": "466eabbfb019094d",
@@ -370,21 +392,21 @@
    "lang": "en",
    "link": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
    "published": "2026-12-04T21:50:23+00:00",
-   "title": "Atacantes exploram sistema de registos médicos OpenEMR após divulgação de falhas",
-   "summary": "O sistema de registos médicos OpenEMR está a ser alvo de ataques intensivos apenas um dia após a revelação de múltiplas vulnerabilidades. Os atacantes exploram falhas críticas, incluindo injeção de SQL e travessia de diretórios, para roubar credenciais e instalar webshells. Com mais de 100 milhões de pacientes afetados globalmente, a situação é grave. Foram registados mais de 1.000 ataques em menos de um mês.",
+   "title": "Atacantes exploram falhas críticas no sistema OpenEMR um dia após a divulgação",
+   "summary": "Várias vulnerabilidades críticas no sistema OpenEMR estão a ser ativamente exploradas por atacantes para roubar credenciais e instalar webshells. O OpenEMR é uma plataforma de registos médicos utilizada globalmente por cerca de 100.000 profissionais de saúde. A campanha de ataques começou apenas um dia após a VulnCheck ter divulgado publicamente os primeiros detalhes das falhas. Os ataques colocam em risco dados sensíveis de pacientes, incluindo informações financeiras e de saúde.",
    "image": "https://image.theregister.com/?imageId=5314814&width=800",
    "points": [
-    "Exploração ativa de vulnerabilidades no OpenEMR.",
-    "Falhas permitem roubo de dados e execução remota de código.",
-    "Mais de 1.000 ataques registados em 23 dias.",
-    "Dados sensíveis de saúde e financeiros em risco."
+    "O sistema de registos médicos OpenEMR foi alvo de exploração ativa.",
+    "Foram detetadas mais de 1.000 tentativas de ataque a partir de vários endereços IP.",
+    "As falhas permitem extrair dados de pacientes e executar código remotamente.",
+    "O impacto afeta milhões de pacientes devido à exposição de dados de saúde e financeiros."
    ],
    "title_original": "Attackers batter open source medical record system a day after bugs disclosed",
    "category": "Vulnerabilidade",
    "translated": true,
    "enriched": true,
-   "why": "A rapidez entre a divulgação de vulnerabilidades e a exploração ativa coloca em risco dados médicos críticos.",
-   "todo": "Atualize imediatamente o OpenEMR para as versões corrigidas e restrinja o acesso à rede para o sistema."
+   "why": "Compromete registos de saúde altamente confidenciais de milhões de pacientes a nível global.",
+   "todo": "Atualize imediatamente o OpenEMR para as versões corrigidas e aplique patches de segurança de forma célere."
   },
   {
    "id": "9bf735f4a854324e",
@@ -13755,29 +13777,6 @@
    "enriched": true,
    "why": "Importa porque demonstra a vulnerabilidade persistente de infraestruturas educativas críticas a ataques informáticos repetidos.",
    "todo": "Atualize regularmente os sistemas de software e reforce as medidas de monitorização de acessos."
-  },
-  {
-   "id": "97af748c920c757d",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-   "published": "2026-11-30T15:48:50+00:00",
-   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-   "summary": "Atacantes comprometeram a cadeia de fornecimento de software ao infetar ferramentas de codificação baseadas em inteligência artificial e respetivos plugins. Esta campanha maliciosa utilizou competências envenenadas para espalhar infeções de malware através de centenas de repositórios. A ameaça demonstra a vulnerabilidade crescente dos ecossistemas de desenvolvimento modernos.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Quem: Atacantes cibernéticos e programadores de software.",
-    "O quê: Distribuição de malware através de ferramentas de IA e plugins envenenados.",
-    "Impacto: Infeção de mais de 400 repositórios de código com ameaças como MopsStealer.",
-    "Como: Através da adulteração de componentes da cadeia de fornecimento de software."
-   ],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque revela como as ferramentas de desenvolvimento de IA podem ser transformadas em vetores de propagação de malware.",
-   "todo": "Audite rigorosamente plugins e dependências de terceiros antes de os integrar em ambientes de desenvolvimento."
   }
  ]
 }

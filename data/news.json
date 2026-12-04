@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:50:15.551848+00:00",
+ "updated": "2026-12-04T08:07:56.623801+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,11 +309,11 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 120,
-  "pending": 165,
-  "unenriched": 58,
+  "done": 108,
+  "pending": 176,
+  "unenriched": 69,
   "errors": [
-   "gemini-3.5-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+   "Expecting property name enclosed in double quotes: line 32 column 5 (char 2846)"
   ]
  },
  "items": [
@@ -362,6 +362,29 @@
    "enriched": true,
    "why": "A manutenção regular é vital para mitigar o elevado número de vulnerabilidades críticas descobertas mensalmente.",
    "todo": "Estabeleça um processo de teste e implementação de patches para garantir a estabilidade dos sistemas após as atualizações."
+  },
+  {
+   "id": "d90d73473f8a4743",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "published": "2026-12-04T07:26:58+00:00",
+   "title": "Nova falha não corrigida no Zimbra permite aos piratas informáticos manter o acesso à caixa de correio mesmo após redefinição de palavra-passe",
+   "summary": "A empresa de cibersegurança Rapid7 alertou que uma vulnerabilidade na plataforma Zimbra Collaboration Suite permite que um atacante mantenha o acesso silencioso a uma caixa de correio comprometida, mesmo depois de o proprietário alterar a palavra-passe. O problema faz parte de um conjunto de nove vulnerabilidades identificadas num relatório recente, cinco das quais continuam sem correção pública disponível. Embora a Zimbra tenha lançado a versão 10.1.22 no mesmo dia, o impacto afeta a segurança das contas e a persistência do acesso indevido.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png",
+   "points": [
+    "A Rapid7 descobriu falhas críticas na plataforma Zimbra Collaboration Suite.",
+    "Atacantes conseguem manter acesso a caixas de correio após alteração de passwords.",
+    "Foram identificadas nove vulnerabilidades, cinco delas sem correção pública inicial.",
+    "O impacto compromete a privacidade e o controlo do utilizador sobre a conta."
+   ],
+   "title_original": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que acessos não autorizados persistam mesmo após o utilizador tentar proteger a conta alterando a palavra-passe.",
+   "todo": "Atualize a plataforma Zimbra para a versão mais recente e monitore contas quanto a atividades suspeitas."
   },
   {
    "id": "f826bc33c8c8176e",
@@ -13759,29 +13782,6 @@
    "enriched": true,
    "why": "Evidencia vulnerabilidades na visibilidade de redes críticas municipais e de serviços essenciais.",
    "todo": "Reforçar a segmentação de redes e garantir monitorização contínua em infraestruturas críticas."
-  },
-  {
-   "id": "31fa0cee04433960",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/",
-   "published": "2026-11-28T13:28:22+00:00",
-   "title": "Ciberataque à Octopus em Hong Kong expõe dados de quase 30 mil clientes e comerciantes",
-   "summary": "O sistema de pagamentos inteligentes Octopus, em Hong Kong, foi alvo de um ciberataque que poderá ter afetado cerca de 30.000 clientes e comerciantes. Esta ocorrência sucede a outros incidentes de cibersegurança envolvendo a empresa financeira Aeon Credit Service e a aplicação SmartPLAY. A Octopus detetou a intrusão nos seus sistemas na manhã do dia 27 de novembro.",
-   "image": null,
-   "points": [
-    "O sistema de pagamento inteligente Octopus sofreu um ciberataque.",
-    "Quase 30.000 clientes e comerciantes foram potencialmente afetados pela exposição de dados.",
-    "O incidente ocorreu após outros episódios de segurança em entidades de Hong Kong.",
-    "A empresa detetou o acesso não autorizado na manhã de 27 de novembro."
-   ],
-   "title_original": "Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra os riscos de cibersegurança em plataformas de pagamento digital com grande volume de utilizadores.",
-   "todo": "Implementar autenticação forte e monitorização de acessos anómalos em sistemas de pagamento."
   }
  ]
 }

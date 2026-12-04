@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:46:29.705517+00:00",
+ "updated": "2026-12-04T14:05:24.798979+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -138,13 +138,13 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -309,15 +309,49 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 36,
-  "pending": 238,
-  "unenriched": 135,
+  "done": 0,
+  "pending": 275,
+  "unenriched": 168,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "015e86b1899a30bb",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+   "published": "2026-12-04T14:01:00+00:00",
+   "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+   "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
+   "image": "https://image.theregister.com/?imageId=225057&width=800",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of miscreants registering their own devices in victims' Microsoft Entra ID environments, giving themselves persistent access to corporate cloud services. The researchers traced the activity to 326 compromised user accounts across 305 organizations in November alone, and say the campaign is ongoing. The attackers are exploiting Microsoft's device code authentication mechanism, which lets users sign in on devices that lack a suitable interface for entering credentials. Victims are tricked into authorizing a login on Microsoft's legitimate authentication page, handing hackers session tokens without needing to steal passwords. One lure was a bogus non-disclosure agreement supposedly protected by Adobe, which victims were told they needed to authenticate with Microsoft to access. Rather than simply hijack an account, the crooks appear to be using the publicly available ROADtools toolkit to register their own Windows devices in victims' Entra ID tenants. That means they can keep access even if the victim changes their password. That's thanks to Microsoft's Primary Refresh Token (PRT), which facilitates single sign-on across applications. In the attacks observed by Huntress, the crooks used their newfound access to get into Microsoft Office and, in some cases, OneDrive, SharePoint, and Exchange. \"Microsoft invalidates a PRT on a password change only when the token was obtained with the password, and here it comes from a phished token instead,\" the researchers explained. The attackers have left some fairly conspicuous clues for sysadmins. Their pur"
+  },
+  {
+   "id": "b077b12cfeb6735b",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
+   "published": "2026-12-04T13:52:54+00:00",
+   "title": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
+   "summary": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce."
+  },
   {
    "id": "d58007794ae03805",
    "source": "Help Net Security",
@@ -334,9 +368,9 @@
     "A Meta falhou em avaliar e conter os riscos para os utilizadores na UE.",
     "A empresa arrisca uma multa pesada devido a estas falhas de segurança."
    ],
-   "title_original": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+   "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como a União Europeia responsabiliza as grandes plataformas tecnológicas pela proliferação de fraudes e anúncios maliciosos.",
    "todo": "Desconfie de anúncios sensacionalistas ou com ofertas demasiado boas nas redes sociais e denuncie conteúdos suspeitos."
@@ -356,9 +390,9 @@
     "A empresa ativou de imediato os seus procedimentos de resposta a incidentes.",
     "A situação foi tornada pública após a empresa tomar conhecimento de relatórios sobre o caso."
    ],
-   "title_original": "Roche activates security measures after alleged cyber attack",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia que mesmo grandes empresas do setor farmacêutico continuam a ser alvos atrativos para potenciais ataques cibernéticos.",
    "todo": "Garanta planos de resposta a incidentes atualizados e monitore continuamente os sistemas à procura de acessos anómalos."
@@ -378,9 +412,9 @@
     "O apelo da NSA para a transição pós-quântica esteve em destaque.",
     "Foram discutidas investigações da Anthropic e a agilidade criptográfica."
    ],
-   "title_original": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Sublinha a preparação da indústria para futuros desafios criptográficos decorrentes da evolução da computação quântica e da IA.",
    "todo": "Acompanhe as recomendações de segurança sobre migração criptográfica e prepare os seus sistemas para os padrões pós-quânticos."
@@ -400,9 +434,9 @@
     "Os alvos localizavam-se na Rússia e na Bielorrússia.",
     "A operação de ciberespionagem decorre pelo menos desde 2022, segundo a Kaspersky."
    ],
-   "title_original": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "title_original": null,
    "category": "Ataque/APT",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ilustra o alcance e a longevidade das campanhas de espionagem cibernética direcionadas a infraestruturas de estados específicos.",
    "todo": "Implemente soluções de deteção e resposta em endpoints (EDR) para identificar comportamentos de espionagem e acessos não autorizados."
@@ -13743,52 +13777,6 @@
    "enriched": true,
    "why": "Importa porque otimiza a resposta a incidentes num contexto de escassez de recursos humanos.",
    "todo": "Incorpore ferramentas automatizadas para aliviar a carga operacional das equipas de cibersegurança."
-  },
-  {
-   "id": "dbcd5a8bfae56808",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
-   "published": "2026-11-30T09:52:24+00:00",
-   "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
-   "summary": "Investigadores da Group-IB descobriram um kit de phishing inédito chamado MadApe, capaz de roubar o acesso a contas do Microsoft 365. O sistema destaca-se por não solicitar passwords nas páginas falsas, explorando em vez disso a autenticação por código de dispositivo da Microsoft. Com esta técnica, os atacantes obtêm tokens de acesso e de atualização, comprometendo as caixas de correio e os ficheiros das vítimas.",
-   "image": null,
-   "points": [
-    "Quem: Investigadores da Group-IB identificaram a ameaça.",
-    "O quê: Um kit de phishing chamado MadApe.",
-    "Como: Abusa da autenticação por código de dispositivo da Microsoft sem pedir passwords.",
-    "Impacto: Concede aos atacantes acesso direto a caixas de correio e ficheiros do Microsoft 365."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia a evolução dos ataques de phishing para métodos sem password que contornam as credenciais tradicionais.",
-   "todo": "Monitorizar e restringir o uso de códigos de dispositivo e implementar políticas rigorosas de acesso condicional."
-  },
-  {
-   "id": "3d03f6e1f1f97805",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
-   "published": "2026-11-30T09:20:00+00:00",
-   "title": "New Balance Japão revela incidente de cibersegurança que afeta clientes da loja online",
-   "summary": "A New Balance Japan sofreu uma violação na cadeia de abastecimento que comprometeu os dados de 3,7 milhões de registos. O incidente afetou diretamente os clientes da loja online da marca no país. A empresa revelou publicamente o sucedido após a deteção da falha.",
-   "image": null,
-   "points": [
-    "Quem: New Balance Japan e clientes da loja online.",
-    "O quê: Violação na cadeia de abastecimento com exposição de dados.",
-    "Impacto: 3,7 milhões de registos de utilizadores afetados.",
-    "Como: Incidente de cibersegurança na infraestrutura digital."
-   ],
-   "title_original": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como grandes marcas e respetivas cadeias de abastecimento são alvos vulneráveis a roubos massivos de dados de clientes.",
-   "todo": "Monitorize extratos bancários e alertas de segurança associados às suas contas de e-commerce."
   }
  ]
 }

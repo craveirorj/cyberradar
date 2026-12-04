@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:08:34.974244+00:00",
+ "updated": "2026-12-04T09:27:42.635897+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -239,12 +239,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 14
+   "added": 13
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -310,13 +310,59 @@
  "translation": {
   "provider": "gemini",
   "done": 108,
-  "pending": 175,
-  "unenriched": 68,
+  "pending": 174,
+  "unenriched": 67,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "ee11d870be5761b4",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+   "published": "2026-12-04T09:17:04+00:00",
+   "title": "Testes de falhas de IA da Anthropic detetam vulnerabilidades inéditas em macOS, Linux e Rust",
+   "summary": "A empresa Anthropic testou métodos baseados em LLMs para detetar falhas lógicas em software. Através da revisão agêntica de código, os investigadores descobriram vulnerabilidades que ainda não tinham sido divulgadas. Estas falhas afetaram o Caliptra, o macOS, o verificador eBPF do Linux e o compilador Rust. O impacto traduz-se na exposição de regras de software violadas que eram implícitas no código.",
+   "image": null,
+   "points": [
+    "A Anthropic testou quatro métodos de IA para encontrar falhas de código.",
+    "A revisão agêntica de código encontrou o maior número de bugs.",
+    "Foram descobertas falhas no macOS, Linux, Caliptra e Rust.",
+    "As falhas lógicas ocorrem quando o software viola regras esperadas."
+   ],
+   "title_original": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite antecipar a correção de falhas de segurança desconhecidas em sistemas operativos e linguagens populares.",
+   "todo": "Atualize regularmente o macOS, as distribuições Linux, os compiladores e os pacotes de software afetados assim que as correções forem disponibilizadas."
+  },
+  {
+   "id": "6c3331a50e9f8011",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+   "published": "2026-12-04T09:00:00+00:00",
+   "title": "O que a caixa de correio de uma campanha política revela sobre a segurança de e-mail",
+   "summary": "Durante a época de eleições, as campanhas políticas tornam-se alvos vulneráveis a ataques por e-mail. Uma análise a uma campanha a cargo estadual revelou centenas de mensagens falsas provenientes de IPs estrangeiros que falharam a autenticação DMARC. O problema principal agrava-se porque a maioria das campanhas mantém o DMARC em modo de apenas monitorização. O impacto é a exposição a fraudes devido à falta de bloqueio ativo de mensagens não autenticadas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/09/4224923-0-44435800-1790082704-shutterstock_1302585142.jpg?quality=50&strip=all",
+   "points": [
+    "As campanhas políticas enfrentam elevados riscos de ataques por e-mail.",
+    "Foram detetadas 550 mensagens falsas que falharam a autenticação DMARC.",
+    "Cerca de 82% dos domínios analisados não aplicam o DMARC ou usam apenas monitorização.",
+    "A falta de bloqueio ativo deixa as portas abertas a potenciais fraudes."
+   ],
+   "title_original": "What one political campaign’s inbox says about email security",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a falta de configuração correta do DMARC expõe organizações a campanhas de phishing em massa.",
+   "todo": "Configure o protocolo DMARC para o modo de rejeição (p=reject) em vez de apenas monitorização (p=none) para bloquear e-mails não autenticados."
+  },
   {
    "id": "3aae7f73c26836d7",
    "source": "SecurityWeek",
@@ -13736,50 +13782,6 @@
    "enriched": true,
    "why": "Evita a exploração de dezenas de vulnerabilidades conhecidas no software de análise de tráfego.",
    "todo": "Atualizar imediatamente o Wireshark para a versão 4.6.10."
-  },
-  {
-   "id": "b6726712486603b9",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-   "published": "2026-11-29T09:00:10+00:00",
-   "title": "Resumo da semana: Exploração de falha no Microsoft Entra Connect Health e compromisso da cloud da GL.iNet",
-   "summary": "Foi divulgado um resumo das notícias e ferramentas de cibersegurança mais relevantes da última semana. Entre os destaques encontra-se o Xalgorix, uma ferramenta de testes de intrusão baseada em inteligência artificial de código aberto. O sistema valida os seus próprios relatórios através de dois agentes para confirmar a veracidade das vulnerabilidades encontradas. O impacto foca-se na otimização de auditorias de segurança automatizadas.",
-   "image": null,
-   "points": [
-    "O quê: Lançamento da ferramenta de testes de intrusão Xalgorix.",
-    "Como: Utiliza dois agentes de IA para verificar e validar vulnerabilidades encontradas.",
-    "Impacto: Melhora a precisão na deteção e reporte de falhas de segurança."
-   ],
-   "title_original": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a compreender as tendências semanais e novas ferramentas de suporte à auditoria de segurança.",
-   "todo": "Consulte os relatórios semanais de segurança e avalie ferramentas de IA para testes de intrusão nas suas auditorias."
-  },
-  {
-   "id": "8ca8ad8d11133602",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "published": "2026-11-29T08:30:58+00:00",
-   "title": "Piratas informáticos infiltraram-se no sistema de computação em nuvem da Força Aérea",
-   "summary": "Piratas informáticos conseguiram aceder ao sistema de computação em nuvem da Força Aérea norte-americana. As autoridades garantem que as partes mais críticas não foram afetadas pelo incidente. O caso está atualmente a ser investigado pelo Conselho de Segurança Nacional e pelo Conselho de Segurança Interna da Casa Branca.",
-   "image": null,
-   "points": [
-    "Invasão do sistema de computação em nuvem da Força Aérea.",
-    "As componentes críticas do sistema não foram comprometidas.",
-    "Investigação conjunta da Casa Branca através dos conselhos de segurança."
-   ],
-   "title_original": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que mesmo infraestruturas militares de topo são alvo de incursões no setor da nuvem.",
-   "todo": ""
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:45:54.981502+00:00",
+ "updated": "2026-12-04T05:06:23.269412+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,7 +309,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 114,
+  "done": 115,
   "pending": 169,
   "unenriched": 62,
   "errors": [
@@ -317,6 +317,29 @@
   ]
  },
  "items": [
+  {
+   "id": "00eb51171ea8a03c",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published": "2026-12-04T04:19:14+00:00",
+   "title": "Hackers visam plugin de cópias de segurança Acronis para cPanel e WHM em campanha ativa",
+   "summary": "A CISA adicionou uma vulnerabilidade de alta gravidade (CVE-2026-87887) no plugin Acronis Backup para cPanel, WHM e Plesk ao seu catálogo de vulnerabilidades exploradas (KEV). Existem provas de que esta falha está a ser ativamente explorada por atacantes. A vulnerabilidade possui uma pontuação CVSS de 7.5. Recomenda-se atenção imediata por parte dos administradores de sistemas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
+   "points": [
+    "Alvo: Plugin Acronis Backup para cPanel, WHM e Plesk.",
+    "Ameaça: Exploração ativa de vulnerabilidade de alta gravidade.",
+    "Impacto: Risco de compromisso de servidores web.",
+    "Ação: Verificar catálogo KEV da CISA e aplicar correções."
+   ],
+   "title_original": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A inclusão no catálogo KEV da CISA indica que a falha está a ser usada ativamente por cibercriminosos para comprometer servidores.",
+   "todo": "Verifique se utiliza o plugin Acronis Backup nas plataformas mencionadas e aplique as atualizações de segurança disponibilizadas pelo fabricante imediatamente."
+  },
   {
    "id": "6a8d550761164036",
    "source": "CSO Online",
@@ -13756,29 +13779,6 @@
    "enriched": true,
    "why": "Mostra que até os gestores de password podem sofrer brechas, expondo credenciais e dados de contacto.",
    "todo": "Ative a autenticação multifator (MFA) nas suas contas e verifique regularmente os dispositivos ligados aos seus serviços."
-  },
-  {
-   "id": "732fc2f930c6513d",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html",
-   "published": "2026-11-28T03:44:01+00:00",
-   "title": "Violação de dados da 1Password incluiu informações de clientes e código-fonte interno",
-   "summary": "A 1Password sofreu uma violação de segurança após um atacante comprometer a conta do GitHub de um funcionário. Com esse acesso, os atacantes descarregaram dados administrativos de utilizadores, incluindo nomes, emails e metadados, além de copiarem código-fonte privado. No entanto, a empresa garantiu que os cofres de palavras-passe dos clientes e as respetivas chaves de proteção não foram afetados. Como medida de precaução, foram desencadeadas rotações de credenciais e os utilizadores afetados foram notificados.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/06/4185797-0-58010000-1781686988-shutterstock_1523564426.jpg?quality=50&strip=all",
-   "points": [
-    "O quê: Conta de GitHub de um funcionário comprometida, levando ao roubo de dados de utilizadores e código-fonte.",
-    "Quem: A empresa de gestão de palavras-passe 1Password e utilizadores afetados.",
-    "Impacto: Exposição de metadados de contas e dados administrativos, embora os cofres de palavras-passe permaneçam seguros.",
-    "Como: Um atacante acedeu aos serviços de backend através de credenciais roubadas para descarregar a informação."
-   ],
-   "title_original": "1Password data breach included some customer info, internal source code",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que mesmo empresas de segurança robustas podem sofrer acessos indevidos através de contas de colaboradores.",
-   "todo": "Ative a autenticação multifator (MFA) em todas as contas empresariais e reveja regularmente os acessos a repositórios de código."
   }
  ]
 }

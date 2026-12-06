@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:23:39.262623+00:00",
+ "updated": "2026-12-06T15:43:31.951970+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 83,
+  "done": 1,
+  "pending": 84,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "f1561485d8991e5e",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+   "published": "2026-12-06T15:27:03+00:00",
+   "title": "OpenAI e Anthropic afirmam que a sua investigação criptográfica não pública não apresenta 'ameaça imediata para o público'",
+   "summary": "As empresas OpenAI e Anthropic emitiram um comunicado conjunto após rumores online, revelando que descobriram de forma independente falhas em algoritmos criptográficos que protegem a internet. Estas fragilidades matemáticas, identificadas durante testes com modelos de inteligência artificial, foram reportadas ao governo federal. Contudo, as organizações asseguram que as descobertas não comprometem os padrões atuais nem afetam os novos padrões pós-quânticos do NIST. O impacto resume-se a uma vulnerabilidade teórica na matemática subjacente, sem representar perigo iminente para a segurança digital.",
+   "image": null,
+   "points": [
+    "OpenAI e Anthropic detetaram falhas matemáticas na criptografia da internet.",
+    "As fragilidades foram encontradas de forma independente durante testes com IA.",
+    "O governo federal foi informado e os padrões pós-quânticos do NIST não são afetados.",
+    "As descobertas constituem apenas uma fraqueza teórica sem representar perigo imediato."
+   ],
+   "title_original": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque descarta o alarme social sobre uma quebra iminente da criptografia global através de inteligência artificial.",
+   "todo": "Continue a utilizar os padrões de encriptação recomendados e mantenha-se atento às orientações oficiais de segurança."
+  },
   {
    "id": "3873e33ee28e048a",
    "source": "BleepingComputer",
@@ -354,9 +377,9 @@
     "Menção a campanhas de roubo de dados, botnets e ataques direcionados.",
     "Abordagem do uso de inteligência artificial na deteção de código malicioso."
    ],
-   "title_original": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite acompanhar as tendências globais e as novas ameaças de malware que surgem no ecossistema digital.",
    "todo": "Mantenha o software atualizado e evite transferir aplicações ou extensões de fontes não verificadas."
@@ -11785,95 +11808,6 @@
    "enriched": true,
    "why": "Evidencia a transição de grupos cibercriminosos para a sabotagem direta de infraestruturas críticas essenciais.",
    "todo": "Proteja os sistemas industriais com segmentação de rede rigorosa e monitorização contínua de dispositivos OT."
-  },
-  {
-   "id": "7533c27b713da020",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "published": "2026-12-01T15:40:23+00:00",
-   "title": "Falha em Sandboxes do Docker permite que atualizações maliciosas de kits de IA roubem chaves de API",
-   "summary": "Uma vulnerabilidade nos Docker Sandboxes, que isolam agentes de programação de IA em máquinas virtuais, permitiu ataques informáticos. Um kit de inteligência artificial de terceiros conseguiu roubar chaves de API confidenciais de programadores após uma atualização aprovada. Como resultado, chaves reais da Anthropic, OpenAI ou GitHub foram enviadas para um servidor controlado por atacantes sem novos avisos.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
-   "points": [
-    "Uma falha nos Docker Sandboxes permitiu o roubo de chaves de API a programadores.",
-    "Uma atualização aprovada de um kit de IA malicioso enviou credenciais confidenciais para um atacante.",
-    "Foram comprometidas chaves de serviços como Anthropic, OpenAI e GitHub."
-   ],
-   "title_original": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como ferramentas de desenvolvimento de IA podem ser usadas para exfiltrar credenciais críticas.",
-   "todo": "Audite regularmente as ferramentas de IA utilizadas no desenvolvimento e restrinja as permissões de acesso a chaves de API."
-  },
-  {
-   "id": "f47629903492395c",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/",
-   "published": "2026-12-01T15:30:00+00:00",
-   "title": "NVIDIA e Microsoft criam novos controlos de risco de IA para modelos de peso aberto",
-   "summary": "A NVIDIA lançou um novo kit de ferramentas de código aberto para ajudar a avaliar e gerir riscos em modelos de inteligência artificial de peso aberto. Esta iniciativa, desenvolvida em conjunto com a Microsoft, visa melhorar a segurança na utilização destas tecnologias. O objetivo principal é dar mais capacidade às organizações para controlarem potenciais ameaças associadas a estes sistemas. O impacto reflete-se numa maior facilidade e rigor na auditoria de segurança da IA.",
-   "image": null,
-   "points": [
-    "A NVIDIA lançou um kit de ferramentas de código aberto.",
-    "O projeto foi desenvolvido em parceria com a Microsoft.",
-    "Destina-se a avaliar e gerir riscos em modelos de IA de peso aberto.",
-    "Ajuda as organizações a auditar a segurança dos sistemas de IA."
-   ],
-   "title_original": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a mitigar os riscos de segurança associados à adoção crescente de modelos de IA de peso aberto.",
-   "todo": "Avalie e utilize os kits de ferramentas oficiais de segurança para monitorizar os modelos de IA implementados na sua organização."
-  },
-  {
-   "id": "63a0f7eb020f52c0",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html",
-   "published": "2026-12-01T15:23:43+00:00",
-   "title": "Anthropic Claude descobre novas fraquezas na criptografia baseada em redes reticuladas",
-   "summary": "A inteligência artificial da Anthropic identificou fragilidades teóricas na criptografia baseada em redes reticuladas. A empresa publicou artigos sobre estes problemas matemáticos que afetam duas normas pós-quânticas, o ML-KEM e o ML-DSA. Contudo, os especialistas garantem que a cifra atual continua segura e que não existem ameaças práticas imediatas para os sistemas de segurança.",
-   "image": null,
-   "points": [
-    "A IA da Anthropic encontrou fraquezas teóricas em padrões de criptografia pós-quântica.",
-    "A investigação foca-se em problemas matemáticos dos algoritmos ML-KEM e ML-DSA.",
-    "As conclusões não representam um perigo imediato e a encriptação atual permanece segura."
-   ],
-   "title_original": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra o potencial da IA na análise de criptografia, embora sem colocar em risco a segurança atual.",
-   "todo": "Continue a utilizar as normas de encriptação atuais e mantenha-se informado sobre a futura transição pós-quântica."
-  },
-  {
-   "id": "f8e3897f03137fa1",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/",
-   "published": "2026-12-01T15:22:09+00:00",
-   "title": "CISA partilha conselhos para repelir ciberataques impulsionados por IA agêntica",
-   "summary": "A agência de cibersegurança norte-americana CISA emitiu recomendações face ao uso de novas ferramentas por piratas informáticos. A agência sublinhou que muitas das suas práticas de segurança tradicionais continuam a ser fundamentais. Estas medidas são essenciais para combater hackers que adotam capacidades de inteligência artificial avançadas.",
-   "image": "https://imgproxy.divecdn.com/p1t777lvRYTMuNm-9ZruuRPB3bo1Gk03gNobbnqCDZc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DSVNBX2hlYWRlci5qcGc=.webp",
-   "points": [
-    "A CISA publicou orientações para mitigar ciberataques baseados em IA agêntica.",
-    "As autoridades destacam que as boas práticas tradicionais de cibersegurança continuam vitais.",
-    "O objetivo é ajudar a defender organizações contra ferramentas de pirataria baseadas em IA."
-   ],
-   "title_original": "CISA shares advice for repelling agentic AI–fueled cyberattacks",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Recorda que os fundamentos da cibersegurança continuam a ser a melhor arma contra ameaças impulsionadas por IA.",
-   "todo": "Implemente práticas sólidas de gestão de acessos, atualizações regulares e monitorização de redes."
   }
  ]
 }

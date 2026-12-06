@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:43:39.908326+00:00",
+ "updated": "2026-12-06T22:03:58.191418+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,12 +74,12 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -309,8 +309,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 82,
+  "done": 1,
+  "pending": 84,
   "unenriched": 0,
   "errors": []
  },
@@ -331,9 +331,9 @@
     "Capacidade de contra-atacar e comprometer os atacantes.",
     "Abordagem defensiva focada no revide técnico."
    ],
-   "title_original": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como ferramentas defensivas podem inverter o papel e comprometer os atacantes através de vulnerabilidades nas suas próprias plataformas.",
    "todo": ""
@@ -375,12 +375,35 @@
     "Trata-se de uma nova versão principal da ferramenta.",
     "Foco na análise de protocolos de rede."
    ],
-   "title_original": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite aos utilizadores atualizarem o seu software de análise de rede para a versão mais recente.",
    "todo": "Atualize o Wireshark para a versão mais recente e verifique as notas de lançamento oficiais para conhecer as novas funcionalidades e melhorias."
+  },
+  {
+   "id": "089c2661583f3dee",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
+   "published": "2026-12-06T21:18:44+00:00",
+   "title": "Uma vulnerabilidade no Microsoft Azure API Management pode permitir a escalação de privilégios",
+   "summary": "Foi descoberta uma falha de segurança nos escalões Classic do Microsoft Azure API Management que coloca em risco a gestão de APIs das organizações. Um atacante remoto e não autenticado pode explorar esta fragilidade enviando pedidos maliciosos para executar operações administrativas e gerir segredos confidenciais. O impacto varia consoante as permissões da conta afetada, podendo permitir a instalação de programas, a alteração ou eliminação de dados, e a criação de novas contas com privilégios totais. Esta falha compromete serviços geridos na nuvem que armazenam chaves de subscrição e credenciais importantes.",
+   "image": null,
+   "points": [
+    "Falha detetada nos escalões Classic do Microsoft Azure API Management.",
+    "Atacantes remotos não autenticados podem executar operações administrativas e aceder a segredos.",
+    "O impacto inclui manipulação de dados, instalação de software e criação de contas com plenos direitos.",
+    "Contas com menos privilégios sofrem um impacto potencialmente menor."
+   ],
+   "title_original": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a atacantes assumirem o controlo administrativo e acederem a credenciais críticas armazenadas na nuvem.",
+   "todo": "Atualize os serviços afetados e reveja regularmente as permissões e privilégios atribuídos às contas na nuvem."
   },
   {
    "id": "aed2d28d20a6af93",
@@ -10918,96 +10941,6 @@
    "enriched": true,
    "why": "Importa porque revela a utilização de ferramentas de inteligência artificial por atacantes para acelerar e automatizar ataques a servidores.",
    "todo": "contenha rapidamente atividades de shell suspeitas e faça a rotação de credenciais e tokens expostos."
-  },
-  {
-   "id": "b685aab28bc33f94",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "published": "2026-12-01T21:59:05+00:00",
-   "title": "Falha em Sandbox do Docker pode expor chaves de API de IA através de atualizações maliciosas",
-   "summary": "Uma vulnerabilidade foi descoberta na ferramenta Docker Sandboxes, que serve para executar agentes de inteligência artificial em ambientes isolados. Esta falha pode permitir que atacantes que distribuam atualizações maliciosas consigam roubar as chaves de API dos programadores. O problema afeta diretamente o ecossistema de desenvolvimento que utiliza kits de agentes de terceiros. A exploração pode comprometer sistemas e dados sensíveis associados a essas chaves.",
-   "image": null,
-   "points": [
-    "Vulnerabilidade afeta a ferramenta Docker Sandboxes usada para agentes de IA.",
-    "Atacantes podem roubar chaves de API através de atualizações maliciosas.",
-    "O risco foca-se em programadores que utilizam kits de agentes de terceiros."
-   ],
-   "title_original": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege as credenciais críticas de IA contra roubo por atualizações comprometidas.",
-   "todo": "Atualize as ferramentas de desenvolvimento e reveja os kits de agentes de terceiros utilizados."
-  },
-  {
-   "id": "31538d98c94cbf0c",
-   "source": "Tenable",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security",
-   "published": "2026-12-01T21:53:46+00:00",
-   "title": "Artigos da Anthropic sobre criptografia baseada em redes reticulares: Perguntas frequentes sobre o seu significado para a segurança pós-quântica",
-   "summary": "A Anthropic publicou quatro artigos teóricos sobre criptografia baseada em redes reticulares, a matemática subjacente aos novos padrões pós-quânticos ML-KEM e ML-DSA. O resultado divulgado é real, mas não tem qualquer impacto prático na segurança atual, sendo o novo algoritmo quântico mais lento do que os ataques existentes para os tamanhos de chave em uso. A migração para a criptografia pós-quântica deve continuar, priorizando-se a agilidade criptográfica com configurações híbridas. O trabalho foi avaliado por criptógrafos independentes e pelo governo dos EUA através do Cryptography Incident Review Group.",
-   "image": null,
-   "points": [
-    "A Anthropic publicou quatro artigos sobre criptografia baseada em redes reticulares.",
-    "O novo algoritmo quântico é demasiado lento para ameaçar as chaves atuais na prática.",
-    "Especialistas recomendam manter a migração para a criptografia pós-quântica e priorizar a agilidade.",
-    "O grupo Cryptography Incident Review Group avaliou os resultados antes da publicação."
-   ],
-   "title_original": "Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a esclarecer que os novos estudos teóricos não afetam a segurança atual, mas reforçam a necessidade de transição para a criptografia pós-quântica.",
-   "todo": "Adote uma estratégia de agilidade criptográfica, utilizando configurações híbridas que permitam substituir algoritmos rapidamente se necessário."
-  },
-  {
-   "id": "f6fca8acd2d6416a",
-   "source": "Unit 42 (Palo Alto)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://unit42.paloaltonetworks.com/black-october/",
-   "published": "2026-12-01T21:45:59+00:00",
-   "title": "Black October e o momento atual da cibersegurança",
-   "summary": "A Unit 42 analisou como a inteligência artificial está a aumentar drasticamente a velocidade e o volume dos ciberataques modernos. Perante este cenário, as organizações são instadas a adotar defesas baseadas em IA e sistemas de contenção autónoma. O relatório apela a uma resposta tecnológica equivalente por parte das empresas para travar ameaças automatizadas. A urgência prende-se com a incapacidade dos métodos tradicionais acompanharem o ritmo atual dos ataques.",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/03_Interview_Category_1505x922-1.jpg",
-   "points": [
-    "A inteligência artificial acelera o volume e a velocidade dos ciberataques.",
-    "A Unit 42 recomenda a adoção de defesas baseadas em IA.",
-    "Sistemas de contenção autónoma tornam-se essenciais para as organizações."
-   ],
-   "title_original": "Black October and This Moment in Cybersecurity",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Alerta para a necessidade de evoluir as defesas empresariais face a ataques automatizados por IA.",
-   "todo": "Invista em ferramentas de segurança automatizadas e soluções de defesa suportadas por inteligência artificial."
-  },
-  {
-   "id": "e6e36879327c176a",
-   "source": "Unit 42 (Palo Alto)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   "published": "2026-12-01T21:45:59+00:00",
-   "title": "Resposta a incidentes num ponto de viragem: porque é que os ataques agênticos exigem decisões mais rápidas",
-   "summary": "A Unit 42 analisou o impacto da inteligência artificial no aumento da velocidade e do volume de ciberataques. Perante esta realidade, a entidade insta as organizações a adotarem defesas baseadas em IA e mecanismos de contenção autónoma. O objetivo é contrariar a rapidez com que as ameaças modernas operam. A falta de automatização defensiva coloca as redes empresariais sob forte risco de compromisso célere.",
-   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/03_Interview_Category_1505x922-1.jpg",
-   "points": [
-    "O quê: Aceleração dos ciberataques impulsionados por inteligência artificial.",
-    "Quem: Unit 42 e organizações em geral.",
-    "Como: Utilização de ataques mais rápidos que exigem novas dinâmicas de resposta.",
-    "Impacto: Necessidade urgente de transição para defesas automatizadas e autónomas."
-   ],
-   "title_original": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que os métodos tradicionais de resposta a incidentes já não acompanham a velocidade dos ataques modernos.",
-   "todo": "Adote ferramentas de segurança baseadas em IA e automatize processos de resposta e contenção de ameaças."
   }
  ]
 }

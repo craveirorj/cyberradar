@@ -33,6 +33,8 @@ html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-u
 header{position:sticky;top:0;z-index:5;margin:0 -16px;padding:12px 16px 10px;background:linear-gradient(var(--bg) 70%,transparent);backdrop-filter:blur(6px)}
 .top{display:flex;align-items:center;gap:10px;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;font-size:20px}
+.logo{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+.logo:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:8px}
 .logo svg{width:28px;height:28px}
 .logo b{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .live{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
@@ -137,7 +139,7 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <div class="soc" id="socStrip"></div>
   <header>
     <div class="top">
-      <div class="logo">
+      <div class="logo" id="logo" role="button" tabindex="0" title="Atualizar a página" aria-label="CyberRadar, atualizar a página">
         <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" stroke="#22d3ee" stroke-width="2" opacity=".5"/><circle cx="16" cy="16" r="7" stroke="#7c5cff" stroke-width="2" opacity=".8"/><path d="M16 16 L26 8" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" class="sweep"/><circle cx="16" cy="16" r="2" fill="#22d3ee"/></svg>
         <span>Cyber<b>Radar</b></span>
       </div>
@@ -275,6 +277,7 @@ async function load(manual){
 }
 function showNew(n){const b=$('#newbar');b.style.display='block';b.textContent=`↑ ${n} nova${n>1?'s':''} notícia${n>1?'s':''}`}
 $('#newbar').onclick=()=>{if(state.pending){state.items=state.pending;state.pending=null}$('#newbar').style.display='none';scrollTo({top:0,behavior:'smooth'});render()};
+const logo=$('#logo');logo.onclick=()=>{try{sessionStorage.clear()}catch(e){}location.reload()};logo.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.reload()}};
 $('#refresh').onclick=()=>{$('#newbar').style.display='none';load(true)};
 setInterval(()=>load(false),5*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(false)});

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:44:06.470547+00:00",
+ "updated": "2026-12-07T20:03:55.599319+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -139,12 +139,12 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -309,8 +309,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 7,
-  "pending": 87,
+  "done": 1,
+  "pending": 86,
   "unenriched": 0,
   "errors": []
  },
@@ -10906,6 +10906,29 @@
    "todo": "Faça um inventário dos algoritmos de chave pública em uso e adote perfis de encriptação pós-quântica recomendados pelas autoridades."
   },
   {
+   "id": "cb83bb2e809169fe",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33570",
+   "published": "2026-12-02T20:15:39+00:00",
+   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "summary": "Alguns utilizadores configuraram agentes de inteligência artificial em servidores Linux utilizando nomes de conta sugeridos em guias de instalação. Atualmente, os bots automatizados que tentam adivinhar palavras-passe através do protocolo SSH na porta 22 estão a focar-se intensamente em dois desses nomes de utilizador específicos. As contas em causa são identificadas como claude e openclaw. Esta situação representa uma tentativa massiva de acesso não autorizado a sistemas que alojam ferramentas de IA.",
+   "image": null,
+   "points": [
+    "Bots automatizados atacam servidores Linux na porta 22.",
+    "Contas de agentes de IA são o alvo principal.",
+    "Nomes de utilizador visados incluem claude e openclaw.",
+    "Ataques consistem em tentativas repetidas de adivinhar palavras-passe SSH."
+   ],
+   "title_original": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os atacantes adaptam rapidamente os seus alvos aos novos comportamentos e tendências tecnológicas dos utilizadores.",
+   "todo": "Evite utilizar nomes de utilizador padrão sugeridos em guias e reforce a segurança das contas SSH, desativando a autenticação por palavra-passe em favor de chaves criptográficas."
+  },
+  {
    "id": "6efc22951138a3c2",
    "source": "CrowdStrike Blog",
    "region": "US",
@@ -10926,50 +10949,6 @@
    "enriched": true,
    "why": "Permite que atacantes tirem partido de falhas em ambientes Java para comprometer infraestruturas empresariais.",
    "todo": "Consulte os alertas da CrowdStrike e aplique as correções de segurança disponíveis para o Java."
-  },
-  {
-   "id": "14033e5af0a187fc",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214",
-   "published": "2026-12-02T19:47:18+00:00",
-   "title": "Aviso de segurança da Red Hat (AV26-1214)",
-   "summary": "A Red Hat divulgou um aviso de segurança devido à presença de vulnerabilidades em vários produtos e versões da marca. Entre os sistemas afetados encontram-se várias edições do Red Hat Enterprise Linux, o Red Hat Build of Keycloak, o OpenShift Container Platform e outras ferramentas associadas. O Centro Cibernético aconselha os administradores a consultarem a informação técnica e a atualizarem os sistemas afetados. O impacto prende-se com a exposição a potenciais explorações nestas plataformas.",
-   "image": null,
-   "points": [
-    "Aviso AV26-1214 afeta várias versões do Red Hat Enterprise Linux e outros produtos.",
-    "O Red Hat Build of Keycloak e o OpenShift também estão vulneráveis.",
-    "O Centro Cibernético recomenda a revisão de links e aplicação de atualizações."
-   ],
-   "title_original": "Red Hat security advisory (AV26-1214)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege sistemas operativos e servidores críticos contra potenciais falhas de segurança conhecidas.",
-   "todo": "Reveja os produtos afetados na sua rede e instale as atualizações de segurança disponibilizadas pela Red Hat."
-  },
-  {
-   "id": "68b9351e93590b0f",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222",
-   "published": "2026-12-02T19:42:36+00:00",
-   "title": "Aviso de segurança da WatchGuard (AV26-1222)",
-   "summary": "A WatchGuard emitiu um alerta sobre uma vulnerabilidade de estouro de memória intermédia (stack buffer overflow) no parser POP3 do Endpoint Security. A falha, identificada como CVE-2026-138716, afeta as versões do produto anteriores à 8.00.26.00013. Esta vulnerabilidade pode permitir a execução remota de código por parte de atacantes. O Centro Cibernético incentiva os utilizadores a aplicarem as correções necessárias com brevidade.",
-   "image": null,
-   "points": [
-    "Aviso AV26-1222 deteta falha no WatchGuard Endpoint Security.",
-    "A vulnerabilidade CVE-2026-138716 afeta versões anteriores à 8.00.26.00013.",
-    "O problema reside num estouro de memória no parser POP3."
-   ],
-   "title_original": "WatchGuard security advisory (AV26-1222)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Evita que atacantes executem código remotamente através de falhas no software de segurança de endpoints.",
-   "todo": "Atualize o WatchGuard Endpoint Security para a versão 8.00.26.00013 ou superior."
   }
  ]
 }

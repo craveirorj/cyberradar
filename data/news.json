@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:24:07.156729+00:00",
+ "updated": "2026-12-07T14:44:14.733567+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -94,17 +94,17 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -229,7 +229,7 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Security Affairs",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,12 +309,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 96,
-  "unenriched": 6,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 13,
+  "pending": 90,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
   {
@@ -324,15 +322,175 @@
    "lang": "en",
    "link": "https://cert.europa.eu/publications/security-advisories/2026-023/",
    "published": "2026-12-07T15:16:17+00:00",
-   "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
-   "summary": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released.",
+   "title": "2026-023: Vulnerabilidade Crítica de Dia Zero no Microsoft Exchange Server",
+   "summary": "A Microsoft divulgou um alerta de segurança relativo a uma falha que afeta o Outlook Web Access (OWA) do Exchange Server, rastreada como CVE-2026-145693. Esta vulnerabilidade permite a execução de JavaScript arbitrário no contexto do browser do utilizador. Atualmente não existe uma atualização de segurança permanente disponível, planeando a Microsoft lançá-la para o Exchange Server Subscription Edition (SE). O CERT-EU recomenda que se verifique imediatamente a aplicação da mitigação da Microsoft nas instâncias afetadas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Microsoft detetou falha crítica no Exchange Server OWA.",
+    "Vulnerabilidade CVE-2026-145693 permite executar JavaScript no browser.",
+    "Ainda não há correção definitiva para o problema.",
+    "CERT-EU aconselha a verificação urgente das mitigações da Microsoft."
+   ],
+   "title_original": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
    "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha permite executar código arbitrário nos utilizadores e ainda não existe uma correção definitiva.",
+   "todo": "Aplique imediatamente as mitigações oficiais recomendadas pela Microsoft e instale a atualização de segurança assim que for disponibilizada."
+  },
+  {
+   "id": "3a19f3efd337e79b",
+   "source": "SAPO Tek",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://tek.sapo.pt/noticias/computadores/artigos/agencia-de-seguranca-dos-eua-quer-controlar-descobertas-de-ia-relacionadas-com-a-criptografia/",
+   "published": "2026-12-07T14:40:51+00:00",
+   "title": "Agência de segurança dos EUA quer controlar descobertas de IA relacionadas com a criptografia",
+   "summary": "A NSA está a analisar a implementação de restrições direcionadas à investigação no domínio da criptografia que seja apoiada por inteligência artificial. Esta medida poderá incluir a introdução de autorizações de segurança obrigatórias para os investigadores da área. O objetivo passa por controlar o impacto e o desenvolvimento tecnológico neste setor sensível.",
+   "image": null,
+   "points": [
+    "NSA avalia impor restrições à investigação em criptografia com IA.",
+    "Podem vir a ser exigidas autorizações de segurança a investigadores.",
+    "A iniciativa foca-se no controlo de novas descobertas tecnológicas."
+   ],
+   "title_original": null,
+   "category": "IA",
    "translated": false,
-   "enriched": false,
-   "raw": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released."
+   "enriched": true,
+   "why": "Importa porque antecipa um maior controlo estatal e restrições legais sobre a investigação em segurança e inteligência artificial.",
+   "todo": ""
+  },
+  {
+   "id": "4a0dc53e3d17e7fa",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+   "published": "2026-12-07T14:37:44+00:00",
+   "title": "Opal Zero adiciona um mecanismo de paragem de emergência para pausar agentes de IA na organização",
+   "summary": "A Opal Security introduziu a funcionalidade Runtime Agent Steering no Opal Zero para reforçar a governação de agentes de IA durante a execução. O novo sistema avalia cada chamada de ferramenta antes de ser executada, permitindo bloqueá-la, aprová-la ou redirecioná-la com base no contexto. Esta ferramenta expande as capacidades existentes de descoberta e gestão de acessos just-in-time.",
+   "image": null,
+   "points": [
+    "Opal Security lançou o Runtime Agent Steering no Opal Zero.",
+    "Funcionalidade avalia e decide sobre chamadas de ferramentas de IA em tempo real.",
+    "Permite bloquear, aprovar ou redirecionar ações de agentes."
+   ],
+   "title_original": "Opal Zero adds a kill switch to pause AI agents across the organization",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque oferece às empresas maior controlo em tempo real sobre as ações executadas pelos agentes de IA.",
+   "todo": "implemente mecanismos de monitorização e controlo em tempo real para todas as ferramentas e agentes de IA utilizados na sua organização."
+  },
+  {
+   "id": "2f20601620fdc37f",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "published": "2026-12-07T14:33:53+00:00",
+   "title": "Violação de dados na DoorDash expõe endereços de mais de 273 milhões de utilizadores",
+   "summary": "Um incidente de segurança resultou na fuga de dados de utilizadores da plataforma DoorDash, conforme reportado pelo serviço Have I Been Pwned. A informação comprometida inclui nomes, números de telefone, endereços de e-mail e moradas residenciais. O ataque afetou mais de 273 milhões de contas em todo o mundo.",
+   "image": null,
+   "points": [
+    "Have I Been Pwned recebeu cópia de dados roubados da DoorDash.",
+    "Mais de 273 milhões de utilizadores foram afetados.",
+    "Dados vazados incluem nomes, telefones, e-mails e moradas."
+   ],
+   "title_original": "DoorDash data breach leaks over 273M users’ addresses",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe informações pessoais e de contacto de centenas de milhões de pessoas a riscos de phishing e fraudes.",
+   "todo": "Fique atento a tentativas de phishing ou contactos suspeitos direcionados e utilize passwords fortes e autenticação multifator."
+  },
+  {
+   "id": "784b61805197065e",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "published": "2026-12-07T14:32:00+00:00",
+   "title": "Grécia desativa portal fiscal no âmbito de investigação a ciberataque",
+   "summary": "As autoridades gregas desligaram temporariamente o portal de impostos online myAADE durante cerca de três horas no sábado. A medida ocorreu para investigar um ciberataque direcionado à infraestrutura. Os responsáveis indicaram que, até ao momento, não foram encontradas provas de exfiltração de dados pessoais dos cidadãos.",
+   "image": "https://cms.therecord.media/uploads/greek_flag_getty_images_unsplash_cef2851571.jpg",
+   "points": [
+    "Portal fiscal grego myAADE foi desligado temporariamente.",
+    "Interrupção durou cerca de três horas devido a investigações.",
+    "Autoridades não encontraram provas de fuga de dados pessoais."
+   ],
+   "title_original": "Greece takes tax portal offline amid investigation into cyberattack",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os governos suspendem serviços públicos críticos para conter e investigar incidentes de cibersegurança.",
+   "todo": "Garanta planos de resposta a incidentes que permitam isolar rapidamente sistemas afetados sem comprometer a integridade dos dados."
+  },
+  {
+   "id": "70d763dd112b1947",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/reddit-online-safety-uk-fine",
+   "published": "2026-12-07T14:30:00+00:00",
+   "title": "Reddit aceita multa de quase 19 milhões de dólares por alegadas violações de segurança infantil online no Reino Unido",
+   "summary": "A plataforma de redes sociais Reddit desistiu de contestar judicialmente uma coima aplicada pelo regulador de proteção de dados do Reino Unido. O valor da multa ronda os 19 milhões de dólares e resulta de acusações de falhas na proteção de menores contra danos na plataforma. Com esta decisão, a empresa aceita pagar a penalização financeira estipulada.",
+   "image": "https://cms.therecord.media/uploads/Reddit_logo_b8a7f7a180.jpg",
+   "points": [
+    "Reddit retirou recurso contra coima do regulador britânico.",
+    "Multa de quase 19 milhões de dólares por falhas de proteção infantil.",
+    "Regulador apontou falta de segurança para menores na plataforma."
+   ],
+   "title_original": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque reforça a responsabilização rigorosa das redes sociais no cumprimento das leis de proteção de menores.",
+   "todo": "Assegure o cumprimento rigoroso das regulamentações de proteção de menores e privacidade aplicáveis aos seus serviços digitais."
+  },
+  {
+   "id": "8ba0fb1fbc4df05b",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "published": "2026-12-07T14:27:32+00:00",
+   "title": "Saviynt traz autorização de agentes de IA para gateways empresariais existentes",
+   "summary": "A Saviynt anunciou o lançamento geral da AgentIdentity Authority integrada no Saviynt Zuma, um fornecedor de identidade focado em identidades não humanas. Esta solução foi desenhada para estabelecer identidades verificáveis para agentes de IA e ligar as suas ações aos humanos que as autorizaram. O sistema mantém a autoridade delegada à medida que as tarefas transitam por múltiplos sistemas.",
+   "image": null,
+   "points": [
+    "Saviynt lançou a Agent Identity Authority dentro do Saviynt Zuma.",
+    "Solução cria identidades verificáveis para agentes de IA e identidades não humanas.",
+    "Associa ações de IA aos utilizadores ou sistemas responsáveis."
+   ],
+   "title_original": "Saviynt brings AI agent authorization to existing enterprise gateways",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque resolve o desafio crescente de autenticar e gerir identidades e acessos de inteligência artificial nas empresas.",
+   "todo": "Mantenha um inventário atualizado de todas as identidades não humanas e sistemas automatizados com acesso aos recursos da empresa."
+  },
+  {
+   "id": "770d9dc18d4eb772",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "published": "2026-12-07T14:26:42+00:00",
+   "title": "Method Security atinge avaliação de 1,4 mil milhões de dólares com ronda de financiamento Série B de 140 milhões",
+   "summary": "A empresa Method Security angariou 140 milhões de dólares numa ronda de financiamento de Série B, elevando a sua avaliação para 1,4 mil milhões de dólares. O capital obtido será utilizado para expandir as equipas de engenharia e implementação. O objetivo é alcançar um maior número de organizações dos setores financeiro e de segurança nacional nos Estados Unidos.",
+   "image": null,
+   "points": [
+    "Method Security angariou 140 milhões de dólares em Série B.",
+    "Avaliação da empresa subiu para 1,4 mil milhões de dólares.",
+    "Fundos servirão para expandir equipas e alargar a base de clientes."
+   ],
+   "title_original": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia o forte investimento financeiro em empresas de cibersegurança direcionadas a infraestruturas críticas.",
+   "todo": ""
   },
   {
    "id": "a7f7d3ce218ca63d",
@@ -341,15 +499,20 @@
    "lang": "en",
    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
    "published": "2026-12-07T14:21:26.227966+00:00",
-   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-   "summary": "",
+   "title": "Campanha assistida por LLM contra o Apereo CAS demonstra capacidades iterativas de IA",
+   "summary": "Uma campanha maliciosa recente direcionada ao Apereo CAS destacou o recurso a grandes modelos de linguagem (LLMs) para automatizar e otimizar ataques de forma iterativa. Os atacantes utilizaram capacidades de IA para refinar os seus métodos de intrusão contra a plataforma. O incidente evidencia a evolução no uso de inteligência artificial por agentes maliciosos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Campanha maliciosa visou o sistema Apereo CAS.",
+    "Atacantes utilizaram LLMs para melhorar os ataques iterativamente.",
+    "Demonstra o uso prático de IA em ameaças cibernéticas."
+   ],
+   "title_original": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": ""
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra a capacidade crescente dos atacantes em usar IA para automatizar e adaptar campanhas maliciosas.",
+   "todo": "Adote soluções de segurança baseadas em IA e análise comportamental para detetar ameaças automatizadas e avançadas."
   },
   {
    "id": "ec2a3338616e14cf",
@@ -358,15 +521,20 @@
    "lang": "en",
    "link": "https://hackread.com/public-wi-fi-risks-what0attackers-do-how-to-stay-safe/",
    "published": "2026-12-07T14:19:12+00:00",
-   "title": "Public Wi-Fi Risks: What Attackers Can Actually Do and How to Stay Safe",
-   "summary": "Learn how to spot fake hotspots, what HTTPS protects and which settings reduce public Wi-Fi risks when you connect at airports, hotels or local cafés.",
+   "title": "Riscos do Wi-Fi público: O que os atacantes podem realmente fazer e como se manter seguro",
+   "summary": "O uso de redes Wi-Fi públicas em locais como aeroportos, hotéis ou cafés expõe os utilizadores a diversos riscos de segurança. O artigo explora como identificar pontos de acesso falsos, o papel protetor do protocolo HTTPS e as definições essenciais para mitigar ameaças. São fornecidas orientações para navegar de forma mais segura nestes ambientes.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Wi-Fi público em locais como aeroportos e cafés apresenta riscos.",
+    "Importa saber detetar pontos de acesso falsos (falsos 'hotspots').",
+    "O uso de HTTPS e configurações adequadas ajuda a mitigar perigos."
+   ],
+   "title_original": "Public Wi-Fi Risks: What Attackers Can Actually Do and How to Stay Safe",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Learn how to spot fake hotspots, what HTTPS protects and which settings reduce public Wi-Fi risks when you connect at airports, hotels or local cafés."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda os utilizadores a protegerem-se contra a interceção de dados em redes sem fios públicas e inseguras.",
+   "todo": "Utilize sempre uma rede VPN fidedigna ao ligar-se a redes Wi-Fi públicas e evite aceder a serviços sensíveis sem proteção."
   },
   {
    "id": "a8cad609b2403e11",
@@ -375,15 +543,20 @@
    "lang": "en",
    "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
    "published": "2026-12-07T14:18:44+00:00",
-   "title": "LG’s battery business resumes partial production after cyberattack",
-   "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+   "title": "Negócio de baterias da LG retoma produção parcial após ciberataque",
+   "summary": "A LG Energy Solution reativou sete das suas quinze instalações de fabrico a nível mundial. Esta retoma parcial acontece na sequência de um ciberataque que obrigou à paragem total da produção global da empresa. A organização conseguiu restabelecer gradualmente a atividade nas fábricas afetadas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "LG Energy Solution retomou atividade em sete das quinze fábricas.",
+    "Paragem total anterior foi provocada por um ciberataque global.",
+    "A recuperação da produção está a ser feita de forma gradual."
+   ],
+   "title_original": "LG’s battery business resumes partial production after cyberattack",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra o impacto severo que um ciberataque pode ter na cadeia de fornecimento industrial e na produção global.",
+   "todo": "Implemente cópias de segurança offline e planos de continuidade de negócio robustos para mitigar paragens por ransomware ou ataques."
   },
   {
    "id": "1a6a1ce0f9429fcd",
@@ -392,15 +565,20 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
    "published": "2026-12-07T14:15:17+00:00",
-   "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
-   "summary": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully … More →",
+   "title": "Netwrix 1Secure mapeia identidades e credenciais por trás de agentes de IA",
+   "summary": "A Netwrix alargou as funcionalidades da plataforma Netwrix 1Secure com novas ferramentas para proteger ambientes de inteligência artificial agêntica. A nova solução, atualmente em fase beta, permite às organizações descobrir agentes de IA, detetar falhas de propriedade e mapear dados sensíveis acessíveis por cada agente. A iniciativa responde à falta de visibilidade que muitas equipas enfrentam perante a proliferação da IA.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Netwrix atualizou o Netwrix 1Secure para proteger agentes de IA.",
+    "Nova ferramenta descobre agentes ocultos e identifica falhas de dono.",
+    "Mapeia o acesso a dados sensíveis por parte de identidades de IA."
+   ],
+   "title_original": "Netwrix 1Secure maps the identities and credentials behind AI agents",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque mitiga o risco de exposições de dados confidenciais provocadas por agentes de IA não monitorizados nas empresas.",
+   "todo": "Mantenha um controlo rigoroso e visibilidade sobre todas as ferramentas de IA implementadas na rede para evitar acessos não autorizados a dados."
   },
   {
    "id": "27cef49e3cc06b58",
@@ -431,15 +609,21 @@
    "lang": "en",
    "link": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
    "published": "2026-12-07T14:00:00+00:00",
-   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
-   "summary": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback.",
+   "title": "Os ataques da Apereo mostram até onde pode ir um hacker experiente com ferramentas de IA de código aberto",
+   "summary": "Um único cibercriminoso utilizou ferramentas de IA e grandes modelos de linguagem para orquestrar uma campanha de ataques contra três organizações entre os dias 4 e 9 de outubro. O operador visou o software de autenticação de código aberto Apereo Central Authentication Service, provavelmente explorando uma vulnerabilidade de injeção de linguagem. A atuação combinou uma forte automatização com a supervisão humana para refinar continuamente as investidas em curtos intervalos. Como resultado, o invasor conseguiu comprometer com sucesso os alvos e analisar os dados roubados para otimizar as fases seguintes da intrusão.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Um único operador conduziu ataques contra três organizações que usavam o Apereo Central Authentication Service.",
+    "A campanha ocorreu entre 4 e 9 de outubro, explorando uma vulnerabilidade num software de autenticação.",
+    "O invasor usou inteligência artificial e moldes de linguagem combinados com supervisão humana.",
+    "O uso de ferramentas automatizadas permitiu refinar rapidamente as táticas após cada intrusão bem-sucedida."
+   ],
+   "title_original": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Modern AI tools can speed and scale up hacking campaigns, giving even individual operators remarkable resources to probe and compromise organizations. But the emergence of combining large language models with complimentary software tools meant to guide and direct the model, like harnesses and offensive AI frameworks like ARTEX , is creating a powerful feedback loop for malicious actors. In new research shared exclusively with CyberScoop, CrowdStrike detailed an AI-assisted hacking campaign carried out by a single threat actor against Apereo Central Authentication Service , a popular open-source version of single sign-on service software. Between Oct. 4 and Oct. 9, the campaign compromised three organizations that use the software for their enterprise, likely by exploiting the same unauthenticated Spring Expression Language injection vulnerability. Adam Meyers, senior vice president of intelligence at CrowdStrike, told CyberScoop that the attack patterns suggest the operator did more than “point at the target and hit go.” The attacks came in bursts of intense, machine-directed activity against a single target, followed by short pauses in which the human operator refined the attack chain and launched even more effective attacks minutes later. “There’s this kind of human-in-the-loop approach where they’re still using agentic tools, but they’re guiding the attack, and I think that is reflective of a more savvy user and that’s something that’s a little bit more concerning,” Meyers said. “That’s where you’re going to have a lot more potential impact because they’re bringing in additional data.” Each successive compromise showed rapid refinement. The operator parsed stolen data to plan later attacks, pivoted between attack phases and troubleshot tools that failed during operat"
+   "translated": true,
+   "enriched": true,
+   "why": "Isto importa porque demonstra como as ferramentas de inteligência artificial permitem a atacantes singulares escalar e otimizar campanhas complexas com maior rapidez.",
+   "todo": "Mantenha todos os softwares de autenticação e sistemas empresariais devidamente atualizados para colmatar vulnerabilidades conhecidas."
   },
   {
    "id": "0f6d63c6e01d394e",
@@ -10768,51 +10952,6 @@
    "enriched": true,
    "why": "Reflete a crescente integração e comercialização de ferramentas baseadas em inteligência artificial no setor da cibersegurança.",
    "todo": ""
-  },
-  {
-   "id": "1c7c6dd2f39fa172",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
-   "published": "2026-12-02T14:31:13+00:00",
-   "title": "Rapid7 nomeada líder no Quadrante Mágico da Gartner para Sistemas de Centro de Operações de Segurança Integrados de 2026",
-   "summary": "A empresa Rapid7 foi distinguida como líder no Quadrante Mágico da Gartner de 2026 para Sistemas ISOC integrados. A abordagem da empresa foca-se na unificação da gestão de riscos e na resposta a ameaças através de uma plataforma única. O impacto traduz-se na redução do tempo que os analistas gastam a alternar entre consolas manuais, permitindo uma ação mais rápida e informada.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt2e4a218df23847a0/6b10467737cf44b749b9b48e/rapid7-leader-isoc-2026-gartner-card.jpg",
-   "points": [
-    "Quem: A empresa Rapid7 foi reconhecida pela Gartner.",
-    "O quê: Distinção como líder em plataformas integradas de operações de segurança.",
-    "Como: Através de uma abordagem convergente que une gestão de riscos, SIEM, SOAR e análise de superfícies de ataque.",
-    "Impacto: Aumento da eficiência e velocidade das equipas de segurança na resposta a incidentes."
-   ],
-   "title_original": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a integração de ferramentas de segurança reduz a complexidade operacional e acelera a mitigação de ciberameaças.",
-   "todo": "Considere adotar plataformas unificadas que combinem gestão de superfícies de ataque e resposta a incidentes num único fluxo."
-  },
-  {
-   "id": "2b5083e27f043a30",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "published": "2026-12-02T14:24:38+00:00",
-   "title": "Mint Security Surge com 35 Milhões de Dólares em Financiamento",
-   "summary": "A startup Mint Security surgiu no mercado com um financiamento de 35 milhões de dólares. A empresa desenvolveu uma plataforma unificada dedicada a proteger agentes de IA em ambientes empresariais. Esta solução pretende responder aos crescentes desafios de segurança associados à inteligência artificial nas organizações.",
-   "image": null,
-   "points": [
-    "A startup Mint Security angariou 35 milhões de dólares.",
-    "A empresa fornece uma plataforma de proteção para agentes de IA.",
-    "O foco é garantir a segurança em ambientes empresariais."
-   ],
-   "title_original": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra o investimento crescente na segurança de ferramentas de inteligência artificial nas empresas.",
-   "todo": "Avalie a segurança e os riscos associados ao uso de agentes de IA na sua infraestrutura empresarial."
   }
  ]
 }

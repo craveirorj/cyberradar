@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:05:06.317389+00:00",
+ "updated": "2026-12-07T11:24:13.231202+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Schneier on Security",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -310,13 +310,64 @@
  "translation": {
   "provider": "gemini",
   "done": 0,
-  "pending": 92,
-  "unenriched": 4,
+  "pending": 96,
+  "unenriched": 8,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "615ac2f8fed830af",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "published": "2026-12-07T11:18:27+00:00",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+  },
+  {
+   "id": "39e136417355cdd1",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+   "published": "2026-12-07T11:08:02+00:00",
+   "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+   "summary": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks. Microsoft sums up the situation in […]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks. Microsoft sums up the situation in just four words: “Exploitation has been detected.” The vulnerability is tracked as CVE-2026-145693 (CVSS score of 9.3). It affects all update levels of Exchange Server Subscription Edition, but not Exchange Online. Microsoft has not released a patch yet. The company says a permanent fix is coming but has not provided a release date. Attackers don’t need an account to exploit the vulnerability. “On December 6, 2026, Microsoft disclosed CVE-2026-145693 , a reported vulnerability affecting Exchange Outlook Web Access (OWA).” reads the advisory published by Microsoft. “An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context. Exploitation has been detected.” If the recipient opens the email and certain other conditions are met, malicious JavaScript can run in their webmail session. Microsoft has not explained exactly what additional conditions or user actions are required. It’s a cross-site scripting bug, so the code runs in the victim’s browser and not on the Exchange server. That’s enough to hurt, because script in a webmail session can read or send mail as the victim. The fix for now is a mitigation you may already know. Microsoft used it for CVE-2026-42897 , a similar webmail flaw from May, and servers that still "
+  },
+  {
+   "id": "20a6c5ae21f5ffdb",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "published": "2026-12-07T11:03:36+00:00",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges."
+  },
   {
    "id": "79a14971f9c2bc18",
    "source": "CyberScoop",
@@ -333,6 +384,23 @@
    "translated": false,
    "enriched": false,
    "raw": "On Nov. 30, the FBI launched Countershift , a 90-day campaign helping companies, utilities and local governments prepare for AI-driven attacks. The FBI frames each of its six recommendations as a shift and a countershift. The first shift: “Attackers use automated tools to break into networks faster.” The countershift: defend at machine speed. This is a given for security leaders, but most teams aren’t set up to move that fast yet. Teams trying to close the gap by adding people are already hitting limits. Incident response firms are reportedly turning victims away because they’re fully booked. Even a fully staffed team can’t investigate, decide and act in the minutes an AI-driven attack allows. Defending at machine speed takes machines. Countershift asks whether you can trust them when they act. Speed is necessary, but speed alone isn’t the answer. A defense system has to make two calls quickly. First, is this an attack at all? Then, if it is, what’s the right action? A wrong answer to the first shuts down legitimate work. A wrong answer to the second—taking down a main server when blocking one session would do—costs your business an unnecessary outage. We just saw what outages cost at national scale. In one week last month, more than 6 million outage reports were logged across the U.S. as banks, air travel systems and major cloud services went down. Officials found no evidence of an attack in any of them. That’s the point. Downtime hurts the same whether it comes from an attacker, a system failure or your own defense. Today’s AI makes more wrong calls than most people assume. When my team ran leading frontier models on thousands of real security alerts, they got the call right between 51% and 72% of the time. These models are impressive, yet they still missed between on"
+  },
+  {
+   "id": "9f0a884b315accc9",
+   "source": "WIRED Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+   "published": "2026-12-07T11:00:00+00:00",
+   "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+   "summary": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
+   "image": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time."
   },
   {
    "id": "ade8d39d12cc983f",

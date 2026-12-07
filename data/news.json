@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:24:13.231202+00:00",
+ "updated": "2026-12-07T11:43:51.084511+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Schneier on Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -309,12 +309,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 96,
-  "unenriched": 8,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 8,
+  "pending": 88,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
   {
@@ -324,15 +322,21 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
    "published": "2026-12-07T11:18:27+00:00",
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "title": "NRG Energy divulga violação de dados que expôs informações de clientes",
+   "summary": "A empresa da Fortune 500 NRG Energy sofreu um incidente de segurança após atacantes roubarem dados pessoais de um número indeterminado de clientes. A firma confirmou publicamente o sucedido, embora os detalhes específicos sobre a intrusão permaneçam escassos. Esta fuga de informação compromete a privacidade dos utilizadores afetados pela falha. O impacto recai sobre a segurança dos dados geridos pela organização.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Alvo: Empresa NRG Energy sofreu roubo de dados.",
+    "O quê: Informações pessoais de clientes foram expostas.",
+    "Impacto: Privacidade dos utilizadores comprometida.",
+    "Estado: Violação divulgada publicamente pela empresa."
+   ],
+   "title_original": "NRG Energy discloses data breach exposing customer information",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que grandes corporações continuam vulneráveis ao roubo de dados pessoais de clientes.",
+   "todo": "As empresas devem monitorizar os seus sistemas de forma contínua e implementar políticas rigorosas de proteção de dados."
   },
   {
    "id": "39e136417355cdd1",
@@ -341,15 +345,21 @@
    "lang": "en",
    "link": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
    "published": "2026-12-07T11:08:02+00:00",
-   "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
-   "summary": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks. Microsoft sums up the situation in […]",
+   "title": "Microsoft alerta para vulnerabilidade zero-day em Exchange Server ativamente explorada",
+   "summary": "A Microsoft emitiu um aviso urgente sobre uma falha zero-day no Outlook Web Access para servidores Exchange locais, catalogada como CVE-2026-145693 com uma pontuação CVSS de 9.3. Cibercriminosos estão a explorar ativamente esta fragilidade através do envio de emails maliciosos que executam JavaScript no navegador da vítima. Embora ainda não exista um patch definitivo, a empresa insta os administradores a reativarem a mitigação de emergência. O impacto afeta as edições do Exchange Server afetadas, permitindo que os atacantes leiam ou enviem correio em nome da vítima.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Microsoft emitiu um alerta de segurança.",
+    "O quê: Vulnerabilidade zero-day (CVE-2026-145693) em exploração ativa.",
+    "Como: Envio de email malicioso que executa scripts no navegador via Outlook Web Access.",
+    "Impacto: Atacantes podem aceder a sessões de webmail das vítimas."
+   ],
+   "title_original": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks. Microsoft sums up the situation in just four words: “Exploitation has been detected.” The vulnerability is tracked as CVE-2026-145693 (CVSS score of 9.3). It affects all update levels of Exchange Server Subscription Edition, but not Exchange Online. Microsoft has not released a patch yet. The company says a permanent fix is coming but has not provided a release date. Attackers don’t need an account to exploit the vulnerability. “On December 6, 2026, Microsoft disclosed CVE-2026-145693 , a reported vulnerability affecting Exchange Outlook Web Access (OWA).” reads the advisory published by Microsoft. “An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context. Exploitation has been detected.” If the recipient opens the email and certain other conditions are met, malicious JavaScript can run in their webmail session. Microsoft has not explained exactly what additional conditions or user actions are required. It’s a cross-site scripting bug, so the code runs in the victim’s browser and not on the Exchange server. That’s enough to hurt, because script in a webmail session can read or send mail as the victim. The fix for now is a mitigation you may already know. Microsoft used it for CVE-2026-42897 , a similar webmail flaw from May, and servers that still "
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque explora ativamente um vetor crítico de webmail sem correção permanente disponível.",
+   "todo": "Reative imediatamente as mitigações de emergência recomendadas pela Microsoft para o Exchange Server."
   },
   {
    "id": "20a6c5ae21f5ffdb",
@@ -358,15 +368,21 @@
    "lang": "en",
    "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
    "published": "2026-12-07T11:03:36+00:00",
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.",
+   "title": "CISA adiciona vulnerabilidade explorada no Azure API Management à lista KEV",
+   "summary": "A CISA integrou a falha CVE-2026-139934 no seu catálogo de vulnerabilidades exploradas conhecidas. Esta fragilidade permite que um atacante remoto e não autorizado execute operações com privilégios de administrador no sistema. A inclusão sublinha o risco ativo associado a este vetor no Azure API Management. O impacto traduz-se no potencial controlo administrativo indevido por parte de terceiros.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Falha no Azure API Management adicionada ao catálogo KEV.",
+    "Identificador: CVE-2026-139934.",
+    "Como: Atacante remoto sem autorização obtém privilégios de administrador.",
+    "Impacto: Risco elevado de compromisso total de operações."
+   ],
+   "title_original": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a catalogação pela CISA confirma a exploração ativa desta falha com privilégios máximos.",
+   "todo": "Aplique as atualizações e correções de segurança disponibilizadas para o Azure API Management."
   },
   {
    "id": "79a14971f9c2bc18",
@@ -375,15 +391,21 @@
    "lang": "en",
    "link": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
    "published": "2026-12-07T11:00:00+00:00",
-   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
-   "summary": "Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster.",
+   "title": "O FBI quer defesa à velocidade da máquina. Consegue confiar na máquina?",
+   "summary": "O FBI lançou a campanha 'Countershift' para preparar empresas e infraestruturas para ataques impulsionados por inteligência artificial, sublinhando que os defensores devem agir à velocidade da máquina. Contudo, confiar cegamente em sistemas automatizados traz novos riscos operacionais, pois as ferramentas atuais cometem erros frequentes de avaliação. Uma resposta errada de um sistema automatizado pode paralisar operações legítimas ou causar falhas graves equivalentes a um ciberataque. O impacto reflete-se na necessidade de equilibrar a velocidade de reação com a fiabilidade das decisões automáticas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: FBI lançou a campanha de 90 dias Countershift.",
+    "O quê: Preparação contra ataques impulsionados por IA com defesa automatizada.",
+    "Como: Aposta em respostas à velocidade da máquina para combater ameaças rápidas.",
+    "Impacto: Risco de falsos positivos e paragens operacionais geradas pela automação."
+   ],
+   "title_original": "The FBI wants machine-speed defense. Can you trust the machine?",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "On Nov. 30, the FBI launched Countershift , a 90-day campaign helping companies, utilities and local governments prepare for AI-driven attacks. The FBI frames each of its six recommendations as a shift and a countershift. The first shift: “Attackers use automated tools to break into networks faster.” The countershift: defend at machine speed. This is a given for security leaders, but most teams aren’t set up to move that fast yet. Teams trying to close the gap by adding people are already hitting limits. Incident response firms are reportedly turning victims away because they’re fully booked. Even a fully staffed team can’t investigate, decide and act in the minutes an AI-driven attack allows. Defending at machine speed takes machines. Countershift asks whether you can trust them when they act. Speed is necessary, but speed alone isn’t the answer. A defense system has to make two calls quickly. First, is this an attack at all? Then, if it is, what’s the right action? A wrong answer to the first shuts down legitimate work. A wrong answer to the second—taking down a main server when blocking one session would do—costs your business an unnecessary outage. We just saw what outages cost at national scale. In one week last month, more than 6 million outage reports were logged across the U.S. as banks, air travel systems and major cloud services went down. Officials found no evidence of an attack in any of them. That’s the point. Downtime hurts the same whether it comes from an attacker, a system failure or your own defense. Today’s AI makes more wrong calls than most people assume. When my team ran leading frontier models on thousands of real security alerts, they got the call right between 51% and 72% of the time. These models are impressive, yet they still missed between on"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque alerta para os perigos operacionais de confiar em defesas automatizadas sem margem de erro.",
+   "todo": "Valide cuidadosamente as ferramentas de automação de segurança para evitar falsos positivos que bloqueiem operações."
   },
   {
    "id": "9f0a884b315accc9",
@@ -392,15 +414,21 @@
    "lang": "en",
    "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
    "published": "2026-12-07T11:00:00+00:00",
-   "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
-   "summary": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
+   "title": "ICE admite que suspendeu formação que altos funcionários juraram sob juramento estar a acontecer",
+   "summary": "Funcionários do DHS e do ICE tinham garantido ao Congresso que os novos oficiais estavam a receber formação no local de trabalho. No entanto, a agência veio agora admitir que esse mesmo programa de formação se encontrava temporariamente suspenso nessa altura. A revelação contradiz diretamente os testemunhos prestados sob juramento perante os legisladores. O impacto afeta a credibilidade institucional e a transparência dos organismos governamentais.",
    "image": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Responsáveis do DHS e do ICE perante o Congresso.",
+    "O quê: Admissão de que a formação de novos oficiais esteve suspensa.",
+    "Como: Contradição face aos testemunhos prestados anteriormente sob juramento.",
+    "Impacto: Afeta a confiança na transparência e comunicação institucional."
+   ],
+   "title_original": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe discrepâncias graves na prestação de contas de entidades governamentais perante o legislativo.",
+   "todo": ""
   },
   {
    "id": "ade8d39d12cc983f",
@@ -409,15 +437,21 @@
    "lang": "en",
    "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
    "published": "2026-12-07T10:49:47+00:00",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.",
+   "title": "Vulnerabilidades críticas no PingIDM exploradas em ataques",
+   "summary": "Foram detetadas explorações ativas de falhas críticas de segurança que afetam o software PingIDM. Estas vulnerabilidades permitem que agentes maliciosos elevem os seus privilégios e executem scripts arbitrários diretamente no servidor de gestão de identidades. O impacto compromete a integridade e o controlo do servidor afetado. Os atacantes tiram partido destas falhas para obter acesso não autorizado.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Falhas críticas de segurança descobertas no PingIDM.",
+    "Como: Atacantes exploram vulnerabilidades para elevar privilégios.",
+    "Impacto: Execução de scripts arbitrários no servidor IDM.",
+    "Estado: Vulnerabilidades a ser usadas ativamente em ataques."
+   ],
+   "title_original": "Critical PingIDM Vulnerabilities Exploited in Attacks",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque compromete servidores de gestão de identidades, um alvo altamente sensível nas organizações.",
+   "todo": "Atualize urgentemente os servidores PingIDM com os patches de segurança fornecidos pelo fabricante."
   },
   {
    "id": "03acbb646b0ce50e",
@@ -426,15 +460,21 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
    "published": "2026-12-07T10:45:00+00:00",
-   "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
-   "summary": "Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age",
+   "title": "Reddit retira recurso de coima de privacidade de dados de 14,5 milhões de libras",
+   "summary": "A plataforma Reddit decidiu abandonar o recurso legal que mantinha contra a coima de 14,5 milhões de libras aplicada pelo regulador ICO. A penalização foi emitida após a investigação concluir que o site falhou no processamento legal de dados pessoais de menores e na verificação adequada da idade dos utilizadores. Com a retirada do recurso, a sanção financeira torna-se definitiva. O impacto reflete o rigor regulatório no cumprimento das normas de proteção de menores online.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Reddit retirou o recurso legal contra coima do ICO.",
+    "O quê: Pagamento de uma coima de 14,5 milhões de libras.",
+    "Motivo: Falhas no tratamento legal de dados de menores e na verificação de idade.",
+    "Impacto: Confirmação da penalização por incumprimento regulatório."
+   ],
+   "title_original": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
    "category": "Regulação",
-   "translated": false,
-   "enriched": false,
-   "raw": "Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia o custo financeiro do incumprimento das leis de proteção de dados de menores.",
+   "todo": "Assegure mecanismos rigorosos de verificação de idade e conformidade com a privacidade infantil nas plataformas digitais."
   },
   {
    "id": "c978a66bfa1be0b7",
@@ -443,15 +483,21 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/microsoft-exchange-server/",
    "published": "2026-12-07T10:45:00+00:00",
-   "title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
-   "summary": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release",
+   "title": "Microsoft insta à mitigação de vulnerabilidade no Exchange Server perante evidências de exploração",
+   "summary": "A Microsoft reforçou o apelo para que os administradores apliquem mitigações contra uma vulnerabilidade zero-day grave em instâncias locais do Exchange Server Subscription Edition. A falha está a ser ativamente visada por cibercriminosos enquanto a empresa desenvolve uma correção definitiva. O cenário de exploração exige atenção redobrada por parte das equipas técnicas. O impacto mantém os servidores locais vulneráveis a intrusões até ao lançamento do patch oficial.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Microsoft emite novo apelo de mitigação.",
+    "O quê: Zero-day crítico no Exchange Server Subscription Edition sob ataque.",
+    "Como: Exploração ativa detetada enquanto o patch oficial não é lançado.",
+    "Impacto: Risco contínuo para servidores locais em ambiente empresarial."
+   ],
+   "title_original": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque reforça a urgência de aplicar defesas temporárias em servidores de email expostos a ataques ativos.",
+   "todo": "Implemente imediatamente as orientações de mitigação oficiais fornecidas pela Microsoft para proteger o seu Exchange Server."
   },
   {
    "id": "ca8e6db49c18f71a",
@@ -10881,94 +10927,6 @@
    "enriched": true,
    "why": "Protege as aplicações de mensagens e os dados dos utilizadores contra explorações ativas em iPhones desatualizados.",
    "todo": "Atualize imediatamente o sistema operativo do seu iPhone e as aplicações de mensagens para as versões mais recentes."
-  },
-  {
-   "id": "de019e84c6abfe95",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/02/aws-greenlight-automated-reasoning-service/",
-   "published": "2026-12-02T11:40:30+00:00",
-   "title": "AWS Greenlight uses math to stop AI agents from breaking company rules",
-   "summary": "A AWS lançou em versão prévia o Greenlight, um serviço de raciocínio automatizado baseado em lógica matemática. A ferramenta permite que as empresas definam regras estritas para o comportamento dos seus agentes de IA. Cada chamada de ferramenta é verificada face às políticas aprovadas, bloqueando ações não conformes. O objetivo é permitir que as organizações deleguem tarefas complexas a agentes de IA com maior segurança e controlo.",
-   "image": null,
-   "points": [
-    "AWS Greenlight é um novo serviço em prévia para controlo de agentes de IA.",
-    "Usa lógica matemática para verificar chamadas de ferramentas face a políticas da empresa.",
-    "Bloqueia automaticamente ações que violem as regras definidas."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Permite às empresas adotar agentes de IA de forma segura, garantindo que estes cumprem rigorosamente as políticas internas.",
-   "todo": "Defina políticas de utilização claras e restritivas antes de implementar agentes de IA autónomos nos processos da empresa."
-  },
-  {
-   "id": "7aac286178508e30",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "published": "2026-12-02T11:33:56+00:00",
-   "title": "Canadá Confirma Roubo de Dados Governamentais em Ciberataque enquanto Carney Alerta para Ameaça da IA",
-   "summary": "O governo do Canadá confirmou que documentos governamentais foram roubados durante um incidente de cibersegurança recente. A ministra dos Negócios Estrangeiros, Anita Anand, revelou que cerca de 125.000 documentos foram afetados pela violação. Este evento ocorre numa altura em que responsáveis alertam publicamente para as crescentes ameaças associadas à inteligência artificial.",
-   "image": null,
-   "points": [
-    "Governo do Canadá sofreu uma violação de cibersegurança.",
-    "Cerca de 125.000 documentos foram afetados no incidente.",
-    "A ministra Anita Anand confirmou publicamente o roubo de dados."
-   ],
-   "title_original": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que infraestruturas governamentais críticas continuam vulneráveis a grandes exfiltrações de dados.",
-   "todo": "Monitorizar acessos a dados sensíveis e rever as políticas de segurança para infraestruturas governamentais e empresariais."
-  },
-  {
-   "id": "f7c4262e9548cfbd",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "published": "2026-12-02T11:31:04+00:00",
-   "title": "HPE alerta para credenciais hardcoded na plataforma Networking COP",
-   "summary": "A Hewlett Packard Enterprise (HPE) lançou atualizações de segurança para corrigir um total de 21 vulnerabilidades na sua plataforma de gestão Networking Central On-Premises (COP). Entre as falhas corrigidas encontram-se duas falhas críticas de credenciais hardcoded, consideradas de gravidade máxima. Estas correções visam proteger a integridade da plataforma contra potenciais explorações por parte de agentes maliciosos.",
-   "image": null,
-   "points": [
-    "HPE corrigiu 21 vulnerabilidades na plataforma Networking COP.",
-    "Foram detetadas duas falhas de gravidade máxima com credenciais hardcoded.",
-    "A empresa disponibilizou atualizações urgentes de segurança."
-   ],
-   "title_original": "HPE warns of hardcoded credentials in Networking COP platform",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A presença de credenciais hardcoded permite o acesso direto e não autorizado a plataformas de gestão empresarial.",
-   "todo": "Aplicar de imediato as atualizações de segurança fornecidas pela HPE para mitigar as falhas."
-  },
-  {
-   "id": "8448104dc2b835a4",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "published": "2026-12-02T11:30:00+00:00",
-   "title": "Fundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "summary": "A adoção de ferramentas de inteligência artificial nas empresas é frequentemente impulsionada de cima para baixo pela liderança, afetando departamentos como recursos humanos, finanças e jurídico. Esta dinâmica cria lacunas importantes na forma como estas equipas avaliam os riscos e a segurança associados. Muitas vezes, a complexidade tecnológica distrai os líderes das questões fundamentais de proteção que devem ser colocadas.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png",
-   "points": [
-    "A adoção de IA nas empresas é habitualmente liderada pelo topo da gestão.",
-    "Departamentos como RH e finanças enfrentam novos desafios de segurança.",
-    "A complexidade da tecnologia gera desvios nas avaliações de risco."
-   ],
-   "title_original": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda os líderes empresariais a questionarem a segurança na integração de IA antes de surgirem incidentes.",
-   "todo": "Envolver as equipas de segurança e os utilizadores finais na avaliação de riscos antes de adotar novas ferramentas de IA."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:43:36.120000+00:00",
+ "updated": "2026-12-07T16:04:29.927381+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -308,13 +308,49 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
+  "provider": "gemini",
   "done": 0,
-  "pending": 89,
-  "unenriched": 0,
-  "errors": []
+  "pending": 90,
+  "unenriched": 2,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "49214ee75ee14ba0",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk",
+   "published": "2026-12-07T16:00:00+00:00",
+   "title": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
+   "summary": "Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure. Key takeaways Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure. Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist. Let Tenable Hexa AI do the legwork",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/dont-wait-for-patch.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure. Key takeaways Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure. Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist. Let Tenable Hexa AI do the legwork. One prompt template inventories the software, classifies each install as Fixed, Vulnerable, or Unknown; ranks by exposure; flags scan gaps; and tags hosts for remediation. Follow a 24-hour playbook. Refresh scan data, find every install, check the internet edge and cloud, classify and rank, tag and route, patch or mitigate and hunt, then rescan when plugins publish. Know the limits. Inventory shows where to look; only the CVE-specific plugin confirms you’re vulnerable. Treat backported Linux fixes and unscanned assets as Unknown until then. The last few weeks have been relentless. PHP2Shell in October, then Java4Shel l, Able2Shell , and NGINX2Root in November. Each one landed with a catchy name, a high severity score, and the same question from every security team I talked to: “When will Tenable have a plugin?” It’s a fair question, and the Tenable Research team works around the clock to answer it. But your first question should be a simpler one: where does this software run in my environment? How to respond to critical vulnerabilities before vendor patches and plugins ship Your security team can reduce cyber risk before official patches or detection signatures exist by querying "
+  },
+  {
+   "id": "3a2bb10052f432d7",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/uk-court-sentences-man-police-sms-blaster-car-boot/",
+   "published": "2026-12-07T15:50:14+00:00",
+   "title": "Manchester Man Jailed After Police Find SMS Blaster in Car Boot",
+   "summary": "Police found an SMS Blaster in a Manchester car boot. The driver pleaded guilty to possessing the device used to send fake HMRC and Post Office texts.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Police found an SMS Blaster in a Manchester car boot. The driver pleaded guilty to possessing the device used to send fake HMRC and Post Office texts."
+  },
   {
    "id": "ad2550513709891e",
    "source": "CERT-EU",
@@ -10868,72 +10904,6 @@
    "enriched": true,
    "why": "Evidencia a evolução das ameaças e a necessidade urgente de adaptar as estruturas de defesa das organizações.",
    "todo": "Reveja os processos internos de resposta a incidentes e invista na capacitação contínua das equipas."
-  },
-  {
-   "id": "c2da0661d962c582",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/",
-   "published": "2026-12-02T16:00:00+00:00",
-   "title": "Malware 'DevGating' no PyPI Esconde-se Até Chegar aos Programadores",
-   "summary": "Foi detetada uma campanha maliciosa no repositório PyPI que oculta a sua carga útil maliciosa de forma astuta. O código perigoso permanece inativo até que as próprias dependências do programador desbloqueiem o ataque. Esta estratégia visa contornar os mecanismos tradicionais de deteção durante o desenvolvimento de software. O impacto afeta a cadeia de abastecimento de software, comprometendo os ambientes de trabalho dos criadores.",
-   "image": null,
-   "points": [
-    "Campanha maliciosa detetada no repositório PyPI.",
-    "O malware esconde a carga útil até ser ativado pelas dependências locais.",
-    "O ataque foca-se nos ambientes de trabalho dos programadores para infetar a cadeia de fornecimento."
-   ],
-   "title_original": "DevGating PyPI Malware Hides Until it Reaches Developers",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Este tipo de ameaça compromete a cadeia de abastecimento de software diretamente a partir das ferramentas dos criadores.",
-   "todo": "Verifique rigorosamente as dependências de código que descarrega e utilize ferramentas de análise estática nos repositórios."
-  },
-  {
-   "id": "b24fbf898bbade2b",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132",
-   "published": "2026-12-02T16:00:00+00:00",
-   "title": "Está a Escalar Conteúdo. Mas Consegue Escalar a Confiança?",
-   "summary": "A proliferação de ferramentas de Inteligência Artificial permite às empresas escalar a criação de conteúdos de marketing de forma sem precedentes. No entanto, os burlões e atacantes utilizam igualmente estas tecnologias para criar imitações fraudulentas e contas falsas. Esta facilidade de cópia danifica a reputação das marcas e engana os consumidores através de materiais falsificados. A norma de metadados da C2PA surge como um esforço para provar a autenticidade digital dos conteúdos.",
-   "image": "https://image.theregister.com/?imageId=5312134&width=800",
-   "points": [
-    "A Inteligência Artificial facilita a criação em massa de conteúdos legítimos e fraudulentos.",
-    "Burlões criam imagens falsas e contas impostoras para enganar os consumidores.",
-    "A norma C2PA introduz metadados para garantir a autenticidade digital dos ativos."
-   ],
-   "title_original": "You're scaling content. But can you scale trust?",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A facilidade de falsificar conteúdos com IA ameaça a confiança dos clientes e a reputação das marcas.",
-   "todo": "Adote padrões de autenticação de conteúdos, como a norma C2PA, e monitore ativamente canais digitais contra impostores."
-  },
-  {
-   "id": "67b632145e3e6801",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "published": "2026-12-02T15:45:00+00:00",
-   "title": "Piratas Informáticos Russos Atacam Website da Empresa de Eletricidade de Kiev em Plenos Cortes de Energia",
-   "summary": "Piratas informáticos russos alvejaram o website da empresa de distribuição de eletricidade de Kiev. O ataque provocou a interrupção de um serviço essencial que os cidadãos utilizavam para consultar informações sobre os cortes prolongados de energia. Estes apagões decorrem de ataques anteriores contra a infraestrutura energética crítica da Ucrânia. O impacto recai diretamente sobre a população, dificultando a gestão do dia a dia durante a crise.",
-   "image": "https://cms.therecord.media/uploads/Kyiv_electricity_1_a6d92e2c6f.jpg",
-   "points": [
-    "Hackers russos atacaram o portal da empresa de eletricidade em Kiev.",
-    "O ataque interrompeu serviços de consulta fundamentais para lidar com cortes de energia.",
-    "A infraestrutura energética ucraniana continua a ser um alvo primário de disrupção."
-   ],
-   "title_original": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "A interrupção de portais de serviços essenciais agrava o impacto humanitário dos ataques a infraestruturas críticas.",
-   "todo": "Reforce a resiliência e a proteção contra DDoS nos canais de comunicação digital direcionados ao público."
   }
  ]
 }

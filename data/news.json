@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:23:47.744292+00:00",
+ "updated": "2026-12-07T18:43:45.212643+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -33,8 +33,8 @@
   },
   {
    "source": "SAPO Tek",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tek.sapo.pt/rss"
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Krebs on Security",
@@ -269,12 +269,12 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,34 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 86,
+  "done": 3,
+  "pending": 87,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "4f7e68e6c7ce423f",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "published": "2026-12-07T18:25:28+00:00",
+   "title": "Violação no GitHub da HashiCorp expõe chaves usadas para publicar software",
+   "summary": "Piratas informáticos comprometeram duas contas de bots da HashiCorp para executar fluxos de trabalho de roubo de credenciais em 12 repositórios. O incidente afetou projetos importantes como o Vault e grandes fornecedores do Terraform. A principal consequência foi o roubo provável de credenciais utilizadas para assinar lançamentos de software. A empresa detetou a intrusão e iniciou medidas para proteger a sua infraestrutura.",
+   "image": null,
+   "points": [
+    "Invasão de contas bot da HashiCorp",
+    "Afetou 12 repositórios, incluindo Vault e Terraform",
+    "Roubo provável de chaves de assinatura de software"
+   ],
+   "title_original": "HashiCorp GitHub breach exposes keys used to publish software",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque compromete a integridade e autenticidade do software publicado pela empresa.",
+   "todo": "Revogue imediatamente chaves de assinatura comprometidas e reveja os acessos aos repositórios de código."
+  },
   {
    "id": "4e84dd56b807b69f",
    "source": "HackRead",
@@ -330,9 +352,9 @@
     "A maioria das mensagens falsas surgiu antes da divulgação pública da falha.",
     "Os atacantes usaram alertas falsos para roubar credenciais de login."
    ],
-   "title_original": "Phishing Emails Targeted 1Password Users Before Breach Disclosure",
+   "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como os atacantes tentam explorar o período inicial após um incidente para enganar utilizadores desatentos.",
    "todo": "Desconfie de alertas inesperados sobre contas e utilize sempre os canais oficiais para aceder aos serviços."
@@ -359,6 +381,29 @@
    "enriched": true,
    "why": "Importa porque demonstra como a automação e a inteligência artificial podem ser usadas para travar ameaças avançadas.",
    "todo": "Mantenha as soluções de segurança atualizadas e adote ferramentas de monitorização para detetar comportamentos anómalos."
+  },
+  {
+   "id": "d045c31613bfc344",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "published": "2026-12-07T17:50:04+00:00",
+   "title": "Pirata informático auxiliado por IA invade servidores Apereo CAS e rouba cerca de 9.000 segredos MFA",
+   "summary": "Um atacante desconhecido utilizou um fluxo de trabalho apoiado por inteligência artificial para visar três entidades diferentes. Os ataques, ocorridos entre 4 e 9 de outubro de 2026, destacaram-se por serem progressivamente mais rápidos e complexos. O grupo de operações da CrowdStrike classificou o caso como um ataque agêntico guiado por humanos. Durante a intrusão, foram comprometidos servidores Apereo CAS e roubados perto de 9.000 segredos de autenticação multifator.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+   "points": [
+    "Ataque assistido por inteligência artificial",
+    "Visou três entidades distintas com crescente complexidade",
+    "Comprometeu servidores Apereo CAS",
+    "Roubo de cerca de 9.000 segredos de autenticação multifator"
+   ],
+   "title_original": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque demonstra a evolução de ataques automatizados por IA contra sistemas de autenticação.",
+   "todo": "Reforce a segurança nos servidores de autenticação e monitorize acessos anómalos a dados de MFA."
   },
   {
    "id": "1aff003b6289a630",
@@ -2215,6 +2260,29 @@
    "enriched": true,
    "why": "Alerta para o risco crítico de falhas em serviços de nuvem que estão a ser ativamente usadas para roubo de credenciais.",
    "todo": "Aplique imediatamente as atualizações de segurança e correções recomendadas pela Microsoft para o Azure APIM."
+  },
+  {
+   "id": "80850f42b87056b6",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-07T09:34:17+00:00",
+   "title": "CISA alerta para vulnerabilidade no Microsoft Azure explorada em ataques",
+   "summary": "A agência norte-americana CISA ordenou às agências governamentais que corrigissem uma falha de segurança na Gestão de API do Microsoft Azure. A vulnerabilidade, registada como CVE-2026-139934, tem sido ativamente explorada por atacantes. O principal objetivo dos criminosos nestas ações tem sido o roubo de credenciais de API. Esta ordem visa mitigar rapidamente os riscos associados à exploração desta falha.",
+   "image": null,
+   "points": [
+    "Ordem da CISA para corrigir falha no Azure",
+    "Vulnerabilidade identificada como CVE-2026-139934",
+    "Afeta a gestão de API do Microsoft Azure",
+    "Explorada para roubar credenciais de API"
+   ],
+   "title_original": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque a exploração ativa da falha coloca em risco credenciais críticas de API.",
+   "todo": "Aplique imediatamente as correções disponibilizadas para a vulnerabilidade CVE-2026-139934."
   },
   {
    "id": "81cbb7352bf4c046",
@@ -11031,51 +11099,6 @@
    "enriched": true,
    "why": "Importa porque os criminosos aproveitam alterações legais para enganar utilizadores com sites fraudulentos.",
    "todo": "Verifique sempre os endereços dos sites oficiais antes de inserir dados pessoais ou financeiros."
-  },
-  {
-   "id": "1264dbf91ab382fa",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "published": "2026-12-02T18:30:00+00:00",
-   "title": "Accenture e Foxconn confirmam incidentes após ataques de ransomware",
-   "summary": "As empresas tecnológicas Foxconn e Accenture confirmaram que sofreram incidentes de cibersegurança. Esta confirmação surge na sequência de reivindicações feitas por dois grupos de ransomware relativamente a roubo de dados. O impacto afeta diretamente a segurança e a privacidade da informação detida por estas organizações de destaque.",
-   "image": "https://cms.therecord.media/uploads/Fox_Conn_0ad03977a3.jpg",
-   "points": [
-    "Foxconn e Accenture confirmam incidentes de cibersegurança.",
-    "Ataques foram reivindicados por dois grupos de ransomware.",
-    "Incidente envolveu roubo de dados das empresas tecnológicas."
-   ],
-   "title_original": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como grandes empresas tecnológicas continuam a ser alvos vulneráveis a ataques de extorsão por ransomware.",
-   "todo": "Monitorize os acessos à rede e garanta que possui cópias de segurança offline atualizadas."
-  },
-  {
-   "id": "0aa6a6e9021cb4a4",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-   "published": "2026-12-02T18:28:52+00:00",
-   "title": "Aviso de segurança Veeam (AV26-777) – Atualização 1",
-   "summary": "A Veeam identificou falhas de segurança críticas em vários dos seus produtos de software. Relatórios de fontes abertas indicam que as vulnerabilidades identificadas pelas nomenclaturas CVE-2026-58072 e CVE-2026-58073 estão a ser ativamente exploradas. O impacto afeta utilizadores e administradores que utilizam as versões vulneráveis das soluções da marca. Recomenda-se a consulta dos links de suporte e a aplicação imediata das correções necessárias.",
-   "image": null,
-   "points": [
-    "Produtos afetados incluem Veeam ONE e Service Provider Console.",
-    "Vulnerabilidades específicas têm os códigos CVE-2026-58072 e CVE-2026-58073.",
-    "Falhas estão a ser ativamente exploradas em ataques reais.",
-    "Centro Cibernético aconselha a aplicação célere de atualizações."
-   ],
-   "title_original": "Veeam security advisory (AV26-777) – Update 1",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite mitigar falhas ativamente exploradas que colocam em risco os sistemas Veeam.",
-   "todo": "Consulte os avisos de segurança da Veeam e aplique os patches de atualização recomendados o mais rapidamente possível."
   }
  ]
 }

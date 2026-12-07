@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:43:38.757471+00:00",
+ "updated": "2026-12-07T07:04:07.424820+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -309,7 +309,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 2,
   "pending": 84,
   "unenriched": 0,
   "errors": []
@@ -338,6 +338,29 @@
    "todo": "Alinhe os relatórios de cibersegurança com os objetivos de negócio e foque-se nas decisões que a administração precisa de tomar."
   },
   {
+   "id": "21cec637880ad0d7",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published": "2026-12-07T06:16:21+00:00",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "summary": "Piratas informáticos estão a explorar ativamente uma falha de dia zero desconhecida no Outlook Web Access de servidores Microsoft Exchange locais. Através de um email preparado especificamente, é possível executar código JavaScript malicioso na sessão web do destinatário. Esta vulnerabilidade grave afeta a interface de webmail e ainda não dispõe de nenhuma correção oficial disponível.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+   "points": [
+    "Falha de dia zero detetada no Outlook Web Access.",
+    "Ataques ocorrem através do envio de emails maliciosos.",
+    "Código JavaScript executa-se na sessão web do utilizador.",
+    "Vulnerabilidade classificada com a referência CVE-2026-145693."
+   ],
+   "title_original": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a execução de código malicioso através de um simples email, sem que exista atualmente uma correção para o problema.",
+   "todo": "Monitore os acessos ao Microsoft Exchange e restrinja a abertura de emails suspeitos até que a Microsoft lance uma atualização oficial."
+  },
+  {
    "id": "cd9dc74792946b8f",
    "source": "Help Net Security",
    "region": "EU",
@@ -359,6 +382,29 @@
    "enriched": true,
    "why": "Importa porque ajuda a prevenir falhas em sistemas CI/CD que podem expor segredos e tokens críticos a atacantes.",
    "todo": "Utilize ferramentas de análise estática como o Zizmor para auditar regularmente as configurações dos seus fluxos de trabalho."
+  },
+  {
+   "id": "a8d91b3007eaadab",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "published": "2026-12-07T05:42:14+00:00",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "summary": "A Apache divulgou informações sobre uma vulnerabilidade crítica na plataforma de machine learning Submarine. A falha decorre de uma autenticação incorreta e permite contornar as regras de restrição e autorização de acesso à API. Identificada como CVE-2026-129817 com uma pontuação de gravidade máxima, a vulnerabilidade não tem nenhuma correção planeada.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "points": [
+    "Vulnerabilidade crítica detetada na plataforma Apache Submarine.",
+    "Falha decorre de problemas de autenticação inadequada.",
+    "Permite contornar as restrições de acesso às APIs.",
+    "Identificada com a CVE-2026-129817 e pontuação CVSS de 9.8."
+   ],
+   "title_original": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque afeta uma plataforma de machine learning com uma pontuação máxima de gravidade e sem perspetiva de correção por parte do fabricante.",
+   "todo": "Reveja a exposição da plataforma Submarine na rede e isole os sistemas afetados para evitar acessos não autorizados às APIs."
   },
   {
    "id": "f6b71c0acf08a564",
@@ -10852,28 +10898,6 @@
    "enriched": true,
    "why": "Alerta para os riscos de segurança associados a dispositivos IoT e Android TV económicos ligados a redes domésticas.",
    "todo": "Altere as credenciais predefinidas de dispositivos Android TV, mantenha o 'firmware' atualizado e desconfie de aplicações que prometem rendimentos passivos através da partilha de internet."
-  },
-  {
-   "id": "53e617a37535ef5e",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "published": "2026-12-02T07:00:00+00:00",
-   "title": "Fraudes de assistência social em massa na África do Sul desencadeados por falhas de segurança em API",
-   "summary": "Fraudadores aproveitaram um processo de candidatura inseguro para reclamar quase metade de todas as contas destinadas a jovens num programa de Segurança Social. O incidente afetou gravemente a integridade do programa estatal através de falhas de segurança numa API. Esta exploração resultou no desvio massivo de fundos e benefícios destinados a novos adultos.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d146829bb4d70c6/6b0f447313600ce4074d3dcb/south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Fraudadores exploraram um processo de candidatura inseguro numa API de Segurança Social.",
-    "Quase metade das contas de jovens num programa estatal foram afetadas.",
-    "O impacto consistiu no desvio em massa de fundos e contas de assistência social."
-   ],
-   "title_original": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como falhas em APIs e processos de autenticação podem comprometer programas sociais estatais em larga escala.",
-   "todo": "Garantir validações rigorosas e testes de segurança contínuos em todas as APIs expostas."
   }
  ]
 }

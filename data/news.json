@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:24:02.745692+00:00",
+ "updated": "2026-12-07T16:43:55.397036+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -234,12 +234,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
+  "done": 4,
   "pending": 88,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "31c8b3c45be60580",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166",
+   "published": "2026-12-07T16:28:37+00:00",
+   "title": "Aviso de segurança Atlassian (AV26-1166) – Atualização 1",
+   "summary": "Várias aplicações da Atlassian, incluindo Confluence, Jira e Bitbucket, foram afetadas por vulnerabilidades de segurança. Foram detetadas tentativas de exploração atípicas direcionadas às falhas identificadas como CVE-2026-21606 e CVE-2026-21607. Os administradores de sistemas devem consultar os avisos e aplicar as atualizações disponibilizadas para mitigar os riscos.",
+   "image": null,
+   "points": [
+    "Vários produtos Atlassian afetados por vulnerabilidades.",
+    "Tentativas de exploração detetadas para CVE-2026-21606 e CVE-2026-21607.",
+    "Atualizações necessárias para proteger os servidores."
+   ],
+   "title_original": "Atlassian security advisory (AV26-1166) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite corrigir falhas críticas que já estão a ser exploradas ativamente por atacantes.",
+   "todo": "Consulte os avisos oficiais da Atlassian e aplique imediatamente as atualizações de segurança disponíveis para os produtos afetados."
+  },
+  {
+   "id": "1e1c5e767d5c3687",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "published": "2026-12-07T16:22:00+00:00",
+   "title": "Agência da ONU para os Refugiados diz que 660 000 pessoas foram afetadas por violação de dados",
+   "summary": "A Agência da ONU para os Refugiados (UNHCR) sofreu uma violação de dados que afetou 660 000 pessoas. A informação comprometida inclui nomes, endereços de email, detalhes de emprego e outras informações pessoais. Em alguns casos, foram também expostos dados relativos à saúde e cuidados recebidos pelas vítimas.",
+   "image": "https://cms.therecord.media/uploads/unhcr_f1bb1c8765.jpg",
+   "points": [
+    "660 000 pessoas afetadas em violação de dados.",
+    "Dados expostos incluem nomes, contactos e emprego.",
+    "Informações de saúde de alguns indivíduos também comprometidas."
+   ],
+   "title_original": "UN Refugee Agency says 660,000 impacted by data breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe dados sensíveis e pessoais de centenas de milhares de pessoas, incluindo informações de saúde.",
+   "todo": ""
+  },
   {
    "id": "c522a342f11df71e",
    "source": "The Register Security",
@@ -408,6 +452,28 @@
    "todo": "Consulte os avisos de segurança da Microsoft e aplique medidas de mitigação temporárias recomendadas enquanto o patch oficial não é lançado."
   },
   {
+   "id": "946799740ee0686f",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-exchange-server-could-allow-for-arbitrary-code-execution_2026-145",
+   "published": "2026-12-07T15:51:36+00:00",
+   "title": "Uma vulnerabilidade no Microsoft Exchange Server pode permitir a execução arbitrária de código",
+   "summary": "Foi descoberta uma vulnerabilidade no Microsoft Exchange Server que pode permitir a execução arbitrária de código por parte de atacantes. Dependendo das permissões associadas à conta comprometida, um agente malicioso pode instalar programas, alterar dados ou criar novas contas com plenos direitos. Contas com privilégios limitados sofrem um impacto potencialmente menor no sistema.",
+   "image": null,
+   "points": [
+    "Falha de segurança descoberta no Microsoft Exchange Server.",
+    "Permite a execução arbitrária de código por atacantes.",
+    "Impacto varia consoante os privilégios da conta comprometida."
+   ],
+   "title_original": "A Vulnerability in Microsoft Exchange Server Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem código e assumam o controlo de sistemas empresariais de email dependendo das permissões.",
+   "todo": "Aplique as correções de segurança recomendadas pela Microsoft para o Exchange Server e reveja os privilégios atribuídos às contas de utilizador."
+  },
+  {
    "id": "3a2bb10052f432d7",
    "source": "HackRead",
    "region": "EU",
@@ -429,6 +495,28 @@
    "enriched": true,
    "why": "Importa porque ilustra a utilização física de tecnologia de smishing para enganar cidadãos através de campanhas de mensagens falsas em massa.",
    "todo": "Desconfie de mensagens de texto SMS que solicitam ações urgentes ou dados pessoais, mesmo que pareçam vir de entidades oficiais."
+  },
+  {
+   "id": "7839b73b785494b4",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+   "published": "2026-12-07T15:30:00+00:00",
+   "title": "30 novas regras para ataques ao GitHub que começam com uma identidade roubada",
+   "summary": "A Elastic Security lançou 50 regras de deteção de ameaças para o GitHub, das quais 30 são novas e oito apresentam alta severidade. Estas regras centram-se em táticas reais de atacantes que utilizam identidades e tokens comprometidos para aceder a aplicações OAuth, chaves SSH e infraestruturas de integração contínua. A cobertura mapeia o quadro MITRE ATT&CK para detetar desde o acesso inicial até ações de exfiltração e impacto.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt061e488c29672498/6b1167eeda47c49d9bbe1b96/image1.png",
+   "points": [
+    "Lançamento de 50 regras de deteção de ameaças para o GitHub.",
+    "Foco em identidades roubadas, tokens e infraestrutura de CI.",
+    "Regras mapeadas para o quadro MITRE ATT&CK."
+   ],
+   "title_original": "30 new rules for GitHub attacks that start with a stolen identity",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a detetar e correlacionar atividades maliciosas baseadas em identidades comprometidas no GitHub antes que causem danos graves.",
+   "todo": "Implemente regras de deteção de ameaças no GitHub e monitorize eventos de início de sessão, alterações em chaves e utilização de aplicações OAuth."
   },
   {
    "id": "ad2550513709891e",
@@ -10826,52 +10914,6 @@
    "enriched": true,
    "why": "Evidencia os riscos de segurança em portais governamentais que gerem dados sensíveis.",
    "todo": "Garanta a monitorização contínua de acessos a portais institucionais e reforce a proteção de dados confidenciais."
-  },
-  {
-   "id": "7e618d9e6545e5ab",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221",
-   "published": "2026-12-02T16:37:15+00:00",
-   "title": "[Control systems] Advantech security advisory (AV26-1221)",
-   "summary": "Foi detetada uma vulnerabilidade que afeta o produto WISE-6610 da Advantech em versões anteriores à v1.2.6. O Centro Cibernético recomenda que os utilizadores e administradores consultem as hiperligações fornecidas e apliquem as atualizações necessárias assim que estiverem disponíveis. O impacto prende-se com a exposição a falhas de segurança nestes sistemas de controlo.",
-   "image": null,
-   "points": [
-    "Alvo: Produto WISE-6610 da Advantech anterior à versão v1.2.6.",
-    "O quê: Identificação de vulnerabilidade de segurança.",
-    "Como: Necessidade de consulta de avisos e aplicação de atualizações.",
-    "Impacto: Risco potencial em sistemas de controlo se não forem aplicadas correções."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para garantir a integridade dos sistemas de controlo afetados através da aplicação atempada de correções.",
-   "todo": "Consulte os avisos de segurança oficiais e aplique as atualizações disponíveis para o produto WISE-6610."
-  },
-  {
-   "id": "ed2cee26ebf2d6d6",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220",
-   "published": "2026-12-02T16:28:51+00:00",
-   "title": "HPE security advisory (AV26-1220)",
-   "summary": "A Hewlett Packard Enterprise (HPE) foi afetada por múltiplas vulnerabilidades no produto Central On-Premises (COP) em versões iguais ou inferiores à 2.5.8.12. O Centro Cibernético encoraja os utilizadores e administradores a consultarem os links disponibilizados e a aplicarem as atualizações necessárias. Esta situação exige atenção por parte dos responsáveis pela gestão destas infraestruturas.",
-   "image": null,
-   "points": [
-    "Alvo: Hewlett Packard Enterprise com o produto Central On-Premises (COP) <= 2.5.8.12.",
-    "O quê: Múltiplas vulnerabilidades detetadas.",
-    "Como: Aplicação de atualizações disponibilizadas pela marca.",
-    "Impacto: Exposição de infraestruturas de rede a falhas de segurança."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para evitar a exploração de falhas em plataformas de gestão de redes empresariais.",
-   "todo": "Reveja os boletins de segurança da HPE e atualize o software Central On-Premises para mitigar as vulnerabilidades."
   }
  ]
 }

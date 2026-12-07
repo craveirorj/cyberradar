@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:04:29.927381+00:00",
+ "updated": "2026-12-07T16:24:02.745692+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -234,12 +234,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,14 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 90,
-  "unenriched": 2,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 5,
+  "pending": 88,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "c522a342f11df71e",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+   "published": "2026-12-07T16:15:00+00:00",
+   "title": "Fundação Ethereum alerta que BN254 é inseguro e apela a levantamentos no Tornado Cash",
+   "summary": "A Fundação Ethereum emitiu um aviso a classificar a criptografia BN254 como insegura na sequência de avanços na criptanálise assistida por IA. Esta curva elíptica é utilizada para verificar provas de conhecimento zero em sistemas blockchain e de privacidade, incluindo o Tornado Cash, Railgun e Privacy Pools. Um atacante capaz de forjar estas provas pode autorizar levantamentos fraudulentos e comprometer pontes dependentes da tecnologia. Como medida preventiva, os investigadores aconselham os utilizadores do Tornado Cash a retirarem os seus fundos de forma calma nas próximas semanas.",
+   "image": "https://image.theregister.com/?imageId=239887&width=800",
+   "points": [
+    "A Fundação Ethereum classificou a criptografia BN254 como vulnerável e insegura.",
+    "O impacto afeta sistemas de privacidade como Tornado Cash, Railgun e Privacy Pools.",
+    "Atacantes poderiam explorar a falha para forjar provas e executar levantamentos fraudulentos.",
+    "Os utilizadores devem retirar os fundos calmamente para carteiras seguras nas próximas semanas."
+   ],
+   "title_original": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a vulnerabilidade afeta a base criptográfica de múltiplos sistemas de privacidade no ecossistema Ethereum, expondo fundos a potenciais roubos.",
+   "todo": "Retire os fundos das plataformas afetadas para carteiras sob o seu controlo, utilizando um endereço novo para cada transação e sem entrar em pânico."
+  },
+  {
+   "id": "e0c92a85d787fa0f",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+   "published": "2026-12-07T16:04:00+00:00",
+   "title": "Violação de CI da HashiCorp expõe chaves de assinatura para Terraform e Vault",
+   "summary": "Contas de bots da HashiCorp foram comprometidas e utilizadas indevidamente para extrair chaves de assinatura de lançamentos a partir dos seus pipelines de compilação. Esta falha de segurança expôs as chaves utilizadas para assinar software oficial da empresa. O incidente afetou componentes críticos associados ao Terraform e ao Vault. A situação realça riscos significativos na cadeia de fornecimento de software e nos processos de integração contínua.",
+   "image": null,
+   "points": [
+    "Contas de bots da HashiCorp foram abusadas para extrair chaves de assinatura.",
+    "O incidente ocorreu nos pipelines de compilação da empresa.",
+    "Foram expostas chaves de lançamento associadas ao Terraform e ao Vault.",
+    "A violação compromete componentes essenciais da cadeia de fornecimento de software."
+   ],
+   "title_original": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de chaves de assinatura de software crítico pode permitir que atacantes distribuam versões maliciosas de ferramentas amplamente utilizadas.",
+   "todo": "Monitore os alertas oficiais dos fornecedores e verifique a integridade das ferramentas e pacotes de software utilizados na sua infraestrutura."
+  },
   {
    "id": "49214ee75ee14ba0",
    "source": "Tenable",
@@ -324,15 +368,44 @@
    "lang": "en",
    "link": "https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk",
    "published": "2026-12-07T16:00:00+00:00",
-   "title": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
-   "summary": "Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure. Key takeaways Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure. Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist. Let Tenable Hexa AI do the legwork",
+   "title": "Não espere pelo patch: como identificar o seu risco antes da cobertura do fabricante chegar",
+   "summary": "As equipas de segurança enfrentam vulnerabilidades frequentes sem dispor imediatamente de patches ou plugins de deteção dos fabricantes. Para mitigar o risco no primeiro dia após a divulgação de uma falha, é essencial mapear rapidamente onde o software afetado corre na organização. Ferramentas de inventário, gestão de superfície de ataque e inteligência de ameaças ajudam a classificar a exposição dos sistemas. Adotar um plano de ação de 24 horas permite localizar, classificar e aplicar mitigações antes que os plugins oficiais fiquem disponíveis.",
    "image": "https://www.tenable.com/sites/default/files/images/articles/dont-wait-for-patch.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "As organizações devem localizar rapidamente onde corre o software vulnerável na rede.",
+    "O inventário de ativos e a gestão da superfície de ataque permitem agir no primeiro dia.",
+    "Deve classificar os sistemas afetados e aplicar mitigações antes dos patches oficiais.",
+    "Apenas plugins específicos confirmam a vulnerabilidade exata em cada ativo."
+   ],
+   "title_original": "Don't wait for the patch: how to find your risk before vendor coverage arrives",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure. Key takeaways Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure. Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist. Let Tenable Hexa AI do the legwork. One prompt template inventories the software, classifies each install as Fixed, Vulnerable, or Unknown; ranks by exposure; flags scan gaps; and tags hosts for remediation. Follow a 24-hour playbook. Refresh scan data, find every install, check the internet edge and cloud, classify and rank, tag and route, patch or mitigate and hunt, then rescan when plugins publish. Know the limits. Inventory shows where to look; only the CVE-specific plugin confirms you’re vulnerable. Treat backported Linux fixes and unscanned assets as Unknown until then. The last few weeks have been relentless. PHP2Shell in October, then Java4Shel l, Able2Shell , and NGINX2Root in November. Each one landed with a catchy name, a high severity score, and the same question from every security team I talked to: “When will Tenable have a plugin?” It’s a fair question, and the Tenable Research team works around the clock to answer it. But your first question should be a simpler one: where does this software run in my environment? How to respond to critical vulnerabilities before vendor patches and plugins ship Your security team can reduce cyber risk before official patches or detection signatures exist by querying "
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite às organizações reduzir a janela de exposição e mitigar riscos críticos antes de existirem correções oficiais disponíveis.",
+   "todo": "Mantenha um inventário de software atualizado e utilize dados de exposição para mapear rapidamente os ativos afetados após novos alertas de segurança."
+  },
+  {
+   "id": "e625dc42ba630a05",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "published": "2026-12-07T15:55:18+00:00",
+   "title": "Atacantes exploram falha crítica zero-day no Microsoft Exchange",
+   "summary": "Uma vulnerabilidade por corrigir em versões locais do Exchange Server SE está a ser explorada ativamente por atacantes. A falha permite que agentes não autenticados sequestrem as sessões do Outlook Web Access dos utilizadores. Este vetor de ataque compromete diretamente a confidencialidade e integridade das comunicações empresariais afetadas. A situação representa um risco imediato para organizações que utilizam servidores de correio eletrónico locais.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Uma vulnerabilidade zero-day afeta versões locais do Microsoft Exchange Server SE.",
+    "Atacantes não autenticados conseguem sequestrar sessões do Outlook Web Access.",
+    "A exploração ativa coloca em risco servidores de correio eletrónico locais.",
+    "A falha ainda carece de um patch oficial de correção no momento."
+   ],
+   "title_original": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque afeta servidores de email empresariais locais, permitindo acesso não autorizado a sessões de utilizador sem necessidade de autenticação.",
+   "todo": "Consulte os avisos de segurança da Microsoft e aplique medidas de mitigação temporárias recomendadas enquanto o patch oficial não é lançado."
   },
   {
    "id": "3a2bb10052f432d7",
@@ -341,15 +414,21 @@
    "lang": "en",
    "link": "https://hackread.com/uk-court-sentences-man-police-sms-blaster-car-boot/",
    "published": "2026-12-07T15:50:14+00:00",
-   "title": "Manchester Man Jailed After Police Find SMS Blaster in Car Boot",
-   "summary": "Police found an SMS Blaster in a Manchester car boot. The driver pleaded guilty to possessing the device used to send fake HMRC and Post Office texts.",
+   "title": "Homem de Manchester preso após polícia encontrar SMS Blaster na bagageira do carro",
+   "summary": "A polícia britânica encontrou um dispositivo SMS Blaster na bagageira de um veículo em Manchester. O condutor do automóvel declarou-se culpado de posse de equipamento utilizado para enviar mensagens fraudulentas em nome de entidades como a autoridade fiscal britânica (HMRC) e os correios (Post Office). Estes dispositivos permitem o envio em massa de mensagens de smishing diretamente para telemóveis próximos. A intervenção policial resultou na condenação do indivíduo responsável.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A polícia encontrou um SMS Blaster na bagageira de um carro em Manchester.",
+    "O condutor admitiu a culpa pela posse do dispositivo de mensagens falsas.",
+    "O equipamento servia para enviar SMS fraudulentos simulando o HMRC e os Correios.",
+    "O caso resultou na condenação judicial do responsável."
+   ],
+   "title_original": "Manchester Man Jailed After Police Find SMS Blaster in Car Boot",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Police found an SMS Blaster in a Manchester car boot. The driver pleaded guilty to possessing the device used to send fake HMRC and Post Office texts."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra a utilização física de tecnologia de smishing para enganar cidadãos através de campanhas de mensagens falsas em massa.",
+   "todo": "Desconfie de mensagens de texto SMS que solicitam ações urgentes ou dados pessoais, mesmo que pareçam vir de entidades oficiais."
   },
   {
    "id": "ad2550513709891e",
@@ -10793,117 +10872,6 @@
    "enriched": true,
    "why": "Importa para evitar a exploração de falhas em plataformas de gestão de redes empresariais.",
    "todo": "Reveja os boletins de segurança da HPE e atualize o software Central On-Premises para mitigar as vulnerabilidades."
-  },
-  {
-   "id": "d9ce763432a1b700",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
-   "published": "2026-12-02T16:13:32+00:00",
-   "title": "Atacantes usam IA para atacar sistemas Linux em ISP e outros operadores de infraestruturas críticas",
-   "summary": "O sistema operativo open-source Linux, amplamente utilizado em infraestruturas críticas, está a enfrentar ameaças cada vez maiores. Os atacantes estão a recorrer à inteligência artificial para direcionar os seus ataques a operadores de telecomunicações e outras infraestruturas essenciais. O impacto traduz-se num aumento significativo do risco para estes serviços fundamentais.",
-   "image": "https://imgproxy.divecdn.com/rKiTE4FL63id-5Or8C3ZzfGDnbHpL5PPSl04d5sGQdg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQ4MzkxMjE2LmpwZw==.webp",
-   "points": [
-    "Alvo: Sistemas Linux em ISPs e infraestruturas críticas.",
-    "O quê: Aumento de ameaças direcionadas com recurso a inteligência artificial.",
-    "Como: Utilização de IA por parte de atacantes para visar sistemas open-source.",
-    "Impacto: Maior vulnerabilidade em infraestruturas essenciais."
-   ],
-   "title_original": "Attackers use AI to target Linux systems at ISP, other critical infrastructure operators",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela a evolução do uso de IA por atacantes contra sistemas fundamentais.",
-   "todo": "Reforce a monitorização e a segurança dos servidores Linux em ambiente crítico."
-  },
-  {
-   "id": "eec77e5451bcd184",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "published": "2026-12-02T16:06:23+00:00",
-   "title": "pCloud confirma que hackers acederam a cofres de palavras-passe encriptados",
-   "summary": "A pCloud Pass notificou os utilizadores de que cópias encriptadas dos dados dos seus cofres foram expostas durante um ciberataque recentemente divulgado. Esta falha de segurança permitiu a atores maliciosos o acesso a informações sensíveis armazenadas no serviço. O impacto afeta diretamente a privacidade e a segurança das credenciais guardadas pelos clientes da plataforma.",
-   "image": null,
-   "points": [
-    "A pCloud Pass sofreu um ciberataque que expôs dados.",
-    "Cópias encriptadas de cofres de palavras-passe foram acedidas por hackers.",
-    "A empresa notificou os utilizadores afetados sobre o incidente."
-   ],
-   "title_original": "pCloud confirms hackers accessed encrypted password vaults",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque compromete a confidencialidade de credenciais de utilizadores armazenadas num serviço de gestão de palavras-passe.",
-   "todo": "Altere imediatamente as palavras-passe afetadas e ative a autenticação multifator (MFA) onde estiver disponível."
-  },
-  {
-   "id": "becd13effc6c3259",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
-   "published": "2026-12-02T16:05:32+00:00",
-   "title": "Violação de dados afeta portal de pais de escolas sul-africanas, diz a empresa",
-   "summary": "A empresa d6 informou que um acesso não autorizado ao seu portal dedicado a pais e encarregados de educação expôs dados de escolas sul-africanas. O incidente ocorreu em meados de novembro e a empresa já notificou o Regulador de Informação. As informações comprometidas dizem respeito principalmente a pais e tutores.",
-   "image": null,
-   "points": [
-    "A empresa d6 sofreu um acesso não autorizado no seu portal escolar.",
-    "O incidente ocorreu nos dias 15, 16 e 20 de novembro.",
-    "Os dados expostos pertencem essencialmente a pais e encarregados de educação."
-   ],
-   "title_original": "d6 breach hits South African school parent portal, company says",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expôs dados pessoais sensíveis de encarregados de educação geridos por uma plataforma de software escolar.",
-   "todo": "Fique atento a comunicações das escolas afetadas e a potenciais tentativas de phishing direcionadas."
-  },
-  {
-   "id": "55a04ecbb2dbf7c5",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
-   "published": "2026-12-02T16:01:49.806410+00:00",
-   "title": "CrowdStrike Acelera a Transição para o SOC Baseado em Agentes",
-   "summary": "A CrowdStrike está a impulsionar a evolução tecnológica para um modelo de Centro de Operações de Segurança (SOC) focado em agentes autónomos. Esta abordagem pretende transformar a forma como as equipas lidam com as ameaças digitais, automatizando processos complexos. A mudança visa garantir respostas mais rápidas e eficientes face ao volume crescente de incidentes. Com esta transição, a empresa procura mitigar o cansaço dos analistas e melhorar a postura de segurança geral das organizações.",
-   "image": null,
-   "points": [
-    "A CrowdStrike promove a transição para um SOC baseado em agentes.",
-    "A tecnologia automatiza a resposta a incidentes e reduz a fadiga dos analistas.",
-    "O objetivo é acelerar a deteção e a eficácia operacional das equipas de segurança."
-   ],
-   "title_original": "CrowdStrike Accelerates the Shift to the Agentic SOC",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A transição para um SOC com agentes autónomos redefine a velocidade e a eficácia na defesa contra ameaças modernas.",
-   "todo": "Acompanhe as evoluções tecnológicas do seu fornecedor de segurança e avalie como a automação pode integrar o seu SOC."
-  },
-  {
-   "id": "82630d6a8a6af301",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-incident-response/876147/",
-   "published": "2026-12-02T16:01:09+00:00",
-   "title": "Ataques agênticos e falhas críticas aumentam a procura por resposta a incidentes",
-   "summary": "Investigadores da Palo Alto Networks alertam para a necessidade de alterações estruturais nas equipas de segurança. O objetivo é conseguir lidar com a crescente carga de trabalho gerada por novas ameaças. O impacto reflete-se na maior pressão operacional sobre os profissionais da área.",
-   "image": "https://imgproxy.divecdn.com/oMiO7cn-S7dKO_1oOhCqov0YSQtLd6TD9e5Z4ggXOvw/g:nowe:8:185/c:4023:2273/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjIxOS5KUEc=.webp",
-   "points": [
-    "Palo Alto Networks emite alerta sobre novas ameaças.",
-    "Equipas de segurança precisam de mudanças estruturais.",
-    "Carga de trabalho está a aumentar devido a ataques e falhas."
-   ],
-   "title_original": "Agentic attacks, critical flaws fuel demand for incident response",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a evolução das ameaças e a necessidade urgente de adaptar as estruturas de defesa das organizações.",
-   "todo": "Reveja os processos internos de resposta a incidentes e invista na capacitação contínua das equipas."
   }
  ]
 }

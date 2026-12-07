@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:04:28.673000+00:00",
+ "updated": "2026-12-07T17:23:59.308620+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -309,14 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 92,
-  "unenriched": 6,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 8,
+  "pending": 86,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "d8f6480a701427f8",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+   "published": "2026-12-07T17:08:17+00:00",
+   "title": "Apresentação do Splunk SecOps no AWS: Operações de segurança agênticas criadas para a AWS",
+   "summary": "A Splunk e a AWS lançaram uma nova solução de operações de segurança focada na nuvem chamada Splunk SecOps no AWS. A ferramenta combina serviços de segurança da AWS com as análises da Splunk para automatizar a triagem e investigação de alertas. A medida destina-se a ajudar pequenas equipas e empresas na nuvem sem grandes orçamentos. O impacto traduz-se numa resolução de incidentes mais rápida sem a complexidade dos sistemas tradicionais.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/30/splunk-secops-arch-diagram-Figure-1.png",
+   "points": [
+    "Lançamento da solução Splunk SecOps no AWS para ambientes na nuvem.",
+    "Combina ferramentas de segurança AWS com análises e investigações da Splunk.",
+    "Focado em equipas pequenas e novos utilizadores da nuvem com orçamentos limitados.",
+    "Permite triar e resolver incidentes de forma muito mais rápida que os métodos manuais."
+   ],
+   "title_original": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a pequenas empresas e equipas sem grandes recursos aceder a uma deteção e resposta rápida na nuvem.",
+   "todo": "Avalie se as ferramentas de segurança nativas da AWS e soluções integradas se adequam às necessidades operacionais e orçamentais da sua empresa."
+  },
   {
    "id": "a367752262eb11b9",
    "source": "Cyber Centre Canadá",
@@ -324,15 +345,21 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235",
    "published": "2026-12-07T17:01:46+00:00",
-   "title": "Red Hat security advisory (AV26-1235)",
-   "summary": "",
+   "title": "Aviso de segurança da Red Hat (AV26-1235)",
+   "summary": "O Centro Ciber emitiu um aviso indicando que vários produtos da Red Hat foram afetados por vulnerabilidades. A situação abrange todas as versões do Red Hat Enterprise Linux, Red Hat Hardened Images e Red Hat OpenShift Container Platform. Os administradores e utilizadores são aconselhados a consultar os links oficiais e aplicar as atualizações necessárias. O impacto foca-se na exposição potencial dos sistemas que utilizam estes softwares.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Vulnerabilidades detetadas em vários produtos e versões da Red Hat.",
+    "Afeta o Red Hat Enterprise Linux, Red Hat Hardened Images e Red Hat OpenShift.",
+    "O Centro Ciber recomenda a verificação de atualizações de segurança.",
+    "Utilizadores e administradores devem aplicar os patches assim que disponíveis."
+   ],
+   "title_original": "Red Hat security advisory (AV26-1235)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial Number: AV26-1235 Date: December 7, 2026 As of December 4, 2026, Red Hat is affected by vulnerabilities in the following products: Red Hat Enterprise Linux 10 / 8 / 9 All versions Red Hat Hardened Images All versions Red Hat OpenShift Container Platform 4 / 5 All versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Apache Project Security Information"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha afeta sistemas operativos e plataformas amplamente utilizadas, exigindo correção imediata para evitar explorações.",
+   "todo": "Consulte os avisos de segurança da Red Hat e aplique as atualizações de software recomendadas nos sistemas afetados."
   },
   {
    "id": "7eafcaee2b59a168",
@@ -341,15 +368,20 @@
    "lang": "en",
    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
    "published": "2026-12-07T17:01:43.237629+00:00",
-   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-   "summary": "",
+   "title": "CrowdStrike Integra SGNL no Falcon para Avançar a Identidade Contínua",
+   "summary": "A CrowdStrike integrou a tecnologia SGNL na sua plataforma Falcon com o objetivo de reforçar a segurança de identidade contínua. Esta integração visa melhorar a forma como as organizações monitorizam e protegem acessos. O impacto reflete-se numa maior capacidade de controlo sobre identidades em tempo real.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "CrowdStrike integrou a ferramenta SGNL na plataforma Falcon.",
+    "O foco é o avanço na gestão de identidade contínua.",
+    "Melhora a monitorização e proteção de acessos nas empresas."
+   ],
+   "title_original": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": ""
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a gestão rigorosa de identidades é fundamental para prevenir acessos não autorizados em ambientes empresariais.",
+   "todo": "Explore as novas capacidades de integração de identidade na plataforma Falcon para reforçar os controlos de acesso."
   },
   {
    "id": "02dfc1fe13c3f9b2",
@@ -358,15 +390,21 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234",
    "published": "2026-12-07T16:52:56+00:00",
-   "title": "Apache security advisory (AV26-1234)",
-   "summary": "",
+   "title": "Aviso de segurança da Apache (AV26-1234)",
+   "summary": "Foi detetada uma vulnerabilidade de autorização incorreta na operação de mudança de nome de tabela no produto Apache Polaris. A falha, identificada como CVE-2026-129974, afeta a versão 1.9.0 e anteriores da aplicação da Apache Software Foundation. O Centro Ciber apelou aos administradores para analisarem os links e aplicarem as correções. O impacto prende-se com falhas de controlo de acesso na plataforma.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Vulnerabilidade registada como CVE-2026-129974 no produto Apache Polaris.",
+    "Afeta a versão 1.9.0 e anteriores devido a autorização incorreta.",
+    "O problema ocorre na operação de renomeação de tabelas.",
+    "Recomenda-se a revisão de links e aplicação de atualizações."
+   ],
+   "title_original": "Apache security advisory (AV26-1234)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial Number: AV26-1234 Date: December 7, 2026 As of December 4, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Polaris Prior to or equal to 1.9.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-129974: Apache Polaris: Incorrect authorization in table rename operation Apache Polaris Releases"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque falhas de autorização em software de bases de dados ou dados podem permitir operações indevidas por utilizadores não autorizados.",
+   "todo": "Verifique se utiliza o Apache Polaris e aplique imediatamente a atualização disponibilizada para corrigir a falha de autorização."
   },
   {
    "id": "c929a5fb87192433",
@@ -375,15 +413,21 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233",
    "published": "2026-12-07T16:45:48+00:00",
-   "title": "Dell security advisory (AV26-1233)",
-   "summary": "",
+   "title": "Aviso de segurança da Dell (AV26-1233)",
+   "summary": "O Centro Ciber divulgou um alerta de segurança relativo a múltiplas vulnerabilidades no Secure Connect Gateway - Virtual Edition da Dell. A falha afeta versões anteriores à 5.36.00.16 e foi catalogada como DSA-2026-507. Os utilizadores e administradores devem verificar os recursos indicados e atualizar o software. O impacto envolve potenciais falhas de segurança nestes gateways virtuais.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Múltiplas vulnerabilidades identificadas no Secure Connect Gateway - Virtual Edition da Dell.",
+    "Afeta versões anteriores à 5.36.00.16.",
+    "Alerta catalogado sob a referência de segurança DSA-2026-507.",
+    "Autoridades recomendam a consulta de links e aplicação de atualizações."
+   ],
+   "title_original": "Dell security advisory (AV26-1233)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial Number: AV26-1233 Date: December 7, 2026 As of December 5, 2026, Dell is affected by vulnerabilities in the following product: Secure Connect Gateway - Virtual Edition Prior to 5.36.00.16 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-507: Security Update for Dell Secure Connect Gateway Virtual Edition Multiple Vulnerabilities Security Advisories, Notices and Resources"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque falhas em gateways de suporte e ligação podem expor infraestruturas empresariais a acessos indevidos.",
+   "todo": "Atualize o Dell Secure Connect Gateway - Virtual Edition para uma versão igual ou superior a 5.36.00.16."
   },
   {
    "id": "31c8b3c45be60580",
@@ -459,15 +503,21 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
    "published": "2026-12-07T16:12:42+00:00",
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+   "title": "⚡ Resumo: Exchange 0-Day, Kits de Exploit para iPhone, Ataques Impulsionados por IA, Servidores MCP Falsos e Mais",
+   "summary": "Um resumo semanal destacou vários incidentes e ameaças recentes na área da cibersegurança. As situações incluem vulnerabilidades em ferramentas do dia a dia, como leitura de emails corporativos e instalação de software. Os ataques demonstram que os cibercriminosos necessitam de muito pouco esforço por parte das vítimas para comprometer sistemas. O impacto afeta utilizadores comuns e empresas que recorrem a tecnologias correntes.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Resumo semanal aborda ameaças como falhas 0-Day e ataques com IA.",
+    "Inclui incidentes ligados ao uso de email e instalação de ferramentas.",
+    "Os ataques atuais exigem pouca interação ou erro por parte das vítimas.",
+    "Afeta a segurança de softwares e plataformas de uso quotidiano."
+   ],
+   "title_original": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como ações rotineiras podem ser exploradas por ameaças modernas e sofisticadas.",
+   "todo": "Mantenha todo o software atualizado e adote uma postura de desconfiança perante anexos ou instalações inesperadas."
   },
   {
    "id": "e0c92a85d787fa0f",
@@ -537,6 +587,28 @@
    "enriched": true,
    "why": "Importa porque afeta servidores de email empresariais locais, permitindo acesso não autorizado a sessões de utilizador sem necessidade de autenticação.",
    "todo": "Consulte os avisos de segurança da Microsoft e aplique medidas de mitigação temporárias recomendadas enquanto o patch oficial não é lançado."
+  },
+  {
+   "id": "db0b3122fbc0dc59",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
+   "published": "2026-12-07T15:53:24+00:00",
+   "title": "Investigação sobre encriptação por IA gera choque entre governo e indústria devido a potenciais restrições",
+   "summary": "Líderes da indústria tecnológica e peritos independentes manifestaram oposição a eventuais controlos governamentais sobre a investigação em encriptação baseada em inteligência artificial. Os críticos sustentam que a imposição de restrições prejudicaria a segurança nacional em vez de a proteger. O impacto foca-se no debate regulatório sobre o futuro do desenvolvimento tecnológico.",
+   "image": "https://imgproxy.divecdn.com/SmwLc1BAKpaHVgRGjrKpt_0hM3T_VwiUXOMKRHUUa0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NjYxMDgzOTIuanBn.webp",
+   "points": [
+    "Gigantes da indústria e peritos rejeitam controlos governamentais na investigação.",
+    "O tema centra-se na encriptação impulsionada por inteligência artificial.",
+    "Argumenta-se que as restrições propostas prejudicam a segurança nacional."
+   ],
+   "title_original": "AI encryption research spurs government-industry clash over potential restrictions",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque restrições legais à investigação tecnológica podem limitar a inovação em cibersegurança e proteção de dados.",
+   "todo": ""
   },
   {
    "id": "946799740ee0686f",
@@ -970,15 +1042,21 @@
    "lang": "en",
    "link": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
    "published": "2026-12-07T14:24:44+00:00",
-   "title": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
-   "summary": "Attackers say they stole nearly 3 million patient records spanning 169 gigabytes of data.",
+   "title": "Roche investiga suspeita de ciberataque reivindicado por grupo emergente ligado aos ShinyHunters",
+   "summary": "A empresa Roche está a investigar um alegado incidente cibernético que terá resultado no roubo de cerca de 3 milhões de registos de pacientes. O ataque foi reivindicado por um grupo emergente com ligações aos ShinyHunters e envolveu a exfiltração de 169 gigabytes de dados. O impacto traduz-se numa potencial fuga massiva de informação sensível de saúde.",
    "image": "https://imgproxy.divecdn.com/_Jl91qpyunJWe-csdceqrcSO_PmI-VBjWQO1KOBqP58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTM3MjY1MDU5LmpwZw==.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Roche investiga um alegado ciberataque aos seus sistemas.",
+    "O grupo responsável está ligado aos ShinyHunters.",
+    "Foram roubados cerca de 3 milhões de registos de pacientes num total de 169 GB.",
+    "O incidente expõe dados sensíveis de saúde a nível massivo."
+   ],
+   "title_original": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Attackers say they stole nearly 3 million patient records spanning 169 gigabytes of data."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque violações de dados de saúde afetam a privacidade de milhões de pessoas e expõem empresas a grandes riscos.",
+   "todo": "Reforce a monitorização de acessos a bases de dados sensíveis e valide os planos de resposta a incidentes e exfiltração de dados."
   },
   {
    "id": "ec864c06614d1d0a",
@@ -10974,50 +11052,6 @@
    "enriched": true,
    "why": "Permite compreender como as defesas automatizadas combatem ameaças baseadas em IA.",
    "todo": "Adote soluções de segurança com capacidade de filtragem em tempo real para tráfego gerado por IA."
-  },
-  {
-   "id": "9527c27fd7eccdf2",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "published": "2026-12-02T17:18:56+00:00",
-   "title": "Agentes de IA estão a transformar a web aberta numa web de pontos de controlo",
-   "summary": "O aumento do tráfego automatizado e de agentes de IA está a forçar as plataformas online a exigirem provas de identidade para protegerem os seus serviços. A Token Security analisou este fenómeno, apelidado de \"checkpoint web\", alertando para a necessidade de os agentes de IA possuírem identidades, permissões e responsabilidade distintas. Esta mudança altera profundamente a forma como os utilizadores e sistemas acedem livremente à internet. O impacto traduz-se numa maior restrição e controlo de acesso no ecossistema digital.",
-   "image": null,
-   "points": [
-    "Agentes de IA geram tráfego automatizado que altera a web aberta.",
-    "Plataformas exigem provas de identidade para proteger serviços.",
-    "Especialistas destacam a necessidade de identidades distintas para IA."
-   ],
-   "title_original": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a automação por IA está a alterar os requisitos de acesso e segurança na internet.",
-   "todo": "Monitore o tráfego automatizado na sua rede e implemente controlos de acesso rigorosos para sistemas autónomos."
-  },
-  {
-   "id": "67cd948dc14f578d",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/canada-military-export-portal-breach-125000-files/",
-   "published": "2026-12-02T17:11:48+00:00",
-   "title": "Violação no portal de exportação militar do Canadá afeta cerca de 125.000 ficheiros",
-   "summary": "O Canadá reportou uma violação de segurança no seu portal de licenças de exportação militar que afetou cerca de 125.000 ficheiros. As autoridades já contactaram cerca de 4.600 pessoas e organizações potencialmente visadas pelo incidente. O evento expôs dados sensíveis geridos por aquela plataforma governamental. O impacto foca-se na potencial exposição de informações confidenciais de comércio e defesa.",
-   "image": null,
-   "points": [
-    "Portal de exportação militar do Canadá sofreu uma violação de dados.",
-    "Cerca de 125.000 ficheiros foram afetados pelo incidente.",
-    "Autoridades contactaram 4.600 pessoas e organizações afetadas."
-   ],
-   "title_original": "Canada’s Military Export Portal Breach Affects About 125,000 Files",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia os riscos de segurança em portais governamentais que gerem dados sensíveis.",
-   "todo": "Garanta a monitorização contínua de acessos a portais institucionais e reforce a proteção de dados confidenciais."
   }
  ]
 }

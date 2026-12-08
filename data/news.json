@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:43:55.343482+00:00",
+ "updated": "2026-12-08T21:55:52.199004+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -164,12 +164,12 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cisco Talos",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Unit 42 (Palo Alto)",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
+  "done": 3,
   "pending": 103,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "69d7bd5c165b96de",
+   "source": "Cisco Talos",
+   "region": "US",
+   "lang": "en",
+   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+   "published": "2026-12-08T21:47:53+00:00",
+   "title": "Microsoft Patch Tuesday de dezembro de 2026 — Regras Snort e vulnerabilidades em destaque",
+   "summary": "A Microsoft lançou a sua atualização de segurança mensal de dezembro de 2026, corrigindo 1330 vulnerabilidades em vários produtos, incluindo 108 consideradas críticas. Entre as falhas corrigidas, duas já estão a ser ativamente exploradas por atacantes em ataques reais. Os problemas afetam componentes importantes como o Microsoft Exchange Server, o Azure API Management e o Windows Hyper-V. Estas falhas permitem ações como a execução remota de código e a elevação de privilégios na rede.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/patch_tuesday.png",
+   "points": [
+    "A Microsoft lançou 1330 correções de segurança em dezembro de 2026.",
+    "Duas vulnerabilidades já estão a ser exploradas ativamente no terreno.",
+    "Foram detetadas 108 falhas críticas, com destaque para o Exchange Server e Azure.",
+    "A maioria das falhas críticas permite a execução remota de código."
+   ],
+   "title_original": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a presença de falhas críticas em exploração ativa coloca em risco direto os sistemas empresariais que utilizam estes produtos.",
+   "todo": "Consulte as orientações de mitigação da Microsoft para o Exchange Server e aplique rapidamente as atualizações de segurança disponíveis."
+  },
+  {
+   "id": "a0dec8ae2ca5da60",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+   "published": "2026-12-08T21:46:25+00:00",
+   "title": "Última Patch Tuesday de 2026 deixa a Microsoft com 1.329 CVEs e dois dias zero",
+   "summary": "A última atualização mensal da Microsoft em 2026 trouxe 1.329 falhas de segurança, elevando o total anual para um recorde superior a 6.600 vulnerabilidades. O pacote inclui dois dias zero sob ataque ativo, destacando-se uma falha crítica no Exchange Server que ainda não tem correção definitiva disponível, exigindo apenas mitigações de emergência. A situação coloca uma forte pressão sobre os administradores de sistemas devido à falta de um remendo permanente e à exposição a ataques.",
+   "image": "https://image.theregister.com/?imageId=5315423&width=800",
+   "points": [
+    "A Microsoft divulgou 1.329 novas vulnerabilidades no último mês de 2026.",
+    "O ano de 2026 estabeleceu um recorde histórico com mais de 6.600 falhas detetadas.",
+    "Existem dois dias zero sob ataque, incluindo um problema no Exchange Server sem correção final.",
+    "A Agência de Cibersegurança dos EUA já emitiu alertas sobre estas explorações."
+   ],
+   "title_original": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a ausência de um remendo definitivo para uma falha ativamente explorada deixa os servidores vulneráveis a intrusões prolongadas.",
+   "todo": "Implemente imediatamente as medidas de mitigação temporárias recomendadas pela Microsoft enquanto aguarda pelo lançamento da correção permanente."
+  },
   {
    "id": "dcf90c50fb4d7682",
    "source": "CrowdStrike Blog",
@@ -404,6 +450,29 @@
    "enriched": true,
    "why": "Regula o acesso de menores a plataformas digitais e define novas obrigações legais para a proteção dos jovens.",
    "todo": ""
+  },
+  {
+   "id": "1e306b206bc617c1",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-watchguard-products-could-allow-for-arbitrary-code-execution_2026-149",
+   "published": "2026-12-08T21:21:17+00:00",
+   "title": "Múltiplas vulnerabilidades em produtos WatchGuard podem permitir a execução arbitrária de código",
+   "summary": "Foram descobertas várias falhas de segurança no sistema operativo Fireware OS e no software de gestão WatchGuard System Manager. A exploração bem-sucedida destas vulnerabilidades permite que um atacante execute código arbitrário nos sistemas afetados. Dependendo das permissões da conta comprometida, o invasor pode instalar aplicações, modificar dados ou criar novas contas de utilizador com plenos poderes. Os sistemas que operam com privilégios administrativos correm um risco consideravelmente superior.",
+   "image": null,
+   "points": [
+    "Foram detetadas falhas de segurança no WatchGuard Fireware OS e System Manager.",
+    "A falha mais grave permite a execução arbitrária de código remoto.",
+    "Os atacantes podem manipular dados ou criar novas contas de administrador consoante os privilégios.",
+    "As contas com privilégios reduzidos sofrem um impacto potencialmente menor."
+   ],
+   "title_original": "Multiple Vulnerabilities in WatchGuard Products Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas em equipamentos de rede podem conceder a atacantes o controlo total sobre a infraestrutura da empresa.",
+   "todo": "Verifique a disponibilidade de atualizações de segurança para os produtos WatchGuard afetados e aplique-as de imediato."
   },
   {
    "id": "060f092dad158130",
@@ -10887,28 +10956,6 @@
    "enriched": true,
    "why": "O uso indevido de ferramentas de IA pode resultar em consequências legais graves e prejuízos financeiros avultados.",
    "todo": ""
-  },
-  {
-   "id": "fd6efd20b3ef8b57",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "published": "2026-12-03T21:47:22+00:00",
-   "title": "AWS Anuncia Novas Capacidades Continuum para Impulsionar a Segurança de IA",
-   "summary": "Durante o evento AWS Re:Invent, a Amazon Web Services revelou funcionalidades de segurança que anteriormente estavam limitadas a organizações nas iniciativas Glasswing ou Daybreak. Estas ferramentas passam agora a estar acessíveis a um leque mais amplo de empresas. A medida visa reforçar a proteção dos ambientes tecnológicos empresariais contra ameaças emergentes. Com esta expansão, mais organizações podem beneficiar de capacidades avançadas de defesa em nuvem.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Quem: Amazon Web Services (AWS).",
-    "O quê: Abertura de recursos de segurança avançados a todas as empresas.",
-    "Impacto: Maior acesso a ferramentas de proteção em nuvem anteriormente restritas."
-   ],
-   "title_original": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Facilita o acesso a defesas cibernéticas avançadas para proteger o tecido empresarial contra riscos modernos.",
-   "todo": "Considere adotar e configurar as novas ferramentas de segurança disponibilizadas pelo seu fornecedor de nuvem."
   }
  ]
 }

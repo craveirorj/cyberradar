@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:43:46.527055+00:00",
+ "updated": "2026-12-08T18:04:22.142137+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -69,7 +69,7 @@
   {
    "source": "CERT/CC (Carnegie Mellon)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "MS-ISAC (CIS)",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -308,13 +308,58 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 97,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "78257cacf45b3184",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+   "published": "2026-12-08T18:01:46.482260+00:00",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "summary": "A CrowdStrike anunciou avanços relacionados com padrões abertos dedicados à segurança de agentes de inteligência artificial. Esta iniciativa visa promover melhores práticas e proteção reforçada no desenvolvimento e utilização destas tecnologias autónomas. Com o crescimento da adoção de agentes de IA, a empresa procura mitigar riscos emergentes associados a estas ferramentas. O impacto traduz-se num ecossistema mais seguro para organizações que integram inteligência artificial nas suas operações.",
+   "image": null,
+   "points": [
+    "A CrowdStrike impulsiona padrões abertos para proteger agentes de IA.",
+    "A iniciativa foca-se em mitigar riscos de segurança em ferramentas autónomas.",
+    "O objetivo é criar um ambiente mais seguro para a adoção empresarial."
+   ],
+   "title_original": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a segurança dos agentes de inteligência artificial é crucial para evitar novas vulnerabilidades nas empresas.",
+   "todo": "Acompanhe as evoluções dos padrões abertos de segurança e avalie os riscos ao integrar ferramentas de inteligência artificial."
+  },
+  {
+   "id": "9346da816f4f8b15",
+   "source": "CERT/CC (Carnegie Mellon)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://kb.cert.org/vuls/id/691395",
+   "published": "2026-12-08T17:39:53+00:00",
+   "title": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+   "summary": "Foram detetadas vulnerabilidades de estouro de memória baseadas em 'heap' na biblioteca Python orjson, identificadas como CVE-2026-120505 e CVE-2026-120506. Um atacante pode explorar estas falhas fornecendo estruturas de dados maliciosas, como matrizes aninhadas profundas ou arrays NumPy float64 manipulados, durante a serialização. Esta falha pode resultar numa corrupção de memória que provoca a negação de serviço ou até a execução de código indesejado. O impacto afeta aplicações que utilizam versões vulneráveis deste pacote para serialização de JSON.",
+   "image": null,
+   "points": [
+    "Detetadas falhas de estouro de 'heap' na biblioteca Python orjson.",
+    "Exploração ocorre através de matrizes aninhadas ou arrays NumPy float64 manipulados.",
+    "O impacto inclui negação de serviço e potencial execução de código.",
+    "Envolve as vulnerabilidades CVE-2026-120505 e CVE-2026-120506."
+   ],
+   "title_original": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas na biblioteca orjson podem comprometer a estabilidade e a segurança de aplicações Python.",
+   "todo": "Atualize a biblioteca orjson para uma versão corrigida e valide os dados de entrada passados para as funções de serialização."
+  },
   {
    "id": "ea4b83265ebf6766",
    "source": "AWS Security Blog",
@@ -10489,120 +10534,6 @@
    "enriched": true,
    "why": "Importa porque demonstra como campanhas direcionadas conseguem roubar credenciais corporativas e pessoais no setor do turismo.",
    "todo": "Utilize gestores de palavras-passe seguros e ative a autenticação multifator (MFA) em todas as contas críticas."
-  },
-  {
-   "id": "ef73653ede8cc4c8",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/driver-antigo-pode-impedir-inicializacao-do-windows-11-saiba-como-resolver/",
-   "published": "2026-12-03T18:00:00+00:00",
-   "title": "Driver antigo pode impedir inicialização do Windows 11; saiba como resolver",
-   "summary": "A Microsoft confirmou que atualizações recentes do Windows 11 causam falhas de inicialização devido à incompatibilidade com um driver antigo de gravação de CDs e DVDs. O problema afeta a versão 3.1.16 ou anterior do driver PxHlpa64.sys, instalado por programas como o Adobe Photoshop Elements 9 e ferramentas da Roxio, Corel ou Sonic, quando a segurança baseada em virtualização está ativa. Os utilizadores enfrentam reinicializações contínuas, ecrãs de recuperação ou falhas no arranque do sistema. A empresa disponibilizou soluções temporárias via Prompt de Comando e recomenda a atualização ou remoção do software causador.",
-   "image": "https://www.estadao.com.br/resizer/v2/OBQ7WFIMNZEH3OFCOWP4A522KA.jpeg?quality=80&auth=a39d3bd9b18b9e3107b1f32c53a74955b337c8dfc3f3644ed7fa043f49607bb0&width=710",
-   "points": [
-    "O quê: Falha de inicialização no Windows 11 devido a driver incompatível.",
-    "Quem: Computadores com Windows 11 e versões antigas de software de gravação.",
-    "Como: Incompatibilidade entre recursos de segurança do sistema e o driver PxHlpa64.sys.",
-    "Impacto: Reinicializações contínuas, travamentos e inacessibilidade ao sistema operativo."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Evita que computadores fiquem inutilizáveis após atualizações de segurança do sistema operativo.",
-   "todo": "Desinstale softwares de gravação obsoletos e mantenha os controladores e o sistema operativo atualizados."
-  },
-  {
-   "id": "6bbd2b79b66b2391",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction",
-   "published": "2026-12-03T17:51:48+00:00",
-   "title": "Atualização do Android 17 corrige falhas que não exigem interação do utilizador",
-   "summary": "A Google corrigiu várias vulnerabilidades no Android 17 através da atualização QPR2, incluindo uma falha crítica e três de alta gravidade. Estas falhas permitiam que atacantes executassem código em telemóveis vulneráveis sem exigir qualquer ação por parte do utilizador. O acesso a estas correções depende do fabricante e do modelo de cada dispositivo. O impacto abrange a integridade e a segurança de diversos smartphones no ecossistema Android.",
-   "image": null,
-   "points": [
-    "O quê: Correção de falhas graves no sistema Android.",
-    "Quem: Google e utilizadores de dispositivos Android.",
-    "Como: Lançamento da atualização Android 17 QPR2 para mitigar vulnerabilidades.",
-    "Impacto: Prevenção da execução remota de código sem necessidade de interação."
-   ],
-   "title_original": "Android 17 update fixes flaws that require no user interaction",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege os dispositivos contra ataques de execução de código que operam de forma totalmente silenciosa.",
-   "todo": "Verifique regularmente as definições do sistema e instale as atualizações de segurança assim que estiverem disponíveis."
-  },
-  {
-   "id": "8ec3d30069e3d515",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "published": "2026-12-03T17:45:35+00:00",
-   "title": "ThreatsDay: Ataques de IA atingem mais de 100 empresas, exploit de root em GPU e mais",
-   "summary": "Criminosos estão a utilizar ferramentas de inteligência artificial para recolher e ordenar credenciais roubadas a empresas de forma rápida. Enquanto as empresas demoram meses a construir confiança, os bots exploram servidores vulneráveis em minutos. A vaga recente de incidentes inclui ainda a ocultação de código malicioso e o aproveitamento de verificações de segurança como engodo.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg",
-   "points": [
-    "Ataques baseados em IA afetaram mais de 100 empresas na recolha de credenciais.",
-    "Os criminosos automatizam a descoberta de servidores vulneráveis através de bots.",
-    "O ecossistema enfrenta ameaças variadas, incluindo exploits de GPU e código oculto."
-   ],
-   "title_original": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como a automação e a inteligência artificial estão a acelerar a escala dos ataques.",
-   "todo": "Implemente monitorização automatizada de ameaças e mantenham os servidores rigorosamente atualizados."
-  },
-  {
-   "id": "a343d4849828a53b",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/rotterdam-port-cyberattack-data",
-   "published": "2026-12-03T17:45:00+00:00",
-   "title": "Porto de Roterdão investiga roubo de dados de funcionários",
-   "summary": "O Porto de Roterdão foi alvo de um ciberataque recente que resultou numa falha de segurança. Os atacantes conseguiram aceder a informações de caráter pessoal pertencentes aos trabalhadores da organização. A entidade encontra-se atualmente a investigar o incidente para apurar a extensão dos danos. O impacto foca-se na exposição de dados internos dos colaboradores.",
-   "image": "https://cms.therecord.media/uploads/Port_of_Rotterdam_afc8f1f67e.jpg",
-   "points": [
-    "O Porto de Roterdão sofreu um ciberataque.",
-    "Houve acesso não autorizado a dados pessoais de funcionários.",
-    "A entidade está a investigar o sucedido.",
-    "O incidente compromete a privacidade dos colaboradores afetados."
-   ],
-   "title_original": "Port of Rotterdam investigating theft of employee data",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque evidencia os riscos de ataques a infraestruturas críticas e portuárias com impacto direto na privacidade dos trabalhadores.",
-   "todo": "Assegurem uma monitorização rigorosa dos acessos internos e reforcem as políticas de proteção de dados e privacidade."
-  },
-  {
-   "id": "958f70a8eb98c649",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "published": "2026-12-03T17:43:10+00:00",
-   "title": "Falha crítica no CODESYS permite a hackers assumirem o controlo de controladores industriais sem palavra-passe",
-   "summary": "Foi descoberta uma vulnerabilidade crítica no software CODESYS Control, afetando controladores lógicos programáveis (PLCs) de vários fabricantes. A falha permite que um atacante execute código num controlador sem necessitar de palavra-passe ou de interação do utilizador. O único requisito é possuir acesso de rede aos serviços online do equipamento. O impacto permite que atacantes assumam o controlo direto destes dispositivos industriais.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
-   "points": [
-    "Afeta o software CODESYS Control em vários PLCs industriais.",
-    "Permite execução de código sem palavra-passe ou ação do utilizador.",
-    "Exige apenas acesso à rede aos serviços online do controlador.",
-    "Dá controlo total sobre os dispositivos vulneráveis."
-   ],
-   "title_original": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe infraestruturas industriais a riscos severos de controlo remoto não autorizado.",
-   "todo": "Atualize o software dos controladores afetados para as versões corrigidas e restrinja o acesso à rede dos serviços online."
   }
  ]
 }

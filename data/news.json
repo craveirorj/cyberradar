@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:44:07.203403+00:00",
+ "updated": "2026-12-08T17:05:22.488131+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 9
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -139,12 +139,12 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
@@ -239,12 +239,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
-   "ok": false,
-   "error": "Exceeded 30 redirects."
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -309,12 +309,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 13,
   "pending": 89,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a4df3bd024a8b8c2",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+   "published": "2026-12-08T16:46:00+00:00",
+   "title": "Fortra revoga licenças do Cobalt Strike após suspeita de intrusão baseada em IA",
+   "summary": "A empresa de segurança Fortra revogou todas as chaves de licença do Cobalt Strike após ser alvo de um incidente cibernético associado a inteligência artificial. O servidor de descarregamento da ferramenta foi desligado, juntamente com serviços de proteção de marca e análise de correio eletrónico devido a atividades suspeitas. A empresa está a investigar o sucedido com o apoio de uma entidade externa e assegura que não foram detetadas compromissos de dados de clientes. Para mitigar o problema, foi preparada a versão 4.13.1 do software para substituir as chaves inválidas.",
+   "image": "https://image.theregister.com/?imageId=5294333&width=800",
+   "points": [
+    "A Fortra sofreu um incidente cibernético alegadamente impulsionado por inteligência artificial.",
+    "Todas as licenças do Cobalt Strike foram revogadas e o servidor de downloads foi desativado.",
+    "Outros serviços associados a proteção de marca e correio eletrónico foram temporariamente desativados.",
+    "A empresa está a distribuir novas licenças e a preparar a versão 4.13.1 do software."
+   ],
+   "title_original": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que até os fornecedores de ferramentas de segurança de topo podem ser vítimas de ataques avançados.",
+   "todo": "Acompanhe as comunicações oficiais do fornecedor e atualize o software afetado logo que as novas chaves e versões estejam disponíveis."
+  },
+  {
+   "id": "a4adf45fc6d347cc",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "published": "2026-12-08T16:41:24+00:00",
+   "title": "Nestlé investiga ciberataque reivindicado por dois grupos de piratas informáticos",
+   "summary": "A multinacional suíça Nestlé está a investigar um incidente de cibersegurança nos seus sistemas. O ataque foi publicamente reivindicado por dois grupos de piratas informáticos distintos. Os atacantes alegam ter conseguido aceder à rede da empresa e roubar dados corporativos. A investigação para apurar a extensão do sucedido ainda decorre.",
+   "image": null,
+   "points": [
+    "A Nestlé foi alvo de um incidente de cibersegurança nos seus sistemas corporativos.",
+    "Dois grupos de piratas informáticos reivindicaram a autoria da intrusão.",
+    "Os atacantes afirmam ter roubado dados da empresa suíça."
+   ],
+   "title_original": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia que grandes corporações continuam a ser alvos apetecíveis para grupos de cibercriminosos organizados.",
+   "todo": "Reforce a monitorização de acessos e garanta cópias de segurança seguras e isoladas."
+  },
   {
    "id": "148490d6ff1edda6",
    "source": "TechCrunch Security",
@@ -360,6 +405,28 @@
    "enriched": true,
    "why": "Importa porque introduz novas ferramentas e abordagens baseadas em IA para reforçar a defesa das empresas.",
    "todo": "Avalie e teste rigorosamente todos os agentes de inteligência artificial antes de os integrar nos processos produtivos."
+  },
+  {
+   "id": "49266fdc9fd1cfe1",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/",
+   "published": "2026-12-08T16:27:01+00:00",
+   "title": "Casa Branca pressiona reguladores para reforçar partilha voluntária de informação de cibersegurança",
+   "summary": "O governo norte-americano manifesta preocupação com o desconhecimento atual sobre as crescentes ameaças cibernéticas. Este problema poderá agravar-se caso uma lei importante venha a expirar em breve. Nesse sentido, a Casa Branca está a pressionar os reguladores para aumentarem a partilha voluntária de dados sobre cibersegurança. O objetivo é melhorar a capacidade de resposta face a riscos emergentes.",
+   "image": "https://imgproxy.divecdn.com/DdqEFpCeaMtT5w-qT-QRDOwz7tyYWnqBXC3DOvozg8Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk0MzExNDUuanBn.webp",
+   "points": [
+    "O governo dos EUA demonstra preocupação face à falta de informação sobre ameaças crescentes.",
+    "A expiração iminente de uma lei-chave pode agravar a situação de vulnerabilidade.",
+    "A Casa Branca quer que os reguladores promovam a partilha voluntária de dados de segurança."
+   ],
+   "title_original": "White House pushes regulators to boost voluntary cybersecurity information sharing",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca a importância da cooperação e da partilha de informação para mitigar ameaças globais.",
+   "todo": ""
   },
   {
    "id": "990f4175d5b52358",
@@ -1246,6 +1313,204 @@
    "enriched": true,
    "why": "Importa porque demonstra o impacto devastador de ciberataques em infraestruturas logísticas e portuárias essenciais.",
    "todo": "Implemente planos de recuperação rápida e segure cópias de segurança isoladas da rede para sistemas logísticos."
+  },
+  {
+   "id": "68d3a67cdbd4ceee",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Siemens Mendix OIDC Provider",
+   "summary": "O Mendix OIDC Provider da Siemens contém uma vulnerabilidade de verificação de tokens (CVE-2026-124981) com uma pontuação CVSS de 8.7. O problema decorre de uma validação incorreta da integridade dos JWTs no endpoint de introspeção de tokens. Um atacante remoto não autenticado pode explorar esta falha para sequestrar uma sessão ou conta de utilizador válida. A Siemens já disponibilizou novas versões do produto para corrigir o problema.",
+   "image": null,
+   "points": [
+    "A falha CVE-2026-124981 afeta várias versões do Mendix OIDC Provider da Siemens.",
+    "O erro na validação de JWTs permite o sequestro remoto de contas sem autenticação.",
+    "A Siemens lançou novas versões para corrigir a vulnerabilidade nos produtos afetados."
+   ],
+   "title_original": "Siemens Mendix OIDC Provider",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes assumam o controlo de contas de utilizador sem necessidade de credenciais.",
+   "todo": "Atualize o Mendix OIDC Provider para a versão V6.0.0 ou posterior e assegure a validação independente de assinaturas criptográficas nos servidores de recursos."
+  },
+  {
+   "id": "56266a2bf3d5ce1d",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "CISA Malcolm",
+   "summary": "Várias versões do CISA Malcolm (até à v26.10.0) foram afetadas por dez vulnerabilidades graves, incluindo a CVE-2026-117672, com uma pontuação CVSS máxima de 9.3. As falhas permitem diversas ações maliciosas, como leitura e escrita de dados, desvio de requisitos de início de sessão, injeção de indicadores falsos ou execução de scripts. A exploração bem-sucedida destas falhas resulta da exposição de detalhes de erro, validação incorreta e problemas de autorização. Foram aplicadas correções para remover a divulgação de exceções detalhadas nas respostas aos clientes.",
+   "image": null,
+   "points": [
+    "O CISA Malcolm possui múltiplas vulnerabilidades graves que afetam versões até à v26.10.0.",
+    "As falhas permitem leitura/escrita de dados, execução de scripts e desvio de autenticação.",
+    "A versão v26.11.0 foi lançada para remover a exposição de informações sensíveis de erro."
+   ],
+   "title_original": "CISA Malcolm",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe infraestruturas críticas a múltiplos vetores de ataque devido a falhas de conceção e controlo.",
+   "todo": "Atualize o CISA Malcolm para a versão v26.11.0 ou superior para mitigar as falhas identificadas."
+  },
+  {
+   "id": "d5543be50fe9abfc",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "summary": "A série RTU500 CMU da Hitachi Energy apresenta várias vulnerabilidades de firmware (como CVE-2026-10765), atingindo uma pontuação CVSS de 8.2. Estas falhas podem comprometer a confidencialidade, integridade e disponibilidade do produto de infraestrutura crítica. Os problemas incluem condições de negação de serviço, estouros de buffer e má gestão de recursos. A empresa disponibilizou ações de mitigação e remediação imediatas.",
+   "image": null,
+   "points": [
+    "O firmware da série RTU500 CMU da Hitachi Energy contém múltiplas vulnerabilidades.",
+    "As falhas podem afetar a confidencialidade, integridade e disponibilidade dos sistemas.",
+    "A Hitachi Energy emitiu recomendações e orientações de remediação para os utilizadores."
+   ],
+   "title_original": "Hitachi Energy RTU500 series CMU",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ameaça a estabilidade e segurança de setores industriais e energéticos vitais.",
+   "todo": "Consulte as recomendações de segurança do fornecedor e aplique imediatamente as correções de firmware indicadas."
+  },
+  {
+   "id": "7da7fdd2dbb6e455",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "summary": "A vulnerabilidade crítica no descodificador Base64 do OpenJDK HotSpot JVM, conhecida como 'Java4Shell' (CVE-2026-114938), afeta produtos da Siemens como o Desigo CC e o Siveillance Control. Com uma pontuação CVSS de 8.1, a falha de escrita fora dos limites baseada em heap pode causar corrupção de memória e execução arbitrária de código por um atacante remoto. As condições de exposição exigem um JVM afetado em processadores Intel ou AMD específicos com instruções AVX-512 VBMI. A Siemens está a preparar correções e recomenda mitigações temporárias.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade 'Java4Shell' afeta o Desigo CC e o Siveillance Control da Siemens.",
+    "Permite corrupção de memória e execução de código por atacantes remotos não autenticados.",
+    "A exploração requer configurações específicas de hardware e software baseadas em Java."
+   ],
+   "title_original": "Siemens Desigo CC, Siveillance Control",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe sistemas de controlo industrial a riscos severos de execução de código remoto através de componentes Java.",
+   "todo": "Aplique as mitigações recomendadas pela Siemens e atualize os componentes Java e de software afetados."
+  },
+  {
+   "id": "95c9b5a17f756fe7",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "CEFALY Connected",
+   "summary": "O dispositivo médico CEFALY Connected contém uma vulnerabilidade de credenciais hardcoded (CVE-2026-3414) com uma pontuação CVSS de 8.1. O equipamento utiliza um PIN de emparelhamento Bluetooth de 6 dígitos que é único por dispositivo mas fixo entre sessões. Um atacante próximo pode explorar esta falha para interferir nas comunicações ou assumir o controlo da conexão. A CEFALY iniciou uma ação de campo para substituir os dispositivos afetados.",
+   "image": null,
+   "points": [
+    "O CEFALY Connected utiliza um PIN Bluetooth fixo, originando uma vulnerabilidade de credenciais hardcoded.",
+    "Um atacante nas proximidades pode interferir com a comunicação ou assumir o controlo do dispositivo.",
+    "A empresa iniciou uma recolha e substituição voluntária dos aparelhos afetados."
+   ],
+   "title_original": "CEFALY Connected",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Coloca em risco a integridade de um dispositivo médico de utilização direta pelos pacientes.",
+   "todo": "Contacte o fabricante através do portal online ou linha de apoio para solicitar a substituição do dispositivo afetado."
+  },
+  {
+   "id": "33145c7fa3e2425c",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "summary": "A vulnerabilidade 'Java4Shell' (CVE-2026-114938), com uma pontuação CVSS de 8.1, afeta versões específicas do Siemens Industrial Edge Management Pro e Virtual. A falha de estouro de buffer baseada em heap na JVM do OpenJDK pode ser explorada por atacantes remotos para comprometer o sistema sob condições técnicas específicas de hardware e software. A Siemens já lançou novas versões para corrigir o problema e recomenda atualizações imediatas.",
+   "image": null,
+   "points": [
+    "O Siemens Industrial Edge Management Pro e Virtual são afetados pela falha 'Java4Shell'.",
+    "A vulnerabilidade resulta de um problema na gestão de memória do Java em processadores compatíveis.",
+    "A Siemens disponibilizou novas versões para mitigar o risco de compromisso."
+   ],
+   "title_original": "Siemens Industrial Edge Management Pro/Virtual",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Abre portas à intrusão em plataformas de gestão industrial baseadas em edge computing.",
+   "todo": "Atualize o software Siemens Industrial Edge Management para as versões mais recentes disponibilizadas pelo fabricante."
+  },
+  {
+   "id": "ab5a942725c75eae",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Schneider Electric Oracle Java SE e OpenJDK",
+   "summary": "Diversos produtos da Schneider Electric, incluindo o EcoStruxure e o PowerChute, foram afetados pela vulnerabilidade 'Java4Shell' (CVE-2026-114938), com um CVSS de 8.1. A falha afeta o ambiente de execução Java (JRE), permitindo que um atacante remoto não autenticado assuma o controlo de componentes Java vulneráveis. A Schneider Electric encontra-se a investigar o impacto e a apelar à aplicação de correções.",
+   "image": null,
+   "points": [
+    "Produtos da Schneider Electric que utilizam Java estão vulneráveis à falha 'Java4Shell'.",
+    "Um atacante remoto pode comprometer componentes do sistema se as correções não forem aplicadas.",
+    "A empresa está a monitorizar a situação e a emitir orientações para os clientes afetados."
+   ],
+   "title_original": "Schneider Electric Oracle Java SE and OpenJDK",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Põe em causa a segurança de sistemas de gestão de energia e infraestruturas críticas.",
+   "todo": "Verifique os avisos de segurança da Schneider Electric e aplique as atualizações e mitigações recomendadas para o Java."
+  },
+  {
+   "id": "d4561b9aded02ba4",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Siemens Mendix Runtime",
+   "summary": "O Mendix Runtime da Siemens apresenta uma vulnerabilidade de expiração insuficiente de sessão (CVE-2026-135278) com pontuação CVSS de 5.4. As versões afetadas não encerram as sessões ativas quando uma conta de utilizador passa a estar inativa, permitindo que o utilizador continue a aceder e a modificar dados. Um atacante autenticado pode explorar este comportamento persistente para manter acessos não desejados. A Siemens já disponibilizou correções para algumas versões e prepara atualizações adicionais.",
+   "image": null,
+   "points": [
+    "O Mendix Runtime falha ao não terminar sessões ativas de utilizadores desativados.",
+    "A vulnerabilidade CVE-2026-135278 permite o acesso persistente a dados com permissões anteriores.",
+    "A Siemens lançou correções para a versão V11 e continua a desenvolver atualizações."
+   ],
+   "title_original": "Siemens Mendix Runtime",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que utilizadores desativados ou contas comprometidas mantenham acessos indevidos aos sistemas.",
+   "todo": "Atualize o Mendix Runtime para a versão V11.17.0 ou superior e monitore ativamente as sessões de utilizadores."
+  },
+  {
+   "id": "d3b1f6b9d9fc5aac",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+   "published": "2026-12-08T12:00:00+00:00",
+   "title": "Siemens Industrial Edge",
+   "summary": "A Siemens está a avaliar o impacto de um conjunto de vulnerabilidades coletivamente denominadas 'NGINX2Root' (incluindo CVE-2026-113425) na plataforma Industrial Edge. As falhas afetam componentes como o NGINX configurado como proxy de correio e podem provocar condições de uso após libertação (use-after-free) e execução de código. A pontuação CVSS associada atinge 8.1. A empresa está a preparar correções e a recomendar mitigações para os produtos afetados.",
+   "image": null,
+   "points": [
+    "O conjunto de falhas 'NGINX2Root' afeta vários componentes da plataforma Siemens Industrial Edge.",
+    "As vulnerabilidades envolvem problemas de gestão de memória e execução potencial de código.",
+    "A Siemens está a preparar correções e a emitir recomendações de mitigação."
+   ],
+   "title_original": "Siemens Industrial Edge",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ameaça a integridade de dispositivos industriais baseados em arquiteturas de edge computing.",
+   "todo": "Consulte os boletins de segurança da Siemens e aplique as mitigações temporárias enquanto aguarda pelos patches definitivos."
   },
   {
    "id": "a64ad851e6546bba",
@@ -9388,6 +9653,29 @@
    "todo": "Desative o reencaminhamento automático de e-mails pessoais para contas de trabalho e reforce a formação em cibersegurança."
   },
   {
+   "id": "7689f1d56a2e238c",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33568",
+   "published": "2026-12-03T22:54:45+00:00",
+   "title": "'Sim!': Um olhar, um aceno e um empurrão para aprofundar, (Qui, 3 de dez)",
+   "summary": "Um novo colaborador recorda o seu primeiro contacto com o Dr. Ullrich durante uma chamada sobre um estágio no Internet Storm Center. Antes disso, já conhecia a organização através das suas publicações, especialistas e boletins diários Stormcast. Esta oportunidade marcou o seu primeiro mergulho profundo em dados de honeypot e nos vários serviços disponibilizados pelo centro.",
+   "image": null,
+   "points": [
+    "O autor conheceu o Dr. Ullrich numa chamada para um estágio.",
+    "O Internet Storm Center já era conhecido pelas suas publicações e Stormcast.",
+    "A experiência permitiu explorar dados de honeypot pela primeira vez.",
+    "O estágio deu a conhecer os vários serviços prestados pelo centro."
+   ],
+   "title_original": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o valor prático dos programas de estágio na formação de novos profissionais de cibersegurança.",
+   "todo": ""
+  },
+  {
    "id": "c304995626e05274",
    "source": "Dark Reading",
    "region": "US",
@@ -10315,73 +10603,6 @@
    "enriched": true,
    "why": "Importa porque explora a integração crescente de assistentes de inteligência artificial no fluxo de trabalho de desenvolvimento.",
    "todo": "Verifique a autenticidade dos repositórios de código antes de os integrar em ambientes de desenvolvimento ou ferramentas de IA."
-  },
-  {
-   "id": "741f2fcbf5c6852b",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/",
-   "published": "2026-12-03T17:00:00+00:00",
-   "title": "Lunex Stealer Alvo da Hotelaria Europeia com Nova Cadeia de Scripts",
-   "summary": "A empresa ThreatDown descobriu uma campanha maliciosa que visa o setor hoteleiro na Europa utilizando o infostealer Lunex Stealer. Os atacantes estão a substituir instaladores MSI legítimos por uma cadeia complexa de cinco etapas para infetar os sistemas. Esta estratégia permite aos cibercriminosos contornar as defesas tradicionais e comprometer os computadores das vítimas com maior eficácia. O impacto traduz-se no roubo de dados sensíveis e credenciais de utilizadores na indústria do turismo.",
-   "image": null,
-   "points": [
-    "O Lunex Stealer visa o setor da hotelaria na Europa.",
-    "Atacantes substituem instaladores MSI por uma cadeia de cinco scripts.",
-    "A ameaça foi descoberta e divulgada pela ThreatDown."
-   ],
-   "title_original": "Lunex Stealer Targets European Hospitality With New Script Chain",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como ameaças direcionadas utilizam novos vetores de engenharia social para contornar defesas em setores específicos.",
-   "todo": "Verifique a autenticidade dos instaladores de software e reforce a monitorização dos terminais contra executáveis desconhecidos."
-  },
-  {
-   "id": "ec551370b659d1c3",
-   "source": "Microsoft Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-   "published": "2026-12-03T17:00:00+00:00",
-   "title": "O que há de novo na Segurança da Microsoft: Dezembro de 2026",
-   "summary": "A Microsoft lançou novas funcionalidades de segurança centradas na investigação e gestão de riscos, divulgadas originalmente no evento Microsoft Ignite. Entre as novidades destaca-se o Triage Agent no Microsoft Perception, concebido para analisar alertas de segurança e propor resoluções de forma automática ou manual. Estas ferramentas ajudam as equipas de segurança a lidar com o volume de incidentes, como phishing ou comandos PowerShell suspeitos. O impacto traduz-se numa maior eficiência na triagem e na resposta a ameaças nos sistemas empresariais.",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/a-microsoft-defender-workflow-editor-screenshot-sh.webp",
-   "points": [
-    "Quem: A Microsoft e equipas de segurança.",
-    "O quê: Novas ferramentas de investigação e triagem de alertas.",
-    "Como: Utilizando agentes inteligentes como o Triage Agent no Microsoft Perception.",
-    "Impacto: Aceleração da análise de incidentes e reforço da proteção em endpoints."
-   ],
-   "title_original": "What’s new in Microsoft Security: December 2026",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque automatiza a análise de alertas, permitindo respostas mais rápidas a ataques.",
-   "todo": "Avalie a implementação de ferramentas de triagem automatizada para reduzir o tempo de resposta a incidentes comuns."
-  },
-  {
-   "id": "bc8757e404d2053e",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "published": "2026-12-03T16:51:28+00:00",
-   "title": "Foxconn Confirma Pirataria de Servidores em Meio a Tentativa de Extorsão de 15 Milhões de Dólares",
-   "summary": "O grupo de ransomware WhiteArmor afirmou ter roubado registos de funcionários e de recrutamento da empresa Foxconn. Em resposta, a gigante tecnológica confirmou a ocorrência do ataque informático aos seus servidores. Os criminosos estão a exigir um resgate avultado de 15 milhões de dólares para não divulgarem a informação. O incidente expõe dados internos e demonstra a pressão contínua que o ransomware exerce sobre grandes cadeias de abastecimento.",
-   "image": null,
-   "points": [
-    "O grupo WhiteArmor assumiu a autoria do roubo de dados na Foxconn.",
-    "Foram roubados registos de recrutamento e de funcionários.",
-    "Os atacantes exigem um resgate de 15 milhões de dólares."
-   ],
-   "title_original": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Ilustra o risco financeiro e reputacional extremo associado a ataques de extorsão em grandes corporações industriais.",
-   "todo": "Implemente cópias de segurança offline e isoladas, e reforce os controlos de acesso aos servidores críticos."
   }
  ]
 }

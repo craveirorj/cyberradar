@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:24:15.278960+00:00",
+ "updated": "2026-12-08T21:43:55.343482+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft MSRC",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -309,12 +309,146 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 6,
   "pending": 103,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "dcf90c50fb4d7682",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
+   "published": "2026-12-08T21:41:32.041713+00:00",
+   "title": "Além do Contentor: Proteger o Kubernetes desde os Registos de Auditoria até à Execução",
+   "summary": "Este artigo foca-se na segurança em ambientes Kubernetes, abordando a proteção desde os registos de auditoria até ao tempo de execução. Trata-se de uma questão relevante para empresas e profissionais de TI que utilizam contentores para gerir as suas aplicações. O impacto prende-se com a necessidade de mitigar riscos e fechar potenciais brechas em toda a infraestrutura cloud.",
+   "image": null,
+   "points": [
+    "Foco na segurança de ambientes Kubernetes.",
+    "Abrange desde registos de auditoria até ao tempo de execução.",
+    "Proteção essencial para infraestruturas baseadas em contentores."
+   ],
+   "title_original": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a garantir a segurança global e a integridade de aplicações executadas em ambientes Kubernetes.",
+   "todo": "Reveja as configurações de auditoria e reforce a monitorização do tempo de execução nos seus clusters Kubernetes."
+  },
+  {
+   "id": "39ad958f82552898",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-to-organization-invitations/",
+   "published": "2026-12-08T21:36:32+00:00",
+   "title": "AWS Organizations adiciona verificação por código de acesso único para aceitar convites de organizações",
+   "summary": "A Amazon Web Services introduziu a verificação por código de acesso único (OTP) para aceitar convites no AWS Organizations. Esta alteração protege as contas contra transferências não autorizadas entre organizações, exigindo que o código seja enviado para o e-mail principal da conta convidada. Desta forma, as permissões de IAM deixam de ser suficientes por si só, garantindo o controlo do proprietário da conta. A medida previne riscos associados à movimentação em massa de contas empresariais na nuvem.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/08/fig1-invitation-email-otc.png",
+   "points": [
+    "A AWS adicionou verificação por OTP para aceitar convites no AWS Organizations.",
+    "O código é enviado para o e-mail principal da conta convidada.",
+    "As permissões de IAM já não bastam para transferir contas sem aprovação do e-mail.",
+    "Protege contra transferências não autorizadas de contas na nuvem."
+   ],
+   "title_original": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Previne transferências não autorizadas de contas AWS e reforça o controlo legítimo sobre os recursos empresariais.",
+   "todo": "Mantenha o e-mail principal da sua conta AWS atualizado e restrinja o acesso ao mesmo para garantir a segurança nas transferências."
+  },
+  {
+   "id": "7b2ff2109bf270ed",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33588",
+   "published": "2026-12-08T21:33:04+00:00",
+   "title": "Microsoft Patch Tuesday: Dezembro de 2026",
+   "summary": "A Microsoft lançou atualizações de segurança para corrigir 1,329 vulnerabilidades no âmbito do Patch Tuesday de dezembro de 2026. Destes problemas, duas falhas já estão a ser exploradas ativamente e outras duas já tinham sido tornadas públicas. Além disso, 107 vulnerabilidades foram classificadas como críticas. Esta atualização mantém a tendência recente de lançamentos mensais volumosos que ultrapassam mil falhas corrigidas.",
+   "image": null,
+   "points": [
+    "A Microsoft corrigiu 1,329 vulnerabilidades no Patch Tuesday de dezembro.",
+    "Duas falhas estão a ser exploradas e duas já eram públicas.",
+    "Foram identificadas 107 vulnerabilidades críticas.",
+    "Mantém a tendência de pacotes com mais de mil correções."
+   ],
+   "title_original": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege os sistemas contra vulnerabilidades ativas e críticas que podem comprometer a segurança dos computadores.",
+   "todo": "Aplique as atualizações de segurança da Microsoft o mais rapidamente possível nos sistemas afetados."
+  },
+  {
+   "id": "4fa53557e6425b65",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "published": "2026-12-08T21:30:00+00:00",
+   "title": "Reino Unido revela regras para proibir menores de 16 anos nas redes sociais a partir de maio",
+   "summary": "O governo do Reino Unido apresentou novas regulamentações que visam proibir o acesso de menores de 16 anos às redes sociais. Estas regras surgem após vários meses de trabalho por parte do poder executivo britânico, que tinha anunciado a intenção de preparar esta proposta em junho. A medida pretende impor restrições estritas ao uso destas plataformas pelos jovens no país.",
+   "image": "https://cms.therecord.media/uploads/UK_parliament_ae050d0d4e.jpg",
+   "points": [
+    "O Reino Unido submeteu novas regras para proibir menores de 16 anos nas redes sociais.",
+    "A medida resulta de meses de trabalho do poder executivo.",
+    "A proibição tem arranque previsto para o mês de maio."
+   ],
+   "title_original": "UK unveils rules to ban children under 16 from social media starting in May",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Regula o acesso de menores a plataformas digitais e define novas obrigações legais para a proteção dos jovens.",
+   "todo": ""
+  },
+  {
+   "id": "060f092dad158130",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+   "published": "2026-12-08T21:20:00+00:00",
+   "title": "Compreender os receios do Silicon Valley sobre a quebra da encriptação web",
+   "summary": "Uma comunicação deficiente e a falta de informação clara geraram um forte receio público de que a encriptação online pudesse ter sido quebrada. Contudo, a realidade da ameaça é muito mais matizada e provém de cenários ainda distantes. O mal-entendido inicial provocou ondas de alarme na indústria tecnológica, exigindo um esclarecimento sobre o verdadeiro estado da segurança web.",
+   "image": null,
+   "points": [
+    "Falta de informação causou receios sobre a quebra da encriptação online.",
+    "A ameaça real é mais complexa e ainda está distante.",
+    "A comunicação ineficaz gerou preocupação desnecessária no setor tecnológico."
+   ],
+   "title_original": "Making sense of Silicon Valley’s fears of broken web encryption",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Esclarece o real estado da segurança da encriptação e combate alarmismos infundados.",
+   "todo": "Consulte fontes oficiais e especializadas para avaliar com rigor potenciais ameaças tecnológicas."
+  },
+  {
+   "id": "fd2e93ce955a9adb",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "published": "2026-12-08T21:19:05+00:00",
+   "title": "Campanha massiva de roubo de dados no GitHub simulou legitimidade durante meses",
+   "summary": "Uma extensa campanha associada ao Mops Stealer passou meses a construir atividade falsa no GitHub antes de lançar mais de 3,500 repositórios maliciosos em menos de um dia. Esta operação coordenada enganou os utilizadores ao fingir ser legítima durante um longo período. O impacto afetou a plataforma com uma vaga repentina de software malicioso distribuído através de repositórios comprometidos.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8d9929efddb02cbd/6b186367ac89dc0975a2cd06/info_stealer_man_in_mask-Diy13-GettyImages-1494969238.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Campanha do Mops Stealer simulou atividade legítima no GitHub durante meses.",
+    "Foram lançados mais de 3,500 repositórios maliciosos em menos de 24 horas.",
+    "A operação utilizou contas falsas para distribuir software de roubo de dados."
+   ],
+   "title_original": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como os atacantes manipulam plataformas de código para distribuir software malicioso em larga escala.",
+   "todo": "Verifique a reputação e a origem dos repositórios de código antes de descarregar ou integrar bibliotecas de terceiros."
+  },
   {
    "id": "2bc4ae3d49c21a0f",
    "source": "BleepingComputer",
@@ -10775,50 +10909,6 @@
    "enriched": true,
    "why": "Facilita o acesso a defesas cibernéticas avançadas para proteger o tecido empresarial contra riscos modernos.",
    "todo": "Considere adotar e configurar as novas ferramentas de segurança disponibilizadas pelo seu fornecedor de nuvem."
-  },
-  {
-   "id": "7545287f0d708230",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "published": "2026-12-03T21:39:06+00:00",
-   "title": "American Bar Association combate ciberataque potenciado por IA",
-   "summary": "A American Bar Association (ABA) desativou o seu website devido a atividades maliciosas que descreve como sendo potenciadas por Inteligência Artificial. A interrupção dos serviços online já dura há mais de uma semana. A organização está a lidar com os impactos desta intrusão nos seus sistemas.",
-   "image": null,
-   "points": [
-    "ABA alvo de ataque com IA",
-    "Website oficial desativado",
-    "Interrupção superior a uma semana"
-   ],
-   "title_original": "American Bar Association battles AI-powered cyberattack",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como ataques automatizados por IA podem paralisar organizações durante períodos prolongados.",
-   "todo": "Implemente sistemas de monitorização de tráfego e defesas baseadas em análise comportamental para detetar anomalias."
-  },
-  {
-   "id": "6107bed1cb4b6bcf",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "published": "2026-12-03T21:23:04+00:00",
-   "title": "Reino Unido vai proibir o pagamento de resgates e tornar obrigatória a comunicação de incidentes",
-   "summary": "O Reino Unido prepara-se para ser o primeiro país a testar se a proibição legal de pagamentos de resgates é eficaz. A medida surge após um longo período em que esta abordagem era considerada apenas uma boa ideia teórica. Esta iniciativa pretende alterar o panorama de resposta a ataques de ransomware no território britânico.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "O Reino Unido será pioneiro na proibição de pagamentos de resgates.",
-    "A medida visa testar a eficácia desta restrição contra o ransomware.",
-    "Será também tornada obrigatória a comunicação de incidentes de segurança."
-   ],
-   "title_original": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque pode criar um precedente regulatório global para desincentivar os ataques de ransomware.",
-   "todo": "Reveja os seus planos de resposta a incidentes e reforce cópias de segurança para nunca depender do pagamento de resgates."
   }
  ]
 }

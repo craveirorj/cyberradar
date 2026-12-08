@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:23:48.872903+00:00",
+ "updated": "2026-12-08T15:43:51.600192+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,17 +94,17 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
@@ -310,11 +310,56 @@
  "translation": {
   "provider": "gemini",
   "done": 3,
-  "pending": 88,
+  "pending": 89,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "b06df4517557cad1",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
+   "published": "2026-12-08T15:30:19+00:00",
+   "title": "HashiCorp restringe novas versões de software após roubo de credenciais nos seus sistemas de compilação",
+   "summary": "A empresa HashiCorp limitou temporariamente o lançamento de novos softwares após detetar um roubo de credenciais nos seus sistemas de automatização. Investigadores de cibersegurança descobriram que contas comprometidas injetaram códigos para ler segredos guardados nos repositórios do GitHub. O incidente afetou ferramentas como Vault, Packer e vários fornecedores do Terraform, embora não existam indícios de que os lançamentos públicos tenham sido corrompidos. A empresa está a rodar as credenciais afetadas e a investigar o alcance total da intrusão.",
+   "image": null,
+   "points": [
+    "Contas de automatização comprometidas acederam a repositórios da HashiCorp.",
+    "O roubo de credenciais afetou pelo menos seis tecnologias e portais da empresa.",
+    "Algumas tentativas de acesso a servidores internos e nuvens foram bloqueadas com sucesso.",
+    "A HashiCorp suspendeu novos lançamentos e iniciou a rotação de credenciais."
+   ],
+   "title_original": "HashiCorp restricts new software releases after credential theft in its build systems",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a comprometimento de contas de automatização pode expor segredos críticos de desenvolvimento e comprometer a cadeia de fornecimento de software.",
+   "todo": "Utilize ficheiros de bloqueio para fixar as dependências do Terraform, recorra apenas aos canais oficiais de distribuição e pause as atualizações automáticas temporariamente."
+  },
+  {
+   "id": "ef74c2d406ac4b60",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/",
+   "published": "2026-12-08T15:30:00+00:00",
+   "title": "Malware LawfulRAT para macOS executa navegador oculto para sequestrar sessões",
+   "summary": "A empresa Jamf descobriu um software malicioso para computadores Mac que se disfarça da aplicação TradingView. Esta ameaça tem a capacidade de controlar secretamente o navegador web da vítima enquanto esta se encontra com a sessão iniciada. O objetivo principal do ataque é o sequestro de sessões ativas através da execução oculta de um navegador. Este tipo de atividade maliciosa visa comprometer a privacidade e a segurança das contas acedidas pelos utilizadores.",
+   "image": null,
+   "points": [
+    "Uma nova ameaça para macOS foi descoberta a disfarçar-se da aplicação TradingView.",
+    "O malware consegue controlar de forma oculta o navegador web onde a vítima está logada.",
+    "A principal finalidade do ataque é o sequestro de sessões ativas dos utilizadores."
+   ],
+   "title_original": "LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela que os utilizadores de macOS estão cada vez mais na mira de ameaças sofisticadas que ignoram as defesas tradicionais ao manipular diretamente sessões ativas de navegadores.",
+   "todo": "Transfira aplicações exclusivamente de fontes oficiais e fidedignas, e utilize soluções de segurança atualizadas para detetar comportamentos anómalos no sistema."
+  },
   {
    "id": "747fb8ed275d27fa",
    "source": "The Record",
@@ -352,9 +397,9 @@
     "Foram corrigidas no total 58 vulnerabilidades.",
     "As atualizações visam proteger os sistemas contra explorações."
    ],
-   "title_original": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque corrige dezenas de vulnerabilidades que podiam comprometer a segurança dos utilizadores de software SAP.",
    "todo": "Os administradores devem aplicar urgentemente as notas e avisos de segurança disponibilizados pela SAP."
@@ -396,9 +441,9 @@
     "A Acronis analisou cinco camadas de defesa para prestadores de serviços.",
     "As defesas ajudam a detetar, conter e recuperar sistemas afetados."
    ],
-   "title_original": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque fornece estratégias de defesa essenciais para proteger ambientes empresariais contra falhas desconhecidas sem correção.",
    "todo": "Implemente múltiplas camadas de segurança e monitorização para detetar comportamentos anómalos quando não existem patches."
@@ -6788,6 +6833,28 @@
    "todo": "Atualize o JetBrains TeamCity para a versão mais recente disponibilizada pelo fornecedor para corrigir a falha."
   },
   {
+   "id": "3aeacfa9a82191ed",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
+   "published": "2026-12-04T19:00:46+00:00",
+   "title": "Aviso de segurança da JetBrains (AV26-1224) – Atualização 1",
+   "summary": "A JetBrains emitiu um aviso de segurança para alertar sobre uma vulnerabilidade crítica que afeta várias versões anteriores do TeamCity. Relatórios de fontes abertas indicam que a falha, registada como CVE-2026-136858, já está a ser ativamente explorada por atacantes. A empresa e os centros de cibersegurança recomendam a consulta imediata dos avisos oficiais e a aplicação das correções necessárias. A vulnerabilidade coloca em risco os sistemas que utilizam as versões vulneráveis do software.",
+   "image": null,
+   "points": [
+    "O produto TeamCity da JetBrains foi afetado por uma vulnerabilidade de segurança.",
+    "A falha com o identificador CVE-2026-136858 está a ser explorada ativamente.",
+    "O Centro de Cibersegurança aconselha a revisão dos avisos e a aplicação de atualizações."
+   ],
+   "title_original": "JetBrains security advisory (AV26-1224) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque explorações ativas em servidores de integração contínua como o TeamCity podem conceder aos atacantes acesso privilegiado a infraestruturas empresariais inteiras.",
+   "todo": "Consulte os avisos oficiais da JetBrains e aplique imediatamente as atualizações de segurança disponíveis para o TeamCity."
+  },
+  {
    "id": "5525fc2c121b506c",
    "source": "Tecmundo",
    "region": "BR",
@@ -10339,74 +10406,6 @@
    "enriched": true,
    "why": "Reflete a tendência regulatória global de penalizar o pagamento de resgates para desencorajar o cibercrime organizado.",
    "todo": "Estabeleça planos de resposta a incidentes robustos que priorizem a recuperação sem recurso ao pagamento de resgates."
-  },
-  {
-   "id": "83a90eff1cbad6b0",
-   "source": "Graham Cluley",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://grahamcluley.com/preview-the-crypto-crack-that-wasnt-a-plus-bonus/",
-   "published": "2026-12-03T15:36:31+00:00",
-   "title": "Antevisão: A quebra criptográfica que não aconteceu",
-   "summary": "Rumores difundidos durante um fim de semana festivo sugeriam que a cifra RSA tinha sido quebrada e a internet estaria em risco, alimentados até por figuras públicas. A realidade revelou-se diferente, exigindo um computador quântico tão gigantesco que talvez nem exista matéria suficiente no universo para o construir. O analista Paul Ducklin critica a divulgação excessivamente sigilosa e os alarmismos precipitados sobre a tecnologia quântica. O impacto traduz-se no combate à desinformação tecnológica.",
-   "image": null,
-   "points": [
-    "Rumores falsos alegavam que a cifra RSA tinha sido quebrada.",
-    "Ataque exigiria um computador quântico impossível de construir com a matéria atual.",
-    "Críticas ao alarmismo e à divulgação secreta de vulnerabilidades quânticas."
-   ],
-   "title_original": "Preview: The crypto crack that wasn’t (a PLUS bonus)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Combate o alarme infundado sobre ameaças quânticas imediatas à criptografia atual.",
-   "todo": "Avaliar alertas de segurança com base em factos técnicos verificáveis em vez de especulações alarmistas."
-  },
-  {
-   "id": "7479e0d753c97938",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
-   "published": "2026-12-03T15:24:14+00:00",
-   "title": "Foxconn confirma ciberataque após alegação de intrusão por grupo de ameaça",
-   "summary": "O fabricante de eletrónicos Foxconn confirmou ter sido alvo de um incidente de cibersegurança, na sequência de reivindicações feitas por um grupo de cibercriminosos. Contudo, a empresa garantiu que o ataque não terá qualquer impacto material nas suas operações ou na sua situação financeira. A situação está a ser monitorizada pela companhia no âmbito da sua atividade regular.",
-   "image": "https://imgproxy.divecdn.com/dyGFr0LUVY4bVwDkVGymjA7bqyF8kvedfXIAbM_sHOo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9FbnBoYXNlX1NoaXBtZW50MDFfMjAyMy0xMS5qcGc=.webp",
-   "points": [
-    "Quem: A fabricante de eletrónicos Foxconn.",
-    "O quê: Confirmou um ciberataque após alegações de intrusão por um grupo de ameaça.",
-    "Como: Através de uma brecha reivindicada por cibercriminosos.",
-    "Impacto: Sem impacto material nas operações ou nas finanças da empresa."
-   ],
-   "title_original": "Foxconn confirms cyberattack following threat actor breach claim",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra que mesmo grandes fabricantes são visados por grupos de ameaça, embora nem sempre com danos operacionais graves.",
-   "todo": "Mantenha os sistemas monitorizados e reforce os controlos de acesso para detetar potenciais intrusões atempadamente."
-  },
-  {
-   "id": "f3604a57db04616f",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
-   "published": "2026-12-03T15:23:40+00:00",
-   "title": "IA, Comportamento de Atacantes e Ciber-risco: Perspetivas para as Previsões de 2027",
-   "summary": "A Rapid7 vai realizar um webinar dedicado a discutir os desafios futuros da cibersegurança, focando-se no papel da inteligência artificial e na evolução do comportamento dos atacantes. O painel irá debater questões como a responsabilização de agentes de IA autónomos, a investigação de ataques que utilizam contas legítimas e a rápida proliferação de novas vulnerabilidades. O evento pretende ajudar as organizações a planear a estratégia de segurança para o ano de 2027.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt5919f41d6ecd6f49/6b06e84232e91e016175e10c/Webinar-_Organic_Socials_(1).png",
-   "points": [
-    "Quem: Especialistas da Rapid7 em cibersegurança e risco tecnológico.",
-    "O quê: Um webinar sobre previsões de segurança para 2027.",
-    "Como: Análise de tendências, IA autónoma, comportamento de atacantes e novas vulnerabilidades.",
-    "Impacto: Auxilia as organizações a prepararem a estratégia e prioridades de intervenção futura."
-   ],
-   "title_original": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda as empresas a antecipar tendências de risco associadas ao uso de inteligência artificial e novas táticas de ataque.",
-   "todo": ""
   }
  ]
 }

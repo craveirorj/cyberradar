@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:04:24.796864+00:00",
+ "updated": "2026-12-08T21:24:15.278960+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft MSRC",
@@ -309,8 +309,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 101,
+  "done": 1,
+  "pending": 103,
   "unenriched": 0,
   "errors": []
  },
@@ -330,9 +330,9 @@
     "Foram injetados scripts maliciosos para criar contas de administrador falsas.",
     "O impacto resulta no compromisso da segurança e controlo dos sites afetados."
    ],
-   "title_original": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como a vulnerabilidade em plugins de terceiros pode comprometer totalmente a segurança e o acesso a um site WordPress.",
    "todo": "Atualize imediatamente todos os plugins afetados e reveja a lista de contas de administrador para detetar acessos não autorizados."
@@ -352,9 +352,9 @@
     "As falhas ativas afetam o Azure API Management e o Exchange Server.",
     "Foram resolvidas vulnerabilidades públicas no Windows Narrator e no Microsoft Entra Connect, conhecido como Syncjacking."
    ],
-   "title_original": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque corrige falhas críticas que estão ativamente a ser exploradas por atacantes e que podem comprometer sistemas locais e na nuvem.",
    "todo": "Aplique rapidamente todas as atualizações de segurança disponibilizadas pela Microsoft para os produtos afetados na sua organização."
@@ -605,6 +605,29 @@
    "enriched": true,
    "why": "Evidencia a resposta diplomática e comunitária a ciberataques estatais direcionados a infraestruturas e cadeias de abastecimento.",
    "todo": ""
+  },
+  {
+   "id": "dedb8d5ba319d93c",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "published": "2026-12-08T19:31:32+00:00",
+   "title": "Campanha ClickFix visa utilizadores de criptomoedas com agente de programação de IA",
+   "summary": "A Microsoft Threat Intelligence detetou uma campanha maliciosa do tipo ClickFix direcionada a entusiastas de criptomoedas através de falsos testes CAPTCHA. Os alvos são levados a colar comandos do PowerShell que instalam uma extensão de navegador fraudulenta e exploram uma ferramenta legítima de IA chamada OpenCode. Como resultado, os atacantes conseguem roubar dados do navegador, capturar ecrãs, injetar código malicioso e executar operações no dispositivo infetado. Para erradicar a ameaça, não basta apagar a extensão, sendo necessário remover também tarefas agendadas e componentes de execução.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-8-1024x683.webp",
+   "points": [
+    "Falsos CAPTCHAs atraem utilizadores de criptomoedas para sites comprometidos.",
+    "Comandos do PowerShell instalam extensões de navegador espiãs e ferramentas de IA.",
+    "Agentes de IA locais executam comandos maliciosos controlados pelos atacantes.",
+    "A remoção exige apagar extensões, tarefas agendadas e verificar credenciais expostas."
+   ],
+   "title_original": "ClickFix campaign targets crypto users with AI coding agent",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os atacantes abusam de ferramentas legítimas de inteligência artificial e artifícios sociais para comprometer computadores locais e roubar dados sensíveis.",
+   "todo": "Evite colar comandos desconhecidos em caixas de execução como o Windows Run e desconfie de pedidos de verificação CAPTCHA em sites de criptomoedas."
   },
   {
    "id": "e993be8bf3bfae2d",
@@ -10796,74 +10819,6 @@
    "enriched": true,
    "why": "Importa porque pode criar um precedente regulatório global para desincentivar os ataques de ransomware.",
    "todo": "Reveja os seus planos de resposta a incidentes e reforce cópias de segurança para nunca depender do pagamento de resgates."
-  },
-  {
-   "id": "f72d655b248d10e2",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
-   "published": "2026-12-03T21:16:13+00:00",
-   "title": "Gabinete de Direitos Civis do HHS resolve investigação de ransomware à Electrostim Medical Services, Inc.",
-   "summary": "O Gabinete de Direitos Civis (OCR) concluiu a sua 23.ª ação de execução relacionada com ransomware contra a Electrostim Medical Services. A investigação revelou que a empresa falhou na realização de uma análise de risco rigorosa e precisa. O acordo não especifica se houve fuga de dados pelo grupo AlphV (BlackCat) ou danos concretos aos pacientes.",
-   "image": null,
-   "points": [
-    "OCR penaliza Electrostim Medical",
-    "Falha na análise de risco",
-    "23.ª ação de execução"
-   ],
-   "title_original": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Sublinha a importância crítica de realizar análises de risco de cibersegurança adequadas para cumprir normas de proteção de dados.",
-   "todo": "Realize auditorias de risco regulares e documente minuciosamente todas as vulnerabilidades e medidas de mitigação."
-  },
-  {
-   "id": "9f890f5790486a08",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "published": "2026-12-03T21:04:26+00:00",
-   "title": "Falha crítica no vBulletin permite a atacantes executar comandos sem autenticação",
-   "summary": "Foi descoberta uma vulnerabilidade crítica de execução remota de código no software de fóruns vBulletin. Esta falha permite que atacantes não autenticados executem funções PHP ou comandos do sistema operativo através de um único pedido ao servidor vulnerável. O impacto é severo, podendo comprometer totalmente a segurança do servidor afetado.",
-   "image": null,
-   "points": [
-    "Atacantes não autenticados podem explorar a falha.",
-    "Permite execução remota de código e comandos PHP.",
-    "A exploração ocorre através de um único pedido HTTP.",
-    "Risco elevado de compromisso total do servidor."
-   ],
-   "title_original": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A falha permite o controlo total do servidor por qualquer pessoa, sem necessidade de credenciais.",
-   "todo": "Atualize o software vBulletin para a versão mais recente disponível imediatamente."
-  },
-  {
-   "id": "dcf90c50fb4d7682",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/",
-   "published": "2026-12-03T21:02:03.296900+00:00",
-   "title": "Para além do contentor: Proteger o Kubernetes desde os registos de auditoria até à execução",
-   "summary": "Este artigo aborda a importância de garantir a segurança em ambientes Kubernetes, indo além da simples proteção de contentores. O foco recai sobre a necessidade de monitorizar registos de auditoria e assegurar a integridade durante o tempo de execução. Estas medidas são essenciais para prevenir acessos não autorizados e mitigar riscos operacionais. A implementação de uma estratégia de segurança robusta é fundamental para proteger infraestruturas críticas.",
-   "image": null,
-   "points": [
-    "Foco na segurança integral do Kubernetes",
-    "Monitorização de registos de auditoria",
-    "Proteção durante o tempo de execução",
-    "Mitigação de riscos em contentores"
-   ],
-   "title_original": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A segurança do Kubernetes é vital para evitar que vulnerabilidades nos contentores comprometam toda a infraestrutura da empresa.",
-   "todo": "Implemente políticas de monitorização contínua e reveja regularmente os registos de auditoria do seu cluster."
   }
  ]
 }

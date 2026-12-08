@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:05:34.622402+00:00",
+ "updated": "2026-12-08T10:24:36.381588+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -304,15 +304,17 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
+   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 90,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 89,
+  "unenriched": 1,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
   {
@@ -352,12 +354,29 @@
     "O quê: Roubo de dados de clientes e funcionários.",
     "Impacto: Exposição de informação de 5 milhões de clientes e 335.000 colaboradores."
    ],
-   "title_original": "Australia Post discloses data breach affecting 5 million customers",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como grandes bases de dados corporativas continuam vulneráveis a roubos em massa.",
    "todo": "Monitorize regularmente as suas contas e adote autenticação multifator para proteger dados pessoais."
+  },
+  {
+   "id": "8d40c3b8fb1e2f78",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/204919/data-breach/nrg-energy-investigates-data-theft-as-lockbit-threatens-to-leak-direct-energy-data.html",
+   "published": "2026-12-08T09:53:53+00:00",
+   "title": "NRG Energy investigates data theft as LockBit threatens to leak Direct Energy data",
+   "summary": "NRG Energy reports customer data theft but says power services remain unaffected; a possible LockBit connection is unconfirmed. NRG Energy has told the SEC that hackers stole company data, including personal details of customers and prospective customers. In a recent SEC filing, Houston-based NRG Energy said it had discovered that an unauthorized party had accessed […]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "raw": "NRG Energy reports customer data theft but says power services remain unaffected; a possible LockBit connection is unconfirmed. NRG Energy has told the SEC that hackers stole company data, including personal details of customers and prospective customers. In a recent SEC filing, Houston-based NRG Energy said it had discovered that an unauthorized party had accessed company data, including some customer information. “NRG Energy, Inc. (the “Company”) recently became aware that an unauthorized third party had obtained company data, including certain customer information (the “Incident”).” reads the FORM 8-K report . “In response, the Company promptly activated its cybersecurity incident response protocols, initiated an investigation with the assistance of third-party cybersecurity experts, and took steps to further protect the Company’s systems.” The company acted quickly, according to the filing. It activated its incident response protocols, started an investigation with third-party cybersecurity experts and took steps to protect its systems. It’s still working with those experts to assess the scope and impact. The security breach has not disrupted power generation or customer services. The stolen data appears limited to names, addresses and dates of birth of current and potential customers. “The Incident has not affected the Company’s power generation facilities or its ability to serve its customers. Based on the investigation to date, the information obtained appears to consist primarily of limited customer and prospective customer information, including names, addresses, and dates of birth.” continues the report. “The Company believes that other highly sensitive personal or financial information remains secure and was not compromised.” NRG supplies electricity, natural"
   },
   {
    "id": "61607dc423e75dcc",
@@ -10519,51 +10538,6 @@
    "enriched": true,
    "why": "Mostra como um erro humano simples na partilha de credenciais pode abrir a porta a incidentes de segurança graves.",
    "todo": "Utilize gestores de palavras-passe seguros e evite partilhar credenciais por canais não encriptados ou vulneráveis a 'phishing'."
-  },
-  {
-   "id": "52f54d8d9db38679",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "published": "2026-12-03T10:20:08+00:00",
-   "title": "Microsoft: Atualizações de novembro do Windows interrompem a sincronização na cloud da Autodesk",
-   "summary": "A Microsoft confirmou que os utilizadores da Autodesk estão a enfrentar erros de sincronização na cloud após instalarem a atualização de segurança do Windows 11 de novembro de 2026 ou o hotpatch correspondente. Este problema afeta diretamente a produtividade dos utilizadores que dependem destas ferramentas no seu dia a dia. A falha decorre de alterações introduzidas nestes pacotes de atualização oficiais da Microsoft.",
-   "image": null,
-   "points": [
-    "Afeta utilizadores do software Autodesk no Windows 11.",
-    "Causado pelas atualizações de novembro de 2026 (KB5132061 ou KB5132043).",
-    "Provoca erros inesperados de sincronização na cloud.",
-    "A Microsoft já reconheceu publicamente a falha."
-   ],
-   "title_original": "Microsoft: November Windows updates break Autodesk cloud sync",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Interrompe fluxos de trabalho essenciais de empresas e profissionais que utilizam ferramentas da Autodesk.",
-   "todo": "Acompanhe os comunicados da Microsoft e da Autodesk para obter uma correção oficial ou instruções de mitigação temporária."
-  },
-  {
-   "id": "1c8534d0a57faa89",
-   "source": "Elastic Security Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
-   "published": "2026-12-03T10:17:36+00:00",
-   "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
-   "summary": "A equipa de operações de segurança da Elastic implementou agentes de inteligência artificial para encerrar de forma autónoma 12% dos casos de alertas. Esta automatização aplica-se exclusivamente a alertas de média severidade com veredito benigno, elevada confiança da IA e tipos comuns. O objetivo é aliviar os analistas humanos, mantendo a supervisão através de critérios rigorosos. Nenhum caso fechado pela IA conta para o histórico de outros casos, preservando as decisões humanas.",
-   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9fefb29d6eec9df2/6b0ff0649759baec9070e99c/image5.png",
-   "points": [
-    "A IA da Elastic fecha autonomamente 12% dos alertas no SOC.",
-    "O processo exige cinco condições estritas, incluindo 90% de confiança.",
-    "Os analistas mantêm o controlo e validam o histórico de decisões."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como a automação inteligente pode otimizar a triagem de segurança sem perder o controlo humano.",
-   "todo": "Defina critérios de validação rigorosos antes de permitir que ferramentas automatizadas fechem incidentes de segurança."
   }
  ]
 }

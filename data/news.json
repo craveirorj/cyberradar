@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:23:29.365495+00:00",
+ "updated": "2026-12-08T02:43:27.078454+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -10787,29 +10787,6 @@
    "enriched": true,
    "why": "Permite mitigar exposições críticas em servidores web antes de serem exploradas.",
    "todo": "Implemente as diretrizes de deteção da CrowdStrike e mantenha os componentes NGINX atualizados."
-  },
-  {
-   "id": "63a9d84153c98879",
-   "source": "Microsoft Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "published": "2026-12-03T02:34:26+00:00",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "summary": "A Microsoft Threat Intelligence investigou, a partir de 9 de novembro de 2026, um ataque à cadeia de fornecimento de software que afetou as aplicações Q-Dir e DesktopOK da SoftwareOK. Os atacantes comprometeram os instaladores oficiais e atualizadores destas ferramentas legítimas para descarregar silenciosamente o DeviceSync, um RAT em Python focado na descoberta de sistemas e ferramentas de IA. Adicionalmente, foi instalado um backdoor nativo nalguns dispositivos para manter o acesso persistente. O impacto afeta os utilizadores que descarregaram atualizações oficiais nestes canais comprometidos.",
-   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-1-1024x576.webp",
-   "points": [
-    "Quem: Microsoft Threat Intelligence e criadores de SoftwareOK.",
-    "O quê: Comprometimento de instaladores legítimos para instalar um RAT em Python e um backdoor.",
-    "Como: Alteração de canais de atualização oficiais para injetar payload malicioso durante a instalação padrão.",
-    "Impacto: Injsseção de sistemas e roubo de dados em utilizadores de utilitários como Q-Dir e DesktopOK."
-   ],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia os riscos graves dos ataques à cadeia de fornecimento de software em utilitários populares.",
-   "todo": "Remover pacotes afetados, isolar dispositivos comprometidos, eliminar mecanismos de persistência e substituir os instaladores corrompidos."
   }
  ]
 }

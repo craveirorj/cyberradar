@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:23:54.723770+00:00",
+ "updated": "2026-12-08T12:44:20.263422+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -134,7 +134,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SANS ISC",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -264,7 +264,7 @@
   {
    "source": "Graham Cluley",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "HackRead",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,48 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 89,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 94,
+  "unenriched": 5,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "ec7a6d5c12c17b0a",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+   "published": "2026-12-08T12:29:35+00:00",
+   "title": "Cobalt Strike licenses revoked by Fortra after security incident",
+   "summary": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporarily disabled some externally facing services tied to four … More →",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as “an AI-driven cybersecurity event.” (It has not said what part AI played in the incident.) When it spotted anomalous activity, Fortra temporarily disabled some externally facing services tied to four … More →"
+  },
+  {
+   "id": "2d3b79bcb1749985",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4257936/one-email-could-plant-a-rogue-osticket-admin-and-the-patch-wont-evict-it.html",
+   "published": "2026-12-08T12:24:07+00:00",
+   "title": "One email could plant a rogue osTicket admin, and the patch won’t evict it",
+   "summary": "A single email to an osTicket help desk could allow an unauthenticated attacker to plant code in a support ticket and use a staff member’s session to create a rogue administrator account that remains active even after the malicious ticket is deleted, according to research shared exclusively with CSO. The vulnerability, tracked as CVE-2026-144337 , is a stored cross-site scripting (XSS) flaw involving collaborator names extracted from the “to” and “cc” fields of incoming emails. The vulnerability affects osTicket 1.9.3 through 1.17.8 and 1.18.0 through 1.18.4, according to an advisory published",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4257936-0-90411900-1796732659-shutterstock_2375103019.jpg?quality=50&strip=all",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "A single email to an osTicket help desk could allow an unauthenticated attacker to plant code in a support ticket and use a staff member’s session to create a rogue administrator account that remains active even after the malicious ticket is deleted, according to research shared exclusively with CSO. The vulnerability, tracked as CVE-2026-144337 , is a stored cross-site scripting (XSS) flaw involving collaborator names extracted from the “to” and “cc” fields of incoming emails. The vulnerability affects osTicket 1.9.3 through 1.17.8 and 1.18.0 through 1.18.4, according to an advisory published December 4 by VulnCheck , the CVE Numbering Authority that coordinated the disclosure. An attacker needs no helpdesk account, but a staff member must preview the poisoned ticket, the advisory said. VulnCheck rated the flaw 8.6 High under CVSS 4.0, and the CVE record lists 9.3 Critical under CVSS 3.1. osTicket released fixed versions 1.18.5 and 1.17.9 on GitHub on December 2. Rahul Karne, an independent cybersecurity researcher and IEEE senior member who is credited with discovering the flaw, shared his lab findings and a review of the patched code with CSO. He said the fix closes the reported hole but leaves the code that caused it unchanged. VulnCheck also credited researchers at Positive Technologies, who reported the issue independently. “Every helpdesk has to accept email from strangers. Here, one email to that public address was enough to plant code that later ran with an administrator’s access,” Karne told CSO. The disclosure comes as Microsoft deals with an actively exploited Exchange Server flaw in which a crafted email runs a script in a user’s Outlook on the web session, Microsoft said in its advisory . “Helpdesks are built to take input from people the organization does"
+  },
   {
    "id": "821a418a54e54832",
    "source": "Infosecurity Magazine",
@@ -448,6 +484,23 @@
    "todo": "Reveja regularmente os privilégios atribuídos a agentes de IA e restrinja o acesso apenas ao estritamente necessário para cada tarefa."
   },
   {
+   "id": "6e42c3d280e3a07d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "published": "2026-12-08T11:39:46+00:00",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:"
+  },
+  {
    "id": "85e6e5cbc307cf39",
    "source": "BleepingComputer",
    "region": "US",
@@ -556,6 +609,23 @@
    "enriched": true,
    "why": "Importa porque equilibra a automação empresarial por IA com o controlo e a supervisão humana necessária.",
    "todo": "Implemente mecanismos de aprovação obrigatória por administradores em ações automatizadas críticas."
+  },
+  {
+   "id": "053de5e9cbbec0b3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published": "2026-12-08T11:20:18+00:00",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than"
   },
   {
    "id": "ae9cbd6db63cca7a",
@@ -669,6 +739,23 @@
    "enriched": true,
    "why": "Mostra como um ciberataque pode paralisar a produção de um fornecedor crítico para a indústria automóvel global.",
    "todo": "Implemente planos de resposta a incidentes e procedimentos para isolar sistemas afetados de forma preventiva."
+  },
+  {
+   "id": "ef865790853a259a",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published": "2026-12-08T10:49:13+00:00",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time"
   },
   {
    "id": "d17ec65392a223ed",
@@ -10387,117 +10474,6 @@
    "enriched": true,
    "why": "Mostra como a avaliação inicial de um incidente de segurança pode subestimar o verdadeiro alcance de uma violação.",
    "todo": "Altere as suas palavras-passe mestras e verifique regularmente os alertas de segurança emitidos pelo fornecedor do serviço."
-  },
-  {
-   "id": "e3a15fa83a765550",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "published": "2026-12-03T12:34:55+00:00",
-   "title": "Como os piratas informáticos exploram o MFA: Webinar revela lições de 6.000 ataques reais",
-   "summary": "Ter autenticação multifator (MFA) já não garante total imunidade contra a apropriação de contas corporativas. Os atacantes estão a recorrer à inteligência artificial para escalar rapidamente kits de phishing, ataques de voz e esquemas para enganar os utilizadores. Estas técnicas permitem contornar barreiras de segurança, afetando inclusive organizações que utilizam defesas de MFA resistentes a phishing. O estudo baseia-se em lições retiradas de milhares de ataques reais observados.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
-   "points": [
-    "Criminosos usam inteligência artificial para acelerar campanhas de phishing e contornar o MFA.",
-    "Ataques bem-sucedidos continuam a ocorrer mesmo com defesas de autenticação avançadas.",
-    "A apropriação de contas permanece uma ameaça significativa para as organizações."
-   ],
-   "title_original": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa para alertar que o MFA tradicional ou mal configurado já não é suficiente contra ameaças impulsionadas por IA.",
-   "todo": "Adote soluções de MFA estritamente resistentes a phishing e forme os colaboradores para identificarem fraudes baseadas em engenharia social."
-  },
-  {
-   "id": "384b94efe2a98450",
-   "source": "Schneier on Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "published": "2026-12-03T12:25:37+00:00",
-   "title": "NSA exorta transição para Criptografia Pós-Quântica",
-   "summary": "A NSA emitiu um comunicado a aconselhar a transição imediata para a criptografia pós-quântica de modo a proteger sistemas de segurança nacional. Esta medida surge devido ao risco que a computação quântica representa para sistemas atuais que dependem de criptografia, com adversários a recolherem dados cifrados para futura desencriptuação. A agência destaca a necessidade de auditar e inventariar os algoritmos utilizados em chaves, assinaturas e certificados, identificando normas não aprovadas. O impacto afeta infraestruturas críticas e comunicações seguras, exigindo uma preparação urgente contra ameaças futuras.",
-   "image": null,
-   "points": [
-    "A NSA aconselha a transição imediata para criptografia pós-quântica para proteger dados sensíveis.",
-    "Inimigos já recolhem dados cifrados para os tentar descodificar no futuro com computadores quânticos.",
-    "Organizações devem inventariar os algoritmos atuais e identificar normas já desatualizadas ou não aprovadas."
-   ],
-   "title_original": "NSA Urging Transition to Post-Quantum Cryptography",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A computação quântica ameaça quebrar a criptografia atual, expondo comunicações sensíveis de infraestruturas críticas.",
-   "todo": "Faça um inventário dos algoritmos criptográficos utilizados nos seus sistemas e planeie a migração para normas pós-quânticas aprovadas."
-  },
-  {
-   "id": "20b02da79c030558",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it",
-   "published": "2026-12-03T12:25:21+00:00",
-   "title": "Character.AI tem um comprador e os seus chats privados podem ir com ele",
-   "summary": "A empresa de chatbots de IA Character.AI entrou em falência e está a negociar a venda da sua plataforma a um comprador. O acordo prevê a transferência do histórico de conversas dos utilizadores adultos, gerando forte oposição por parte de procuradores-gerais. Contudo, as contas e dados de menores de dezoito anos foram excluídos deste processo de venda. O impacto afeta a privacidade dos utilizadores cujos chats privados poderão ser transferidos para novos proprietários.",
-   "image": null,
-   "points": [
-    "O que aconteceu: A plataforma de IA entrou em falência e negoceia a venda do seu negócio.",
-    "Quem: A empresa Character.AI e um grupo de procuradores-gerais que se opõem ao negócio.",
-    "Como: Através de um processo de falência ao abrigo do Capítulo 11 que permite negociar ativos.",
-    "Impacto: Transferência potencial de conversas privadas de utilizadores adultos para terceiros."
-   ],
-   "title_original": "Character.AI has a buyer and your private chats could go with it",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Alerta para os riscos de privacidade associados à venda de dados pessoais acumulados por empresas insolventes.",
-   "todo": "Solicite uma cópia dos seus dados e elimine a sua conta se não concordar com a transferência de informações."
-  },
-  {
-   "id": "bf06e01db76039e5",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/man-indicted-israel-claude-flags-threats-kill-wife/",
-   "published": "2026-12-03T12:25:14+00:00",
-   "title": "Homem acusado em Israel após Claude assinalar alegadas ameaças de morte à esposa",
-   "summary": "Um homem israelita foi formalmente acusado depois de o assistente de inteligência artificial Claude ter assinalado conversas onde este fazia ameaças de morte contra a sua esposa. Segundo as autoridades policiais, o suspeito tentou apagar todo o histórico da conversa com o chatbot após o alerta. A intervenção da ferramenta de IA permitiu expor o plano e desencadear a ação policial para proteger a vítima. O impacto traduz-se na detenção e acusação criminal do indivíduo envolvido.",
-   "image": null,
-   "points": [
-    "Um cidadão israelita foi acusado após o chatbot Claude denunciar ameaças de morte à sua esposa.",
-    "O suspeito tentou apagar a conversa com a inteligência artificial assim que percebeu o alerta.",
-    "A intervenção permitiu às autoridades travar a situação e proteger a vítima."
-   ],
-   "title_original": "Man Indicted in Israel After Claude Flags Alleged Threats to Kill His Wife",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os sistemas de IA podem detetar e reportar comportamentos criminosos em tempo real.",
-   "todo": ""
-  },
-  {
-   "id": "40bad18be2db30e0",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-   "published": "2026-12-03T12:23:15+00:00",
-   "title": "Conversas com CISO: Pascal Andrei explica porque a Airbus tem um CSO e não um CISO",
-   "summary": "Com três décadas de experiência na segurança da Airbus, Pascal Andrei defende que a cibersegurança isolada já não é suficiente para cobrir a totalidade das ameaças atuais. Por esta razão, a empresa optou por criar o cargo de CSO em vez de um tradicional CISO. A abordagem integrada reflete a evolução do panorama de riscos globais enfrentados por grandes organizações industriais. O impacto desta visão altera a estrutura de liderança e a estratégia de proteção empresarial.",
-   "image": null,
-   "points": [
-    "Pascal Andrei reflete sobre três décadas de segurança na Airbus.",
-    "A empresa prefere o cargo de CSO em detrimento de um CISO.",
-    "A cibersegurança isolada já não consegue abranger todas as ameaças modernas."
-   ],
-   "title_original": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia a necessidade de evoluir a liderança de segurança para lá do ciberespaço tradicional.",
-   "todo": "Alinhe a segurança de TI com a segurança física e operacional para criar uma estratégia de proteção verdadeiramente holística."
   }
  ]
 }

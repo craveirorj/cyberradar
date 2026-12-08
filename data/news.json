@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:44:00.154441+00:00",
+ "updated": "2026-12-08T21:04:24.796864+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -74,12 +74,12 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -309,12 +309,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 101,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "2bc4ae3d49c21a0f",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published": "2026-12-08T20:55:48+00:00",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "summary": "Um ataque à cadeia de abastecimento comprometeu os feeds de notificação de oito plugins WordPress da ExtendThemes. Esta ação maliciosa executou JavaScript perigoso para criar contas de administrador falsas sem o conhecimento dos utilizadores. O incidente afeta diretamente a segurança dos sites que utilizam estes componentes, permitindo o acesso indevido por parte de terceiros. A situação demonstra os riscos associados a vulnerabilidades em plugins de terceiros no ecossistema WordPress.",
+   "image": null,
+   "points": [
+    "Oito plugins WordPress da ExtendThemes foram alvo de um ataque à cadeia de abastecimento.",
+    "Foram injetados scripts maliciosos para criar contas de administrador falsas.",
+    "O impacto resulta no compromisso da segurança e controlo dos sites afetados."
+   ],
+   "title_original": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a vulnerabilidade em plugins de terceiros pode comprometer totalmente a segurança e o acesso a um site WordPress.",
+   "todo": "Atualize imediatamente todos os plugins afetados e reveja a lista de contas de administrador para detetar acessos não autorizados."
+  },
+  {
+   "id": "089b2bbca6e3a06a",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+   "published": "2026-12-08T20:49:55+00:00",
+   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "summary": "A atualização Patch Tuesday de dezembro da Microsoft corrigiu um total de 1.329 vulnerabilidades em vários produtos, destacando-se duas falhas que já estão a ser exploradas ativamente. Entre os produtos afetados encontram-se o Windows, o Office, o SQL Server e ferramentas de desenvolvimento, sendo o Windows a plataforma com mais falhas corrigidas. Duas das falhas ativas afetam o Azure API Management e o Exchange Server, permitindo a elevação de privilégios e falsificação. Adicionalmente, foram corrigidas falhas públicas conhecidas, incluindo uma que afeta o Microsoft Entra Connect e que pode permitir o controlo de identidades na nuvem.",
+   "image": null,
+   "points": [
+    "A Microsoft corrigiu 1.329 vulnerabilidades na atualização de dezembro, incluindo duas sob exploração ativa.",
+    "As falhas ativas afetam o Azure API Management e o Exchange Server.",
+    "Foram resolvidas vulnerabilidades públicas no Windows Narrator e no Microsoft Entra Connect, conhecido como Syncjacking."
+   ],
+   "title_original": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque corrige falhas críticas que estão ativamente a ser exploradas por atacantes e que podem comprometer sistemas locais e na nuvem.",
+   "todo": "Aplique rapidamente todas as atualizações de segurança disponibilizadas pela Microsoft para os produtos afetados na sua organização."
+  },
   {
    "id": "3b8c3e9408820fc2",
    "source": "Tecmundo",
@@ -10820,29 +10864,6 @@
    "enriched": true,
    "why": "A segurança do Kubernetes é vital para evitar que vulnerabilidades nos contentores comprometam toda a infraestrutura da empresa.",
    "todo": "Implemente políticas de monitorização contínua e reveja regularmente os registos de auditoria do seu cluster."
-  },
-  {
-   "id": "b6b9a3276aa8ab3c",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "published": "2026-12-03T20:50:06+00:00",
-   "title": "O que perdemos: Violação do 1Password via conta GitHub",
-   "summary": "Editores da Dark Reading discutiram notícias recentes que não tiveram cobertura detalhada, incluindo uma série de ataques de alto perfil contra redes do governo dos EUA. Um dos pontos destacados foi a violação de segurança sofrida pelo 1Password, que ocorreu através de uma conta GitHub. O incidente sublinha os riscos crescentes para serviços de gestão de credenciais.",
-   "image": null,
-   "points": [
-    "1Password sofreu uma violação de segurança.",
-    "O vetor de ataque foi uma conta GitHub.",
-    "Ataques de alto perfil visaram redes governamentais dos EUA.",
-    "Discussão sobre incidentes de segurança negligenciados."
-   ],
-   "title_original": "What We Missed: 1Password Breached Via GitHub Account",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como contas de desenvolvimento (GitHub) podem servir de porta de entrada para serviços críticos.",
-   "todo": "Revise as permissões de acesso a repositórios e implemente autenticação multifator (MFA) rigorosa em todas as contas de desenvolvimento."
   }
  ]
 }

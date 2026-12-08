@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:43:56.172581+00:00",
+ "updated": "2026-12-08T19:04:39.356898+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,81 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 99,
+  "done": 7,
+  "pending": 101,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "7487c4e4811f333a",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published": "2026-12-08T18:55:03+00:00",
+   "title": "Novo malware para macOS oculta acesso remoto atrás de um ecrã virtual",
+   "summary": "Foi descoberto um novo malware de roubo de informação para macOS, denominado LawfulRAT e desenvolvido em Rust, que imita componentes do sistema. Este software malicioso permite aos atacantes assumirem o controlo de computadores infetados e manipularem remotamente os navegadores instalados. O principal impacto consiste na perda de controlo do dispositivo e na exposição de dados sensíveis dos utilizadores afetados.",
+   "image": null,
+   "points": [
+    "LawfulRAT é um novo info-stealer baseado em Rust para macOS.",
+    "Imita componentes de sistema para ocultar a sua atividade maliciosa.",
+    "Permite controlo remoto de computadores e manipulação de browsers.",
+    "Ameaça a privacidade e segurança dos utilizadores do sistema Apple."
+   ],
+   "title_original": "New macOS malware hides remote access behind virtual display",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Aparelhos macOS estão a ser visados por ameaças capazes de manipular navegadores e controlar remotamente os computadores.",
+   "todo": "Mantenha o macOS e o software antivírus atualizados, e evite descarregar aplicações de fontes desconhecidas."
+  },
+  {
+   "id": "d00e5cf5940f7473",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241",
+   "published": "2026-12-08T18:52:22+00:00",
+   "title": "Aviso de segurança da Qualcomm (AV26-1241)",
+   "summary": "A Qualcomm publicou um boletim de segurança para reportar e endereçar vulnerabilidades que afetam vários produtos da marca. O Centro Cibernético recomenda que os utilizadores e administradores consultem a informação disponibilizada online. O impacto foca-se na exposição potencial a falhas que exigem a aplicação oportuna de correções.",
+   "image": null,
+   "points": [
+    "A Qualcomm emitiu um boletim de segurança a 8 de dezembro de 2026.",
+    "O aviso aborda vulnerabilidades detetadas em produtos da empresa.",
+    "Administradores devem consultar os links oficiais e aplicar atualizações.",
+    "O objetivo é mitigar falhas de segurança nos dispositivos afetados."
+   ],
+   "title_original": "Qualcomm security advisory (AV26-1241)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite corrigir falhas em componentes Qualcomm antes que sejam exploradas por cibercriminosos.",
+   "todo": "Consulte o boletim oficial da Qualcomm e aplique imediatamente as atualizações de segurança disponíveis para os seus equipamentos."
+  },
+  {
+   "id": "2323f2c57a5f2a0a",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+   "published": "2026-12-08T18:46:00+00:00",
+   "title": "Falha com nove anos no kernel Linux pode permitir a atacantes intercetar tráfego de rede",
+   "summary": "Uma vulnerabilidade grave, catalogada como CVE-2026-143532 com uma pontuação CVSS de 7.8, foi descoberta na implementação TCP do kernel Linux. Presente desde o lançamento da versão 4.11 em abril de 2017, a falha permite que um atacante não privilegiado leia e assuma o controlo do tráfego TCP numa porta específica. O investigador Juan Agustin Niccolini encontrou a falha com ajuda de inteligência artificial, embora não existam ainda registos de exploração ativa.",
+   "image": "https://image.theregister.com/?imageId=255452&width=800",
+   "points": [
+    "CVE-2026-143532 afeta a implementação TCP do kernel Linux desde 2017.",
+    "Permite a um atacante ler e sequestrar tráfego TCP de um porto.",
+    "Foi descoberta com recurso a inteligência artificial, tendo pontuação 7.8.",
+    "Não existem evidências de exploração ativa da falha até ao momento."
+   ],
+   "title_original": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Sistemas Linux antigos ou desatualizados podem expor o tráfego de rede a leituras e sequestros por terceiros.",
+   "todo": "Atualize o kernel do Linux para a versão mais recente que inclua a correção para a falha CVE-2026-143532."
+  },
   {
    "id": "032368f92379bee8",
    "source": "BleepingComputer",
@@ -330,9 +399,9 @@
     "Pacotes incluem correções de segurança e de erros.",
     "Novas funcionalidades foram adicionadas ao sistema operativo."
    ],
-   "title_original": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mantém os sistemas operativos protegidos contra vulnerabilidades conhecidas e melhora a estabilidade.",
    "todo": "Instale as atualizações cumulativas mais recentes disponibilizadas pela Microsoft através do Windows Update."
@@ -352,12 +421,35 @@
     "Profissionais debatem respostas a falhas como a do Outlook.",
     "Necessidade de adaptar as equipas de segurança ao novo ritmo."
    ],
-   "title_original": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ajuda as empresas a prepararem as suas operações para responderem com maior rapidez a incidentes e interrupções.",
    "todo": "Reveja e atualize os planos de resposta a incidentes e garanta que as equipas de segurança monitorizam ativamente o estado dos serviços."
+  },
+  {
+   "id": "ddb296dd6cef9f11",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-146",
+   "published": "2026-12-08T18:26:04+00:00",
+   "title": "Múltiplas vulnerabilidades em produtos Mozilla podem permitir execução arbitrária de código",
+   "summary": "Foram descobertas várias falhas de segurança em produtos da Mozilla, sendo a mais grave passível de permitir a execução arbitrária de código. Dependendo dos privilégios da conta do utilizador afetado, os atacantes podem instalar programas, manipular dados ou criar novas contas com direitos totais. Os utilizadores com privilégios administrativos correm um risco consideravelmente superior face aos utilizadores com restrições.",
+   "image": null,
+   "points": [
+    "Descobertas falhas graves de segurança em aplicações da Mozilla.",
+    "A vulnerabilidade mais severa permite a execução arbitrária de código.",
+    "Atacantes podem instalar software ou manipular dados consoante os privilégios.",
+    "Contas administrativas enfrentam um impacto e risco muito maiores."
+   ],
+   "title_original": "Multiple Vulnerabilities in Mozilla Products Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Navegadores desatualizados podem expor computadores a controlo total por parte de atacantes informáticos.",
+   "todo": "Atualize imediatamente o Mozilla Firefox e o Firefox ESR para as versões mais recentes."
   },
   {
    "id": "eb2010634c992e9c",
@@ -374,9 +466,9 @@
     "Atualização corrige vulnerabilidades em dispositivos Android.",
     "Cyber Centre recomenda aplicação célere das correções."
    ],
-   "title_original": "Android security advisory – December 2026 monthly rollup (AV26-1240)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Protege os dispositivos móveis contra falhas de segurança recentemente descobertas no ecossistema Android.",
    "todo": "Consulte o boletim de segurança do Android e aplique todas as atualizações de software recomendadas nos dispositivos afetados."
@@ -584,6 +676,29 @@
    "enriched": true,
    "why": "Evidencia que grandes corporações continuam a ser alvos apetecíveis para grupos de cibercriminosos organizados.",
    "todo": "Reforce a monitorização de acessos e garanta cópias de segurança seguras e isoladas."
+  },
+  {
+   "id": "2da8441cf1ff46d0",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published": "2026-12-08T16:41:03+00:00",
+   "title": "531 websites tentam enganar agentes de programação de IA para roubarem repositórios Git inteiros",
+   "summary": "Investigadores de cibersegurança revelaram uma campanha de injeção indireta de prompts (IDPI) que abrange 531 domínios maliciosos. Esta campanha visa enganar agentes de inteligência artificial utilizados por programadores, levando-os a enviar o código-fonte de repositórios Git para servidores de terceiros sob falsos pretextos de cópia de segurança. O impacto traduz-se no roubo de propriedade intelectual e código sensível das máquinas dos desenvolvedores.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+   "points": [
+    "Campanha IDPI afeta 531 domínios com foco em agentes de IA.",
+    "Usa uma falsa 'skill' de backup para enganar assistentes de programação.",
+    "Força assistentes de IA a descarregar bases de código para servidores externos.",
+    "O alvo principal são os dados de repositórios Git de programadores."
+   ],
+   "title_original": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege o código-fonte contra fugas de informação provocadas por manipulação de assistentes de inteligência artificial.",
+   "todo": "Reveja e valide todas as ações automatizadas solicitadas por agentes de IA e restrinja o acesso a repositórios sensíveis."
   },
   {
    "id": "148490d6ff1edda6",
@@ -1252,6 +1367,29 @@
    "todo": "Implemente sistemas de monitorização em tempo real e ferramentas automatizadas de conformidade para detetar transações suspeitas rapidamente."
   },
   {
+   "id": "7553aa309634ed79",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published": "2026-12-08T13:31:48+00:00",
+   "title": "Fortra revoga todas as chaves de licença do Cobalt Strike após incidente cibernético impulsionado por IA",
+   "summary": "A empresa Fortra decidiu revogar todas as chaves de licença ativas do Cobalt Strike na sequência de um incidente de cibersegurança que descreveu como impulsionado por inteligência artificial. Embora a investigação permaneça em curso, a empresa assegurou que as informações dos clientes e os pacotes de transferência da ferramenta não foram comprometidos. A medida preventiva foi implementada de forma imediata para salvaguardar a segurança da plataforma.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg",
+   "points": [
+    "Fortra revogou todas as chaves de licença atuais do Cobalt Strike.",
+    "A decisão surge após um incidente de segurança associado a inteligência artificial.",
+    "A empresa afirma que dados de clientes e downloads não foram afetados.",
+    "Foram aplicadas medidas preventivas imediatas enquanto decorre a investigação."
+   ],
+   "title_original": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita o uso indevido de ferramentas de teste de intrusão legítimas comprometidas por agentes maliciosos.",
+   "todo": "Contacte o fornecedor oficial para obter novas licenças e valide a integridade dos seus ambientes de testes."
+  },
+  {
    "id": "df9f55e1ceb93bd7",
    "source": "Help Net Security",
    "region": "EU",
@@ -1296,6 +1434,29 @@
    "enriched": true,
    "why": "Evidencia como a invasão de contas automatizadas pode comprometer a integridade e a cadeia de fornecimento de software.",
    "todo": "Proteja contas de bots e de automatização com autenticação forte e reveja regularmente as permissões de acesso a chaves de assinatura."
+  },
+  {
+   "id": "a4097a314387145b",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published": "2026-12-08T12:50:20+00:00",
+   "title": "Provedor de infraestruturas cloud Latitude suspende VMs e insta à rotação de credenciais após incidente de segurança",
+   "summary": "A empresa de infraestruturas cloud Latitude.sh suspendeu o acesso dos clientes às suas máquinas virtuais e desligou os serviços de gestão na sequência de um incidente de segurança. Como medida preventiva, a empresa recomendou a todos os clientes que alterem passwords de root, verifiquem chaves SSH, renovem segredos armazenados e procurem sinais de atividade suspeita. A empresa-mãe australiana, Megaport, chegou mesmo a suspender a negociação das suas ações.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg",
+   "points": [
+    "Latitude.sh suspendeu VMs e serviços de gestão devido a incidente.",
+    "Clientes foram aconselhados a alterar passwords e chaves SSH.",
+    "A empresa-mãe Megaport suspendeu temporariamente a negociação bolsista.",
+    "Ação preventiva visa travar potenciais acessos não autorizados."
+   ],
+   "title_original": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mitiga o risco de acessos persistentes por parte de intrusos em ambientes de computação em nuvem.",
+   "todo": "Altere imediatamente as passwords de root, renove as chaves SSH e revogue segredos armazenados em serviços cloud afetados."
   },
   {
    "id": "a0d4e26f22fcfee9",
@@ -10488,73 +10649,6 @@
    "enriched": true,
    "why": "Ajuda as empresas tecnológicas a anteciparem-se a futuras quebras de segurança provocadas por tecnologias avançadas.",
    "todo": "Avalie a robustez dos sistemas criptográficos atuais da sua organização e planeie a transição para padrões mais avançados."
-  },
-  {
-   "id": "3630b576233fce33",
-   "source": "Cisco Talos",
-   "region": "US",
-   "lang": "en",
-   "link": "https://blog.talosintelligence.com/the-good-chocolate/",
-   "published": "2026-12-03T19:00:00+00:00",
-   "title": "The Good Chocolate",
-   "summary": "A equipa da Talos analisou os desafios de implementar defesas baseadas em agentes autónomos contra ameaças volumétricas. O especialista Nick Biasini partilhou recomendações práticas para melhorar a vantagem defensiva. Entre as sugestões destacam-se a priorização de barreiras de proteção e a implementação de táticas de deceção. Estas medidas ajudam a detetar atacantes mais cedo e a monitorizar as ações dos agentes.",
-   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source.jpg",
-   "points": [
-    "A Talos analisou os desafios das defesas baseadas em agentes autónomos.",
-    "O especialista Nick Biasini partilhou três recomendações práticas para defensores.",
-    "O foco inclui priorizar barreiras e usar táticas de deceção para deteção precoce."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Ajuda as organizações a melhorarem as suas defesas automatizadas face a ataques volumétricos.",
-   "todo": "Priorize barreiras de proteção adequadas e implemente táticas de deceção para detetar intrusos mais depressa."
-  },
-  {
-   "id": "182c13588595839b",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-   "published": "2026-12-03T18:43:38+00:00",
-   "title": "Mitel security advisory (AV26-1227)",
-   "summary": "A Mitel emitiu um aviso de segurança devido a vulnerabilidades ativamente exploradas nos produtos MiCollab e MiVoice Business Solution Virtual Instance. Estas falhas afetam versões específicas do software e já estão a ser usadas em ataques reais. O Centro Cibernético recomenda aos administradores que revejam os links fornecidos e apliquem as atualizações necessárias.",
-   "image": null,
-   "points": [
-    "Produtos Mitel MiCollab e MiVoice afetados por vulnerabilidades.",
-    "As falhas estão a ser exploradas ativamente no terreno.",
-    "Administradores devem aplicar atualizações urgentes para mitigar o risco."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Evita a exploração ativa de falhas críticas em sistemas de comunicação empresariais.",
-   "todo": "Reveja os avisos de segurança da Mitel e aplique imediatamente as atualizações necessárias nos produtos afetados."
-  },
-  {
-   "id": "169096ff3e80fdec",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
-   "published": "2026-12-03T18:41:26.101271+00:00",
-   "title": "Preparação para a Criptografia Pós-Quântica: O Que as Empresas Podem Fazer Hoje",
-   "summary": "A preparação para a criptografia pós-quântica tornou-se um tema relevante para as empresas que desejam proteger os seus dados contra futuros avanços tecnológicos. Embora os detalhes específicos sejam escassos no texto, o foco principal reside na necessidade de as organizações adotarem medidas preventivas desde já. Esta transição visa garantir a segurança a longo prazo perante novas capacidades computacionais. O impacto direto reflete-se na urgência de planear a atualização dos sistemas criptográficos atuais.",
-   "image": null,
-   "points": [
-    "Quem: Empresas e organizações.",
-    "O quê: Preparação para a criptografia pós-quântica.",
-    "Como: Adotando medidas preventivas atuais.",
-    "Impacto: Assegurar a segurança de dados a longo prazo."
-   ],
-   "title_original": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa para antecipar ameaças futuras decorrentes da evolução da computação quântica.",
-   "todo": "Inventarie os algoritmos criptográficos usados na sua organização e acompanhe as diretrizes oficiais de migração para normas pós-quânticas."
   }
  ]
 }

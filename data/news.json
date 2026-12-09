@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:23:47.216466+00:00",
+ "updated": "2026-12-09T13:43:41.608546+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Schneier on Security",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -249,12 +249,12 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Sophos News",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 118,
+  "done": 1,
+  "pending": 115,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "e568662306aa199d",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
+   "published": "2026-12-09T13:23:00+00:00",
+   "title": "Microsoft lança hotpatch para corrigir falha num hotpatch no mesmo dia",
+   "summary": "A Microsoft disponibilizou um hotpatch de emergência para o Windows Server para corrigir uma falha de execução remota de código, identificada como CVE-2026-122215, que não tinha sido aplicada corretamente pelo hotpatch regular lançado no mesmo dia. A vulnerabilidade afetava serviços criptográficos e exigia privilégios administrativos dentro de uma máquina virtual para permitir a execução de código no processo de trabalho do hospedeiro. O problema ocorreu devido a um conflito com uma atualização anterior não relacionada com segurança instalada em servidores específicos. Para colmatar esta falha, a empresa publicou uma nova correção de emergência destinada a sistemas afetados.",
+   "image": "https://image.theregister.com/?imageId=233068&width=800",
+   "points": [
+    "A Microsoft emitiu um hotpatch de emergência para o Windows Server no mesmo dia de uma atualização regular.",
+    "A falha CVE-2026-122215 permitia a execução remota de código a partir de uma máquina virtual com acesso administrativo.",
+    "Uma atualização de outubro anterior bloqueou a aplicação da correção de segurança em determinados servidores.",
+    "A nova correção foi distribuída rapidamente para garantir a proteção dos sistemas afetados."
+   ],
+   "title_original": "Microsoft issues a hotpatch for a hotpatch on the same day",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra os riscos operacionais que os administradores enfrentam quando ocorrem atualizações rápidas e excecionais em simultâneo.",
+   "todo": "Monitore cuidadosamente a aplicação de atualizações e hotpatches nos servidores para garantir que as correções de segurança são instaladas sem conflitos."
+  },
   {
    "id": "aad7b52fecd44b4e",
    "source": "HackRead",
@@ -11533,29 +11556,6 @@
    "enriched": true,
    "why": "Ajuda marcas a adaptarem-se à nova era de pesquisas digitais baseadas em IA.",
    "todo": ""
-  },
-  {
-   "id": "d58007794ae03805",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
-   "published": "2026-12-04T13:22:43+00:00",
-   "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
-   "summary": "A Comissão Europeia emitiu conclusões preliminares ao abrigo da Lei dos Serviços Digitais (DSA), apontando que a Meta falhou na compreensão e limitação do perigo de milhões de anúncios fraudulentos. Estes anúncios acumularam milhares de milhões de impressões nas plataformas Facebook e Instagram na União Europeia. Como resultado, a empresa enfrenta o risco de uma coima avultada por incumprimento das obrigações de avaliação e redução de riscos para os utilizadores.",
-   "image": null,
-   "points": [
-    "A Comissão Europeia visou a Meta ao abrigo da DSA.",
-    "Milhões de anúncios de burlas geraram milhares de milhões de impressões no Facebook e Instagram.",
-    "A Meta falhou em avaliar e conter os riscos para os utilizadores na UE.",
-    "A empresa arrisca uma multa pesada devido a estas falhas de segurança."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como a União Europeia responsabiliza as grandes plataformas tecnológicas pela proliferação de fraudes e anúncios maliciosos.",
-   "todo": "Desconfie de anúncios sensacionalistas ou com ofertas demasiado boas nas redes sociais e denuncie conteúdos suspeitos."
   }
  ]
 }

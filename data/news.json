@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:23:58.733003+00:00",
+ "updated": "2026-12-09T18:44:19.788007+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Canaltech Segurança",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
-  "pending": 103,
+  "done": 3,
+  "pending": 105,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "813af4f6ea5e970f",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245",
+   "published": "2026-12-09T18:39:48+00:00",
+   "title": "Aviso de segurança do MongoDB (AV26-1245)",
+   "summary": "O Centro Cibernético emitiu um alerta devido a vulnerabilidades detetadas em várias versões anteriores do servidor MongoDB. As falhas afetam as linhas de produtos anteriores às versões 7.0.50, 8.0.40, 8.3.18 e 9.0.9. Os administradores são aconselhados a consultar os links oficiais e a aplicar as atualizações de segurança necessárias.",
+   "image": null,
+   "points": [
+    "Várias versões anteriores do servidor MongoDB estão vulneráveis.",
+    "O alerta foi divulgado pelo Centro Cibernético em dezembro de 2026.",
+    "As falhas estão relacionadas com restrições de autenticação em certificados X.509.",
+    "Os utilizadores devem aplicar as atualizações de software disponíveis."
+   ],
+   "title_original": "MongoDB security advisory (AV26-1245)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite corrigir falhas críticas no servidor de bases de dados e proteger os sistemas contra acessos indevidos.",
+   "todo": "Consulte os links oficiais do fornecedor e atualize o MongoDB Server para as versões seguras recomendadas."
+  },
+  {
+   "id": "06550f111fd31fc6",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244",
+   "published": "2026-12-09T18:32:23+00:00",
+   "title": "Aviso de segurança da WatchGuard (AV26-1244)",
+   "summary": "Foram detetadas múltiplas vulnerabilidades que afetam o Fireware OS e o WatchGuard System Manager em versões anteriores às especificadas pelo Centro Cibernético. As falhas incluem problemas como falsificação de pedidos do lado do servidor, bypass de autenticação e execução remota de código. Os administradores devem verificar os avisos oficiais e atualizar os sistemas afetados o mais rapidamente possível.",
+   "image": null,
+   "points": [
+    "O Fireware OS e o WatchGuard System Manager contêm várias falhas de segurança.",
+    "As vulnerabilidades permitem ações como criação de contas de administrador e execução remota de código.",
+    "O alerta abrange versões do Fireware OS anteriores a 12.12.5, 12.5.23 e 2026.5.",
+    "Recomenda-se a revisão dos links de segurança e aplicação de atualizações."
+   ],
+   "title_original": "WatchGuard security advisory (AV26-1244)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita a exploração de falhas graves que podem comprometer a integridade e o controlo de infraestruturas de rede.",
+   "todo": "Reveja os avisos de segurança da WatchGuard e atualize o Fireware OS e o System Manager para as versões corrigidas."
+  },
   {
    "id": "f3923ece83c85e9f",
    "source": "SANS ISC",
@@ -353,9 +399,9 @@
     "Dinheiro e investimentos dos clientes continuam seguros, segundo a empresa.",
     "Clientes afetados receberam acesso gratuito a monitorização de crédito."
    ],
-   "title_original": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como incidentes em fornecedores financeiros expõem dados sensíveis utilizáveis em esquemas de engenharia social.",
    "todo": "Desconfie sempre de contactos inesperados que utilizem dados pessoais precisos e ative a monitorização de crédito se aplicável."
@@ -375,9 +421,9 @@
     "Verificou-se uma descida global de fornecedores expostos nas cadeias de abastecimento.",
     "A correção lenta de vulnerabilidades por terceiros continua a ser um problema."
    ],
-   "title_original": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia que as falhas na cadeia de abastecimento continuam a representar riscos críticos para a segurança empresarial.",
    "todo": "Audite regularmente a postura de segurança dos seus fornecedores e aplique correções urgentes em softwares expostos."
@@ -443,9 +489,9 @@
     "A tecnologia permite ataques automatizados a alta velocidade.",
     "Necessidade de defender sistemas clínicos e proteger dados de pacientes."
    ],
-   "title_original": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Alerta para a evolução dos ataques automatizados potenciados por IA em setores críticos como a saúde.",
    "todo": "Implemente defesas baseadas em IA para monitorizar redes e proteger dados clínicos em tempo real."
@@ -495,6 +541,29 @@
    "enriched": true,
    "why": "Estabelece regulamentações mais rígidas e proibições legais no combate ao ransomware e à espionagem cibernética.",
    "todo": "Garanta cópias de segurança atualizadas e desconectadas para mitigar o risco de ransomware sem recorrer a pagamentos."
+  },
+  {
+   "id": "9bb4bb039a5deb8e",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "published": "2026-12-09T17:28:54+00:00",
+   "title": "Piratas informáticos do Caspian Raven ligados à Rússia visam 36 entidades em campanha de ciberespionagem",
+   "summary": "Uma campanha de ciberespionagem levada a cabo pelo grupo Caspian Raven, associado ao estado russo, visou 36 entidades na Ásia Central e no Cáucaso. A atividade foi descoberta por investigadores da Check Point Research e atingiu setores como a energia, a defesa, o governo e a aviação. Os ataques afetaram organizações em países como o Cazaquistão, Uzbequistão, Arménia, Azerbaijão, Geórgia e Turquia.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+   "points": [
+    "O grupo Caspian Raven conduziu uma operação de ciberespionagem.",
+    "A campanha visou 36 entidades ligadas a setores críticos e governamentais.",
+    "Os alvos localizam-se na Ásia Central, no Cáucaso e na Turquia.",
+    "A investigação foi divulgada por peritos da Check Point Research."
+   ],
+   "title_original": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como grupos apoiados por estados utilizam ataques direcionados para espionar setores estratégicos e governamentais.",
+   "todo": "Adote medidas robustas de deteção de intrusão e reforce a monitorização de acessos em setores críticos."
   },
   {
    "id": "c8f003c65075f6a5",

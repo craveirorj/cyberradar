@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:43:43.345004+00:00",
+ "updated": "2026-12-09T21:04:36.003321+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -309,12 +309,48 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 106,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 108,
+  "unenriched": 2,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "c85185f570363ad8",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "published": "2026-12-09T20:57:15+00:00",
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]"
+  },
+  {
+   "id": "fbf7a79a77706a38",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "published": "2026-12-09T20:52:52+00:00",
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "summary": "Thanks, AI",
+   "image": "https://image.theregister.com/?imageId=5299596&width=800",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrast"
+  },
   {
    "id": "299fcd4172977bb7",
    "source": "DataBreaches.net",
@@ -11650,51 +11686,6 @@
    "enriched": true,
    "why": "Permite que atacantes comprometam fluxos de integração contínua e roubem credenciais críticas de desenvolvimento quase imediatamente após a divulgação de falhas.",
    "todo": "Atualize imediatamente os servidores TeamCity para as versões corrigidas ou instale o plugin de segurança disponibilizado pela JetBrains."
-  },
-  {
-   "id": "bad1ff8f8e4f5561",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-   "published": "2026-12-04T21:00:00+00:00",
-   "title": "American Bar Association: ‘Atividade maliciosa impulsionada por IA’ mantém site em baixo há 10 dias",
-   "summary": "O site da American Bar Association (ABA) encontra-se indisponível desde o dia 24 de novembro. A organização atribui a falha a um elevado volume de atividade maliciosa potenciada por inteligência artificial. Até ao momento, não existe uma previsão para o restabelecimento dos serviços online.",
-   "image": "https://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg",
-   "points": [
-    "Site da ABA offline há 10 dias",
-    "Ataque de grande escala com IA",
-    "Sem previsão de recuperação"
-   ],
-   "title_original": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como ataques automatizados por IA podem paralisar infraestruturas digitais de grandes organizações por períodos prolongados.",
-   "todo": "Implementar soluções de proteção contra bots e monitorização de tráfego baseada em comportamento para mitigar ataques de negação de serviço."
-  },
-  {
-   "id": "cf2ac6fb9b9bd0c9",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-04T20:53:27+00:00",
-   "title": "CISA adiciona falha no Acronis Backup ao catálogo de vulnerabilidades exploradas",
-   "summary": "A CISA adicionou a vulnerabilidade CVE-2026-87887, que afeta os plugins do Acronis Backup para cPanel/WHM e Plesk, ao seu catálogo de vulnerabilidades conhecidas. Esta falha de autorização permite a exposição de dados sensíveis e já está a ser explorada em ataques direcionados. Recomenda-se a aplicação imediata de correções ou a reversão para versões seguras.",
-   "image": null,
-   "points": [
-    "CVE-2026-87887 no catálogo da CISA",
-    "Afeta plugins Acronis Backup",
-    "Exploração ativa em ataques direcionados",
-    "Risco de exposição de dados"
-   ],
-   "title_original": "U.S. CISA adds Acronis Backup flaw to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração ativa desta falha exige ação imediata dos administradores para evitar a fuga de informações críticas.",
-   "todo": "Atualizar os plugins para as versões corrigidas ou aplicar o hotfix recomendado; inspecionar planos de backup por comandos suspeitos."
   }
  ]
 }

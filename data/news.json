@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:24:11.176255+00:00",
+ "updated": "2026-12-09T09:44:00.747613+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -229,12 +229,12 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -283,8 +283,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -304,12 +304,12 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
+   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
+  "done": 2,
   "pending": 111,
   "unenriched": 0,
   "errors": []
@@ -337,6 +337,51 @@
    "enriched": true,
    "why": "Estas falhas permitem que atacantes comprometam servidores web expostos à internet e acedam a dados sensíveis.",
    "todo": "Instale imediatamente as atualizações de segurança fornecidas pela Microsoft e rotacione chaves de máquinas e segredos expostos."
+  },
+  {
+   "id": "b7d3c0a11454c9af",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+   "published": "2026-12-09T09:36:58+00:00",
+   "title": "NIST atualiza orientações de privacidade sobre como a IA pode deduzir detalhes sensíveis que nunca partilhou",
+   "summary": "O Instituto Nacional de Padrões e Tecnologia dos EUA lançou a versão 1.1 da sua Estrutura de Privacidade. Esta atualização inclui orientações sobre a capacidade dos sistemas de IA exporem dados sensíveis ou introduzirem vieses em decisões. A ferramenta voluntária foi desenhada para ser utilizada em conjunto com a Estrutura de Cibersegurança 2.0 do NIST. O objetivo é ajudar as organizações a acompanharem todo o ciclo de vida dos dados, desde a recolha até à eliminação.",
+   "image": null,
+   "points": [
+    "O NIST publicou a versão 1.1 da Estrutura de Privacidade.",
+    "A atualização foca-se em riscos de IA, como inferência de dados sensíveis e vieses.",
+    "A estrutura voluntária integra-se agora com a Estrutura de Cibersegurança 2.0.",
+    "Ajuda as organizações a monitorizar os dados desde a recolha até à eliminação."
+   ],
+   "title_original": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda as organizações a mitigar os riscos de privacidade e vieses introduzidos pela inteligência artificial nos seus processos.",
+   "todo": "Adote as diretrizes da nova estrutura do NIST para auditar o tratamento de dados e o uso de inteligência artificial na sua organização."
+  },
+  {
+   "id": "84bc48bc4b6beb2e",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
+   "published": "2026-12-09T09:35:00+00:00",
+   "title": "Governo britânico revela Plano de Ação Cibernética Nacional com apelo urgente à ação",
+   "summary": "O governo do Reino Unido apresentou o seu Plano de Ação Cibernética Nacional. A iniciativa inclui medidas severas, como a proibição do pagamento de resgates em casos de ransomware. Além disso, o plano contempla reformas legislativas fundamentais para reforçar a segurança digital do país. Com estas ações, as autoridades pretendem combater de forma mais eficaz as ameaças cibernéticas atuais.",
+   "image": null,
+   "points": [
+    "O governo do Reino Unido revelou o Plano de Ação Cibernética Nacional.",
+    "A medida principal inclui a proibição do pagamento de resgates por ransomware.",
+    "O plano introduz reformas legislativas no setor da segurança."
+   ],
+   "title_original": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra uma abordagem governamental mais rigorosa contra o cibercrime e os ataques de ransomware.",
+   "todo": "Implemente cópias de segurança regulares e atualizadas para evitar a dependência de resgates em ataques de ransomware."
   },
   {
    "id": "ee4180b5a24eff36",
@@ -11024,50 +11069,6 @@
    "translated": true,
    "enriched": true,
    "why": "Importa porque demonstra o endurecimento regulatório europeu contra plataformas que não travam anúncios fraudulentos.",
-   "todo": ""
-  },
-  {
-   "id": "2e80ec5e578236f9",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
-   "published": "2026-12-04T09:35:54+00:00",
-   "title": "DoorDash sofre violação de dados através de ferramentas de IA",
-   "summary": "A DoorDash foi vítima de um ataque cibernético em que agentes não autorizados utilizaram ferramentas automáticas de inteligência artificial para aceder aos sistemas da empresa. Durante o incidente, os atacantes conseguiram aceder a informações de utilizadores da plataforma de entregas. A descoberta ocorreu após a empresa identificar a atividade maliciosa nos seus sistemas em novembro. Este impacto afeta a maior empresa de entregas de comida dos Estados Unidos e as suas operações globais.",
-   "image": null,
-   "points": [
-    "Atacantes usaram ferramentas de IA para aceder aos sistemas da DoorDash.",
-    "Informações de utilizadores foram acedidas durante o incidente detetado em novembro.",
-    "A DoorDash opera em mais de 40 países e detém serviços como Wolt e Deliveroo."
-   ],
-   "title_original": "DoorDash breached by attackers using AI, user data accessed",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como ferramentas de inteligência artificial estão a ser usadas por atacantes para burlar defesas de grandes plataformas.",
-   "todo": "Monitorize regularmente os acessos aos sistemas e adote autenticação multifator rigorosa para mitigar intrusões automatizadas."
-  },
-  {
-   "id": "547855b77392f6e5",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/dona-do-facebook-e-instagram-enfrenta-acao-judicial-de-2983-milhoes-de-euros-em-portugal/",
-   "published": "2026-12-04T09:30:00+00:00",
-   "title": "Dona do Facebook e Instagram enfrenta ação judicial de 298,3 milhões de euros em Portugal",
-   "summary": "A Plataforma de Media Privados avançou com uma ação judicial contra a Meta, exigindo uma indemnização de 298,3 milhões de euros mais juros. A coligação de media acusa a gigante tecnológica de tratamento ilícito de dados pessoais, concorrência desleal e abuso de posição dominante. Esta tomada de posição jurídica foi anunciada publicamente esta quinta-feira através de um comunicado oficial. O litígio coloca em causa práticas comerciais e de dados da empresa em território nacional.",
-   "image": null,
-   "points": [
-    "A Plataforma de Media Privados exige 298,3 milhões de euros à Meta.",
-    "A ação judicial baseia-se em dados, concorrência desleal e abuso de posição.",
-    "O anúncio do processo foi feito publicamente em comunicado."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque reflete um contencioso financeiro e legal de grande escala contra práticas de uma grande tecnológica em Portugal.",
    "todo": ""
   }
  ]

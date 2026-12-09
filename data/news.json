@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:44:35.091891+00:00",
+ "updated": "2026-12-09T16:05:35.813108+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
@@ -310,13 +310,82 @@
  "translation": {
   "provider": "gemini",
   "done": 0,
-  "pending": 120,
-  "unenriched": 11,
+  "pending": 123,
+  "unenriched": 15,
   "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "e85062463c761336",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+   "published": "2026-12-09T16:00:36+00:00",
+   "title": "AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Number: AL26-030 Date: December 9, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigation advice to recipients. The Canadian Centre for Cyber Security (\"Cyber Centre\") is also available to provide additional assistance regarding the content of this Alert to recipients as requested. Details The Canadian Centre for Cyber Security (Cyber Centre) is aware of a critical vulnerability affecting Microsoft .NET Framework and ASP.NET applications hosted on Internet Information Services (IIS) Footnote 1 . In response to the Microsoft advisory Footnote 1 , the Cyber Centre released an advisory on December 8, 2026 Footnote 2 . Tracked as CVE-2026-142748 Footnote 3 and known as \"NemesIIS\" Footnote 4 Footnote 5 , this vulnerability is classified as improper control of code generation (CWE-94) Footnote 6 . It affects the dynamic compilation process in ASP.NET on .NET Framework. An unauthenticated remote attacker could exploit vulnerability by sending a specially crafted HTTP request to an affected application. Successful exploitation could allow arbitrary code execution with the privileges of the affected application. The vulnerability affects classic ASP.NET applications running on vulnerable .NET Framework versions, including applications hosted on IIS. The vulnerability is particularly concerning for internet-facing servers running affected ASP.NET applications. Microsoft has released security updates addressing this vulnerability. Organizations should identify affected systems and apply applicable vendor updates as soon as possible. ASP.NET Core is not affected. The Cyber Centre is aware of o"
+  },
+  {
+   "id": "f01a5e87b44a59ee",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+   "published": "2026-12-09T16:00:00+00:00",
+   "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+   "summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers"
+  },
+  {
+   "id": "81dfed710ef942cc",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "published": "2026-12-09T15:52:58+00:00",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]"
+  },
+  {
+   "id": "39a3bbac228d4b94",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "published": "2026-12-09T15:41:45+00:00",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale",
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
+  },
   {
    "id": "f968ecd8c70f6289",
    "source": "SANS ISC",
@@ -11367,73 +11436,6 @@
    "enriched": true,
    "why": "Revela o avanço de ferramentas de backdoor altamente versáteis direcionadas a alvos estatais e empresariais.",
    "todo": "Monitorize redes à procura de tráfego anómalo e analise indicadores de compromisso associados a ameaças avançadas."
-  },
-  {
-   "id": "e97c56b5593ab9c2",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-   "published": "2026-12-04T15:52:15+00:00",
-   "title": "Gangue de extorsão envia e-mails a pacientes da LifeStance com links para dados vazados",
-   "summary": "Um grupo de extorsão autodenominado Redwire enviou e-mails diretamente a alguns pacientes da LifeStance Health com links para descarregar dados roubados. A empresa confirmou que ocorreu uma violação de segurança num fornecedor terceiro, que continha dados de cerca de 2,1 milhões de pacientes. Os registos comprometidos incluem contactos e, em alguns casos, datas de consultas e nomes de prestadores de serviços. A LifeStance continua a investigar o incidente para apurar o número exato de pessoas afetadas.",
-   "image": null,
-   "points": [
-    "O grupo Redwire enviou e-mails de extorsão a pacientes da LifeStance.",
-    "Cerca de 2,1 milhões de registos de pacientes foram roubados através de um fornecedor.",
-    "O incidente expôs contactos, datas de consultas e nomes de médicos.",
-    "A LifeStance confirmou o acesso não autorizado e mantém a investigação em curso."
-   ],
-   "title_original": "Extortion gang emails LifeStance patients a link to leaked data",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como um ataque a um fornecedor terceiro pode expor diretamente dados sensíveis de clientes ou pacientes.",
-   "todo": "Nunca responda a e-mails de extorsão, não clique em links suspeitos nem descarregue ficheiros associados."
-  },
-  {
-   "id": "a7370d096dcb37dd",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
-   "published": "2026-12-04T15:45:17+00:00",
-   "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
-   "summary": "A Woolworths confirmou uma violação numa base de dados que continha cerca de 14 milhões de registos de clientes e membros australianos. O incidente afetou dados sensíveis cuja extensão total ainda está a ser avaliada pelas autoridades competentes. Esta falha expôs um volume massivo de informação pessoal, aumentando os riscos para os consumidores afetados.",
-   "image": null,
-   "points": [
-    "A Woolworths confirmou o acesso não autorizado a uma base de dados.",
-    "Foram expostos cerca de 14 milhões de registos de clientes australianos.",
-    "A empresa ainda se encontra a avaliar a dimensão total do impacto."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a exposição de milhões de registos de clientes aumenta drasticamente o risco de fraudes e roubo de identidade.",
-   "todo": ""
-  },
-  {
-   "id": "b74f09ff421f9d91",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
-   "published": "2026-12-04T15:42:18+00:00",
-   "title": "DoorDash uncovered cyberattack in November that employed automated AI tools",
-   "summary": "A plataforma de entregas DoorDash detetou um ciberataque em novembro que recorreu a ferramentas de inteligência artificial automatizadas. A empresa confirmou que os dados de cartões de pagamento e as palavras-passe dos utilizadores não foram afetados. Foram implementadas medidas adicionais para proteger e endurecer a infraestrutura tecnológica da empresa.",
-   "image": "https://imgproxy.divecdn.com/PtUoyejnuKnKZanWAfLqL0Yu6m-pv8hL63Suq4eZ5Ck/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUzNDU4OTU0LmpwZw==.webp",
-   "points": [
-    "DoorDash detetou um ciberataque em novembro baseado em IA.",
-    "Palavras-passe e dados de cartões de pagamento mantiveram-se seguros.",
-    "A empresa adotou medidas adicionais para endurecer os sistemas."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Ilustra a resposta e o reforço de sistemas por parte de uma grande plataforma após um ataque automatizado.",
-   "todo": "Reveja regularmente os acessos aos sistemas e reforce as defesas contra automações maliciosas."
   }
  ]
 }

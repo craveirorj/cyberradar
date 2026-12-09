@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:44:19.788007+00:00",
+ "updated": "2026-12-09T19:04:07.268852+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 105,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "b47f37d51cb0c8ee",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247",
+   "published": "2026-12-09T18:51:24+00:00",
+   "title": "Aviso de segurança Erlang (AV26-1247)",
+   "summary": "Foi detetada uma vulnerabilidade que afeta múltiplas versões do produto OTP da Erlang. O alerta foi emitido a 9 de dezembro de 2026. Os administradores e utilizadores devem consultar a informação oficial disponível online. O impacto prende-se com a exposição a falhas de segurança nestas versões.",
+   "image": null,
+   "points": [
+    "Afeta múltiplas versões do produto OTP da Erlang.",
+    "Alerta publicado a 9 de dezembro de 2026.",
+    "Recomenda-se a consulta do link oficial e aplicação de atualizações."
+   ],
+   "title_original": "Erlang security advisory (AV26-1247)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa para garantir que os sistemas baseados em Erlang não ficam expostos a falhas conhecidas.",
+   "todo": "Consulte o link oficial do advisória e aplique as atualizações necessárias assim que estiverem disponíveis."
+  },
+  {
+   "id": "af2d3323af3dd23d",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246",
+   "published": "2026-12-09T18:45:00+00:00",
+   "title": "Aviso de segurança Google (AV26-1246)",
+   "summary": "O navegador Google Chrome para Desktop foi afetado por vulnerabilidades de segurança nas versões anteriores à 159.0.8154.58/59 no Windows e Mac, e anterior à 159.0.8154.58 no Linux. A falha foi reportada num aviso emitido a 9 de dezembro de 2026. Esta situação deixa os utilizadores vulneráveis caso não atualizem o software.",
+   "image": null,
+   "points": [
+    "Afeta o Google Chrome para Desktop em Windows, Mac e Linux.",
+    "Vulnerabilidade presente em versões anteriores à 159.0.8154.58/59.",
+    "Divulgado num aviso de segurança a 9 de dezembro de 2026."
+   ],
+   "title_original": "Google security advisory (AV26-1246)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o navegador web é uma ferramenta de uso diário e ponto comum de entrada para ameaças.",
+   "todo": "Atualize o Google Chrome para a versão mais recente para mitigar os riscos associados."
+  },
   {
    "id": "813af4f6ea5e970f",
    "source": "Cyber Centre Canadá",
@@ -11564,119 +11608,6 @@
    "enriched": true,
    "why": "Permite que atacantes comprometam fluxos de desenvolvimento e controlem agentes de compilação.",
    "todo": "Atualize o JetBrains TeamCity para a versão mais recente disponibilizada pelo fornecedor para corrigir a falha."
-  },
-  {
-   "id": "3aeacfa9a82191ed",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224",
-   "published": "2026-12-04T19:00:46+00:00",
-   "title": "Aviso de segurança da JetBrains (AV26-1224) – Atualização 1",
-   "summary": "A JetBrains emitiu um aviso de segurança para alertar sobre uma vulnerabilidade crítica que afeta várias versões anteriores do TeamCity. Relatórios de fontes abertas indicam que a falha, registada como CVE-2026-136858, já está a ser ativamente explorada por atacantes. A empresa e os centros de cibersegurança recomendam a consulta imediata dos avisos oficiais e a aplicação das correções necessárias. A vulnerabilidade coloca em risco os sistemas que utilizam as versões vulneráveis do software.",
-   "image": null,
-   "points": [
-    "O produto TeamCity da JetBrains foi afetado por uma vulnerabilidade de segurança.",
-    "A falha com o identificador CVE-2026-136858 está a ser explorada ativamente.",
-    "O Centro de Cibersegurança aconselha a revisão dos avisos e a aplicação de atualizações."
-   ],
-   "title_original": "JetBrains security advisory (AV26-1224) – Update 1",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque explorações ativas em servidores de integração contínua como o TeamCity podem conceder aos atacantes acesso privilegiado a infraestruturas empresariais inteiras.",
-   "todo": "Consulte os avisos oficiais da JetBrains e aplique imediatamente as atualizações de segurança disponíveis para o TeamCity."
-  },
-  {
-   "id": "5525fc2c121b506c",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/empresa-lanca-modelo-de-ia-capaz-de-simular-colisoes-automobilisticas-em-segundos/",
-   "published": "2026-12-04T19:00:00+00:00",
-   "title": "Crashtral: empresa lança modelo de IA capaz de simular colisões automobilísticas em segundos",
-   "summary": "A Mistral AI apresentou o \"Crashtral\", um modelo de inteligência artificial desenhado para prever a trajetória de veículos em colisões num espaço de segundos. A tecnologia, já testada pela Stellantis, reduz drasticamente o tempo necessário para testes virtuais que antes demoravam um dia inteiro. O sistema utiliza mais de mil milhões de parâmetros para calcular deformações e forças de impacto com elevada precisão.",
-   "image": "https://www.estadao.com.br/resizer/v2/7HGCB4WCA5HWNDUMGLLWHKWOGE.jpg?quality=80&auth=c62c86ab8843ee8b31a86132c65b6ca5389adee51bcd071b3a06ac69ad07620f&width=1150",
-   "points": [
-    "Quem: Mistral AI e a fabricante Stellantis.",
-    "O quê: Lançamento do modelo de IA Crashtral para simular acidentes.",
-    "Como: Utiliza mais de 1,5 mil milhões de parâmetros baseados em física e dados de testes anteriores.",
-    "Impacto: Reduz o tempo de simulações de colisões de 24 horas para segundos com precisão milimétrica."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Acelera significativamente os testes de segurança automóvel através de simulações físicas avançadas por IA.",
-   "todo": ""
-  },
-  {
-   "id": "a6a8896269f952a5",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-   "published": "2026-12-04T18:59:17+00:00",
-   "title": "Como os modelos de fronteira mudam tudo e nada na cibersegurança",
-   "summary": "O avanço da inteligência artificial traz novos paradoxos para a área da cibersegurança, alterando a forma como o setor opera. Apesar destas profundas transformações tecnológicas, os princípios fundamentais da segurança digital mantêm-se inalterados. Esta dualidade afeta tanto grandes organizações como pequenas empresas que procuram adaptar-se aos novos tempos. O impacto reflete-se na necessidade de equilibrar a inovação com a manutenção das defesas tradicionais.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "A evolução da inteligência artificial transforma o panorama da cibersegurança.",
-    "Os fundamentos essenciais da segurança mantêm-se válidos perante a mudança.",
-    "As organizações enfrentam novos paradoxos tecnológicos na defesa digital."
-   ],
-   "title_original": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que, apesar da evolução da inteligência artificial, as bases tradicionais de segurança continuam a ser indispensáveis.",
-   "todo": "Mantenha as práticas fundamentais de cibersegurança atualizadas enquanto avalia a integração de novas ferramentas de inteligência artificial."
-  },
-  {
-   "id": "55f5203a831edeea",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
-   "published": "2026-12-04T18:53:29+00:00",
-   "title": "Comissário de Privacidade do Canadá obtém compromisso da Meta para melhorar recuperação de contas",
-   "summary": "Na sequência de uma investigação liderada pelo Comissário de Privacidade do Canadá, Philippe Dufresne, a Meta Platforms assinou um acordo de conformidade. A empresa comprometeu-se a otimizar os seus processos de suporte para ajudar os utilizadores canadianos a recuperarem contas que foram pirateadas ou desativadas. Esta medida visa responder de forma mais eficaz às preocupações de segurança e privacidade dos cidadãos.",
-   "image": null,
-   "points": [
-    "Quem: Comissário de Privacidade do Canadá e a Meta Platforms.",
-    "O quê: Assinatura de uma carta de conformidade para melhorar a recuperação de contas.",
-    "Como: Através de compromissos formais assumidos num processo de investigação oficial.",
-    "Impacto: Facilitação do processo para utilizadores afetados por acessos indevidos ou contas bloqueadas."
-   ],
-   "title_original": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
-   "category": "Regulação",
-   "translated": true,
-   "enriched": true,
-   "why": "Garante maior apoio e transparência aos utilizadores afetados por roubo ou desativação de contas nas plataformas da Meta.",
-   "todo": "Ative a autenticação multifator (MFA) nas suas redes sociais para prevenir acessos não autorizados."
-  },
-  {
-   "id": "307f1a9df9aa2565",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
-   "published": "2026-12-04T18:49:18+00:00",
-   "title": "Como Implementar uma API de Fax em Saúde Sem Expor Linhas Legadas",
-   "summary": "A publicação aborda métodos para implementar uma API de fax na área da saúde sem deixar expostas as linhas legadas de fax. Explica como assegurar as ligações aos registos eletrónicos de saúde e aos mecanismos de retorno de chamada. São também dadas orientações sobre como planear uma transição gradual e segura do serviço. O objetivo é mitigar riscos operacionais e de segurança durante a modernização destas infraestruturas críticas.",
-   "image": null,
-   "points": [
-    "Quem: Organizações de saúde e equipas técnicas.",
-    "O quê: Implementar uma API de fax sem expor linhas legadas.",
-    "Como: Proteger ligações EHR e planear um corte gradual.",
-    "Impacto: Modernização segura de sistemas de comunicação legados."
-   ],
-   "title_original": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege sistemas de saúde contra exposições de dados ao modernizar tecnologias de comunicação legadas.",
-   "todo": "Planear transições graduais e garantir a segurança das ligações e retornos de chamada em sistemas de saúde."
   }
  ]
 }

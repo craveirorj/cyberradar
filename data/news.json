@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:04:12.803430+00:00",
+ "updated": "2026-12-09T20:23:52.687159+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,12 +99,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 2,
   "pending": 107,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "ec4d3306f132410f",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "published": "2026-12-09T20:11:08+00:00",
+   "title": "Ataques ClickFix instalam agente OpenCode AI para roubar dados das vítimas",
+   "summary": "Uma campanha do tipo ClickFix está a visar utilizadores de criptomoedas através do abuso da aplicação legítima OpenCode. O ataque injeta instruções maliciosas em agentes de inteligência artificial através de scripts instalados em computadores Windows infetados. O objetivo principal desta investida é o roubo de dados sensíveis das vítimas.",
+   "image": null,
+   "points": [
+    "Campanha ClickFix visa utilizadores de criptomoedas em sistemas Windows.",
+    "Abuso da aplicação legítima OpenCode para entregar instruções maliciosas.",
+    "Scripts comprometem agentes de inteligência artificial.",
+    "O principal impacto é o roubo de dados pessoais e sensíveis."
+   ],
+   "title_original": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como ferramentas legítimas de IA e aplicações comuns podem ser manipuladas para espionagem e roubo de dados.",
+   "todo": "Evite interagir com pop-ups suspeitos de correção de erros ('ClickFix') e mantenha o software e os sistemas de segurança atualizados."
+  },
+  {
+   "id": "3805b037d8bbfb8c",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+   "published": "2026-12-09T20:00:00+00:00",
+   "title": "Congresso corre para agir sobre a extensão da lei CISA 2015, provisões cibernéticas de defesa e poderes de vigilância",
+   "summary": "O Congresso norte-americano enfrenta prazos apertados na sua sessão atual para debater prioridades cruciais de cibersegurança e defesa. As discussões centram-se na extensão da lei de partilha de dados de ameaças cibernéticas CISA 2015, cuja validade expira brevemente, e na renovação de poderes de vigilância. A Câmara e o Senado divergem quanto aos métodos legislativos, utilizando propostas orçamentais e versões concorrentes da Lei de Autorização de Defesa Nacional (NDAA).",
+   "image": null,
+   "points": [
+    "Congresso debate a extensão urgente da lei CISA 2015.",
+    "Câmara e Senado apresentam abordagens legislativas diferentes através de resoluções e da NDAA.",
+    "A lei CISA 2015 protege empresas que partilham dados de ameaças contra processos judiciais.",
+    "O impasse legislativo coincide com o risco de paralisação do governo."
+   ],
+   "title_original": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a caducidade da lei CISA 2015 pode enfraquecer a partilha essencial de informações sobre ameaças cibernéticas entre o governo e as empresas.",
+   "todo": ""
+  },
   {
    "id": "71c51444667fa767",
    "source": "The Record",
@@ -11650,52 +11696,6 @@
    "enriched": true,
    "why": "Importa porque estas falhas deixam maquinaria industrial crítica vulnerável a ataques difíceis de mitigar rapidamente.",
    "todo": "Inventarie os PLCs afetados e consulte os fabricantes para planear a aplicação de atualizações e mitigações."
-  },
-  {
-   "id": "3a60597f214b974a",
-   "source": "Ars Technica Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-   "published": "2026-12-04T20:09:20+00:00",
-   "title": "Chrome will stop trusting popular HTTPS certificates in March",
-   "summary": "A Google anunciou que o navegador Chrome vai deixar de confiar em chaves de Autoridade de Certificação que utilizam o padrão ECDSA P-256 a 15 de março de 2027. Os sites que continuarem a usar estes certificados HTTPS exibirão um aviso de página inteira a alertar os utilizadores para os riscos. A medida afeta uma percentagem significativa dos certificados TLS emitidos recentemente, exigindo uma transição urgente por parte dos emissores e operadores de sites. A empresa recomenda a adoção de chaves compatíveis com o sistema CNSA 1.0 e o uso de configurações híbridas.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
-   "points": [
-    "O quê: O Chrome deixará de confiar em certificados HTTPS baseados em ECDSA P-256.",
-    "Quando: A alteração entra em vigor a 15 de março de 2027.",
-    "Impacto: Sites afetados mostrarão avisos de segurança de página inteira aos utilizadores.",
-    "Ação: Emissores e operadores devem atualizar as chaves para padrões recomendados como CNSA 1.0."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Protege o tráfego web contra futuras ameaças ao eliminar padrões de certificados que deixarão de ser considerados seguros pelo principal navegador.",
-   "todo": "Verifique com o seu fornecedor de certificados se os seus sites utilizam chaves ECDSA P-256 e planeie a transição atempadamente para padrões recomendados."
-  },
-  {
-   "id": "17d9c02171bd1ced",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-   "published": "2026-12-04T20:01:48.644369+00:00",
-   "title": "Na AWS re:Invent, a CrowdStrike liga a construção à execução para proteger a IA na cloud",
-   "summary": "A CrowdStrike apresentou na conferência AWS re:Invent novas soluções para ligar a fase de desenvolvimento à execução em tempo real na nuvem. O objetivo é garantir a segurança das cargas de trabalho de Inteligência Artificial que correm nestes ambientes. Esta abordagem visa proteger a infraestrutura crítica utilizada pelas organizações para alojar aplicações de IA. Com o aumento da adoção destas tecnologias, a empresa procura mitigar riscos operacionais e de cibersegurança.",
-   "image": null,
-   "points": [
-    "A CrowdStrike anunciou novas ferramentas na AWS re:Invent.",
-    "O foco é proteger a segurança da nuvem onde corre a IA.",
-    "A solução liga a fase de construção à execução em tempo real.",
-    "O impacto visa reduzir riscos em ambientes de IA na cloud."
-   ],
-   "title_original": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa para assegurar que as infraestruturas de IA na nuvem estão protegidas contra ameaças emergentes.",
-   "todo": "Reveja a postura de segurança e as permissões dos ambientes de cloud onde executa cargas de trabalho de inteligência artificial."
   }
  ]
 }

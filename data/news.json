@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:23:45.879966+00:00",
+ "updated": "2026-12-09T21:43:30.302339+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 106,
+  "done": 2,
+  "pending": 107,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "06df7ce7ac790ff3",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "published": "2026-12-09T21:14:07+00:00",
+   "title": "Fortra Confirma que Interrupção do Cobalt Strike Foi um Ciberataque",
+   "summary": "A Fortra confirmou que um incidente recente, que obrigou à revogação de todas as licenças do Cobalt Strike e à desativação do servidor de descarregamento, resultou de um ciberataque. A empresa revelou que a ocorrência incluiu uma componente assistida por inteligência artificial. Esta perturbação afetou diretamente a infraestrutura associada à ferramenta. No entanto, não foram divulgados mais detalhes específicos sobre os autores ou a extensão total dos danos.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "A Fortra sofreu um ciberataque na sua infraestrutura.",
+    "O incidente envolveu uma componente com recurso a inteligência artificial.",
+    "A empresa revogou todas as licenças do Cobalt Strike.",
+    "O servidor de descarregamento da ferramenta foi colocado offline."
+   ],
+   "title_original": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os atacantes recorrem a tecnologias avançadas, como a inteligência artificial, para perturbar ferramentas e cadeias de fornecimento de segurança.",
+   "todo": "Monitore os sistemas quanto a atividades anómalas e mantenha-se atento a comunicados oficiais de fornecedores de software sobre incidentes de segurança."
+  },
   {
    "id": "29ae645734ee103d",
    "source": "CyberScoop",
@@ -354,9 +377,9 @@
     "A violação de segurança resultou na pirataria de servidores pertencentes a clientes.",
     "A estabilidade operacional da empresa ficou comprometida na sequência da intrusão."
    ],
-   "title_original": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como a falha num fornecedor de infraestruturas em nuvem pode comprometer diretamente os servidores e os dados dos seus clientes.",
    "todo": "Verifique o estado dos seus servidores alojados em fornecedores terceiros e reforce a monitorização de acessos e a autenticação nos sistemas geridos na nuvem."
@@ -428,6 +451,29 @@
    "enriched": true,
    "why": "Importa porque demonstra como ferramentas legítimas de IA e aplicações comuns podem ser manipuladas para espionagem e roubo de dados.",
    "todo": "Evite interagir com pop-ups suspeitos de correção de erros ('ClickFix') e mantenha o software e os sistemas de segurança atualizados."
+  },
+  {
+   "id": "e0704e3bd13be13c",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+   "published": "2026-12-09T20:08:01+00:00",
+   "title": "Quando o Web Shell Nunca Aterra: Deteção de NemesIIS e iis2bleed",
+   "summary": "Foram detalhadas duas vulnerabilidades graves que afetam servidores IIS da Microsoft, identificadas como CVE-2026-142748 (NemesIIS) e CVE-2026-145705 (iis2bleed). O NemesIIS permite execução remota de código sem autenticação através da compilação em runtime do ASP.NET. Por sua vez, o iis2bleed possibilita a leitura de memória e a recuperação de ficheiros confidenciais como o web.config. Ambas as falhas destacam-se por não criarem processos filho tradicionais, dificultando a deteção por regras convencionais de endpoints.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt66d32cb4d3dc2db9/6b19b568ff2b88e74e2f34ef/image3.png",
+   "points": [
+    "O NemesIIS (CVE-2026-142748) executa código sem autenticação no w3wp.exe.",
+    "O iis2bleed (CVE-2026-145705) causa divulgação de memória através do HTTP.sys.",
+    "A Microsoft corrigiu ambas as falhas em dezembro de 2026.",
+    "As explorações não geram processos filho, escapando a muitas regras de endpoints."
+   ],
+   "title_original": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas permitem ataques críticos em servidores web sem deixar os indicadores tradicionais de processos secundários, exigindo análise de logs.",
+   "todo": "Aplique imediatamente as atualizações de segurança de dezembro de 2026 da Microsoft para o .NET Framework e Windows, e configure o registo avançado no IIS."
   },
   {
    "id": "3805b037d8bbfb8c",
@@ -11696,29 +11742,6 @@
    "enriched": true,
    "why": "Compromete registos de saúde altamente confidenciais de milhões de pacientes a nível global.",
    "todo": "Atualize imediatamente o OpenEMR para as versões corrigidas e aplique patches de segurança de forma célere."
-  },
-  {
-   "id": "9bf735f4a854324e",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
-   "published": "2026-12-04T21:38:13+00:00",
-   "title": "Falha no JetBrains TeamCity explorada ativamente para roubar credenciais de programadores",
-   "summary": "Uma falha crítica de contorno de autenticação no servidor JetBrains TeamCity está a ser ativamente explorada por atacantes para intercetar credenciais de desenvolvimento e tokens de acesso. A vulnerabilidade, rastreada como CVE-2026-136858, permite que atacantes não autenticados finjam ser agentes de compilação autorizados. Isto possibilita o roubo de segredos enviados aos agentes, a falsificação de resultados de compilação e a publicação de artefactos adulterados. A empresa de segurança watchTowr detetou tentativas de exploração menos de um dia após a publicação das correções pela JetBrains. O problema afeta todas as versões locais do TeamCity.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4203872-0-76252800-1785494803-shutterstock_2580529625.jpg?quality=50&strip=all",
-   "points": [
-    "Alvo: Servidores JetBrains TeamCity locais.",
-    "O quê: Exploração ativa da falha CVE-2026-136858.",
-    "Como: Atacantes fazem-se passar por agentes de compilação para roubar credenciais.",
-    "Impacto: Roubo de dados sensíveis e manipulação de artefactos de software."
-   ],
-   "title_original": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes comprometam fluxos de integração contínua e roubem credenciais críticas de desenvolvimento quase imediatamente após a divulgação de falhas.",
-   "todo": "Atualize imediatamente os servidores TeamCity para as versões corrigidas ou instale o plugin de segurança disponibilizado pela JetBrains."
   }
  ]
 }

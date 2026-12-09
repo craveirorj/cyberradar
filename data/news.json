@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:06:20.171987+00:00",
+ "updated": "2026-12-09T18:23:58.733003+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Threat Intelligence",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,14 +309,34 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 106,
-  "unenriched": 4,
-  "errors": [
-   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  ]
+  "done": 5,
+  "pending": 103,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "f3923ece83c85e9f",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33594",
+   "published": "2026-12-09T18:12:08+00:00",
+   "title": "Caça a Ameaças com a API GraphQL Analytics da Cloudflare",
+   "summary": "A Cloudflare demonstrou como utilizar a sua API GraphQL Analytics para detetar ameaças específicas, como ataques do tipo NemesIIS, em redes protegidas pelo Web Application Firewall. A ferramenta permite aos utilizadores analisar dados de tráfego e identificar comportamentos maliciosos direcionados aos seus sistemas. Com esta abordagem, as empresas conseguem detetar sinais de intrusão mais rapidamente.",
+   "image": null,
+   "points": [
+    "Utilização da API GraphQL Analytics da Cloudflare para caça a ameaças.",
+    "Foco na deteção de ataques específicos como o NemesIIS.",
+    "Análise de tráfego protegida por Web Application Firewall."
+   ],
+   "title_original": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite identificar e responder a ataques direcionados ocultos no tráfego web.",
+   "todo": "Monitorize regularmente os registos de tráfego do WAF e configure alertas para padrões anómalos."
+  },
   {
    "id": "10bfef493950e07c",
    "source": "The Register Security",
@@ -325,14 +345,20 @@
    "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
    "published": "2026-12-09T17:59:00+00:00",
    "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
-   "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+   "summary": "A plataforma de investimento Hargreaves Lansdown sofreu uma violação de dados que expôs informações pessoais e financeiras de clientes. Intrusos roubaram nomes, datas de nascimento, números de identificação fiscal e saldos de contas, embora a empresa garanta que o dinheiro e os investimentos estão seguros. A investigação indicou que o incidente foi contido, mas os dados comprometidos aumentam o risco de campanhas de phishing direcionadas. Como resposta, foram oferecidas ferramentas de monitorização de crédito aos afetados no Reino Unido.",
    "image": "https://image.theregister.com/?imageId=5315653&width=800",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Hargreaves Lansdown sofreu roubo de dados pessoais e financeiros de clientes.",
+    "Informações comprometidas incluem nomes, datas de nascimento e saldos de contas.",
+    "Dinheiro e investimentos dos clientes continuam seguros, segundo a empresa.",
+    "Clientes afetados receberam acesso gratuito a monitorização de crédito."
+   ],
+   "title_original": "Hargreaves Lansdown breach exposes investor details and holdings balances",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Hargreaves Lansdown has warned clients that intruders stole personal and financial information, but says their money and investments are safe. In a notification seen by The Register, the investment platform said it had investigated with support from cybersecurity specialists and the incident \"has been contained and resolved.\" \"We have found no evidence of any ongoing unauthorised access, have put in place further protections, and have notified the relevant authorities,\" the notification added. Hargreaves Lansdown has not disclosed how many clients were affected or how the intruders gained access. The stolen information included names, dates of birth, National Insurance numbers, contact details, and account information such as holdings balances, according to the email. Reports suggest the attack may have stemmed from miscreants targeting the company's AI chatbot, although the company has not confirmed this. Hargreaves Lansdown said it had found no evidence that intruders obtained bank account details, copies of identity documents, passwords, or Secure Numbers used for authentication. \"Client money and investments are safe,\" the email added. Hargreaves Lansdown advised those affected to remain vigilant to phishing attempts and to question messages claiming to come from the company, especially those that quote personal information which may have been stolen. Stolen personal details can make phishing messages more convincing by giving scammers information victims expect only the company to know. UK clients were offered free access to TransUnion's TrueIdentity credit and identity monitoring service. As of June 2026, Hargreaves Lansdown reported more than 2.2 million private investor clients on its books, managing £205 billion in assets. The Register contacted Hargreaves Lans"
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como incidentes em fornecedores financeiros expõem dados sensíveis utilizáveis em esquemas de engenharia social.",
+   "todo": "Desconfie sempre de contactos inesperados que utilizem dados pessoais precisos e ative a monitorização de crédito se aplicável."
   },
   {
    "id": "a9ac033d35a66425",
@@ -342,14 +368,19 @@
    "link": "https://hackread.com/php2shell-exposure-persists-vendors-panorays-data/",
    "published": "2026-12-09T17:44:34+00:00",
    "title": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
-   "summary": "New research reveals a persistent gap in third-party remediation despite a 58% decline in exposed vendors across enterprise supply chains.",
+   "summary": "Novas investigações revelam que a vulnerabilidade associada ao PHP2Shell continua presente em milhares de fornecedores da cadeia de abastecimento empresarial. Apesar de se ter registado uma diminuição global no número de fornecedores expostos, a remediação deste risco permanece insuficiente. Esta persistência deixa abertas brechas significativas que podem ser exploradas por atacantes para comprometer redes empresariais.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Investigação detetou exposição contínua à falha PHP2Shell em fornecedores.",
+    "Verificou-se uma descida global de fornecedores expostos nas cadeias de abastecimento.",
+    "A correção lenta de vulnerabilidades por terceiros continua a ser um problema."
+   ],
+   "title_original": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "New research reveals a persistent gap in third-party remediation despite a 58% decline in exposed vendors across enterprise supply chains."
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia que as falhas na cadeia de abastecimento continuam a representar riscos críticos para a segurança empresarial.",
+   "todo": "Audite regularmente a postura de segurança dos seus fornecedores e aplique correções urgentes em softwares expostos."
   },
   {
    "id": "98cf905f3ac6a818",
@@ -405,14 +436,19 @@
    "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
    "published": "2026-12-09T17:40:58+00:00",
    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-   "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window.",
+   "summary": "Os cibercriminosos estão a adotar inteligência artificial agêntica para atacar o setor da saúde a uma velocidade automatizada. Esta tecnologia permite aos atacantes acelerar a exploração de vulnerabilidades e comprometer dados de pacientes de forma mais eficiente. Como resultado, as organizações de saúde precisam de adaptar as suas defesas para acompanhar o ritmo destas novas ameaças automatizadas.",
    "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Myth-Busting_Category_1505x922-1.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Atacantes usam inteligência artificial agêntica contra o setor da saúde.",
+    "A tecnologia permite ataques automatizados a alta velocidade.",
+    "Necessidade de defender sistemas clínicos e proteger dados de pacientes."
+   ],
+   "title_original": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window."
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a evolução dos ataques automatizados potenciados por IA em setores críticos como a saúde.",
+   "todo": "Implemente defesas baseadas em IA para monitorizar redes e proteger dados clínicos em tempo real."
   },
   {
    "id": "ccc788a835788dd5",
@@ -445,14 +481,20 @@
    "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-anuncia-plano-para-reforcar-a-seguranca-contra-ataques-ciberneticos/",
    "published": "2026-12-09T17:30:00+00:00",
    "title": "Reino Unido anuncia plano para reforçar a segurança contra ataques cibernéticos",
-   "summary": "O ministro Dan Jarvis detalhou o Plano Nacional de Ação Cibernética do Reino Unido.",
+   "summary": "O governo do Reino Unido lançou o Plano Nacional de Ação Cibernética para proteger infraestruturas críticas, órgãos públicos e empresas contra ciberataques avançados. A iniciativa surge após incidentes atribuídos a grupos estrangeiros e inclui a proibição de pagamentos de resgates de ransomware por entidades públicas e serviços essenciais. Adicionalmente, as empresas de média e grande dimensão passam a ser obrigadas a reportar ataques e intenções de pagamento ao governo, com novas leis e punições mais severas.",
    "image": "https://www.estadao.com.br/resizer/v2/YE4RC6SI5FBRPDJIGTQUY67BWQ.jpg?quality=80&auth=b80728d3451cac63571a2966928d0e70a95395598a586dfe2bdaaea3e63eec0f&width=710",
-   "points": [],
+   "points": [
+    "Reino Unido lança novo plano para reforçar a segurança cibernética nacional.",
+    "Proibição do pagamento de resgates de ransomware em serviços públicos e essenciais.",
+    "Empresas médias e grandes obrigadas a reportar ataques e intenções de pagamento.",
+    "Atualização de leis de segurança e novas punições para ciberataques."
+   ],
    "title_original": null,
    "category": "Ataque/APT",
    "translated": false,
-   "enriched": false,
-   "raw": "O Reino Unido anunciou, nesta quarta-feira (9), um novo plano de segurança para proteger órgãos públicos, infraestruturas críticas, empresas e cidadãos contra ataques cibernéticos . A estratégia inclui dezenas de medidas para fortalecer as defesas diante do aumento de incidentes envolvendo inteligência artificial e grupos estrangeiros. Durante o anúncio, Dan Jarvis, Ministro da Segurança britânico, afirmou que invasores ligados ao governo iraniano provavelmente realizaram um ciberataque contra “dispositivos industriais em todo o mundo” . O caso, ocorrido em julho deste ano, interrompeu as operações de uma empresa do Reino Unido cujo nome não foi divulgado. Mudanças na lei e mais medidas Criado em parceria com forças de segurança, serviços de inteligência e cerca de 500 empresas e organizações, o Plano Nacional de Ação Cibernética do Reino Unido é baseado em três objetivos. São eles interromper os ataques, fortalecer a resiliência cibernética e assegurar o crescimento do setor de cibersegurança . Uma das principais medidas da iniciativa é proibir pagamentos de resgate solicitados em ataques de ransomware , quando sistemas, dados e arquivos são “sequestrados” por invasores ; A proibição é válida para órgãos da administração pública, hospitais, organizações de saúde, instituições de ensino públicas e empresas operando serviços essenciais; Além disso, todas as empresas de médio e grande porte deverão comunicar os ataques ao governo, bem como a intenção de pagar o resgate ; O plano também inclui a modernização de leis de segurança cibernética, estabelecendo regras mais rígidas e novas punições para quem se envolver nos ciberataques . O ministro Dan Jarvis detalhou o Plano Nacional de Ação Cibernética do Reino Unido. Foto: Governo do Reino Unido/Divulgação Com previsão de inv"
+   "enriched": true,
+   "why": "Estabelece regulamentações mais rígidas e proibições legais no combate ao ransomware e à espionagem cibernética.",
+   "todo": "Garanta cópias de segurança atualizadas e desconectadas para mitigar o risco de ransomware sem recorrer a pagamentos."
   },
   {
    "id": "c8f003c65075f6a5",
@@ -11566,72 +11608,6 @@
    "enriched": true,
    "why": "Protege sistemas de saúde contra exposições de dados ao modernizar tecnologias de comunicação legadas.",
    "todo": "Planear transições graduais e garantir a segurança das ligações e retornos de chamada em sistemas de saúde."
-  },
-  {
-   "id": "19945d1a6ce4dfc0",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "published": "2026-12-04T18:15:04+00:00",
-   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-   "summary": "Uma análise equilibrada sobre as grandes afirmações feitas em torno das capacidades e dos riscos dos modelos mais recentes de inteligência artificial sugere cautela. Embora novos problemas devam surgir à medida que a tecnologia evolui, o documento aconselha a evitar o pânico perante o barulho mediático. O objetivo é manter uma perspetiva realista face ao impacto real destas inovações.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Análise ponderada examina as principais alegações sobre novos modelos de IA.",
-    "Reconhece que surgirão novos problemas tecnológicos com o tempo.",
-    "Recomenda calma face ao alarmismo em torno das capacidades da IA."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque promove uma abordagem racional e baseada em factos, evitando decisões precipitadas face ao sensacionalismo tecnológico.",
-   "todo": "Adote uma postura crítica perante notícias alarmistas sobre cibersegurança e baseie as decisões empresariais em avaliações de risco concretas."
-  },
-  {
-   "id": "7697a23da5fab55c",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "published": "2026-12-04T18:09:49+00:00",
-   "title": "Google Chrome vai bloquear certificados CA ECDSA P-256 no âmbito de alertas de criptografia",
-   "summary": "A Google anunciou que o navegador Chrome deixará de confiar em certificados digitais emitidos por autoridades de certificação que utilizem chaves ECDSA P-256 a partir de março de 2027. Esta medida insere-se na aceleração da transição da empresa para a criptografia pós-quântica. O impacto principal recai sobre os emissores e utilizadores que ainda dependem deste padrão criptográfico, exigindo a migração para alternativas mais seguras.",
-   "image": null,
-   "points": [
-    "A Google vai parar de confiar em certificados ECDSA P-256 no Chrome.",
-    "A alteração acontece em março de 2027.",
-    "A medida acelera a transição para a criptografia pós-quântica."
-   ],
-   "title_original": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque marca uma mudança profunda nos padrões de segurança suportados pelos navegadores para enfrentar futuras ameaças quânticas.",
-   "todo": "Reveja os certificados digitais dos seus serviços web e planeie a migração para algoritmos e chaves compatíveis com os novos padrões pós-quânticos antes de 2027."
-  },
-  {
-   "id": "821c52d0577c29ff",
-   "source": "AWS Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
-   "published": "2026-12-04T18:03:27+00:00",
-   "title": "AWS IAM agora atribui a cada agente de IA e carga de trabalho a sua própria identidade (pré-visualização)",
-   "summary": "A AWS introduziu uma nova capacidade no IAM para atribuir uma identidade única a cada carga de trabalho, incluindo agentes de IA, gerida de forma centralizada na organização. O AWS STS valida os dados de cada carga antes de emitir credenciais de curta duração, substituindo segredos estáticos e duradouros. Esta funcionalidade, atualmente em pré-visualização, apoia serviços na Amazon EKS e no Amazon Bedrock, permitindo um controlo de acessos mais granular e uma auditoria detalhada.",
-   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/5-workload-identity-components.png",
-   "points": [
-    "A AWS adicionou identidades únicas para cargas de trabalho e agentes de IA no IAM.",
-    "O AWS STS emite credenciais de curta duração após validar cada entidade.",
-    "Permite eliminar segredos de longa duração e monitorizar atividades de forma precisa através do CloudTrail."
-   ],
-   "title_original": "AWS IAM now gives each AI agent and workload its own identity (preview)",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque mitiga os riscos associados a credenciais estáticas em ambientes de inteligência artificial e computação em nuvem.",
-   "todo": "Avalie a adoção de identidades baseadas em cargas de trabalho para substituir chaves de acesso estáticas e reforce o princípio do privilégio mínimo."
   }
  ]
 }

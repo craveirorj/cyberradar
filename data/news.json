@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:04:36.003321+00:00",
+ "updated": "2026-12-09T21:23:45.879966+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -309,14 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 108,
-  "unenriched": 2,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 3,
+  "pending": 106,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "29ae645734ee103d",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+   "published": "2026-12-09T21:04:30+00:00",
+   "title": "NemesIIS atinge as expectativas: Piratas informáticos escrutinam servidores devido à vulnerabilidade mais recente da Microsoft",
+   "summary": "Piratas informáticos começaram a explorar uma vulnerabilidade crítica no software ASP.NET da Microsoft poucas horas após a sua divulgação oficial. A falha, conhecida como CVE-2026-142748 e batizada de \"NemesIIS\", apresenta uma pontuação de gravidade 9,8 e afeta sistemas com versões do Windows Server a partir de 2012. Esta fragilidade permite que um atacante não autenticado execute código num servidor vulnerável através de um único pedido web malicioso. Várias empresas de cibersegurança detetaram explorações iniciais que afetaram centenas de servidores e organizações, servindo sobretudo para testes de reconhecimento.",
+   "image": null,
+   "points": [
+    "Exploração rápida de uma falha crítica de execução remota de código no ASP.NET da Microsoft.",
+    "A vulnerabilidade CVE-2026-142748 permite ataques sem autenticação através de um único pedido web.",
+    "Empresas de cibersegurança detetaram centenas de servidores afetados poucas horas após a divulgação da correção.",
+    "A atividade observada consistiu principalmente em comandos básicos de reconhecimento e testes iniciais."
+   ],
+   "title_original": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha afeta milhões de servidores e permite a intrusão sem autenticação quase em tempo real após a divulgação da correção.",
+   "todo": "Instale imediatamente as atualizações de segurança disponibilizadas pela Microsoft para o ASP.NET e monitore os registos dos servidores em busca de pedidos web suspeitos."
+  },
   {
    "id": "c85185f570363ad8",
    "source": "BleepingComputer",
@@ -325,14 +346,20 @@
    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
    "published": "2026-12-09T20:57:15+00:00",
    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "summary": "O fornecedor de infraestruturas cloud Latitude.sh sofreu um ciberataque que resultou na interrupção de serviços na sua plataforma de gestão e nas máquinas virtuais. Este incidente de segurança afetou diretamente a estabilidade dos sistemas e levou à pirataria de servidores de clientes. A empresa viu-se confrontada com falhas operacionais significativas decorrentes desta intrusão nos seus servidores dedicados. Os detalhes específicos sobre a origem exata do ataque não foram detalhados no texto fornecido.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O fornecedor de infraestruturas cloud Latitude.sh foi alvo de um ciberataque.",
+    "O incidente provocou a interrupção de serviços na plataforma de gestão e em máquinas virtuais.",
+    "A violação de segurança resultou na pirataria de servidores pertencentes a clientes.",
+    "A estabilidade operacional da empresa ficou comprometida na sequência da intrusão."
+   ],
+   "title_original": "Bare metal host Latitude.sh breach led to customer server hacks",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a falha num fornecedor de infraestruturas em nuvem pode comprometer diretamente os servidores e os dados dos seus clientes.",
+   "todo": "Verifique o estado dos seus servidores alojados em fornecedores terceiros e reforce a monitorização de acessos e a autenticação nos sistemas geridos na nuvem."
   },
   {
    "id": "fbf7a79a77706a38",
@@ -341,15 +368,21 @@
    "lang": "en",
    "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
    "published": "2026-12-09T20:52:52+00:00",
-   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-   "summary": "Thanks, AI",
+   "title": "Crítico erro NemesIIS da Microsoft sob ataques generalizados poucas horas após a divulgação",
+   "summary": "Atacantes exploraram rapidamente uma vulnerabilidade crítica de execução remota de código, chamada NemesIIS e registada como CVE-2026-142748, que afeta o IIS e o .NET Framework da Microsoft. A falha foi comunicada conjuntamente pela Searchlight Cyber e pela OpenAI, tendo a Microsoft lançado a respetiva correção durante a atualização de dezembro. O problema permite a execução de código sem autenticação através de um único pedido web com um caminho especialmente criado. A facilidade de exploração e a vasta superfície de ataque do ASP.NET levaram à compromissão de centenas de organizações em menos de um dia.",
    "image": "https://image.theregister.com/?imageId=5299596&width=800",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-142748 afeta o servidor web IIS e o .NET Framework da Microsoft.",
+    "Permite a execução remota de código sem necessidade de autenticação com um único pedido web.",
+    "Mais de 700 organizações foram comprometidas nas primeiras 24 horas após a revelação pública.",
+    "A falha foi reportada à Microsoft pela Searchlight Cyber e pela OpenAI."
+   ],
+   "title_original": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrast"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a enorme popularidade do ASP.NET cria uma vasta superfície de ataque que foi explorada em massa logo após a publicação da vulnerabilidade.",
+   "todo": "Aplique com urgência os patches de segurança disponibilizados pela Microsoft e restrinja o acesso direto aos serviços web expostos à internet."
   },
   {
    "id": "299fcd4172977bb7",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:04:07.268852+00:00",
+ "updated": "2026-12-09T19:23:47.701725+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Canaltech Segurança",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 2
+   "added": 3
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,81 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 3,
   "pending": 105,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "b92ef58f92e6969e",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250",
+   "published": "2026-12-09T19:15:58+00:00",
+   "title": "Aviso de segurança da Cisco (AV26-1250)",
+   "summary": "A CISA adicionou uma vulnerabilidade do Cisco Secure Email ao seu catálogo de falhas ativamente exploradas. Esta falha de injeção de código afeta múltiplas versões do software da marca. A inclusão no catálogo ocorreu a 9 de dezembro de 2026. Os administradores são aconselhados a acompanhar as atualizações disponíveis.",
+   "image": null,
+   "points": [
+    "Afeta o Cisco Secure Email em múltiplas versões.",
+    "Falha identificada como CVE-2026-131530 adicionada ao catálogo KEV da CISA.",
+    "Vulnerabilidade de injeção de código sob exploração ativa.",
+    "Centro de Cibernética recomenda aplicação de atualizações."
+   ],
+   "title_original": "Cisco security advisory (AV26-1250)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a vulnerabilidade está a ser explorada ativamente por atacantes em cenários reais.",
+   "todo": "Consulte os avisos oficiais da Cisco e instale as atualizações de segurança necessárias assim que estiverem disponíveis."
+  },
+  {
+   "id": "5866d9f60c09aa5e",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249",
+   "published": "2026-12-09T19:06:39+00:00",
+   "title": "Aviso de segurança da F5 (AV26-1249)",
+   "summary": "Diversos produtos da F5 foram afetados por múltiplas vulnerabilidades de segurança descobertas recentemente. Entre os sistemas afetados encontram-se o BIG-IP, o NGINX Gateway Fabric e ferramentas de IA da marca. A F5 confirmou que algumas destas falhas já estão a ser exploradas ativamente. As autoridades recomendam a revisão imediata dos avisos e a instalação de correções.",
+   "image": null,
+   "points": [
+    "Produtos afetados incluem BIG-IP, NGINX Gateway Fabric e F5 AI Guardrails.",
+    "Identificadas falhas como CVE-2026-144435 e CVE-2026-145717.",
+    "A F5 confirmou a exploração ativa de algumas vulnerabilidades.",
+    "Utilizadores devem aplicar atualizações nos softwares afetados."
+   ],
+   "title_original": "F5 security advisory (AV26-1249)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque existem múltiplos produtos críticos afetados por falhas já exploradas por atacantes.",
+   "todo": "Verifique os links fornecidos pela F5 e aplique as atualizações de segurança indicadas para cada produto."
+  },
+  {
+   "id": "5102dd4e9c0a28c2",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248",
+   "published": "2026-12-09T18:59:20+00:00",
+   "title": "Aviso de segurança da Adobe (AV26-1248)",
+   "summary": "Vários softwares da Adobe enfrentam vulnerabilidades de segurança que afetam versões específicas de ferramentas como ColdFusion, Experience Manager, Illustrator e Acrobat Reader. Os problemas abrangem uma vasta gama de produtos e aplicações associadas à marca. O Centro de Cibernética emitiu um alerta a instar os administradores a verificarem os avisos. A recomendação principal passa por aplicar as correções e atualizações disponibilizadas pela empresa.",
+   "image": null,
+   "points": [
+    "Afeta produtos como Adobe ColdFusion, Experience Manager, Illustrator e Acrobat.",
+    "Múltiplas versões e edições anteriores estão vulneráveis.",
+    "Problemas incluem falhas em certificados e diversos softwares de edição e gestão.",
+    "Recomenda-se a revisão dos boletins de segurança da Adobe."
+   ],
+   "title_original": "Adobe security advisory (AV26-1248)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a lista de softwares afetados é vasta e inclui ferramentas amplamente utilizadas em ambientes empresariais.",
+   "todo": "Consulte os boletins oficiais da Adobe e atualize todas as aplicações afetadas para as versões seguras mais recentes."
+  },
   {
    "id": "b47f37d51cb0c8ee",
    "source": "Cyber Centre Canadá",
@@ -11585,29 +11654,6 @@
    "enriched": true,
    "why": "Mostra como os atacantes exploram falhas em software de código aberto antes de estas surgirem em listas oficiais de priorização.",
    "todo": "Atualize o OpenEMR para as versões mais recentes e monitorize os sistemas contra acessos não autorizados."
-  },
-  {
-   "id": "53cd409a3d55a833",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "published": "2026-12-04T19:18:19+00:00",
-   "title": "Falha crítica no JetBrains TeamCity explorada para sequestrar agentes de compilação",
-   "summary": "Piratas informáticos estão a explorar uma vulnerabilidade crítica, identificada como CVE-2026-136858, em servidores locais do JetBrains TeamCity. O ataque tem como objetivo sequestrar agentes de compilação nos sistemas afetados. Esta situação representa um risco significativo para a integridade dos ambientes de desenvolvimento de software.",
-   "image": null,
-   "points": [
-    "Alvo: Servidores JetBrains TeamCity On-Premises.",
-    "O quê: Exploração da falha CVE-2026-136858.",
-    "Impacto: Sequestro de agentes de compilação por atacantes.",
-    "Como: Através de ataques ativos direcionados à vulnerabilidade."
-   ],
-   "title_original": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes comprometam fluxos de desenvolvimento e controlem agentes de compilação.",
-   "todo": "Atualize o JetBrains TeamCity para a versão mais recente disponibilizada pelo fornecedor para corrigir a falha."
   }
  ]
 }

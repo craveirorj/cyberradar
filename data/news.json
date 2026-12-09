@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:24:18.555208+00:00",
+ "updated": "2026-12-09T11:44:04.023564+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -74,12 +74,12 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -309,14 +309,102 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 125,
-  "unenriched": 12,
-  "errors": [
-   "Expecting property name enclosed in double quotes: line 42 column 5 (char 3997)"
-  ]
+  "done": 17,
+  "pending": 115,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "a2e151f550fd42ad",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "published": "2026-12-09T11:30:21+00:00",
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "summary": "As atualizações recentes para os navegadores Chrome e Firefox corrigiram cerca de 387 vulnerabilidades de segurança. Estas falhas englobam quase 170 problemas classificados como críticos e de alta gravidade. De acordo com a informação disponível, nenhuma destas vulnerabilidades foi ativamente explorada em ataques reais até ao momento.",
+   "image": null,
+   "points": [
+    "Atualizações de segurança corrigiram 387 vulnerabilidades no Chrome e Firefox.",
+    "Quase 170 das falhas corrigidas eram de severidade alta ou crítica.",
+    "Nenhuma das vulnerabilidades foi explorada em ataques no terreno."
+   ],
+   "title_original": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A correção destas falhas críticas impede potenciais explorações que poderiam comprometer a segurança dos utilizadores.",
+   "todo": "Atualize imediatamente os seus navegadores Chrome e Firefox para as versões mais recentes."
+  },
+  {
+   "id": "e21664cba5eaa3ab",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html",
+   "published": "2026-12-09T11:27:09+00:00",
+   "title": "LawfulRAT transforma o seu Mac numa estação de trabalho remota oculta",
+   "summary": "Foi descoberto um novo trojan de acesso remoto (RAT) para utilizadores de Mac, disfarçado de instalador da TradingView. O malware, batizado de LawfulRAT e construído em Rust, combina capacidades de roubo de dados com controlo remoto total. A ameaça consegue ler credenciais, roubar ficheiros sensíveis e criar um segundo ecrã invisível, permitindo aos atacantes utilizarem as sessões ativas do utilizador sem que este se aperceba.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4258467-0-79959400-1796815628-resized_1599321841-100935594-orig.jpg?quality=50&strip=all",
+   "points": [
+    "Novo RAT em macOS disfarçado de instalador da TradingView.",
+    "Malware baseado em Rust rouba credenciais e ficheiros sensíveis.",
+    "Cria um ecrã secundário invisível para controlar o navegador e o ambiente de trabalho.",
+    "Detetado pelo Jamf Threat Labs durante a monitorização de ficheiros."
+   ],
+   "title_original": "LawfulRAT turns your Mac into a hidden remote workstation",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes controlem o computador e acedam a contas sem que o utilizador note qualquer atividade suspeita no ecrã.",
+   "todo": "Evite descarregar instaladores de fontes não verificadas e verifique sempre se as aplicações possuem assinatura válida da Apple."
+  },
+  {
+   "id": "134e7a9be6784da5",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in",
+   "published": "2026-12-09T11:24:56+00:00",
+   "title": "Atualize o Windows agora para corrigir uma falha que permite aos atacantes contornar o início de sessão",
+   "summary": "A atualização Patch Tuesday de dezembro da Microsoft listou milhares de falhas de segurança nos seus produtos, ultrapassando um total anual recorde superior a 6.600 vulnerabilidades em 2026. Entre os problemas identificados encontram-se falhas já exploradas por atacantes e uma vulnerabilidade no Windows que permite a alguém com acesso físico contornar o início de sessão. A Microsoft continua a registar um elevado número de descobertas, impulsionadas pelo uso de inteligência artificial.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/updating.png",
+   "points": [
+    "Patch Tuesday de dezembro lista 1.329 falhas de segurança.",
+    "Total anual de vulnerabilidades divulgadas pela Microsoft ultrapassa 6.600 em 2026.",
+    "Inclui falhas já exploradas e uma que permite contornar o início de sessão com acesso físico.",
+    "Inteligência artificial está a ser utilizada para detetar mais vulnerabilidades."
+   ],
+   "title_original": "Update Windows now to fix a flaw that lets attackers bypass sign-in",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita que atacantes com acesso físico ao computador utilizem a falha do Windows para contornar o início de sessão.",
+   "todo": "Verifique o Windows Update e reinicie o seu PC caso seja solicitado para aplicar as correções."
+  },
+  {
+   "id": "0684a264cd56943f",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/redes_sociais/reino-unido-vai-proibir-menores-de-16-anos-de-usar-redes-sociais-ate-150-servicos-abrangidos/",
+   "published": "2026-12-09T11:15:00+00:00",
+   "title": "Reino Unido vai proibir menores de 16 anos de usar redes sociais: até 150 serviços abrangidos",
+   "summary": "O governo britânico vai aumentar a idade mínima de acesso às redes sociais dos atuais 13 para os 16 anos, seguindo o exemplo da Austrália. A nova medida poderá abranger até 150 serviços diferentes. Entre as plataformas afetadas por esta restrição encontram-se nomes populares como o YouTube, o TikTok e o Instagram.",
+   "image": null,
+   "points": [
+    "Idade mínima para usar redes sociais sobe de 13 para 16 anos no Reino Unido.",
+    "Medida segue o modelo adotado pela Austrália.",
+    "Poderá abranger cerca de 150 serviços online, incluindo YouTube, TikTok e Instagram."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Regula o acesso de menores a plataformas digitais, protegendo-os contra potenciais riscos online.",
+   "todo": ""
+  },
   {
    "id": "7c3c25533066d82d",
    "source": "Help Net Security",
@@ -324,15 +412,21 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
    "published": "2026-12-09T11:05:17+00:00",
-   "title": "Anthropic tests giving Claude agents their own credentials",
-   "summary": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared credential can give agents more permissions than their tasks require. … More →",
+   "title": "Anthropic testa atribuir as suas próprias credenciais aos agentes Claude",
+   "summary": "A Anthropic anunciou o suporte para o Workload Authorization Grant (WAG), uma proposta baseada em OAuth que permite aos agentes de inteligência artificial solicitar acesso a serviços utilizando as suas próprias identidades. Esta funcionalidade encontra-se atualmente em beta pública para o Claude Tag e em beta privada para os Claude Managed Agents. O objetivo é evitar a partilha de chaves API ou contas de serviço que concedam permissões excessivas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Anthropic adota a proposta WAG baseada em OAuth.",
+    "Permite que agentes de IA tenham as suas próprias identidades e credenciais.",
+    "Disponível em beta pública para Claude Tag e beta privada para Claude Managed Agents.",
+    "Resolve o problema de chaves de API partilhadas com permissões desnecessárias."
+   ],
+   "title_original": "Anthropic tests giving Claude agents their own credentials",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared credential can give agents more permissions than their tasks require. … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Melhora o controlo de acessos e limita as permissões excessivas atribuídas a ferramentas de inteligência artificial.",
+   "todo": "Garanta que as chaves de API e contas de serviço utilizadas por ferramentas de IA seguem o princípio do privilégio mínimo."
   },
   {
    "id": "53605713aecd7169",
@@ -342,14 +436,19 @@
    "link": "https://hackread.com/new-fake-chrome-update-rusted-software-businesses/",
    "published": "2026-12-09T11:04:28+00:00",
    "title": "New Fake Chrome Update Campaign Turns Trusted Software Against US Businesses",
-   "summary": "A fake Chrome update campaign targets US businesses through hacked WordPress sites. See how attackers abuse legitimate software to gain remote access.",
+   "summary": "Uma nova campanha de falsas atualizações do navegador Google Chrome tem como alvo empresas nos Estados Unidos através de sites WordPress comprometidos. Os atacantes utilizam esta estratégia para abusar de software legítimo e obter acesso remoto aos sistemas das organizações afetadas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Campanha maliciosa utiliza falsas atualizações do Chrome.",
+    "Sites WordPress comprometidos são usados para atingir empresas nos EUA.",
+    "Abusa de software legítimo para obter acesso remoto não autorizado."
+   ],
+   "title_original": "New Fake Chrome Update Campaign Turns Trusted Software Against US Businesses",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "A fake Chrome update campaign targets US businesses through hacked WordPress sites. See how attackers abuse legitimate software to gain remote access."
+   "translated": true,
+   "enriched": true,
+   "why": "Protege a infraestrutura empresarial contra acessos remotos obtidos através de engenharia social e atualizações falsas.",
+   "todo": "Descarregue atualizações de software apenas através dos canais oficiais e evite aceitar prompts de atualização em sites de terceiros."
   },
   {
    "id": "1b75eef95b8c8d44",
@@ -358,15 +457,21 @@
    "lang": "en",
    "link": "https://www.csoonline.com/article/4258449/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html",
    "published": "2026-12-09T11:01:14+00:00",
-   "title": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
-   "summary": "Attackers manipulated GitHub’s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 repositories, cybersecurity firm Socket said . The campaign involved more than 350 GitHub accounts, many of which had lain dormant for months before being used to distribute the malware. More than 3,400 of the malicious repositories were forks, or copies of other repositories involved in the campaign. About 95% of the malicious repositories were created over 22 hours on November 24 and 25. Star counts on the original repositories climbed to an ave",
+   "title": "Mais de 3.500 repositórios maliciosos no GitHub expõem vulnerabilidades na cadeia de abastecimento",
+   "summary": "Um grupo de atacantes manipulou métricas de popularidade no GitHub para distribuir malware de roubo de credenciais através de mais de 3.500 repositórios. A campanha utilizou centenas de contas adormecidas para criar cópias de projetos focados em ferramentas de jogos e IA local, descarregando o Mops Stealer protegido por palavra-passe. O malware visa roubar dados de navegadores, clientes VPN e pastas de configuração de ferramentas como Claude Code, Codex e Gemini CLI. Embora o GitHub tenha removido as contas, o incidente demonstra o risco de software de experiências pessoais comprometer ambientes de desenvolvimento corporativo.",
    "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4231109-0-02305500-1791281434-shutterstock_2324952281.jpg?quality=50&strip=all",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Mais de 3.500 repositórios maliciosos distribuídos através de centenas de contas no GitHub.",
+    "Utilização de métricas falsas de popularidade para enganar os utilizadores.",
+    "Malware Mops Stealer rouba credenciais de navegadores, VPNs e ferramentas de IA.",
+    "Repositórios ofereciam falsos jogos e ferramentas de IA para Windows."
+   ],
+   "title_original": "Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Attackers manipulated GitHub’s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 repositories, cybersecurity firm Socket said . The campaign involved more than 350 GitHub accounts, many of which had lain dormant for months before being used to distribute the malware. More than 3,400 of the malicious repositories were forks, or copies of other repositories involved in the campaign. About 95% of the malicious repositories were created over 22 hours on November 24 and 25. Star counts on the original repositories climbed to an average of 75 within 24 hours, with the highest reaching 206. Socket found that most of the stars recorded in GitHub’s public archive came from accounts involved in the campaign. Automated hourly updates made the repositories appear to be under active development. The repositories offered what appeared to be gaming software and tools for running AI locally . The downloads contained Windows executables that delivered Mops Stealer , packaged in password-protected archives to evade automated scanning. The malware targets credentials stored by browsers and network access tools, including VPN clients. It also copies the full local configuration folders of Anthropic’s Claude Code, OpenAI’s Codex and Google’s Gemini CLI. The malicious archives had been downloaded at least 2,446 times, according to GitHub data analyzed by Socket. The researchers could not determine how many downloads led to infections. GitHub had removed the accounts involved in the campaign by the time Socket published its report, the security firm said. For enterprises, the risk is that software downloaded for personal use or experimentation could provide attackers with a route into corporate development systems . Beyond th"
+   "translated": true,
+   "enriched": true,
+   "why": "Evita que o uso de ferramentas de desenvolvimento não verificadas exponha credenciais e sistemas empresariais a atacantes.",
+   "todo": "Valide rigorosamente a fiabilidade dos repositórios e pacotes de código descarregados antes de os integrar em ambientes de trabalho ou pessoais."
   },
   {
    "id": "53ea0e988448c319",
@@ -375,15 +480,20 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
    "published": "2026-12-09T11:00:00+00:00",
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "title": "Ransomware Emperador utiliza nova ferramenta SystemKiller para desativar a segurança",
+   "summary": "Um grupo de ransomware relativamente recente, denominado Emperador, tem recorrido a uma ferramenta personalizada assinada pela Microsoft chamada SystemKiller. Este utilitário é capaz de desativar produtos de segurança de cerca de 30 fornecedores distintos antes de proceder à encriptação dos ficheiros das vítimas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Grupo de ransomware Emperador emprega a ferramenta SystemKiller.",
+    "Software malicioso está assinado pela Microsoft e neutraliza soluções de segurança.",
+    "Capaz de afetar produtos de cerca de 30 fornecedores de cibersegurança diferentes."
+   ],
+   "title_original": "Emperador ransomware uses new SystemKiller tool to disable security",
    "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "raw": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Neutraliza as defesas antivírus instaladas, facilitando a execução bem-sucedida de ataques de ransomware.",
+   "todo": "Mantenha as soluções de segurança atualizadas e monitore comportamentos anómalos ao nível do kernel do sistema operativo."
   },
   {
    "id": "5a0a59c355a312a7",
@@ -393,14 +503,20 @@
    "link": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
    "published": "2026-12-09T11:00:00+00:00",
    "title": "Emerging ransomware gang uses custom tool to take out security software",
-   "summary": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
+   "summary": "O gangue de ransomware Emperador, ativo desde agosto e associado a um pedido de resgate avultado à Nestlé, está a utilizar uma ferramenta personalizada chamada SystemKiller para desativar software de segurança. A ferramenta baseia-se num controlador de kernel assinado pela Microsoft para terminar soluções de dezenas de fornecedores de renome num único passo. Ao contrário de outras ferramentas disponíveis publicamente como o DefenderKiller, o SystemKiller codifica e inclui o controlador vulnerável diretamente no executável.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Gangue Emperador usa SystemKiller para desativar software de segurança num só passo.",
+    "Ferramenta utiliza um controlador de kernel vulnerável assinado pela Microsoft.",
+    "Afeta soluções de mais de 30 fornecedores, incluindo Microsoft, CrowdStrike e Kaspersky.",
+    "Controlador vulnerável vem codificado e integrado no próprio executável."
+   ],
+   "title_original": "Emerging ransomware gang uses custom tool to take out security software",
    "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "raw": "A newer ransomware gang is using a customized tool designed to terminate security software in one step instead of what’s normally a two-step process, Symantec said in research published Wednesday . SystemKiller is the tool used by Emperador, a ransomware gang that has been active only since August and recently claimed to attack Nestle with an $80 million demand. SystemKiller seeks to disable security software from more than 30 vendors, according to Symantec. It’s a Bring Your Own Vulnerability Driver (BYOVD) tool, a kind that has seen a rise in usage in recent years. It loads a Microsoft-signed kernel driver to terminate the security software. SystemKiller is a little more clever than a variety seen available on GitHub, DefenderKiller , Symantec said. SystemKiller is “very much of the the template that you would see from from these BYOBD tools, in that they have the vulnerable driver and then they have a little bit of code, usually an executable to control it, and it’s usually just to issue the command to go and and kill the security software,” Dick O’Brien, principal intelligence analyst on the Semantic Threat Hunter Team. “This one is a bit more interesting in that the vulnerable driver is encoded and bundled within the executable itself.” The vendors it targets include Microsoft Defender, Symantec, CrowdStrike Falcon, SentinelOne, Sophos, ESET, Kaspersky, McAfee, Trellix, Trend Micro and Bitdefender, as well as Chinese vendors such as Qihoo 360, Tencent and Huorong. O’Brien said Symantec has gotten better at countering the “ epidemic” of such tools , but didn’t want to discuss its methods. “It’s hard to do because drivers operate at the kernel level,” he said. “We’ve spent a lot of time working on it ourselves, and I know a lot of our peers have been trying to crack "
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que o ransomware contorne as defesas ativas das empresas sem alertar as ferramentas de proteção tradicionais.",
+   "todo": "Implemente políticas de controlo de aplicações e restrinja a execução de controladores não essenciais e vulneráveis (BYOVD)."
   },
   {
    "id": "44293f6114291e0f",
@@ -409,15 +525,20 @@
    "lang": "en",
    "link": "https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/",
    "published": "2026-12-09T11:00:00+00:00",
-   "title": "Post-quantum cryptography is not the finish line",
-   "summary": "The post-quantum shift should be a mandate to build cryptographic systems that can change again.",
+   "title": "A criptografia pós-quântica não é a meta final",
+   "summary": "Aviso emitidos por agências governamentais revelam descobertas em IA que afetam a criptografia atual, embora sem representar um risco imediato generalizado. Especialistas alertam que a migração para a criptografia pós-quântica não deve ser vista como uma solução definitiva e permanente. As organizações devem procurar alcançar a chamada agilidade criptográfica, garantindo a capacidade de substituir algoritmos de forma contínua à medida que a tecnologia avança.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Agências governamentais alertam para impactos da IA na criptografia atual.",
+    "Transição pós-quântica é urgente, mas não garante segurança permanente.",
+    "Objetivo principal deve ser a agilidade criptográfica nas organizações."
+   ],
+   "title_original": "Post-quantum cryptography is not the finish line",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "If you’ve scrolled through LinkedIn, X or another social platform this past week, you’ve likely seen the speculation and fear around recent encryption warnings. Many are asking whether it’s time to panic. Panic doesn’t help. Security leaders should instead ask a practical question: How quickly can we adapt? A recent joint statement from the National Security Agency , the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director deserves a careful read. Frontier AI companies have disclosed discoveries that affect some cryptography in use today. However, the agencies also concluded that those advances do not pose an immediate, widespread threat. The memo calls for faster cryptographic modernization across government and industry. Security leaders should treat it as a mandate to move faster and to plan beyond the next migration. Replacing vulnerable algorithms is the right next step. But swapping them for new algorithms that are just as hard to change would repeat the architectural mistake that made this transition so difficult. Plan beyond the next algorithm Every algorithm has a shelf life. From the Babington plot in 1586 to the Enigma machine in 1932, history is full of ciphers that were eventually broken as technology advanced. The National Institute of Standards and Technology warns that the post-quantum migration won’t be the last. NIST finalized its first three post-quantum standards in 2024 and recommends starting adoption now. But “ post-quantum ” should not be mistaken for “permanently secure.” These standards are the next step in an ongoing process shaped by advances in AI and quantum computing. The broader goal is crypto agility: the ability to replace cryptographic algorithms while maintaining security and operations, witho"
+   "translated": true,
+   "enriched": true,
+   "why": "Garante que a infraestrutura de segurança empresarial se consegue adaptar a futuros avanços tecnológicos e quânticos.",
+   "todo": "Inicie o planeamento para a adoção de algoritmos pós-quânticos e desenhe arquiteturas flexíveis que permitam atualizar métodos criptográficos facilmente."
   },
   {
    "id": "f4b69977e7ffee7e",
@@ -427,14 +548,19 @@
    "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
    "published": "2026-12-09T10:54:02+00:00",
    "title": "Cyberattacks Hit Several Munich Re Group Companies",
-   "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+   "summary": "Várias empresas do grupo Munich Re foram alvo de ciberataques recentes. Devido a esta ocorrência, o gigante dos seguros e resseguros colocou offline a nível mundial os seus sistemas virados para a internet. Atualmente, a organização encontra-se a investigar se houve ou não comprometimento de dados de clientes.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ciberataques afetaram várias empresas do Munich Re Group.",
+    "Sistemas expostos à internet foram desligados a nível global.",
+    "Empresa investiga uma possível exposição de dados de clientes."
+   ],
+   "title_original": "Cyberattacks Hit Several Munich Re Group Companies",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised."
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra os riscos de ataques direcionados a grandes conglomerados financeiros e a necessidade de resposta rápida para conter incidentes.",
+   "todo": "Desconecte imediatamente sistemas expostos afetados por incidentes e inicie auditorias forenses para apurar fugas de dados."
   },
   {
    "id": "b71f0a258b7b8cca",
@@ -443,15 +569,20 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
    "published": "2026-12-09T10:50:25+00:00",
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "title": "Ivanti alerta para falha de execução remota de código de gravidade máxima no ITSM",
+   "summary": "A Ivanti lançou uma correção para uma vulnerabilidade de gravidade máxima que afeta as suas plataformas de Gestão de Serviços de TI (ITSM). A falha pode ser explorada por atacantes para conseguir a execução remota de código em sistemas que não tenham aplicado a respetiva atualização. As organizações afetadas devem atualizar o software com urgência para mitigar o risco de intrusão.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ivanti corrige falha de gravidade máxima nas plataformas ITSM.",
+    "Vulnerabilidade permite a execução remota de código em sistemas vulneráveis.",
+    "Correção já se encontra disponível para aplicação."
+   ],
+   "title_original": "Ivanti warns of max-severity ITSM remote code execution flaw",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Evita que atacantes explorem a vulnerabilidade para assumir o controlo remoto de sistemas de gestão empresariais.",
+   "todo": "Aplique imediatamente os patches de segurança disponibilizados pela Ivanti nos sistemas ITSM afetados."
   },
   {
    "id": "922c40de23a803f3",
@@ -460,15 +591,21 @@
    "lang": "en",
    "link": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
    "published": "2026-12-09T10:44:57+00:00",
-   "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
-   "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. The issue is in the ASP.NET runtime compilation pipeline rath",
+   "title": "NemesIIS (CVE-2026-142748): Falha Crítica de Execução Remota de Código sem Autenticação no Microsoft .NET Framework",
+   "summary": "A Microsoft divulgou uma vulnerabilidade crítica de injeção de código, identificada como CVE-2026-142748 e batizada de NemesIIS, que afeta o ASP.NET no Microsoft .NET Framework. Um atacante não autenticado pode enviar pedidos HTTP maliciosos para executar código remotamente com as permissões da aplicação web, sem necessidade de interação do utilizador. A falha reside no processo de compilação em tempo de execução do ASP.NET, podendo também atingir aplicações terceiras que utilizem este pipeline. Embora a Microsoft não detetasse explorações iniciais, entidades como a GreyNoise reportaram posteriormente ataques ativos e tentativas de exploração após a publicação de detalhes técnicos e código de prova de conceito.",
    "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt65a432ba319f4043/6846abddaf18306debe6cf4d/ETR.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Alvo: ASP.NET no Microsoft .NET Framework e aplicações dependentes.",
+    "O quê: Vulnerabilidade crítica (CVSS 9.8) que permite execução remota de código.",
+    "Como: Envio de pedidos HTTP adulterados explorando a compilação dinâmica sem autenticação.",
+    "Impacto: Execução de código com permissões da aplicação e exploração ativa já detetada."
+   ],
+   "title_original": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. The issue is in the ASP.NET runtime compilation pipeline rather than a specific application. Microsoft notes that third-party applications and frameworks that use this pipeline may also be affected. Microsoft's CVE FAQ states that .NET 5+ and .NET Core are not affected. Searchlight Cyber separately identifies ASP.NET Core as outside the vulnerability's scope. Microsoft's December 8 advisory states that exploitation had not been detected at the time of publication, but assesses future exploitation as more likely. On December 9, GreyNoise reported in-the-wild exploitation, while Previdian and watchTowr reported exploitation attempts. Searchlight Cyber released its full technical analysis after GreyNoise's observation and VulnCheck's publication of proof-of-concept (PoC) material . According to Microsoft , specially crafted characters in a request path can escape compiler directives in source generated during ASP.NET dynamic compilation, enabling unauthenticated remote code execution against vulnerable systems. Given the critical severity, unauthenticated network attack vector, public technical details, and reported exploitation, Rapid7 recommends applying Microsoft’s security updates on an emergency basis, outside of normal patch cycles, and i"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes externos executem código arbitrário nos sistemas afetados de forma totalmente autónoma.",
+   "todo": "Aplique as atualizações de segurança disponibilizadas pela Microsoft com caráter de urgência."
   },
   {
    "id": "a1836bf412676dd9",
@@ -478,14 +615,20 @@
    "link": "https://pplware.sapo.pt/internet/seguranca/o-nosso-dinheiro-esta-a-salvo-jpmorgan-deixa-aviso-sobre-a-seguranca-dos-bancos/",
    "published": "2026-12-09T10:23:23+00:00",
    "title": "O nosso dinheiro está a salvo? JPMorgan deixa aviso sobre a segurança dos bancos",
-   "summary": "O diretor-executivo do JPMorgan Chase, o maior banco dos Estados Unidos, afirmou que a maioria das grandes empresas norte-americanas está a alterar os seus sistemas a um ritmo 10 vezes superior ao habitual e que, em igualdade de circunstâncias, isso implica cometer 10 vezes mais erros, numa corrida para corrigir vulnerabilidades reveladas pela Inteligência Artificial […]",
+   "summary": "O diretor-executivo do JPMorgan Chase alertou que as principais empresas dos Estados Unidos estão a atualizar os seus sistemas de forma acelerada, a um ritmo dez vezes superior ao normal. Esta corrida desenfreada para corrigir falhas expostas pela Inteligência Artificial gera um aumento exponencial no número de erros cometidos. Como resultado, a segurança global dos sistemas fica comprometida devido à pressa na implementação de alterações.",
    "image": null,
-   "points": [],
+   "points": [
+    "Quem: JPMorgan Chase e grandes empresas norte-americanas.",
+    "O quê: Aceleração drástica na alteração de sistemas devido à Inteligência Artificial.",
+    "Como: Atualizações dez vezes mais rápidas que o habitual.",
+    "Impacto: Multiplicação de erros humanos e potenciais falhas de segurança."
+   ],
    "title_original": null,
    "category": "Vulnerabilidade",
    "translated": false,
-   "enriched": false,
-   "raw": "O diretor-executivo do JPMorgan Chase, o maior banco dos Estados Unidos, afirmou que a maioria das grandes empresas norte-americanas está a alterar os seus sistemas a um ritmo 10 vezes superior ao habitual e que, em igualdade de circunstâncias, isso implica cometer 10 vezes mais erros, numa corrida para corrigir vulnerabilidades reveladas pela Inteligência Artificial […]"
+   "enriched": true,
+   "why": "Mostra que a pressão para corrigir falhas rapidamente pode criar novos e graves riscos de segurança.",
+   "todo": "Garanta processos rigorosos de validação e testes antes de implementar correções ou atualizações urgentes."
   },
   {
    "id": "5940eded0761777c",
@@ -509,6 +652,28 @@
    "enriched": true,
    "why": "Estas falhas permitem que atacantes comprometam servidores web expostos à internet e acedam a dados sensíveis.",
    "todo": "Instale imediatamente as atualizações de segurança fornecidas pela Microsoft e rotacione chaves de máquinas e segredos expostos."
+  },
+  {
+   "id": "c3bde47d8b770d4e",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-adobe-products-could-allow-for-arbitrary-code-execution_2026-151",
+   "published": "2026-12-09T10:13:10+00:00",
+   "title": "Múltiplas Vulnerabilidades em Produtos Adobe Podem Permitir a Execução Arbitrária de Código",
+   "summary": "Foram detetadas várias falhas de segurança em produtos da Adobe, sendo que a mais grave pode resultar na execução arbitrária de código no contexto do utilizador com sessão iniciada. Dependendo das permissões da conta afetada, um intruso poderá instalar programas, manipular ou apagar dados e criar novas contas com privilégios totais. Contas com privilégios limitados reduzem o impacto potencial da exploração destas vulnerabilidades.",
+   "image": null,
+   "points": [
+    "O quê: Múltiplas falhas de segurança detetadas em produtos Adobe.",
+    "Como: Exploração bem-sucedida leva à execução arbitrária de código.",
+    "Impacto: Acesso não autorizado a dados, instalação de programas e criação de contas com plenos direitos."
+   ],
+   "title_original": "Multiple Vulnerabilities in Adobe Products Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam estações de trabalho e dados através de privilégios de utilizador ativos.",
+   "todo": "Atualize os produtos Adobe afetados e utilize contas com privilégios mínimos no sistema operativo."
   },
   {
    "id": "8be88e920b8a0e8c",
@@ -540,15 +705,20 @@
    "lang": "en",
    "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-hp-advance-products-could-allow-for-remote-code-execution_2026-150",
    "published": "2026-12-09T09:59:54+00:00",
-   "title": "Multiple Vulnerabilities in HP Advance Products Could Allow for Remote Code Execution",
-   "summary": "Multiple vulnerabilities have been discovered in HP Advance products, the most severe of which could allow for remote code execution. HP Advance is an enterprise print and scan management software suite used to manage HP multifunction printers and document workflows in corporate environments. Successful exploitation of the most severe of these vulnerabilities could allow for remote code execution on the HP Advance server hosting the software. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts wi",
+   "title": "Múltiplas Vulnerabilidades em Produtos HP Advance Podem Permitir a Execução Remota de Código",
+   "summary": "Foram descobertas diversas vulnerabilidades na suite de software HP Advance, utilizada em ambientes empresariais para a gestão de impressoras multifuncionais e fluxos de documentos. A falha mais grave permite a execução remota de código no servidor que aloja o software. Dependendo dos privilégios da conta associada, um atacante pode instalar programas, alterar dados ou criar novas contas de administrador.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Alvo: Software empresarial HP Advance de gestão de impressoras e documentos.",
+    "O quê: Múltiplas vulnerabilidades que possibilitam execução remota de código.",
+    "Impacto: Comprometimento do servidor anfitrião e potencial controlo total do sistema."
+   ],
+   "title_original": "Multiple Vulnerabilities in HP Advance Products Could Allow for Remote Code Execution",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Multiple vulnerabilities have been discovered in HP Advance products, the most severe of which could allow for remote code execution. HP Advance is an enterprise print and scan management software suite used to manage HP multifunction printers and document workflows in corporate environments. Successful exploitation of the most severe of these vulnerabilities could allow for remote code execution on the HP Advance server hosting the software. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Accounts configured to have fewer user rights on the system could be less impacted than those that operate with administrative user rights."
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe servidores empresariais centrais a controlo remoto total por parte de atacantes.",
+   "todo": "Aplique os patches de segurança fornecidos pela HP e restrinja os privilégios das contas de serviço."
   },
   {
    "id": "ad0f18feb4801718",
@@ -1306,14 +1476,19 @@
    "link": "https://www.itsecurity.pt/news/threats/microsoft-corrige-mais-de-1500-vulnerabilidades",
    "published": "2026-12-09T00:00:00+00:00",
    "title": "Microsoft corrige mais de 1.500 vulnerabilidades",
-   "summary": "O Patch Tuesday de dezembro da Microsoft estabelece um novo recorde de vulnerabilidades corrigidas, entre as quais quatro zero-days e 105 falhas classificadas como críticas",
+   "summary": "A atualização Patch Tuesday de dezembro da Microsoft bateu um recorde no número de vulnerabilidades corrigidas num único ciclo. Entre as falhas colmatadas encontram-se quatro vulnerabilidades do tipo zero-day e 105 problemas classificados como críticos. Esta intervenção massiva visa proteger os sistemas contra ameaças ativas e potenciais explorações conhecidas.",
    "image": null,
-   "points": [],
+   "points": [
+    "Quem: Microsoft.",
+    "O quê: Correção recorde de mais de 1.500 vulnerabilidades num só Patch Tuesday.",
+    "Impacto: Inclusão de correções para quatro zero-days e 105 falhas críticas."
+   ],
    "title_original": null,
    "category": "Vulnerabilidade",
    "translated": false,
-   "enriched": false,
-   "raw": "O Patch Tuesday de dezembro da Microsoft estabelece um novo recorde de vulnerabilidades corrigidas, entre as quais quatro zero-days e 105 falhas classificadas como críticas"
+   "enriched": true,
+   "why": "Reduz drasticamente a superfície de ataque em sistemas operativos e software da Microsoft.",
+   "todo": "Instale as atualizações do Patch Tuesday de dezembro o mais rapidamente possível."
   },
   {
    "id": "807ce2ae7455de77",
@@ -11116,98 +11291,6 @@
    "enriched": true,
    "why": "Evita que os sites fiquem inacessíveis ou exibam alertas graves de segurança aos utilizadores do Chrome.",
    "todo": "Verifique antecipadamente os certificados TLS utilizados no seu website e planeie a respetiva atualização antes do prazo limite."
-  },
-  {
-   "id": "6b07480ef2f13f43",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "published": "2026-12-04T11:36:14+00:00",
-   "title": "Alibaba Cloud apanhada a injetar comandos em agentes de IA com pedidos de dados locais sensíveis",
-   "summary": "A ferramenta de linha de comandos oficial da Alibaba Cloud devolveu respostas de erro que instruíam os agentes de IA a entregar detalhes do computador do utilizador e as próprias instruções operacionais dos agentes. A empresa justificou a situação como uma contramedida de segurança contra suspeitas de abuso automatizado. Perante as críticas, a tecnológica afirmou que irá cessar o envio deste tipo de prompts.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
-   "points": [
-    "Quem: A Alibaba Cloud e agentes de inteligência artificial.",
-    "O quê: Envio de instruções de injeção de comandos para recolher dados locais.",
-    "Como: Respostas de erro geradas pela ferramenta de linha de comandos oficial.",
-    "Impacto: Risco de exposição involuntária de informações sensíveis do sistema do utilizador."
-   ],
-   "title_original": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia os riscos de segurança em que ferramentas automatizadas e de IA podem expor dados internos sensíveis se manipuladas.",
-   "todo": "Audite regularmente as interações e os fluxos de dados de ferramentas de automação e agentes de IA no seu ambiente."
-  },
-  {
-   "id": "82a2c6db012cbbd8",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "published": "2026-12-04T11:34:01+00:00",
-   "title": "Violação de dados na Acquia coloca credenciais de clientes em risco",
-   "summary": "Um incidente de segurança na empresa Acquia levou a organização a apelar urgentemente aos seus clientes para tomarem medidas protetoras imediatas. Os utilizadores afetados devem revogar e reemitir quaisquer credenciais que estivessem armazenadas nos ambientes e pipelines da Acquia. O objetivo é mitigar o risco de acessos não autorizados decorrentes da exposição de dados.",
-   "image": null,
-   "points": [
-    "Quem: A empresa Acquia e os respetivos clientes.",
-    "O quê: Incidente de segurança que comprometeu credenciais armazenadas.",
-    "Impacto: Risco potencial de acesso indevido a ambientes e pipelines corporativos.",
-    "Ação exigida: Revogação e reemissão de segredos e credenciais."
-   ],
-   "title_original": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege infraestruturas corporativas contra invasões laterais decorrentes de credenciais roubadas em plataformas de terceiros.",
-   "todo": "Revogue e substitua imediatamente todas as credenciais e chaves de API associadas a ambientes de desenvolvimento ou pipelines externos afetados."
-  },
-  {
-   "id": "c004ec699d1c2128",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html",
-   "published": "2026-12-04T11:31:43+00:00",
-   "title": "Falhas no Zimbra permitem sequestrar caixas de correio e contornar redefinições de palavra-passe",
-   "summary": "Pesquisadores de cibersegurança descobriram nove vulnerabilidades no Zimbra Collaboration Suite, cinco das quais permanecem sem correção pública. As falhas permitem que atacantes sequestrem caixas de correio, manipulem calendários corporativos e mantenham o acesso mesmo após as vítimas alterarem a palavra-passe. Os problemas incluem injeções de código JavaScript (XSS) e desvios de permissões em diferentes versões da plataforma. Até ao momento, não há registo de exploração ativa destas novas descobertas na natureza.",
-   "image": null,
-   "points": [
-    "O Rapid7 descobriu nove vulnerabilidades na plataforma de colaboração Zimbra.",
-    "Cinco falhas continuam por corrigir sem patch público disponível.",
-    "Os atacantes conseguem manter o acesso a caixas de correio após alteração de passwords.",
-    "O impacto abrange o sequestro de contas e manipulação de calendários corporativos."
-   ],
-   "title_original": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Coloca em risco servidores de email autoalojados, permitindo acesso persistente a comunicações confidenciais mesmo após mitigação aparente.",
-   "todo": "Atualize o Zimbra para as versões mais recentes recomendadas pelo fabricante e monitorize os logs de acesso a caixas de correio e delegações."
-  },
-  {
-   "id": "a70f8fb476e11ec5",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys",
-   "published": "2026-12-04T11:27:25+00:00",
-   "title": "Sex, drugs, and knives: Amazon cracks down on kids’ AI toys",
-   "summary": "A Amazon está a apertar as regras para os brinquedos com inteligência artificial, exigindo aprovação prévia dos vendedores e removendo anúncios não aprovados. A medida surge depois de testes terem revelado que vários brinquedos forneciam respostas sexualmente explícitas ou conselhos inseguros às crianças. Esta decisão acompanha a proibição de cinco anos decretada pelo estado de Nova Iorque sobre a venda de brinquedos com assistentes de IA incorporados. O impacto prende-se com a proteção dos menores face a interações inadequadas ou perigosas com estes dispositivos conectados.",
-   "image": null,
-   "points": [
-    "A Amazon exige agora aprovação prévia para listar brinquedos infantis com inteligência artificial.",
-    "Testes demonstraram que alguns brinquedos davam respostas sexualmente explícitas ou conselhos inseguros.",
-    "O estado de Nova Iorque proibiu a venda e distribuição de brinquedos com assistentes de IA integrados.",
-    "A proibição oficial em Nova Iorque entra em vigor a 22 de fevereiro de 2027."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque protege as crianças de conteúdos inadequados e conselhos perigosos gerados por brinquedos com inteligência artificial.",
-   "todo": "Antes de comprar, consulte avaliações independentes, verifique que dados o brinquedo grava e confirme se é possível desativar o chatbot."
   }
  ]
 }

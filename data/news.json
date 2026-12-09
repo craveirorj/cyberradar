@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:43:41.608546+00:00",
+ "updated": "2026-12-09T14:04:39.602441+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -213,8 +213,8 @@
   },
   {
    "source": "Zero Day Initiative",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.zerodayinitiative.com/blog?format=rss"
   },
   {
    "source": "The DFIR Report",
@@ -234,12 +234,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -253,8 +253,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Sophos News",
@@ -279,7 +279,7 @@
   {
    "source": "Check Point Research",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Securelist (Kaspersky)",
@@ -309,12 +309,99 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 115,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 119,
+  "unenriched": 5,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "8f1de172c96b3178",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+   "published": "2026-12-09T14:01:45.071512+00:00",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": ""
+  },
+  {
+   "id": "39c517c1fc196aec",
+   "source": "Check Point Research",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+   "published": "2026-12-09T14:00:31+00:00",
+   "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+   "summary": "Key Notes Introduction Check Point Research first identified Caspian Raven in October 2026 while tracking the use of tunneling techniques, including SSH tunnels established with PuTTY’s Plink utility. The investigation revealed that the actor targeted high-profile defense and energy organizations, primarily in Kazakhstan and Uzbekistan. Kazakhstan is a major crude oil exporter, and both countries […]",
+   "image": "https://research.checkpoint.com/wp-content/uploads/2026/12/Figure1V2-1024x456.png",
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "raw": "Key Notes Check Point Research has been tracking Caspian Raven activity since April 2026 . The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan. Caspian Raven uses reverse SSH tunnels to gain interactive remote access to targeted machines and later deploys Cloudflare Tunnel ( cloudflared ) on Windows to maintain that access. The actor also scans internal networks for SMB services. Check Point Research assesses that Caspian Raven’s primary objective is to collect email from Microsoft Exchange mailboxes. The actor likely uses compromised email accounts to send follow-on phishing emails carrying malicious documents. Caspian Raven’s phishing document shares persistence and response-checking techniques with TAG-110 Word templates. TAG-110 overlaps with UAC-0063 , which CERT-UA links to APT28 with medium confidence. The actor targets internet-facing Fortinet FortiGate firewalls and SSL VPN gateways to gain initial access to victim networks. In August, we observed an actor-controlled IP address scanning IP cameras in Ukraine . Evidence found on Caspian Raven’s virtual private servers (VPSs) suggests a link to a Russian-speaking operator . The timing of observed activity is consistent with Monday through Friday working hours in the UTC+3 time zone. Caspian Raven demonstrated strong operational security by routing connections through three VPS hops before accessing a target network. Some connections originated from Starlink IP ranges geolocated to Bulgaria . Starlink traffic from neighboring countries can also exit through Bulgarian IP addresses, leaving the operato"
+  },
+  {
+   "id": "fba252564868512c",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/",
+   "published": "2026-12-09T14:00:00+00:00",
+   "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+   "summary": "StormStealer pulls its final stage from a video that plays as a short black clip",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": false,
+   "raw": "StormStealer pulls its final stage from a video that plays as a short black clip"
+  },
+  {
+   "id": "9cd4fda4254e3f64",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/japan-cyberattack-political-party",
+   "published": "2026-12-09T13:45:00+00:00",
+   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+   "summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+   "image": "https://cms.therecord.media/uploads/Yuichiro_Tamaki_e05f2f3e3f.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system."
+  },
+  {
+   "id": "0ceda0ab8370e6bd",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+   "published": "2026-12-09T13:39:14+00:00",
+   "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+   "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched."
+  },
   {
    "id": "e568662306aa199d",
    "source": "The Register Security",
@@ -11400,162 +11487,6 @@
    "enriched": true,
    "why": "Evidencia falhas críticas em ferramentas de inteligência artificial corporativas que podem ser exploradas sem consentimento do utilizador.",
    "todo": "Aplique imediatamente as atualizações e correções de segurança disponibilizadas pela Microsoft."
-  },
-  {
-   "id": "015e86b1899a30bb",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
-   "published": "2026-12-04T14:01:00+00:00",
-   "title": "Cibercriminosos comprometem redes corporativas através de ataques de phishing no Microsoft 365",
-   "summary": "Mais de 300 organizações foram afetadas por uma campanha contínua de phishing que explora o mecanismo de autenticação de código de dispositivos da Microsoft. Atacantes utilizaram o kit de ferramentas ROADtools para registar os seus próprios dispositivos Windows nos ambientes Microsoft Entra ID das vítimas, obtendo tokens de sessão legítimos. Esta técnica concede aos criminosos acesso persistente a serviços como o Office, OneDrive, SharePoint e Exchange, mantendo-se mesmo após a alteração de passwords. A campanha comprometeu centenas de contas de utilizadores em mais de 300 entidades em novembro.",
-   "image": "https://image.theregister.com/?imageId=225057&width=800",
-   "points": [
-    "Mais de 300 organizações e centenas de contas comprometidas numa campanha de phishing em curso.",
-    "Atacantes exploram o mecanismo de autenticação de dispositivos da Microsoft e o kit ROADtools.",
-    "O registo malicioso de dispositivos gera tokens de sessão persistentes que sobrevivem à mudança de password.",
-    "O acesso obtido permite entrar no Microsoft Office, OneDrive, SharePoint e Exchange."
-   ],
-   "title_original": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite acesso persistente e invisível a redes corporativas na nuvem que sobrevive à alteração de credenciais.",
-   "todo": "Monitorize o registo de novos dispositivos não reconhecidos no Microsoft Entra ID e reforce a formação contra phishing."
-  },
-  {
-   "id": "3c747f9e42b737cd",
-   "source": "Check Point Research",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
-   "published": "2026-12-04T14:00:48+00:00",
-   "title": "Extensões de browser maliciosas no YouTube visam jogadores de Roblox com roubo de dados",
-   "summary": "Uma campanha detetada no YouTube utilizou centenas de canais e milhões de visualizações para promover extensões falsas para o Roblox. Estas extensões maliciosas, disfarçadas de ferramentas úteis para múltiplos utilizadores ou melhorias visuais, roubam cookies de sessão e dados de autenticação de várias plataformas. O impacto afeta contas e serviços online das vítimas, uma vez que o malware recolhe dados sensíveis de formulários e executa comandos no browser. A análise sugere o uso de desenvolvimento assistido por IA na criação das ferramentas.",
-   "image": "https://research.checkpoint.com/wp-content/uploads/2026/11/Figure-1-–-YouTube-videos-linking-to-malicious-Roblox-themed-websites-1024x572.png",
-   "points": [
-    "Centenas de vídeos no YouTube promoveram extensões falsas para o Roblox com milhões de visualizações.",
-    "As extensões roubam cookies de sessão, dados de autenticação e informações de formulários.",
-    "O malware visa múltiplos serviços online além do próprio ecossistema de jogos.",
-    "Foram encontradas indicações de desenvolvimento de código com assistência de inteligência artificial."
-   ],
-   "title_original": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Compromete dados pessoais e credenciais de várias plataformas através de suplementos descarregados de fontes não oficiais.",
-   "todo": "Evite instalar extensões de browser associadas a conteúdos promocionais de videojogos e verifique sempre a reputação do programador."
-  },
-  {
-   "id": "9632142edcad0248",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/cryptography-google-chrome-security",
-   "published": "2026-12-04T14:00:00+00:00",
-   "title": "Google Chrome vai abandonar criptografia amplamente utilizada",
-   "summary": "A Google anunciou que o navegador Chrome deixará de confiar em certificados emitidos através de um dos algoritmos criptográficos mais utilizados na internet. Esta decisão surge no seguimento de preocupações crescentes em torno de novas vulnerabilidades criptográficas ainda por confirmar. O impacto desta alteração afetará a compatibilidade com vários sites e serviços que utilizem os certificados baseados no algoritmo em causa. A medida visa antecipar riscos de segurança na infraestrutura web.",
-   "image": "https://cms.therecord.media/uploads/mitchell_luo_U_Zqq8_Oi7_P_Xk_unsplash_fdffd92c55.jpg",
-   "points": [
-    "A Google vai remover a confiança em certificados criados com um algoritmo criptográfico popular.",
-    "A decisão surge devido a preocupações com novas vulnerabilidades não confirmadas.",
-    "A alteração afetará o funcionamento do browser Chrome face a determinados sites."
-   ],
-   "title_original": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Reduz o risco de exposição a falhas criptográficas, mas pode quebrar o acesso a serviços legados.",
-   "todo": "Garanta que os serviços web geridos pela sua organização utilizam padrões criptográficos modernos e atualizados."
-  },
-  {
-   "id": "6f73840d4b32a13a",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
-   "published": "2026-12-04T14:00:00+00:00",
-   "title": "Piratas informáticos ligados ao Irão renovam ataques a infraestruturas de água e energia",
-   "summary": "Um grupo de agentes de ameaça prolífico expandiu as suas capacidades operacionais e representa agora um perigo acrescido. Investigadores apontam que estes atacantes voltaram a direcionar os seus esforços para utilities dos setores da água e da energia. Esta campanha demonstra uma persistência preocupante na mira de infraestruturas críticas.",
-   "image": "https://imgproxy.divecdn.com/Ll4WnSpYU4VKAuc2F-yRICm_Uz8yIqQg1cxJbccm5jA/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzE5NzU4MTE2LmpwZw==.webp",
-   "points": [
-    "Atores de ameaça ligados ao Irão intensificaram campanhas maliciosas.",
-    "O alvo principal são as infraestruturas críticas de água e energia.",
-    "Os atacantes expandiram as suas capacidades técnicas, elevando o risco global."
-   ],
-   "title_original": "Iran-linked hackers renew targeting of water, energy utilities",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque visa infraestruturas essenciais para a sociedade, cujo funcionamento é vital para a segurança pública e económica.",
-   "todo": "Reforce a monitorização de redes industriais e adote práticas rigorosas de segmentação e autenticação."
-  },
-  {
-   "id": "225570f23e97481d",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
-   "published": "2026-12-04T13:55:08+00:00",
-   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-   "summary": "A plataforma de entregas DoorDash confirmou ter sido alvo de um ataque cibernético potenciado por ferramentas de inteligência artificial. Os atacantes conseguiram aceder a informações de contacto dos utilizadores, incluindo nomes, endereços de e-mail, números de telefone e moradas de entrega. A empresa junta-se a uma lista crescente de organizações atingidas por incidentes facilitados por IA. Este acesso indevido comprometeu os dados pessoais de vários clientes.",
-   "image": null,
-   "points": [
-    "A DoorDash sofreu um ataque cibernético auxiliado por inteligência artificial.",
-    "Foram expostos dados de contacto e moradas de entrega de clientes.",
-    "O incidente demonstra a utilização crescente de IA por parte de cibercriminosos."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta para a capacidade da inteligência artificial em potenciar violações de dados em grandes plataformas de serviços.",
-   "todo": "Monitore as suas contas e esteja atento a comunicações suspeitas ou tentativas de phishing baseadas nos seus dados expostos."
-  },
-  {
-   "id": "92416d97defe6045",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
-   "published": "2026-12-04T13:54:49+00:00",
-   "title": "Monash IVF Group sofre ciberataque que expõe dados sensíveis de pacientes",
-   "summary": "O fornecedor australiano de serviços de fertilidade Monash IVF Group confirmou que ciber criminosos acederam e copiaram informações sensíveis de pacientes após violarem o seu ambiente informático. O acesso não autorizado foi detetado pela empresa no início de dezembro de 2026. As autoridades e a empresa ainda estão a apurar o número exato e a identidade dos indivíduos afetados. O incidente representa um risco potencial para o roubo de dados financeiros.",
-   "image": null,
-   "points": [
-    "A Monash IVF Group sofreu uma violação informática no início de dezembro de 2026.",
-    "Criminosos acederam e copiaram dados sensíveis de pacientes.",
-    "Existe o risco de roubo de dados financeiros e exposição de informação médica."
-   ],
-   "title_original": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Destaca a vulnerabilidade de setores críticos como a saúde a ataques direcionados a bases de dados sensíveis.",
-   "todo": "Reforce a monitorização de acessos e assegure cópias de segurança offline e encriptadas."
-  },
-  {
-   "id": "b077b12cfeb6735b",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
-   "published": "2026-12-04T13:52:54+00:00",
-   "title": "Top 8 GEO Agencies for Sports & Fitness Brands Winning in AI Search",
-   "summary": "Este artigo apresenta uma comparação de oito agências especializadas em GEO para marcas de desporto e fitness. O objetivo destas agências é melhorar a visibilidade em motores de busca impulsionados por inteligência artificial através de SEO técnico, conteúdos e relações públicas digitais. O foco reside em ajudar as marcas do setor a destacarem-se nos novos paradigmas de pesquisa digital. Não são relatados incidentes de cibersegurança ou ameaças neste contexto.",
-   "image": null,
-   "points": [
-    "Comparação de oito agências de otimização para motores de busca com inteligência artificial.",
-    "Focado em marcas dos setores de desporto e fitness.",
-    "Utiliza SEO técnico e relações públicas digitais para melhorar a visibilidade."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Ajuda marcas a adaptarem-se à nova era de pesquisas digitais baseadas em IA.",
-   "todo": ""
   }
  ]
 }

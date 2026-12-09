@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:03:56.756615+00:00",
+ "updated": "2026-12-09T07:24:02.053091+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Check Point Research",
@@ -308,13 +308,82 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 5,
   "pending": 108,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "6348a63569da729d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "published": "2026-12-09T07:04:21+00:00",
+   "title": "IIS2Bleed: Investigadores transformam falha do Windows com pontuação 7.5 em RCE sem autenticação em servidores IIS",
+   "summary": "Uma falha no controlador HTTP.sys do Windows permite expor a memória de servidores a qualquer pessoa através da rede. Investigadores demonstraram em laboratório que esta fuga de dados pode revelar chaves criptográficas de aplicações ASP.NET. Isto permite a um atacante executar comandos sem necessidade de autenticação. A Microsoft já disponibilizou uma correção para resolver o problema.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg",
+   "points": [
+    "Falha afeta o controlador HTTP.sys do Windows em servidores IIS.",
+    "Investigadores provaram que a fuga expõe chaves criptográficas de aplicações.",
+    "Atacantes podem executar comandos remotamente sem efetuar login.",
+    "A Microsoft já corrigiu a vulnerabilidade demonstrada."
+   ],
+   "title_original": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes externos executem comandos remotamente sem precisar de credenciais.",
+   "todo": "Atualize os servidores Windows e os componentes afetados com os patches mais recentes da Microsoft."
+  },
+  {
+   "id": "f2da1e1da7932205",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
+   "published": "2026-12-09T07:00:50+00:00",
+   "title": "RawTrail: Ferramenta de código aberto regista a atividade do Claude Code num Mac",
+   "summary": "Foi criada uma ferramenta para macOS chamada RawTrail que monitoriza a atividade gerada por agentes de programação de inteligência artificial. O programa regista processos, alterações de ficheiros e ligações de rede associando-os à respetiva sessão do Claude Code. A ferramenta emite alertas caso sejam acedidas chaves SSH ou credenciais por programas não autorizados. No modo de proteção, o acesso a esses elementos é mesmo bloqueado.",
+   "image": null,
+   "points": [
+    "Ferramenta RawTrail monitoriza a atividade do Claude Code no macOS.",
+    "Regista processos, alterações de ficheiros e ligações de rede.",
+    "Gera alertas para acessos não autorizados a chaves SSH ou credenciais.",
+    "Bloqueia o acesso de programas não autorizados quando configurada em modo de proteção."
+   ],
+   "title_original": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a proteger credenciais e ficheiros sensíveis contra acessos indevidos por agentes de IA.",
+   "todo": "Utilize ferramentas de monitorização para vigiar a atividade de aplicações de IA e restrinja o acesso a credenciais sensíveis."
+  },
+  {
+   "id": "134cf6f58fbcfa18",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "published": "2026-12-09T06:42:54+00:00",
+   "title": "Microsoft corrige falha crítica no ASP.NET (9.8) que permite RCE sem autenticação através de um único pedido HTTP",
+   "summary": "Uma vulnerabilidade crítica no framework ASP.NET clássico afeta servidores Internet Information Services que tenham esta tecnologia ativa. A falha possibilita a execução de código por atacantes sem necessidade de login prévio. A Microsoft corrigiu o problema, conhecido como NemesIIS e registado como CVE-2026-142748, durante as atualizações mensais de segurança. Até ao momento, não existem registos de exploração desta vulnerabilidade em ataques.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
+   "points": [
+    "Vulnerabilidade crítica detetada no ASP.NET clássico em servidores IIS.",
+    "Permite execução de código sem autenticação através de um único pedido HTTP.",
+    "Identificada como CVE-2026-142748 e batizada de NemesIIS.",
+    "A Microsoft já lançou a correção de segurança, sem ataques reportados."
+   ],
+   "title_original": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Compromete gravemente servidores web ao permitir execução remota de código sem credenciais.",
+   "todo": "Aplique imediatamente as atualizações mensais de segurança da Microsoft nos sistemas afetados."
+  },
   {
    "id": "dd9134d8d91a868a",
    "source": "Help Net Security",
@@ -336,6 +405,52 @@
    "enriched": true,
    "why": "Importa porque os agentes de IA na programação operam com permissões elevadas que dificultam a supervisão humana e aumentam o risco de incidentes de segurança.",
    "todo": "Monitorize de perto as permissões e as configurações dos agentes de IA utilizados na programação em todos os computadores da empresa."
+  },
+  {
+   "id": "694b664bacc6069a",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "published": "2026-12-09T06:22:36+00:00",
+   "title": "Microsoft corrige um recorde de 1329 falhas de segurança enquanto hackers exploram ativamente duas delas",
+   "summary": "A Microsoft encerrou o ano com a correção de um número recorde de 1329 vulnerabilidades de segurança nos seus produtos. Entre as falhas corrigidas encontram-se duas que já eram publicamente conhecidas e ativamente exploradas. O lote de atualizações abrange centenas de correções em sistemas operativos Windows, pacotes Office, servidores SQL, ferramentas de desenvolvimento e SharePoint. Os patches visam mitigar riscos generalizados em vários ambientes empresariais.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png",
+   "points": [
+    "Correção de um recorde de 1329 falhas de segurança nos produtos Microsoft.",
+    "Duas das vulnerabilidades já eram conhecidas e exploradas ativamente.",
+    "A maioria das correções abrange o Windows, Office, SQL Server e outras ferramentas.",
+    "As atualizações foram lançadas para fechar o ano de 2026."
+   ],
+   "title_original": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita a exploração ativa de vulnerabilidades conhecidas numa vasta gama de produtos amplamente utilizados.",
+   "todo": "Instale prontamente todas as atualizações mensais de segurança fornecidas pela Microsoft."
+  },
+  {
+   "id": "31259a415776392d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "published": "2026-12-09T06:22:09+00:00",
+   "title": "Ivanti, SAP e WatchGuard corrigem falhas críticas, incluindo três erros com pontuação CVSS 10.0 sem necessidade de login",
+   "summary": "Várias empresas de software e cibersegurança lançaram correções para falhas críticas nos respetivos produtos empresariais e firewalls. O conjunto de atualizações inclui três vulnerabilidades com a pontuação máxima de 10.0 no sistema CVSS que não exigem autenticação. A falha mais grave afeta servidores de gestão de serviços da Ivanti, permitindo a execução remota de código. As outras duas falhas atingem o SAP Commerce Cloud, permitindo a leitura e alteração de dados protegidos.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg",
+   "points": [
+    "Ivanti, SAP e WatchGuard corrigem falhas críticas em software empresarial.",
+    "Inclui três vulnerabilidades com pontuação máxima CVSS 10.0 sem exigir login.",
+    "Falha na Ivanti permite execução de código em servidores IT Service Management.",
+    "Problemas no SAP Commerce Cloud permitem consultar e modificar dados protegidos."
+   ],
+   "title_original": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege infraestruturas empresariais contra acessos totais e remotos por parte de atacantes.",
+   "todo": "Atualize urgentemente o software empresarial, firewalls e plataformas afetadas para as versões corrigidas pelos fabricantes."
   },
   {
    "id": "1b0613e4cbb17864",
@@ -10908,52 +11023,6 @@
    "enriched": true,
    "why": "Permite que acessos não autorizados persistam mesmo após o utilizador tentar proteger a conta alterando a palavra-passe.",
    "todo": "Atualize a plataforma Zimbra para a versão mais recente e monitore contas quanto a atividades suspeitas."
-  },
-  {
-   "id": "f826bc33c8c8176e",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "published": "2026-12-04T07:08:57+00:00",
-   "title": "Reino Unido vai proibir hospitais, escolas e infraestruturas críticas de pagar a grupos de ransomware",
-   "summary": "O governo britânico anunciou planos para impedir que entidades do setor público e fornecedores de infraestruturas nacionais críticas paguem resgates a grupos de cibercriminosos. Esta medida, integrada no Plano de Ação Nacional de Cibersegurança, visa combater o cibercrime e eliminar o incentivo financeiro que sustenta estes ataques. A proibição abrangerá instituições como hospitais, conselhos locais e escolas.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png",
-   "points": [
-    "Governo britânico proíbe pagamentos de resgates",
-    "Foco em serviços públicos e infraestruturas críticas",
-    "Objetivo é cortar o lucro dos cibercriminosos",
-    "Medida visa reduzir a motivação para ataques"
-   ],
-   "title_original": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "A medida procura desmantelar o modelo de negócio dos grupos de ransomware, tornando os ataques menos lucrativos.",
-   "todo": "As organizações devem investir em backups robustos e planos de recuperação de desastres para evitar a dependência de pagamentos."
-  },
-  {
-   "id": "ac95da57db285714",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-   "published": "2026-12-04T07:03:00+00:00",
-   "title": "Woolworths suspende programa de fidelização após compromisso de dados de 14 milhões de membros",
-   "summary": "A cadeia de supermercados australiana Woolworths restringiu o acesso ao seu programa de fidelização 'Everyday Rewards' após detetar um acesso não autorizado à sua base de dados. Cerca de 14 milhões de membros tiveram informações pessoais expostas, incluindo nomes, datas de nascimento, endereços e números de cartão de fidelização. A empresa isolou a base de dados para investigação, garantindo que dados bancários e palavras-passe não foram acedidos.",
-   "image": "https://image.theregister.com/?imageId=263064&width=800",
-   "points": [
-    "Acesso não autorizado à base de dados",
-    "14 milhões de clientes afetados",
-    "Dados pessoais expostos, sem dados bancários",
-    "Serviços online temporariamente suspensos"
-   ],
-   "title_original": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "O incidente demonstra o risco elevado para grandes bases de dados de clientes, mesmo quando dados financeiros diretos não são comprometidos.",
-   "todo": "Os utilizadores devem estar atentos a tentativas de phishing e monitorizar atividades suspeitas nas suas contas."
   }
  ]
 }

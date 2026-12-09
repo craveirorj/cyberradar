@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:24:40.901606+00:00",
+ "updated": "2026-12-09T15:44:35.091891+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Canaltech Segurança",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -311,12 +311,29 @@
   "provider": "gemini",
   "done": 0,
   "pending": 120,
-  "unenriched": 10,
+  "unenriched": 11,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "f968ecd8c70f6289",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33592",
+   "published": "2026-12-09T15:34:03+00:00",
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW."
+  },
   {
    "id": "3d7622148349e9e1",
    "source": "BleepingComputer",
@@ -11417,73 +11434,6 @@
    "enriched": true,
    "why": "Ilustra a resposta e o reforço de sistemas por parte de uma grande plataforma após um ataque automatizado.",
    "todo": "Reveja regularmente os acessos aos sistemas e reforce as defesas contra automações maliciosas."
-  },
-  {
-   "id": "8bd7b2454b821030",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
-   "published": "2026-12-04T15:31:28+00:00",
-   "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
-   "summary": "Foi lançada uma nova atualização composta por 15 módulos com cobertura de resposta a ameaças para vários produtos. A iniciativa abrange tecnologias amplamente utilizadas de fornecedores como a Cisco, Atlassian e Zimbra. Esta ronda visa mitigar riscos associados a vulnerabilidades nestas plataformas empresariais.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltf1bd6b0a359bc348/683ddad35619a17effc6e8d8/metasploit-logo.png",
-   "points": [
-    "Lançamento de um pacote com 15 módulos de cobertura de ameaças.",
-    "Foco em falhas e riscos associados a ferramentas da Cisco, Atlassian e Zimbra.",
-    "Destina-se a reforçar a segurança em ambientes empresariais."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para ajudar as organizações a protegerem plataformas de comunicação e colaboração muito utilizadas contra ameaças ativas.",
-   "todo": "Instale as atualizações e correções de segurança disponibilizadas pelos respetivos fornecedores de forma célere."
-  },
-  {
-   "id": "45d36b9443346eb6",
-   "source": "Elastic Security Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
-   "published": "2026-12-04T15:30:00+00:00",
-   "title": "Quatro fluxos de trabalho de contenção AWS que executam com a aprovação de um analista",
-   "summary": "A ferramenta Elastic Workflows passou a assinar os seus próprios pedidos à API da AWS de forma nativa, eliminando a necessidade de implementar funções Lambda. Foram publicados quatro novos modelos de remediação para desativar chaves IAM comprometidas, colocar em quarentena interfaces de rede EC2, reiniciar o CloudTrail e aplicar controlos S3 Block Public Access. Cada ação retira o alvo diretamente do alerta e aguarda a validação explícita de um analista humano antes de ser executada. Após a aprovação, o sistema verifica o estado real na AWS para garantir que a operação foi bem-sucedida.",
-   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt008a33403fa82c54/6b10ee87775a31337f24ba13/image10.png",
-   "points": [
-    "Elastic Workflows assina pedidos AWS diretamente sem usar funções Lambda.",
-    "Lançados quatro modelos para gerir chaves IAM, interfaces EC2, CloudTrail e S3.",
-    "Exige sempre aprovação de um analista humano (HITL) antes de alterar o ambiente.",
-    "Executa verificações de leitura na AWS para confirmar o sucesso das alterações."
-   ],
-   "title_original": "Four AWS containment workflows that run on one analyst approval",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite automatizar respostas a incidentes na cloud mantendo um controlo humano rigoroso sobre as alterações críticas.",
-   "todo": "Adote mecanismos de aprovação humana e princípios de privilégio mínimo em todas as automações de segurança na cloud."
-  },
-  {
-   "id": "ad4f1c4226a74fa9",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/noticias/computadores/artigos/de-ameaca-teorica-a-risco-real-novos-alertas-colocam-pressao-na-migracao-para-criptografia-pos-quantica/",
-   "published": "2026-12-04T15:25:21+00:00",
-   "title": "De ameaça teórica a risco real? Novos alertas colocam pressão na migração para criptografia pós-quântica",
-   "summary": "Uma nova descoberta criptográfica validada por autoridades de cibersegurança levou o NCSC a apelar a uma transição urgente para a criptografia pós-quântica. O organismo esclarece contudo que, para já, não existe um perigo imediato para os dados e as contas bancárias.",
-   "image": null,
-   "points": [
-    "O NCSC reforçou os apelos à transição para a criptografia pós-quântica.",
-    "A medida surge após uma nova descoberta criptográfica validada pelas autoridades.",
-    "Não existe um risco imediato para dados e contas bancárias."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque antecipa a necessidade de proteger sistemas contra futuras ameaças quânticas, embora sem perigo imediato.",
-   "todo": "Acompanhar a evolução das diretrizes de segurança e preparar a migração futura para a criptografia pós-quântica."
   }
  ]
 }

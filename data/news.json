@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:04:21.786894+00:00",
+ "updated": "2026-12-09T10:24:13.760125+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -244,12 +244,12 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,8 +309,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 111,
+  "done": 3,
+  "pending": 112,
   "unenriched": 0,
   "errors": []
  },
@@ -339,6 +339,52 @@
    "todo": "Instale imediatamente as atualizações de segurança fornecidas pela Microsoft e rotacione chaves de máquinas e segredos expostos."
   },
   {
+   "id": "8be88e920b8a0e8c",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+   "published": "2026-12-09T10:08:39+00:00",
+   "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+   "summary": "A multinacional suíça Nestlé está a investigar um potencial incidente informático após dois grupos de piratas informáticos reivindicarem um ataque aos seus sistemas. A empresa confirmou que está a analisar a ocorrência com o apoio de peritos externos em cibersegurança. Até ao momento, a organização assegura que a situação não provocou perturbações nas operações comerciais.",
+   "image": null,
+   "points": [
+    "Dois grupos cibercriminosos assumiram a autoria de uma intrusão na Nestlé.",
+    "Um dos grupos envolvidos exigiu o pagamento de uma quantia avultada de 80 milhões de dólares.",
+    "A empresa contratou especialistas externos para averiguar a gravidade e o alcance do problema.",
+    "As operações normais da multinacional continuam a decorrer sem impactos visíveis."
+   ],
+   "title_original": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que as grandes empresas continuam a ser alvo de ataques de extorsão por parte de grupos organizados.",
+   "todo": "Assegure-se de que a sua organização possui cópias de segurança isoladas e planos de resposta a incidentes atualizados."
+  },
+  {
+   "id": "ad0f18feb4801718",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
+   "published": "2026-12-09T09:46:02+00:00",
+   "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
+   "summary": "Uma falha crítica no controlador http.sys do Windows, identificada como CVE-2026-145705 e apelidada de iis2bleed, permitiu evoluir uma simples interrupção de servidor para a execução remota de código no IIS. Investigadores demonstraram que pedidos HTTP/2 específicos conseguem extrair dados sensíveis da memória, incluindo chaves de encriptação, sem autenticação prévia. A Microsoft já corrigiu a fragilidade em dezembro, classificando-a inicialmente como um problema de divulgação de informações.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-145705 afeta o tratamento de tráfego HTTP/2 e HTTP/3 no Windows Server.",
+    "O erro de leitura de memória permite expor o ficheiro web.config e respetivas chaves de máquina.",
+    "O processo total para executar comandos maliciosos no servidor pode demorar apenas alguns segundos.",
+    "A Microsoft lançou uma atualização de segurança para colmatar esta falha no início de dezembro."
+   ],
+   "title_original": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes remotos assumam o controlo de servidores afetados através de pedidos web manipulados.",
+   "todo": "Aplique imediatamente as atualizações de segurança mais recentes disponibilizadas pela Microsoft para o Windows Server."
+  },
+  {
    "id": "80f8fe46f5250759",
    "source": "BleepingComputer",
    "region": "US",
@@ -354,9 +400,9 @@
     "A falha manifestou-se em atualizações lançadas desde outubro de 2026.",
     "A Microsoft já resolveu o problema conhecido."
    ],
-   "title_original": "Microsoft fixes boot issues caused by recent Windows updates",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque impedia o arranque correto de computadores Windows após atualizações do sistema.",
    "todo": "Mantenha o sistema operativo atualizado e garanta que os controladores de hardware estão atualizados."
@@ -8734,6 +8780,28 @@
    "todo": "Monitore contas pessoais e bancárias regularmente e esteja atento a tentativas de phishing que possam usar os dados roubados."
   },
   {
+   "id": "2ce1bfce29ede572",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published": "2026-12-05T11:17:01+00:00",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "summary": "O navegador Google Chrome vai deixar de confiar em certificados web que utilizem chaves de autoridade baseadas no algoritmo ECDSA P-256 a partir de março de 2027. Os utilizadores que tentarem aceder a páginas afetadas por esta medida verão um aviso de erro a ocupar o ecrã inteiro. Esta decisão insere-se nas novas políticas de segurança criptográfica planeadas pela empresa.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg",
+   "points": [
+    "O Google Chrome planeia rejeitar cadeias de certificados com chaves P-256 a 15 de março de 2027.",
+    "Os visitantes de sites impactados vão deparar-se com um aviso de bloqueio em vez da página pretendida.",
+    "A alteração decorre da evolução das preocupações em torno da robustez da criptografia atual."
+   ],
+   "title_original": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Obriga os administradores de sistemas a atualizarem os seus certificados digitais para evitar interrupções de acesso no futuro.",
+   "todo": "Consulte os prazos e requisitos criptográficos dos navegadores para planear a transição dos certificados de segurança dos seus domínios."
+  },
+  {
    "id": "615036abdf2c70e1",
    "source": "The Hacker News",
    "region": "INT",
@@ -11027,50 +11095,6 @@
    "enriched": true,
    "why": "Mostra o investimento crescente em ferramentas de inteligência artificial para proteger infraestruturas críticas.",
    "todo": "Avalie soluções baseadas em IA para reforçar a defesa em ambientes organizacionais sensíveis."
-  },
-  {
-   "id": "57e63991ab088e02",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
-   "published": "2026-12-04T10:10:00+00:00",
-   "title": "ENISA junta-se à CISA e MITRE como raiz de topo no programa CVE",
-   "summary": "A ENISA passou a integrar o leque de entidades co-responsáveis pela governação, coordenação e supervisão operacional do programa CVE. Esta decisão eleva o papel da agência europeia para o topo da estrutura de gestão de vulnerabilidades. Com esta alteração, reforça-se a cooperação internacional na identificação e catalogação de falhas de segurança a nível global. O impacto traduz-se numa maior robustez e alinhamento transatlântico na gestão de vulnerabilidades.",
-   "image": null,
-   "points": [
-    "A ENISA tornou-se raiz de topo no programa CVE.",
-    "A entidade assume funções de governação e supervisão operacional.",
-    "A medida reforça a cooperação internacional em cibersegurança."
-   ],
-   "title_original": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
-   "category": "Regulação",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque consolida a colaboração internacional na gestão e catalogação de vulnerabilidades globais.",
-   "todo": ""
-  },
-  {
-   "id": "94a143f552d3a3f1",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
-   "published": "2026-12-04T10:03:03+00:00",
-   "title": "Como os CSOs podem ultrapassar o tsunami de vulnerabilidades",
-   "summary": "O volume de vulnerabilidades publicadas disparou, impulsionado pelo uso de inteligência artificial por parte de investigadores e atacantes. Ataques recentes mostram que os cibercriminosos conseguem explorar falhas dias antes de existirem correções oficiais disponíveis. Perante este cenário, focar apenas na aplicação tradicional de patches já não é suficiente para garantir a proteção. As equipas de segurança precisam de focar-se em reduzir rapidamente a exposição ao risco, independentemente da existência imediata de correções.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4242174-0-34629500-1793350972-shutterstock_2710227815.jpg?quality=50&strip=all",
-   "points": [
-    "O número de vulnerabilidades publicadas cresceu de forma exponencial.",
-    "A inteligência artificial acelera a criação de exploits por atacantes.",
-    "A dependência exclusiva de patches já não protege eficazmente as organizações."
-   ],
-   "title_original": "How CSOs can outrun the vulnerability tsunami",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela que a velocidade dos ataques atuais torna a correção tradicional insuficiente para conter o risco.",
-   "todo": "Foque a estratégia na redução rápida da exposição e utilize a IA para priorizar a mitigação de riscos reais."
   }
  ]
 }

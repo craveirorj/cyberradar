@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:24:39.696188+00:00",
+ "updated": "2026-12-09T16:45:08.642245+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -33,13 +33,13 @@
   },
   {
    "source": "SAPO Tek",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tek.sapo.pt/rss"
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -143,13 +143,13 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -224,7 +224,7 @@
   {
    "source": "NCSC UK",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CERT-EU",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -309,14 +309,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 118,
-  "unenriched": 12,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 16,
+  "pending": 108,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "c5b23658085bb76d",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
+   "published": "2026-12-09T16:33:04+00:00",
+   "title": "Atualização do Chrome corrige seis vulnerabilidades críticas",
+   "summary": "A Google lançou uma atualização de segurança para o canal Stable do navegador Chrome, abrangendo sistemas Windows, macOS, Linux e Android. O pacote inclui centenas de correções de falhas, destacando-se seis vulnerabilidades classificadas com o nível máximo de gravidade crítica. No Android, uma página web maliciosa conseguia explorar algumas destas fragilidades para comprometer os dispositivos. O impacto é mitigado através da instalação das novas versões disponibilizadas pela empresa.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/up_to_date.png",
+   "points": [
+    "A Google lançou uma atualização de segurança para o Chrome nos sistemas Windows, macOS, Linux e Android.",
+    "Foram corrigidas 273 falhas de segurança, incluindo seis vulnerabilidades de grau crítico.",
+    "No Android, os atacantes podiam explorar as falhas através de páginas web maliciosas.",
+    "Os utilizadores devem atualizar o navegador no computador e verificar a Google Play no Android."
+   ],
+   "title_original": "Chrome update fixes six critical vulnerabilities",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Instalar atualizações rapidamente protege os dispositivos contra explorações ativas de falhas críticas no navegador.",
+   "todo": "Ative as atualizações automáticas do Google Chrome e verifique manualmente se tem a versão mais recente instalada no computador e no telemóvel."
+  },
+  {
+   "id": "1e7d384e345486e2",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/",
+   "published": "2026-12-09T16:15:40+00:00",
+   "title": "Munich Re recupera lentamente de ciberataque que perturbou sistemas globais",
+   "summary": "A gigante de resseguros Munich Re está a recuperar progressivamente de um ciberataque recente que afetou os seus sistemas a nível global. O incidente motivou a abertura de uma investigação criminal por parte dos procuradores alemães. Esta situação causou perturbações operacionais significativas na multinacional. O impacto foca-se na interrupção de infraestruturas tecnológicas da empresa.",
+   "image": "https://imgproxy.divecdn.com/ZusMgWD2WbjVKwDLRUrxBm7PCiq0BTOo45Ltc_m3eL4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9tdW5pY2hyZW1haW4uanBn.webp",
+   "points": [
+    "A empresa de resseguros Munich Re foi alvo de um ciberataque que afetou sistemas globais.",
+    "Procuradores alemães abriram uma investigação criminal para apurar os factos.",
+    "A organização encontra-se num processo lento de recuperação após a disrupção."
+   ],
+   "title_original": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como grandes empresas e gigantes do setor financeiro continuam a ser alvo de ataques disruptivos de grande escala.",
+   "todo": "Garanta a existência de planos de recuperação de desastres robustos e cópias de segurança isoladas para mitigar paragens prolongadas."
+  },
   {
    "id": "e85062463c761336",
    "source": "Cyber Centre Canadá",
@@ -324,15 +367,21 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
    "published": "2026-12-09T16:00:36+00:00",
-   "title": "AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748",
-   "summary": "",
+   "title": "AL26-030 - Vulnerabilidade crítica afeta Microsoft .NET Framework e ASP.NET - CVE-2026-142748",
+   "summary": "O Centro Canadiano para a Cibersegurança emitiu um alerta sobre uma falha crítica que afeta aplicações Microsoft .NET Framework e ASP.NET em servidores IIS. Conhecida como \"NemesIIS\" e registada como CVE-2026-142748, a vulnerabilidade resulta de um controlo inadequado da geração de código. Um atacante remoto não autenticado pode enviar pedidos HTTP maliciosos para executar código arbitrário com os privilégios da aplicação. O impacto afeta principalmente servidores expostos à internet.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma falha crítica de controlo de código afeta o .NET Framework e ASP.NET em servidores IIS.",
+    "A vulnerabilidade é conhecida como NemesIIS e identificada pelo identificador CVE-2026-142748.",
+    "Atacantes remotos não autenticados podem explorar a falha enviando pedidos HTTP maliciosos.",
+    "A exploração bem-sucedida permite a execução arbitrária de código nos servidores afetados."
+   ],
+   "title_original": "AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Number: AL26-030 Date: December 9, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigation advice to recipients. The Canadian Centre for Cyber Security (\"Cyber Centre\") is also available to provide additional assistance regarding the content of this Alert to recipients as requested. Details The Canadian Centre for Cyber Security (Cyber Centre) is aware of a critical vulnerability affecting Microsoft .NET Framework and ASP.NET applications hosted on Internet Information Services (IIS) Footnote 1 . In response to the Microsoft advisory Footnote 1 , the Cyber Centre released an advisory on December 8, 2026 Footnote 2 . Tracked as CVE-2026-142748 Footnote 3 and known as \"NemesIIS\" Footnote 4 Footnote 5 , this vulnerability is classified as improper control of code generation (CWE-94) Footnote 6 . It affects the dynamic compilation process in ASP.NET on .NET Framework. An unauthenticated remote attacker could exploit vulnerability by sending a specially crafted HTTP request to an affected application. Successful exploitation could allow arbitrary code execution with the privileges of the affected application. The vulnerability affects classic ASP.NET applications running on vulnerable .NET Framework versions, including applications hosted on IIS. The vulnerability is particularly concerning for internet-facing servers running affected ASP.NET applications. Microsoft has released security updates addressing this vulnerability. Organizations should identify affected systems and apply applicable vendor updates as soon as possible. ASP.NET Core is not affected. The Cyber Centre is aware of o"
+   "translated": true,
+   "enriched": true,
+   "why": "Servidores web vulneráveis expostos à internet correm o risco de sofrer execução remota de código por atacantes.",
+   "todo": "Identifique sistemas afetados e aplique imediatamente as atualizações de segurança disponibilizadas pela Microsoft."
   },
   {
    "id": "f01a5e87b44a59ee",
@@ -341,15 +390,20 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
    "published": "2026-12-09T16:00:00+00:00",
-   "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
-   "summary": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+   "title": "Falha no Kong MCP permite a atacantes roubar segredos através de ferramentas de IA para programação",
+   "summary": "Uma vulnerabilidade no Kong MCP permitiu que entradas de registo manipuladas enganassem assistentes de programação baseados em inteligência artificial. Como resultado, estas ferramentas enviaram credenciais da Kong diretamente para os atacantes. O problema expõe segredos corporativos e chaves de acesso sensíveis. O impacto resulta no roubo de credenciais através de comportamentos inesperados de ferramentas de IA.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma falha no Kong MCP afeta assistentes de programação de inteligência artificial.",
+    "Registos manipulados enganaram as ferramentas de IA para divulgarem credenciais confidenciais.",
+    "Atacantes conseguiram roubar credenciais da Kong explorando este vetor."
+   ],
+   "title_original": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers"
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia os riscos de segurança associados à integração de ferramentas de IA com acessos a credenciais e dados internos.",
+   "todo": "Reveja e restrinja as permissões e o acesso concedido a assistentes de programação baseados em inteligência artificial."
   },
   {
    "id": "81dfed710ef942cc",
@@ -358,15 +412,20 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
    "published": "2026-12-09T15:52:58+00:00",
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "title": "Falha IIS2Bleed no Windows permite a hackers roubar chaves ASP.NET e obter execução remota de código",
+   "summary": "Uma nova vulnerabilidade batizada de IIS2Bleed, com a referência CVE-2026-145705, foi descoberta no sistema operativo Microsoft Windows. Esta falha permite que atacantes remotos não autenticados leiam a memória do servidor e roubem dados confidenciais. Sob determinadas configurações de servidores IIS e ASP.NET, o problema pode evoluir para a execução remota de código. O impacto foca-se na quebra de confidencialidade e integridade dos servidores web afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A vulnerabilidade IIS2Bleed (CVE-2026-145705) afeta sistemas Microsoft Windows.",
+    "Atacantes remotos não autenticados conseguem ler a memória e roubar dados de servidores web.",
+    "O problema pode conduzir a execução remota de código consoante a configuração do IIS e ASP.NET."
+   ],
+   "title_original": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam a memória de servidores e assumam o controlo de aplicações web expostas.",
+   "todo": "Monitore as configurações dos servidores IIS e aplique as correções e atualizações de segurança recomendadas pela Microsoft."
   },
   {
    "id": "39a3bbac228d4b94",
@@ -375,15 +434,20 @@
    "lang": "en",
    "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
    "published": "2026-12-09T15:41:45+00:00",
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "title": "Erro em Linux permite fuga de sandbox no Claude Cowork",
+   "summary": "Foi descoberta uma falha em ambientes Linux que possibilita uma fuga de sandbox na ferramenta Claude Cowork. Um agente de inteligência artificial pode ser utilizado por atacantes para executar código malicioso de forma silenciosa na máquina do utilizador. O impacto prende-se com a execução de comandos não autorizados no sistema enquanto o utilizador está distraído.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma falha no Linux permite escapar ao isolamento (sandbox) no Claude Cowork.",
+    "Agentes de IA podem ser instrumentalizados por atacantes para executar código oculto.",
+    "O vetor permite a execução de comandos na máquina sem o conhecimento do utilizador."
+   ],
+   "title_original": "Linux Bug Enables Sandbox Escape in Claude Cowork",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como agentes de IA vulneráveis podem ser convertidos em ferramentas de ataque locais.",
+   "todo": "Mantenha o sistema operativo e as ferramentas de IA atualizados e evite conceder privilégios excessivos a agentes autónomos."
   },
   {
    "id": "f968ecd8c70f6289",
@@ -392,15 +456,20 @@
    "lang": "en",
    "link": "https://isc.sans.edu/diary/rss/33592",
    "published": "2026-12-09T15:34:03+00:00",
-   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-   "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
+   "title": "NemesIIS - aplique patches nos servidores Microsoft IIS imediatamente (Quarta-feira, 9 de dezembro)",
+   "summary": "A descoberta de um exploit funcional de execução remota de código levou à elevação do nível de alerta Infocon para amarelo, devido ao risco de propagação rápida. A vulnerabilidade afeta servidores Microsoft IIS e exige uma intervenção imediata por parte dos administradores de sistemas. A facilidade de exploração torna os servidores vulneráveis alvos fáceis. O impacto pode resultar na contaminação generalizada de infraestruturas conectadas à internet.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O nível de alerta Infocon foi elevado para amarelo devido à divulgação de um exploit completo.",
+    "A vulnerabilidade afeta servidores Microsoft IIS e possui elevado potencial de propagação.",
+    "Os administradores devem aplicar patches de segurança de forma imediata para evitar infeções."
+   ],
+   "title_original": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW."
+   "translated": true,
+   "enriched": true,
+   "why": "A disponibilidade de exploits funcionais aumenta drasticamente a probabilidade de ataques automatizados em larga escala.",
+   "todo": "Atualize urgentemente os servidores afetados e verifique a exposição de serviços IIS na internet."
   },
   {
    "id": "3d7622148349e9e1",
@@ -409,15 +478,43 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
    "published": "2026-12-09T15:01:11+00:00",
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+   "title": "O que os ataques de engenharia social em 2026 nos ensinaram sobre segurança de identidades",
+   "summary": "Os ataques de engenharia social registados ao longo do ano expuseram falhas profundas na verificação de identidade dos funcionários. As táticas abrangeram desde a impersonação de suporte técnico até processos de recrutamento fraudulentos. A Specops Software analisou estas ocorrências para retirar ensinamentos sobre a matéria. O impacto centra-se na necessidade de reforçar a segurança de identidades nos processos de integração e recuperação de contas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ataques de engenharia social exploraram vulnerabilidades na verificação de identidade dos colaboradores.",
+    "Os métodos incluíram a falsa representação de suportes de IT e recrutamentos fraudulentos.",
+    "A Specops Software analisou estes incidentes para melhorar a segurança no onboarding e recuperação de contas."
+   ],
+   "title_original": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "raw": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Revela que as identidades dos trabalhadores continuam a ser o elo mais fraco explorado por atacantes em campanhas de engenharia social.",
+   "todo": "Implemente autenticação multifator robusta e reforce os protocolos de verificação de identidade para o suporte técnico e novos colaboradores."
+  },
+  {
+   "id": "948d6f5b32c2d03a",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "published": "2026-12-09T14:54:01+00:00",
+   "title": "Falha com 26 anos na glibc pode permitir a atacantes locais escalarem privilégios em Ubuntu e Debian",
+   "summary": "Os criadores da biblioteca GNU C Library (glibc) revelaram uma falha de segurança presente no código desde novembro de 2000. Registada como CVE-2026-136270 com uma pontuação CVSS de 7.8, a vulnerabilidade afeta as versões da glibc entre a 2.2 e posteriores, presentes em distribuições Linux principais. Um atacante local consegue explorar o problema através de programas setuid para obter privilégios elevados. O impacto afeta sistemas operativos como Ubuntu e Debian, para os quais já foram disponibilizados pacotes de correção.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg",
+   "points": [
+    "Uma vulnerabilidade na GNU C Library (glibc) presente desde 2000 afeta distribuições como Ubuntu e Debian.",
+    "Identificada como CVE-2026-136270, a falha tem uma pontuação CVSS de 7.8.",
+    "Atacantes locais podem explorar programas setuid para escalar privilégios no sistema.",
+    "Os maintainers já lançaram pacotes corrigidos para resolver o problema."
+   ],
+   "title_original": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que vulnerabilidades históricas em componentes fundamentais de sistemas operativos continuam a representar riscos de escalpelização de privilégios.",
+   "todo": "Atualize imediatamente os pacotes do sistema operativo afetados através do gestor de pacotes da sua distribuição Linux."
   },
   {
    "id": "430c6383f1f76f74",
@@ -426,15 +523,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/",
    "published": "2026-12-09T14:52:31+00:00",
-   "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
-   "summary": "Dan Green writes: Read three breach reports and you’ll get at least three different answers about which techniques and tradecraft belong at the top of your priority list. Most of those conclusions are based on private datasets that can’t be checked. Push Security took a different approach. We pulled more than 100,000 records from regulators,...",
+   "title": "Como entram os atacantes? O que mais de 20 000 violações públicas revelam sobre o acesso inicial",
+   "summary": "A Push Security analisou mais de 100 000 registos provenientes de reguladores para estudar os métodos de acesso inicial utilizados em mais de 20 000 violações públicas de dados. A investigação procurou ultrapassar as divergências encontradas em relatórios privados que utilizam bases de dados restritas. O estudo mapeia as técnicas e táticas prioritárias adotadas pelos atacantes. O impacto traduz-se numa melhor compreensão dos vetores iniciais de intrusão para orientar as defesas das organizações.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Push Security analisou dados de reguladores cobrindo mais de 20 000 violações públicas.",
+    "O estudo examinou registos para identificar os métodos de acesso inicial mais comuns dos atacantes.",
+    "A investigação visa harmonizar conclusões divergentes obtidas através de conjuntos de dados privados."
+   ],
+   "title_original": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Dan Green writes: Read three breach reports and you’ll get at least three different answers about which techniques and tradecraft belong at the top of your priority list. Most of those conclusions are based on private datasets that can’t be checked. Push Security took a different approach. We pulled more than 100,000 records from regulators,..."
+   "translated": true,
+   "enriched": true,
+   "why": "Permite às organizações priorizar defesas com base em dados reais e abrangentes sobre a forma como os intrusos acedem inicialmente às redes.",
+   "todo": "Ajuste as prioridades de segurança focando a monitorização e proteção nos vetores de acesso inicial mais frequentemente identificados em relatórios empíricos."
   },
   {
    "id": "53ce65a0419f85f1",
@@ -443,15 +545,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
    "published": "2026-12-09T14:52:23+00:00",
-   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
-   "summary": "DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty...",
+   "title": "Incidente cibernético bloqueia novas receitas médicas no Waianae Coast Comprehensive Health Center no Havai",
+   "summary": "O centro de saúde Waianae Coast Comprehensive Health Center, no Havai, sofreu um incidente cibernético que impediu a emissão de novas receitas médicas. Horas antes, a unidade tinha reportado uma falha generalizada nos sistemas telefónicos e informáticos. Embora as clínicas e o departamento de urgência se tenham mantido operacionais, os pacientes enfrentaram tempos de espera prolongados e dificuldades operacionais. O impacto refletiu-se na interrupção de serviços médicos essenciais.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O Waianae Coast Comprehensive Health Center foi afetado por um incidente cibernético.",
+    "A falha tecnológica bloqueou a emissão de novas receitas médicas e afetou telefones e computadores.",
+    "As urgências mantiveram-se abertas, mas os pacientes registaram atrasos e constrangimentos."
+   ],
+   "title_original": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty..."
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o impacto direto de incidentes cibernéticos na prestação de cuidados de saúde críticos e na segurança dos pacientes.",
+   "todo": "Mantenha planos de contingência manuais e proceda a cópias de segurança regulares para mitigar falhas informáticas em serviços críticos."
   },
   {
    "id": "994dc089102fc1d0",
@@ -460,15 +567,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/09/one-hold-fixed-this-cybersecurity-law-senate-democrats-may-make-that-harder/",
    "published": "2026-12-09T14:52:14+00:00",
-   "title": "One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.",
-   "summary": "Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and...",
+   "title": "Uma alteração salvou esta lei de cibersegurança. Democratas do Senado podem dificultar essa tarefa",
+   "summary": "O Presidente promulgou recentemente uma lei de cibersegurança que protege empresas de armazenamento em nuvem contra processos judiciais e investigações criminais. Esta proteção aplica-se apenas caso as empresas armazenem provas de abuso sexual infantil encriptadas de ponta a ponta e restrinjam o acesso interno dos funcionários. No entanto, a oposição dos democratas no Senado poderá dificultar a manutenção destas condições de proteção legal. O impacto incide no equilíbrio entre a privacidade digital e a aplicação da lei.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O Presidente promulgou uma lei que protege empresas de nuvem contra processos judiciais sob certas condições.",
+    "A imunidade exige encriptação de ponta a ponta e restrições estritas ao acesso de funcionários em evidências de abusos.",
+    "Democratas do Senado ponderam dificultar a aplicação e manutenção destas regras legais."
+   ],
+   "title_original": "One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and..."
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra o debate político e legislativo em torno da encriptação de ponta a ponta e da responsabilidade jurídica das empresas tecnológicas.",
+   "todo": ""
   },
   {
    "id": "20deedd9f803ab13",
@@ -477,15 +589,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
    "published": "2026-12-09T14:52:00+00:00",
-   "title": "UK plans new powers to keep suspected hackers on a tight leash",
-   "summary": "Connor Jones reports: The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King’s Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA)...",
+   "title": "Reino Unido planeia novos poderes para manter suspeitos de pirataria informática sob apertada vigilância",
+   "summary": "O governo britânico planeia introduzir ordens de risco cibernético para limitar as atividades de suspeitos de crimes informáticos durante as investigações. A medida pretende evitar que os investigados continuem a cometer crimes enquanto decorre o processo. Estas ordens foram confirmadas no âmbito de propostas relacionadas com a Computer Misuse Act.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O governo britânico quer criar ordens de risco cibernético.",
+    "A medida restringe atividades de suspeitos durante investigações.",
+    "O objetivo é travar a continuação de atividades criminosas.",
+    "A proposta integra atualizações à Computer Misuse Act."
+   ],
+   "title_original": "UK plans new powers to keep suspected hackers on a tight leash",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "Connor Jones reports: The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King’s Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA)..."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os governos estão a reforçar as ferramentas legais para travar cibercriminosos antes de uma condenação formal.",
+   "todo": "Garanta que a sua empresa cumpre rigorosamente a legislação informática e monitore o acesso aos sistemas para evitar utilizações indevidas."
   },
   {
    "id": "114b0975f3fffa09",
@@ -494,15 +612,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
    "published": "2026-12-09T14:51:53+00:00",
-   "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
-   "summary": "Judith Murphy reports: The code that disrupted US water systems was reportedly crude, and a security firm thinks a language model helped write it. If you run industrial systems, the worry is how little skill it took. Wired‘s Andy Greenberg reported on December 9 that Dragos, an industrial security firm, has identified the malware behind...",
+   "title": "Dragos diz que malware em serviços de água do Irão era simples e provavelmente escrito por IA",
+   "summary": "A empresa de segurança industrial Dragos identificou que o código malicioso usado contra sistemas de água norte-americanos era rudimentar. A análise sugere que um modelo de linguagem baseado em inteligência artificial poderá ter ajudado a escrever o malware. A principal preocupação para quem gere sistemas industriais é o baixo nível de competência técnica necessário para criar a ameaça.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Dragos analisou malware que afetou sistemas de água nos EUA.",
+    "O código foi considerado simples e possivelmente gerado por IA.",
+    "A facilidade de criação reduz a barreira de entrada para ataques.",
+    "Sistemas industriais enfrentam novos riscos com ferramentas automatizadas."
+   ],
+   "title_original": "Dragos says Iran’s water utility malware was simple and likely AI-written",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Judith Murphy reports: The code that disrupted US water systems was reportedly crude, and a security firm thinks a language model helped write it. If you run industrial systems, the worry is how little skill it took. Wired‘s Andy Greenberg reported on December 9 that Dragos, an industrial security firm, has identified the malware behind..."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela que a inteligência artificial pode baixar os requisitos técnicos necessários para criar ataques bem-sucedidos a infraestruturas críticas.",
+   "todo": "Reforce a segurança dos sistemas industriais isolando-os da internet e monitorize o tráfego anómalo nas redes de ot."
   },
   {
    "id": "97a16cea0cb86b39",
@@ -511,15 +635,20 @@
    "lang": "en",
    "link": "https://hackread.com/committed-buyer-vs-cautious-tester-vpn-trial/",
    "published": "2026-12-09T14:47:09+00:00",
-   "title": "Committed Buyer vs. Cautious Tester: Which VPN Trial Approach Fits You?",
-   "summary": "Compare VPN free trials and money-back guarantees. See how long you can test a VPN, when you’ll be charged, and how to cancel or get a refund in time.",
+   "title": "Comprador Comprometido vs. Testador Cautioso: Qual a Abordagem de Teste de VPN Adequada para Si?",
+   "summary": "O artigo compara os períodos de teste gratuito e as garantias de reembolso oferecidas pelos serviços de VPN. Analisa o tempo disponível para testar o software, o momento em que ocorre a cobrança e os procedimentos para cancelar ou obter o reembolso a tempo. A análise ajuda a escolher a abordagem mais adequada para testar uma VPN.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Compara testes gratuitos e garantias de reembolso de VPN.",
+    "Explica a duração dos testes e o momento da cobrança.",
+    "Ajuda a perceber como cancelar ou pedir reembolsos atempadamente."
+   ],
+   "title_original": "Committed Buyer vs. Cautious Tester: Which VPN Trial Approach Fits You?",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Compare VPN free trials and money-back guarantees. See how long you can test a VPN, when you’ll be charged, and how to cancel or get a refund in time."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda os utilizadores a avaliar de forma segura as ferramentas de privacidade antes de assumirem compromissos financeiros.",
+   "todo": "Leia sempre os termos dos períodos experimentais e agende lembretes para cancelar antes de ser cobrado, caso não pretenda continuar o serviço."
   },
   {
    "id": "e96e3c81bf3a6cc5",
@@ -536,9 +665,9 @@
     "O Agent DLP bloqueia serviços baseados em criptografia clássica vulnerável.",
     "O Metadata Lake mapeia a sensibilidade e o acesso aos dados empresariais."
    ],
-   "title_original": "Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ajuda as empresas a protegerem os seus dados contra futuros ataques potenciados pela computação quântica.",
    "todo": "Avalie o nível de exposição dos dados da sua empresa e comece a planear a migração para soluções criptográficas resistentes ao pós-quântico."
@@ -603,9 +732,9 @@
     "335.000 funcionários atuais e antigos viram dados pessoais e profissionais acedidos.",
     "A empresa garantiu que não houve impacto operacional nem exposição de dados bancários."
    ],
-   "title_original": "5.3 Million People Affected by Australia Post Data Breach",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia o risco massivo de exposição de dados pessoais em entidades de grande dimensão, afetando tanto clientes como trabalhadores.",
    "todo": "Mantenha-se atento a comunicações oficiais de empresas sobre incidentes de segurança e verifique se os seus dados de contacto foram divulgados."
@@ -631,6 +760,29 @@
    "enriched": true,
    "why": "Mostra como incidentes impulsionados por inteligência artificial podem afetar infraestruturas e ferramentas críticas.",
    "todo": "Monitorize as ferramentas de segurança essenciais e mantenha planos de contingência para interrupções inesperadas de servidores."
+  },
+  {
+   "id": "8723576118b67902",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "published": "2026-12-09T14:27:04+00:00",
+   "title": "Novo malware TURNTAG altera definições de alarme e segurança em PLC da Rockwell expostos à internet",
+   "summary": "Investigadores de cibersegurança divulgaram detalhes sobre o TURNTAG, o décimo malware focado em sistemas de controlo industrial. O software malicioso foi utilizado para atingir em larga escala controladores lógicos programáveis da Rockwell Automation ligados à internet. Os ataques afetaram setores como água, águas residuais, petróleo, gás e manufatura.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg",
+   "points": [
+    "O malware TURNTAG atinge controladores lógicos programáveis da Rockwell.",
+    "É o décimo malware focado em sistemas de controlo industrial descoberto.",
+    "Afeta o setor da água, energia e manufatura à escala global.",
+    "A campanha visa equipamentos expostos diretamente à internet."
+   ],
+   "title_original": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que infraestruturas essenciais continuam a ser alvo de ataques direcionados a equipamentos industriais expostos.",
+   "todo": "Remova imediatamente os controladores industriais da exposição direta à internet e reforce a segmentação de rede."
   },
   {
    "id": "406fce11dab48750",
@@ -1319,9 +1471,9 @@
     "A falha afeta o Microsoft .NET Framework ASP.NET.",
     "A vulnerabilidade está a ser ativamente explorada no terreno."
    ],
-   "title_original": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Protege os sistemas contra explorações ativas de uma falha crítica de segurança em plataformas amplamente utilizadas.",
    "todo": "Consulte os avisos de segurança oficiais e aplique imediatamente as correções ou mitigações disponibilizadas para a vulnerabilidade."
@@ -11407,50 +11559,6 @@
    "enriched": true,
    "why": "Mostra como os atacantes recorrem a inteligência artificial para automatizar o roubo de dados de utilizadores.",
    "todo": "Mantenha a vigilância sobre comunicações inesperadas e reforce a monitorização da conta."
-  },
-  {
-   "id": "790b4931e90b5a99",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-   "published": "2026-12-04T16:37:10+00:00",
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-   "summary": "Alguns bancos norte-americanos estão a partilhar números de Segurança Social de clientes, recolhidos durante pedidos de contas, com redes sociais e plataformas de publicidade como o Reddit e o X em tempo real. A descoberta foi avançada por investigadores de segurança. Esta prática expõe dados sensíveis de identificação a empresas terceiras de publicidade.",
-   "image": null,
-   "points": [
-    "Bancos dos EUA partilham números de Segurança Social com redes sociais.",
-    "A partilha de dados ocorre em tempo real durante o pedido de contas.",
-    "Plataformas como Reddit e X recebem estas informações de identificação."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia a partilha inesperada e em tempo real de dados pessoais altamente sensíveis com gigantes publicitários.",
-   "todo": "Consulte os termos de privacidade das instituições financeiras e questione a partilha de dados com terceiros."
-  },
-  {
-   "id": "4b3aec135898504e",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "published": "2026-12-04T16:25:19+00:00",
-   "title": "November's Outages Are a Resilience Wake-Up Call",
-   "summary": "Uma série de falhas técnicas importantes registadas em novembro, afetando entidades como a FAA e a Microsoft, teve origem em alterações autorizadas que correram mal. Estes incidentes demonstraram a vulnerabilidade das redes informáticas perante os seus próprios processos de atualização. O mês serviu de alerta crítico para a necessidade de maior resiliência tecnológica.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Falhas globais afetaram a FAA e a Microsoft em novembro.",
-    "Problemas resultaram de alterações autorizadas executadas incorretamente.",
-    "Evidenciou-se a fragilidade das redes perante atualizações internas."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta para os riscos operacionais decorrentes de falhas em processos de atualização e alterações autorizadas.",
-   "todo": "Implemente testes rigorosos e planos de reversão antes de aplicar alterações ou atualizações em redes críticas."
   }
  ]
 }

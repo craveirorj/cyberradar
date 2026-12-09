@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:23:47.701725+00:00",
+ "updated": "2026-12-09T19:43:46.964413+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -38,8 +38,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "ACSC Austrália",
@@ -315,6 +315,72 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "31efb4b032946d27",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/scammers-fake-halkbank-statements-windows-vip-keylogger/",
+   "published": "2026-12-09T19:31:32+00:00",
+   "title": "Burlistas enviam extratos falsos do Halkbank para infetar PCs Windows com o VIP Keylogger",
+   "summary": "Crimiosos estão a enviar emails em turco que se mascaram do Halkbank para espalhar o VIP Keylogger. Esta ameaça tem como alvo computadores Windows para roubar dados sensíveis armazenados nos navegadores. Entre as informações visadas encontram-se palavras-passe e cookies dos utilizadores afetados.",
+   "image": null,
+   "points": [
+    "Envio de emails fraudulentos em turco simulando o Halkbank.",
+    "Utilização do malware VIP Keylogger contra PCs Windows.",
+    "Roubo de palavras-passe e cookies guardados nos navegadores."
+   ],
+   "title_original": "Scammers Send Fake Halkbank Statements to Infect Windows PCs with VIP Keylogger",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe credenciais de utilizador a roubos através de campanhas de phishing direcionadas.",
+   "todo": "Desconfie de emails inesperados de bancos, evite abrir anexos suspeitos e valide sempre os remetentes."
+  },
+  {
+   "id": "a172596e839d8e63",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252",
+   "published": "2026-12-09T19:29:58+00:00",
+   "title": "Grafana security advisory (AV26-1252)",
+   "summary": "Foram detetadas vulnerabilidades em várias versões do Grafana Enterprise e Grafana OSS. Estas falhas podem permitir a escalação de privilégios através de convites de organizações pendentes no registo de utilizadores. Os utilizadores e administradores devem consultar os avisos e aplicar as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades detetadas em múltiplas versões do Grafana Enterprise e OSS.",
+    "Problema relacionado com a escalação de privilégios em convites pendentes.",
+    "Necessidade de aplicar atualizações de segurança disponibilizadas."
+   ],
+   "title_original": "Grafana security advisory (AV26-1252)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque as falhas permitem a escalação de privilégios e afetam várias versões do software.",
+   "todo": "Consulte os avisos de segurança oficiais e atualize o Grafana para as versões corrigidas."
+  },
+  {
+   "id": "0a4c33028b0a5199",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251",
+   "published": "2026-12-09T19:24:36+00:00",
+   "title": "Fortra security advisory (AV26-1251)",
+   "summary": "O produto DCS for Windows da Fortra, em versões anteriores à 7.1, foi afetado por uma vulnerabilidade. A falha permite a execução de macros do Office durante o processamento da proteção por palavra-passe de anexos. Os administradores são aconselhados a analisar os alertas e a atualizar o software.",
+   "image": null,
+   "points": [
+    "Afeta o Fortra DCS for Windows em versões anteriores à 7.1.",
+    "Permite a execução de macros do Office em anexos protegidos por palavra-passe.",
+    "Recomendada a revisão de ligações e aplicação de atualizações."
+   ],
+   "title_original": "Fortra security advisory (AV26-1251)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha no processamento de anexos protegidos pode viabilizar a execução de macros indesejadas.",
+   "todo": "Reveja os avisos de segurança da Fortra e aplique as atualizações do produto para a versão 7.1 ou superior."
+  },
   {
    "id": "b92ef58f92e6969e",
    "source": "Cyber Centre Canadá",
@@ -11608,52 +11674,6 @@
    "enriched": true,
    "why": "Importa para assegurar que as infraestruturas de IA na nuvem estão protegidas contra ameaças emergentes.",
    "todo": "Reveja a postura de segurança e as permissões dos ambientes de cloud onde executa cargas de trabalho de inteligência artificial."
-  },
-  {
-   "id": "c39e46167c29bf48",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232",
-   "published": "2026-12-04T19:26:37+00:00",
-   "title": "Aviso de segurança da Microsoft (AV26-1232)",
-   "summary": "A Microsoft foi afetada por uma vulnerabilidade crítica no produto Azure API Management. A falha, identificada como CVE-2026-139934, consiste numa vulnerabilidade de elevação de privilégios. A Cybersecurity and Infrastructure Security Agency (CISA) adicionou esta falha ao seu catálogo de vulnerabilidades exploradas conhecidas. As autoridades encorajam os administradores a consultarem os links oficiais e a aplicarem as atualizações necessárias.",
-   "image": null,
-   "points": [
-    "O quê: Vulnerabilidade de elevação de privilégios no Azure API Management (CVE-2026-139934).",
-    "Quem: A Microsoft e a CISA, que adicionou a falha ao catálogo KEV.",
-    "Como: Através da exploração ativa da vulnerabilidade em sistemas afetados.",
-    "Impacto: Risco potencial de segurança em ambientes que utilizam o produto afetado."
-   ],
-   "title_original": "Microsoft security advisory (AV26-1232)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite mitigar falhas de elevação de privilégios ativamente exploradas em serviços de gestão de API.",
-   "todo": "Verifique os avisos de segurança da Microsoft e aplique as atualizações de correção de imediato."
-  },
-  {
-   "id": "a186e1bc7bb48715",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
-   "published": "2026-12-04T19:21:23+00:00",
-   "title": "Atacantes exploram rapidamente falhas no OpenEMR, ferramenta de código aberto usada por 200 milhões de pacientes",
-   "summary": "Piratas informáticos começaram a explorar vulnerabilidades na plataforma de registos médicos OpenEMR poucas horas após a sua divulgação pública. A VulnCheck detetou ataques direcionados com ferramentas construídas para roubar credenciais de bases de dados e implementar webshells. Embora existam mais de cem CVEs publicados, estas falhas não constam no catálogo KEV da CISA. O impacto afeta prestadores médicos que utilizam a ferramenta gratuita para agendamentos, prescrições e faturação.",
-   "image": null,
-   "points": [
-    "O quê: Exploração rápida de mais de 100 vulnerabilidades no OpenEMR por atacantes.",
-    "Quem: Detetado pela VulnCheck, afetando prestadores médicos e milhões de pacientes.",
-    "Como: Utilização de ferramentas direcionadas para roubar credenciais e instalar webshells.",
-    "Impacto: Comprometimento de dados médicos e sistemas de gestão de saúde."
-   ],
-   "title_original": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes exploram falhas em software de código aberto antes de estas surgirem em listas oficiais de priorização.",
-   "todo": "Atualize o OpenEMR para as versões mais recentes e monitorize os sistemas contra acessos não autorizados."
   }
  ]
 }

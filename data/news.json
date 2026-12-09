@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T09:04:19.863125+00:00",
+ "updated": "2026-12-09T09:24:11.176255+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -229,22 +229,22 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -283,8 +283,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -304,7 +304,7 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   }
  ],
  "translation": {
@@ -315,6 +315,73 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "5940eded0761777c",
+   "source": "CERT-EU",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "published": "2026-12-09T10:16:02+00:00",
+   "title": "2026-024: Vulnerabilidades críticas no Microsoft IIS, .NET Framework e HTTP.sys",
+   "summary": "A Microsoft lançou atualizações de segurança para corrigir duas falhas graves em servidores web baseados no Microsoft Internet Information Services. Uma das falhas afeta o ASP.NET no .NET Framework e permite a execução remota de código, enquanto a outra compromete o HTTP.sys, resultando na fuga de conteúdos de ficheiros de configuração. Embora inicialmente não houvesse indicação de exploração, foram posteriormente detetados códigos de teste públicos e atividade maliciosa ativa na internet. O CERT-EU aconselha a aplicação urgente dos remendos de segurança, dando prioridade aos servidores expostos à web, e a rotação de segredos caso exista suspeita de exposição.",
+   "image": null,
+   "points": [
+    "A Microsoft corrigiu falhas críticas no IIS, .NET Framework e HTTP.sys.",
+    "As vulnerabilidades permitem execução remota de código e fuga de dados confidenciais.",
+    "Foram detetados ataques ativos e exploits públicos após a divulgação inicial.",
+    "O CERT-EU recomenda instalar atualizações prioritariamente e rodar chaves comprometidas."
+   ],
+   "title_original": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Estas falhas permitem que atacantes comprometam servidores web expostos à internet e acedam a dados sensíveis.",
+   "todo": "Instale imediatamente as atualizações de segurança fornecidas pela Microsoft e rotacione chaves de máquinas e segredos expostos."
+  },
+  {
+   "id": "ee4180b5a24eff36",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "published": "2026-12-09T09:11:10+00:00",
+   "title": "Patch Tuesday Empresarial: Adobe, Fortra, Ivanti e Nvidia corrigem vulnerabilidades",
+   "summary": "Vários fornecedores de tecnologia, incluindo Adobe, Arista, Fortra, Ivanti, Nvidia e WatchGuard, divulgaram os seus boletins de segurança mensais integrados no Patch Tuesday. Os avisos contêm correções para falhas de segurança detetadas nos respetivos produtos e softwares. As empresas devem consultar os boletins de cada fabricante para avaliar o impacto nos seus sistemas. A aplicação atempada destas correções é fundamental para proteger a infraestrutura tecnológica empresarial.",
+   "image": null,
+   "points": [
+    "Adobe, Fortra, Ivanti e Nvidia lançaram avisos de segurança no Patch Tuesday.",
+    "Foram disponibilizadas correções para múltiplos produtos e fabricantes tecnológicos.",
+    "As organizações devem atualizar os seus sistemas para mitigar riscos conhecidos."
+   ],
+   "title_original": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falta de atualização de software empresarial deixa as redes expostas a falhas recentemente corrigidas pelos fabricantes.",
+   "todo": "Consulte os boletins de segurança dos fabricantes e aplique os patches de atualização nos sistemas afetados o mais rapidamente possível."
+  },
+  {
+   "id": "554fa9aa348b622c",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+   "published": "2026-12-09T09:09:03+00:00",
+   "title": "Lacunas de segurança em repositórios do GitHub resolvidas de uma vez com o gh secure",
+   "summary": "O GitHub Security Lab lançou uma extensão gratuita para a interface de linha de comandos chamada gh secure, destinada a verificar definições de segurança em repositórios públicos. A ferramenta avalia cinco parâmetros essenciais, como a proteção de ramos, relatórios privados de vulnerabilidades, deteção de segredos, alertas do Dependabot e análise de código com CodeQL. O objetivo é ajudar a evitar falhas graves que possam comprometer o código-fonte, como incidentes registados no passado. Esta solução simplifica a auditoria de segurança diretamente a partir do ambiente de trabalho.",
+   "image": null,
+   "points": [
+    "O GitHub Security Lab apresentou a extensão gratuita gh secure.",
+    "A ferramenta verifica cinco definições centrais de segurança em repositórios públicos.",
+    "O sistema foca-se em aspetos como proteção de ramos, Dependabot e análise de código."
+   ],
+   "title_original": "GitHub repository security gaps close in one pass with gh secure",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda os programadores a garantirem rapidamente que os repositórios públicos possuem as configurações básicas de segurança ativadas.",
+   "todo": "Utilize a extensão gh secure para auditar e confirmar as definições de segurança essenciais nos seus repositórios do GitHub."
+  },
   {
    "id": "27bfce7b1d8fded5",
    "source": "BleepingComputer",
@@ -882,6 +949,28 @@
    "enriched": true,
    "why": "Importa porque deixa servidores de email vulneráveis a acessos não autorizados sem uma correção definitiva disponível.",
    "todo": "Verifique imediatamente o estado da mitigação em cada servidor afetado e aplique as diretrizes temporárias da Microsoft."
+  },
+  {
+   "id": "daf1d7ce4eb859c6",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/uk-national-cyber-action-plan",
+   "published": "2026-12-09T00:00:00+00:00",
+   "title": "Reino Unido lança Plano Nacional de Ação Cibernética há muito adiado",
+   "summary": "O governo britânico avançou com o lançamento do seu Plano Nacional de Ação Cibernética, que sofreu vários atrasos na sua divulgação. A iniciativa sustenta que a medida defensiva mais eficaz contra cibercriminosos e piratas informáticos patrocinados por estados é a adoção de controlos básicos de segurança por todas as organizações. Com este plano, pretende-se reforçar a resiliência coletiva do país perante ameaças digitais crescentes. O foco principal reside na implementação generalizada de práticas fundamentais de proteção.",
+   "image": "https://cms.therecord.media/uploads/Red_London_phone_booth_with_Big_Ben_in_background_c3d0c84c49.jpg",
+   "points": [
+    "O governo do Reino Unido lançou o Plano Nacional de Ação Cibernética.",
+    "O plano visa combater hackers criminosos e estatais através de defesas básicas.",
+    "O foco principal é garantir que todas as organizações adotam medidas de segurança essenciais."
+   ],
+   "title_original": "UK launches long-delayed National Cyber Action Plan",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca que a adoção universal de medidas básicas de cibersegurança é a melhor defesa coletiva contra ataques informáticos.",
+   "todo": "Assegure que a sua organização implementa medidas fundamentais de higiene e segurança cibernética."
   },
   {
    "id": "d889040e26031521",
@@ -10980,29 +11069,6 @@
    "enriched": true,
    "why": "Importa porque reflete um contencioso financeiro e legal de grande escala contra práticas de uma grande tecnológica em Portugal.",
    "todo": ""
-  },
-  {
-   "id": "ee11d870be5761b4",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
-   "published": "2026-12-04T09:17:04+00:00",
-   "title": "Testes de falhas de IA da Anthropic detetam vulnerabilidades inéditas em macOS, Linux e Rust",
-   "summary": "A empresa Anthropic testou métodos baseados em LLMs para detetar falhas lógicas em software. Através da revisão agêntica de código, os investigadores descobriram vulnerabilidades que ainda não tinham sido divulgadas. Estas falhas afetaram o Caliptra, o macOS, o verificador eBPF do Linux e o compilador Rust. O impacto traduz-se na exposição de regras de software violadas que eram implícitas no código.",
-   "image": null,
-   "points": [
-    "A Anthropic testou quatro métodos de IA para encontrar falhas de código.",
-    "A revisão agêntica de código encontrou o maior número de bugs.",
-    "Foram descobertas falhas no macOS, Linux, Caliptra e Rust.",
-    "As falhas lógicas ocorrem quando o software viola regras esperadas."
-   ],
-   "title_original": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite antecipar a correção de falhas de segurança desconhecidas em sistemas operativos e linguagens populares.",
-   "todo": "Atualize regularmente o macOS, as distribuições Linux, os compiladores e os pacotes de software afetados assim que as correções forem disponibilizadas."
   }
  ]
 }

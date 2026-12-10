@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T20:23:45.986279+00:00",
+ "updated": "2026-12-10T20:43:04.198636+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,7 +304,7 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   }
  ],
  "translation": {
@@ -359,6 +359,29 @@
    "enriched": true,
    "why": "Permite mitigar uma falha crítica que estava a ser ativamente explorada para comprometer servidores.",
    "todo": "Aplicar imediatamente as atualizações de segurança de emergência disponibilizadas pela Microsoft."
+  },
+  {
+   "id": "dd636aac1d234bd7",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+   "published": "2026-12-10T20:00:00+00:00",
+   "title": "Para além da exploração: caçar a pós-exploração do NemesIIS no terreno",
+   "summary": "Uma análise a centenas de servidores IIS revelou dezenas de casos de exploração ou pós-exploração da vulnerabilidade NemesIIS. A atividade incluiu verificações automáticas, roubo de chaves de máquinas, criação de web shells e pedidos de credenciais na cloud. Os atacantes conseguem manter o acesso através de cookies falsificados mesmo após a aplicação de correções, caso a chave comprometida não seja alterada. Os investigadores demonstraram que é possível detetar vestígios desta atividade no disco e através de ferramentas específicas de recolha de dados.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9598c27b09c95680/6b1aff01fd9e17229dc403e5/nemesiis.png",
+   "points": [
+    "Centenas de servidores IIS foram visados pela exploração da vulnerabilidade NemesIIS.",
+    "Atividade incluiu criação de web shells, roubo de chaves de máquinas e pedidos de credenciais.",
+    "Aplicar correções não revoga chaves de máquinas já comprometidas pelos atacantes.",
+    "Vestígios da exploração podem ser encontrados no disco e em ficheiros temporários."
+   ],
+   "title_original": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que corrigir vulnerabilidades não basta se os atacantes já tiverem roubado chaves de acesso.",
+   "todo": "Atualize os sistemas afetados e proceda imediatamente à rotação das chaves de máquinas comprometidas."
   },
   {
    "id": "a5106e5cf59764cc",
@@ -606,6 +629,28 @@
    "enriched": true,
    "why": "Representa um risco imediato de intrusão total em infraestruturas empresariais através de equipamentos de segurança.",
    "todo": "Aplique imediatamente as correções de segurança disponibilizadas pela Fortinet para mitigar o risco."
+  },
+  {
+   "id": "2fbd2b42e8ffac03",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/",
+   "published": "2026-12-10T18:42:37+00:00",
+   "title": "Escolhido para a cibersegurança por Trump pede partilha de informação mais rápida e força de trabalho federal mais forte",
+   "summary": "Kirsten Davies defendeu a criação de uma obrigatoriedade de reporte para incidentes relacionados com inteligência artificial maliciosa. A responsável fez poucas outras promessas concretas em termos de novas políticas públicas. A medida visa melhorar a resposta coordenada perante ameaças emergentes ligadas à tecnologia.",
+   "image": "https://imgproxy.divecdn.com/OOkxdwfsERWdjdNmVFGdAXAST1-egMO05QkyPQrFkn0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA5MjEyMDI0LmpwZw==.webp",
+   "points": [
+    "Kirsten Davies defendeu a obrigação de reportar incidentes de IA maliciosa.",
+    "A responsável assumiu poucos compromissos políticos adicionais durante as declarações.",
+    "O foco principal recaiu sobre a melhoria da partilha de informação e dos recursos humanos federais."
+   ],
+   "title_original": "Trump cyber chief pick calls for faster information sharing, stronger federal workforce",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia as prioridades regulatórias e operacionais para a liderança da cibersegurança federal.",
+   "todo": ""
   },
   {
    "id": "d0c96d02323b03b4",
@@ -14524,52 +14569,6 @@
    "enriched": true,
    "why": "Mostra como redes de cuidados de saúde de grande dimensão continuam vulneráveis a fugas massivas de dados de pacientes por parte de cibercriminosos.",
    "todo": "As organizações devem reforçar os controlos de acesso aos dados sensíveis e monitorizar continuamente os seus sistemas contra atividades de extorsão e exfiltração."
-  },
-  {
-   "id": "8483b137831ad3cf",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "published": "2026-12-05T20:33:30+00:00",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "summary": "A plataforma de analítica Mixpanel sofreu um incidente de segurança após cibercriminosos explorarem uma vulnerabilidade num software de terceiros. Com esta falha, os atacantes conseguiram obter acesso não autorizado aos sistemas da empresa. O ataque afetou os clientes da organização que utilizam os serviços da plataforma. A empresa já revelou a ocorrência desta nova brecha de segurança.",
-   "image": null,
-   "points": [
-    "A plataforma Mixpanel foi alvo de um incidente de segurança.",
-    "Criminosos exploraram uma vulnerabilidade num software de terceiros.",
-    "O ataque resultou em acesso não autorizado aos sistemas.",
-    "Abrecha afetou diretamente os clientes da empresa."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como falhas em software de terceiros podem comprometer a segurança de grandes plataformas e dos seus clientes.",
-   "todo": "Monitorize o acesso aos seus sistemas e verifique regularmente a segurança do software de terceiros utilizado na sua organização."
-  },
-  {
-   "id": "03ab832ce1952ba7",
-   "source": "TechCrunch Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "published": "2026-12-05T20:22:40+00:00",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "summary": "As empresas OpenAI e Anthropic emitiram um comunicado conjunto sobre falhas de criptografia recentemente descobertas. Esta investigação recente tinha gerado preocupação e alarmes junto de agências de segurança federais. Contudo, as duas organizações esclareceram publicamente que estas vulnerabilidades não representam uma ameaça imediata. O anúncio teve como objetivo tranquilizar o público e as autoridades sobre o real perigo das falhas detetadas.",
-   "image": null,
-   "points": [
-    "OpenAI e Anthropic divulgaram um comunicado conjunto.",
-    "O tema envolve vulnerabilidades de criptografia recentemente descobertas.",
-    "A investigação tinha alarmado agências de segurança federais.",
-    "As empresas garantem que não existe uma ameaça imediata."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Esclarece o risco real de descobertas científicas que inicialmente geraram alarme em entidades de segurança.",
-   "todo": "Acompanhe os comunicados oficiais dos fornecedores de tecnologia para avaliar com rigor a gravidade de novas vulnerabilidades divulgadas."
   }
  ]
 }

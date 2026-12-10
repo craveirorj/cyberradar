@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T19:23:51.757916+00:00",
+ "updated": "2026-12-10T19:44:02.901477+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -143,8 +143,8 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -179,7 +179,7 @@
   {
    "source": "Google Threat Intelligence",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Project Zero",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,79 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 4,
   "pending": 121,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "70cdbce553f25735",
+   "source": "Google Threat Intelligence",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+   "published": "2026-12-10T23:00:00+00:00",
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "summary": "O grupo de ciberespionagem PLUME CASTLE realizou intrusões prolongadas visando setores como o aeroespacial e de telecomunicações na Europa e América do Norte. Para manter o acesso persistente, utilizaram um ecossistema de malware personalizado, incluindo o bootkit FLASHHILL em aparelhos Citrix NetScaler e o framework COLDSTART na memória de servidores Windows. Estas técnicas avançadas permitiram-lhes escapar a controlos tradicionais de segurança e a atualizações de firmware, focando-se na recolha de inteligência e roubo de propriedade intelectual.",
+   "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/unc6851_attack_pathways.max-1000x1000.png",
+   "points": [
+    "O grupo PLUME CASTLE conduziu campanhas de ciberespionagem de longo prazo na América do Norte e Europa.",
+    "Foram alvos setores como as telecomunicações e a indústria aeroespacial.",
+    "O malware usou o nível do bootloader em equipamentos perimétricos e memória volátil no Windows.",
+    "O objetivo principal consistiu na recolha de inteligência e roubo de propriedade intelectual."
+   ],
+   "title_original": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes recorrem a técnicas altamente furtivas que sobrevivem a reboots e atualizações para espionagem industrial.",
+   "todo": "Monitore o tráfego de rede e o comportamento da memória em busca de anomalias, e aplique atualizações e correções de segurança em todos os perímetros e servidores."
+  },
+  {
+   "id": "a5106e5cf59764cc",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "published": "2026-12-10T19:39:59+00:00",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "summary": "O gangue de extorsão ShinyHunters realizou um ciberataque ao FBI que comprometeu os dados pessoais de pelo menos 100.000 pessoas. O incidente foi comunicado pelo FBI ao Congresso, tendo sido deixado o aviso de que o número total de indivíduos afetados poderá vir a ser consideravelmente superior. Esta violação expôs informação sensível gerando preocupações adicionais quanto à segurança de dados governamentais.",
+   "image": null,
+   "points": [
+    "O gangue de extorsão ShinyHunters atacou o FBI em setembro.",
+    "A informação pessoal de pelo menos 100.000 pessoas foi comprometida.",
+    "O FBI alertou o Congresso de que o número final de afetados deverá ser superior."
+   ],
+   "title_original": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a vulnerabilidade de agências governamentais de topo a ataques de extorsão e roubo massivo de dados por gangues cibernéticos.",
+   "todo": "Mantenha a vigilância sobre os seus dados pessoais e utilize alertas de roubo de identidade se aplicável."
+  },
+  {
+   "id": "e31870bad931a0ec",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259",
+   "published": "2026-12-10T19:35:10+00:00",
+   "title": "SolarWinds security advisory (AV26-1259)",
+   "summary": "A SolarWinds emitiu um aviso de segurança referente a vulnerabilidades detetadas no seu produto Web Help Desk, nas versões iguais ou anteriores a 2026.2.1. As falhas incluem uma vulnerabilidade de execução remota de código e outra de quebra de controlo de acessos. O Centro Cibernético encorajou os utilizadores e administradores a consultarem os recursos disponibilizados e a aplicarem as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "O aviso de segurança afeta o SolarWinds Web Help Desk.",
+    "Foram identificadas falhas de execução remota de código e quebra de controlo de acessos.",
+    "O Centro Cibernético recomenda a aplicação urgente de atualizações."
+   ],
+   "title_original": "SolarWinds security advisory (AV26-1259)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes explorem falhas críticas em software empresarial para obter controlo ou aceder a dados caso não sejam corrigidas.",
+   "todo": "Atualize o SolarWinds Web Help Desk para versões corrigidas e reveja os links de segurança recomendados."
+  },
   {
    "id": "0ef5fff9c44ea762",
    "source": "TechCrunch Security",
@@ -337,6 +404,28 @@
    "enriched": true,
    "why": "Importa porque demonstra como falhas tecnológicas podem paralisar canais digitais e ferramentas internas de uma empresa.",
    "todo": "Tenha planos de contingência operacionais para minorar o impacto de falhas prolongadas nos sistemas internos."
+  },
+  {
+   "id": "b67859070c66fc95",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
+   "published": "2026-12-10T19:17:17+00:00",
+   "title": "Cyberattacks hit unemployment systems in at least 17 US states",
+   "summary": "Sistemas de seguro de desemprego em pelo menos 17 estados norte-americanos foram alvo de ciberataques ao longo de seis dias. Os incidentes levaram pelo menos sete estados a desligarem os seus portais online temporariamente. Os atacantes utilizaram nomes de pessoas falecidas para submeter pedidos e efetuaram alterações incomuns em dados de contacto e bancários dos reclamantes.",
+   "image": null,
+   "points": [
+    "Pelo menos 17 estados dos EUA foram atingidos por ciberataques em sistemas de desemprego.",
+    "Sete estados desligaram os portais online devido aos incidentes.",
+    "Verificou-se um aumento de pedidos em nome de falecidos e alterações suspeitas em dados bancários."
+   ],
+   "title_original": "Cyberattacks hit unemployment systems in at least 17 US states",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como portais de serviços públicos são visados para fraude em massa e roubo de identidade através de dados comprometidos.",
+   "todo": "Verifique regularmente os dados de email e contas bancárias associados a benefícios e desconfie de mensagens que peçam para verificar a conta."
   },
   {
    "id": "5b9b6a026643be80",
@@ -14393,29 +14482,6 @@
    "enriched": true,
    "why": "Esclarece o risco real de descobertas científicas que inicialmente geraram alarme em entidades de segurança.",
    "todo": "Acompanhe os comunicados oficiais dos fornecedores de tecnologia para avaliar com rigor a gravidade de novas vulnerabilidades divulgadas."
-  },
-  {
-   "id": "9b8de0da4a23b9c1",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "published": "2026-12-05T19:29:11+00:00",
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "summary": "Investigadores das empresas Anthropic e OpenAI descobriram de forma independente vulnerabilidades na criptografia utilizada para proteger a internet. Estas falhas afetam a segurança dos sistemas criptográficos atuais que garantem a confidencialidade e integridade das comunicações online. A revelação conjunta destas fragilidades por duas das principais empresas de inteligência artificial destaca riscos críticos na infraestrutura digital global. O impacto abrange a segurança de dados que dependem destes protocolos para se manterem protegidos contra acessos não autorizados.",
-   "image": null,
-   "points": [
-    "Investigadores da Anthropic e da OpenAI detetaram falhas na criptografia da internet.",
-    "As vulnerabilidades foram descobertas de forma independente por ambas as empresas.",
-    "As falhas comprometem a segurança dos sistemas criptográficos atuais.",
-    "O problema afeta a proteção das comunicações e dados na internet global."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque revela fragilidades fundamentais nos alicerces criptográficos que protegem toda a infraestrutura e comunicações da internet.",
-   "todo": "Acompanhe as atualizações dos fornecedores de software e adote as recomendações oficiais de segurança para mitigar falhas criptográficas."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:43:37.077186+00:00",
+ "updated": "2026-12-10T06:05:19.523212+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -315,6 +315,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "429537009fdb78ec",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/",
+   "published": "2026-12-10T05:50:25+00:00",
+   "title": "TensorFlow 2.22: O que há de novo e o que deixa de funcionar",
+   "summary": "A Google lançou a versão 2.22 do seu popular framework de inteligência artificial open-source, TensorFlow. Com esta atualização, o kit de visualização TensorBoard deixou de vir instalado por predefinição. Como resultado, o código que escreve registos de treino pode falhar e gerar erros de importação. Esta falha afeta qualquer chamada às APIs de resumo ou ao callback do Keras até que o pacote seja instalado separadamente.",
+   "image": null,
+   "points": [
+    "A Google lançou a atualização 2.22 do framework TensorFlow.",
+    "O TensorBoard deixou de ser instalado automaticamente nesta versão.",
+    "Chamadas a APIs de resumo geram erros de importação de código.",
+    "O impacto afeta vários projetos que exigem a instalação manual do pacote."
+   ],
+   "title_original": "TensorFlow 2.22: What’s new and what breaks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a atualização quebra o código existente que depende de funções de visualização que afetam os treinos de machine learning.",
+   "todo": "Instale o pacote tensorboard separadamente através do gestor pip para resolver os erros de importação."
+  },
   {
    "id": "86c72d3e8e91dcb7",
    "source": "Help Net Security",
@@ -11783,52 +11806,6 @@
    "enriched": true,
    "why": "Mostra como a tecnologia de captura e sincronização de dispositivos inteligentes pode expor criminosos através de falhas operacionais.",
    "todo": "Ative medidas de segurança adicionais e cópias de segurança na nuvem em dispositivos inteligentes para facilitar a sua recuperação em caso de furto."
-  },
-  {
-   "id": "bf5b1116b5d1b399",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "published": "2026-12-05T05:55:22+00:00",
-   "title": "Spyware comercial para iPhone, UltraMob, passou seis meses na App Store da Apple sem ser detetado",
-   "summary": "Uma empresa italiana denominada Robco SpA conseguiu introduzir uma aplicação de spyware na App Store da Apple, disfarçada sob o nome MySupport. A aplicação, batizada de UltraMob, permaneceu disponível para transferência durante seis meses sem ser detetada pelos sistemas de segurança. O software tinha como alvo específico utilizadores de iPhone em Itália. A descoberta foi feita pelo grupo de direitos digitais Osservatorio Nessuno.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
-   "points": [
-    "Robco SpA criou o spyware UltraMob",
-    "Aplicação disfarçada como MySupport na App Store",
-    "Software permaneceu ativo durante seis meses",
-    "Utilizadores de iPhone em Itália foram o alvo"
-   ],
-   "title_original": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Este caso demonstra que mesmo lojas de aplicações oficiais podem ser contornadas por software malicioso sofisticado.",
-   "todo": "Verifique regularmente as permissões das aplicações instaladas e remova qualquer software que não reconheça ou que solicite acessos excessivos."
-  },
-  {
-   "id": "a1ce6eda0fee6ace",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "published": "2026-12-05T05:51:09+00:00",
-   "title": "CISA alerta para três vulnerabilidades críticas no PingIDM e Azure API Management sob exploração ativa",
-   "summary": "A CISA adicionou três falhas de segurança graves ao seu catálogo de vulnerabilidades exploradas (KEV), afetando o Ping Identity PingIDM e o Microsoft Azure API Management. Estas vulnerabilidades estão a ser utilizadas ativamente por atacantes em cenários reais. As agências federais norte-americanas têm até ao dia 7 de dezembro de 2026 para aplicar as correções necessárias. Entre as falhas identificadas, destaca-se a CVE-2026-80325, que apresenta uma pontuação de severidade elevada de 9.3.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
-   "points": [
-    "CISA adicionou três falhas críticas ao catálogo KEV.",
-    "Vulnerabilidades afetam PingIDM e Azure API Management.",
-    "Falhas estão a ser exploradas ativamente por atacantes.",
-    "CVE-2026-80325 apresenta uma pontuação de risco 9.3."
-   ],
-   "title_original": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração ativa destas falhas críticas coloca em risco a integridade e o acesso a sistemas de gestão de identidade e APIs empresariais.",
-   "todo": "Verifique se utiliza as plataformas afetadas e aplique as atualizações de segurança disponibilizadas pelos fornecedores o mais rapidamente possível."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T11:23:49.045668+00:00",
+ "updated": "2026-12-10T11:43:47.149252+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -89,12 +89,12 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -264,17 +264,17 @@
   {
    "source": "Graham Cluley",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,78 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
-  "pending": 114,
+  "done": 4,
+  "pending": 113,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "1522cb50efcf24ac",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "published": "2026-12-10T11:32:54+00:00",
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "summary": "A Fortinet emitiu um aviso sobre uma falha crítica de autenticação incorreta no FortiManager, registada como CVE-2026-147577. A vulnerabilidade permite exploração ativa através de pedidos HTTP ou HTTPS manipulados. Esta situação afeta a segurança dos sistemas que utilizam este software de gestão.",
+   "image": null,
+   "points": [
+    "Falha crítica de autenticação no FortiManager identificada como CVE-2026-147577.",
+    "Vulnerabilidade explorada ativamente por atacantes através de pedidos web.",
+    "Utilizadores devem aplicar as correções disponibilizadas pela fabricante."
+   ],
+   "title_original": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam sistemas de gestão de rede críticos através de pedidos HTTP ou HTTPS manipulados.",
+   "todo": "Consulte imediatamente os avisos de segurança da Fortinet e aplique os patches ou atualizações disponíveis para o FortiManager."
+  },
+  {
+   "id": "4d0f115b6452cdf0",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+   "published": "2026-12-10T11:20:00+00:00",
+   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "summary": "Monitores de glicose para diabéticos contêm vulnerabilidades que permitem ataques informáticos, alertando para o risco de sobredoses fatais de insulina. Determinados fabricantes chineses de dispositivos IoT não estão a corrigir rapidamente estas falhas. O problema representa um risco real para os doentes, sobretudo os que utilizam bombas de insulina automáticas.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Monitores de glicose afetados por falhas de segurança cibernética.",
+    "Fabricantes de IoT na China demoram a corrigir as vulnerabilidades detetadas.",
+    "Risco potencial de sobredoses fatais em utilizadores de bombas de insulina."
+   ],
+   "title_original": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Coloca em risco a vida de doentes com diabetes devido à possibilidade de manipulação remota de dispositivos médicos ligados a bombas de insulina.",
+   "todo": "Contacte o fabricante do seu dispositivo médico para verificar a existência de atualizações de segurança e siga as recomendações clínicas."
+  },
+  {
+   "id": "11f6e9ca51d75969",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "published": "2026-12-10T11:19:29+00:00",
+   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows The Difference",
+   "summary": "Uma análise da Bitdefender a setecentos mil incidentes revelou que ferramentas legítimas do Windows foram usadas em oitenta e quatro porcento dos ataques. Os atacantes aproveitam utilitários comuns, como o PowerShell, para passar despercebidos entre as tarefas administrativas diárias. Distinguir a utilização legítima da maliciosa constitui um desafio significativo para as equipas de segurança.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBEHOZVVRowm3KL29EyL4s-jmWUdig5nBgaXhxA9pyGTvrSMfXntIirVVPGXc4zY510rxObz1I9Cl7FlzwLm2FZ99zxlxlYW1adfG7wRABzJ4fYJAxlrCNqfDHqlDpeOBpYEetPUqPYJfjfcd70BmP1AFoWY5Zi_P6jokT8T0JNYXowJlXyxWN5FFx4JI/s1600/powershell-bit.jpg",
+   "points": [
+    "Binários legítimos usados em 84% dos ataques analisados pela Bitdefender.",
+    "Utilização de ferramentas como o PowerShell para atividades maliciosas.",
+    "Dificuldade em distinguir a administração normal de ações de intrusão."
+   ],
+   "title_original": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes disfarçam as suas ações utilizando ferramentas legítimas já presentes nos computadores, dificultando a deteção.",
+   "todo": "Implemente soluções de monitorização avançadas nos terminais para detetar comportamentos anómalos associados a ferramentas administrativas legítimas."
+  },
   {
    "id": "dd1a2b99b743b7ea",
    "source": "Graham Cluley",
@@ -429,6 +495,28 @@
    "enriched": true,
    "why": "Protege infraestruturas críticas contra explorações ativas que permitem o controlo remoto de servidores.",
    "todo": "Atualize urgentemente os produtos F5 afetados para as versões corrigidas mais recentes."
+  },
+  {
+   "id": "9c30a7e47502a9e3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "published": "2026-12-10T10:45:54+00:00",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "summary": "A Microsoft revelou uma campanha de engenharia social focada em utilizadores de criptomoedas, utilizando falsos CAPTCHAs para enganar vítimas. Os alvos são levados a executar comandos PowerShell através da caixa Executar do Windows, instalando uma extensão de browser maliciosa. A operação abusa também de um agente legítimo de programação em inteligência artificial.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhko0z3lSrYJ4YOdLxJpTCcgvHnXGUVshQnkJXRa9xKe9dRG3ZhmCMaoLCuYEL1Xz3iM3VI5uLR30GmgO8ZQ_GR173PdlV9aBlkHtWOZnkQurFAwMvyXbZp2sBEz-Ze_HHqHGvhwd-nWTunvMa-jHDdwt7mKLG2y1STGoYCdXTjtRe70d45FlYHZPd1gVEE/s1600/opencode.png",
+   "points": [
+    "Campanha de ClickFix direcionada a utilizadores de criptomoedas.",
+    "Uso de falsos CAPTCHAs para enganar as vítimas a colar comandos.",
+    "Abuso do PowerShell e de um agente de programação de IA legítimo."
+   ],
+   "title_original": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes infetem sistemas e instalem extensões maliciosas através de engenharia social disfarçada de verificação de segurança.",
+   "todo": "Nunca cole comandos desconhecidos em janelas do sistema através de instruções obtidas em sites suspeitos e desconfie de CAPTCHAs inesperados."
   },
   {
    "id": "79399f7df1e66bc0",

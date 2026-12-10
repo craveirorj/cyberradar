@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:04:29.325922+00:00",
+ "updated": "2026-12-10T21:23:48.125631+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -114,17 +114,17 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WIRED Security",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft MSRC",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -309,7 +309,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
+  "done": 4,
   "pending": 122,
   "unenriched": 0,
   "errors": []
@@ -337,6 +337,75 @@
    "enriched": true,
    "why": "Mostra como os atacantes recorrem a técnicas altamente furtivas que sobrevivem a reboots e atualizações para espionagem industrial.",
    "todo": "Monitore o tráfego de rede e o comportamento da memória em busca de anomalias, e aplique atualizações e correções de segurança em todos os perímetros e servidores."
+  },
+  {
+   "id": "862afd1dbf827454",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+   "published": "2026-12-10T21:09:39+00:00",
+   "title": "Violação de dados do FBI expôs informação pessoal de 100.000 pessoas, diz legislador",
+   "summary": "Um legislador americano veio a público acusar o diretor do FBI de tentar ocultar uma segunda fuga de dados ocorrida na agência este ano. O incidente resultou na exposição de informações pessoais pertencentes a 100.000 indivíduos. Até ao momento, não foram divulgados mais detalhes operacionais sobre como o acesso não autorizado foi concretizado.",
+   "image": null,
+   "points": [
+    "Representante Jamie Raskin acusou a liderança do FBI.",
+    "Segunda violação de dados na agência no presente ano.",
+    "Informações pessoais de 100.000 pessoas foram expostas.",
+    "Diretor do FBI foi acusado de encobrir o incidente."
+   ],
+   "title_original": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que nem mesmo agências governamentais de segurança estão imunes a fugas de dados em larga escala.",
+   "todo": "Garantir a monitorização contínua de acessos e proteger dados sensíveis de clientes e colaboradores."
+  },
+  {
+   "id": "7cf9d11a2fea0c2c",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html",
+   "published": "2026-12-10T21:05:07+00:00",
+   "title": "Falha crítica em Fortinet FortiManager e FortiAnalyzer sob ataque",
+   "summary": "A Fortinet emitiu um aviso sobre uma vulnerabilidade crítica de autenticação incorreta, identificada como CVE-2026-147577 e com uma pontuação de gravidade de 9,6, que está a ser explorada ativamente por atacantes não autenticados. O problema afeta os sistemas FortiManager, FortiManager Cloud, FortiAnalyzer e FortiAnalyzer Cloud em versões específicas dos ramos 7.6 e 8.0, permitindo a execução de código ou comandos através de pedidos HTTP ou HTTPS manipulados. A empresa já disponibilizou atualizações de software para corrigir a falha e recomenda a aplicação urgente dos patches, além de sugerir soluções temporárias caso a atualização imediata não seja possível.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4202566-0-13372400-1785288927-Fortinet-building.jpg?quality=50&strip=all",
+   "points": [
+    "Afeta o FortiManager e FortiAnalyzer nas versões 7.6 e 8.0.",
+    "Vulnerabilidade CVE-2026-147577 com gravidade de 9,6 sob ataque ativo.",
+    "Permite execução de comandos através de pedidos HTTP ou HTTPS.",
+    "Fortinet lançou versões corrigidas e recomenda atualizações urgentes."
+   ],
+   "title_original": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem comandos remotos em equipamentos de gestão crítica de rede.",
+   "todo": "Atualize imediatamente os produtos afetados para as versões seguras e restrinja o acesso administrativo por IP."
+  },
+  {
+   "id": "bd9b3d478c77e360",
+   "source": "Ars Technica Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+   "published": "2026-12-10T21:02:53+00:00",
+   "title": "Vulnerabilidade crítica do Windows sob exploração massiva por múltiplos atacantes",
+   "summary": "Uma falha lógica crítica no Microsoft IIS ASP.NET, registada como CVE-2026-142748 e apelidada de NemesIIS, está a ser massivamente explorada por dezenas de adversários diferentes. A vulnerabilidade, que possui uma pontuação máxima de gravidade de 9,8, permite a injeção de código Visual Basic malicioso em código-fonte gerado pelo ASP.NET. Os atacantes estão a conseguir invadir infraestruturas na cloud, roubar credenciais e instalar malware, incluindo mineiros de criptomoedas. A Microsoft já corrigiu a falha no âmbito do seu ciclo de atualizações mensais.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+   "points": [
+    "Vulnerabilidade CVE-2026-142748 afeta o Microsoft IIS ASP.NET.",
+    "Apresenta uma pontuação de gravidade máxima de 9,8 em 10.",
+    "Dezenas de atacantes exploram a falha para roubar credenciais e instalar malware.",
+    "Microsoft lançou a correção de segurança durante o ciclo mensal."
+   ],
+   "title_original": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A sua exploração em massa coloca em risco direto a infraestrutura na cloud e as credenciais das organizações.",
+   "todo": "Instale prontamente as atualizações mensais de segurança disponibilizadas pela Microsoft."
   },
   {
    "id": "ddd1c90d53036937",
@@ -2599,6 +2668,29 @@
    "enriched": true,
    "why": "A sua exploração pode comprometer equipamentos médicos críticos, expondo dados sensíveis e permitindo o controlo remoto de dispositivos.",
    "todo": "Atualize os equipamentos afetados para a versão v5.10.0 e isole os dispositivos de redes não confiáveis ou da internet."
+  },
+  {
+   "id": "2ab185040f3732ef",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-10T12:00:00+00:00",
+   "title": "CISA adiciona quatro vulnerabilidades conhecidas e exploradas ao catálogo",
+   "summary": "A CISA acrescentou quatro novas falhas de segurança ao seu catálogo de vulnerabilidades conhecidas exploradas (KEV), fundamentando-se em evidências de exploração ativa no terreno. As falhas incluem problemas em produtos da Palo Alto Networks, Microsoft, JetBrains e Fortinet. Esta diretiva exige que as agências federais americanas priorizem rapidamente a correção destas vulnerabilidades de alto risco em ativos públicos. Embora a diretiva se aplique ao setor federal, a agência incentiva todas as organizações a adotarem uma gestão de vulnerabilidades baseada no risco.",
+   "image": null,
+   "points": [
+    "CISA adicionou quatro novas falhas ao catálogo KEV devido a exploração ativa.",
+    "Envolve vulnerabilidades da Palo Alto, Microsoft, JetBrains e Fortinet.",
+    "Diretiva obriga agências federais a priorizar a remediação rápida.",
+    "CISA recomenda que todas as organizações adotem a gestão de risco baseada no catálogo."
+   ],
+   "title_original": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Identifica falhas que estão ativamente a ser usadas por cibercriminosos para atacar sistemas reais.",
+   "todo": "Consulte o catálogo KEV da CISA e priorize a correção imediata de vulnerabilidades conhecidas no seu parque tecnológico."
   },
   {
    "id": "e0cca2ceab829ba0",

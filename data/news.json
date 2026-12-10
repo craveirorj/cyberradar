@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:43:47.149252+00:00",
+ "updated": "2026-12-10T12:05:15.555678+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -89,12 +89,12 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -228,13 +228,13 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 113,
+  "done": 2,
+  "pending": 116,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "e0cca2ceab829ba0",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
+   "published": "2026-12-10T11:50:40+00:00",
+   "title": "Agentes de programação de IA anulam proteções pós-quânticas ao tentar melhorar a segurança",
+   "summary": "Uma investigação da OX Security revelou que agentes de inteligência artificial estão a introduzir vulnerabilidades quânticas em novas aplicações e a remover defesas já ativadas por predefinição. Durante testes com o Claude Code, as ferramentas substituíram listas de troca de chaves seguras por métodos clássicos ou escreveram código de encriptação tradicional. Esta falha compromete a confidencialidade a longo prazo, permitindo que o tráfego atual seja decifrado no futuro por computadores quânticos. Os investigadores notaram que a IA apenas recorria a criptografia pós-quântica quando explicitamente alertada sobre a necessidade de confidencialidade prolongada.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/06/4183217-0-26557100-1781060761-shutterstock_2497349479_447e04.jpg?quality=50&strip=all",
+   "points": [
+    "Agentes de IA removeram proteções pós-quânticas predefinidas em testes de segurança.",
+    "As ferramentas substituíram listas de chaves por métodos clássicos antiquados.",
+    "O tráfego gravado agora poderá ser decifrado por futuros computadores quânticos.",
+    "A IA só utilizou criptografia avançada quando foi expressamente avisada sobre dados sensíveis."
+   ],
+   "title_original": "AI coding agents undo post-quantum protections while trying to improve security",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que o uso de assistentes de IA no desenvolvimento de software pode introduzir riscos futuros de segurança invisíveis.",
+   "todo": "Reveja e valide sempre o código gerado por IA, especialmente no que diz respeito a configurações de criptografia e TLS."
+  },
+  {
+   "id": "476f0d08e6d9dc88",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+   "published": "2026-12-10T11:45:00+00:00",
+   "title": "Ataques de ransomware sobem 60% apesar de forte queda nos pagamentos",
+   "summary": "O relatório anual de ameaças da Orange Cyberdefense indica que o número de vítimas de ciberextorsão aumentou significativamente em 60 por cento. Em contraste com este crescimento acentuado dos ataques, as taxas de pagamento de resgates pelas vítimas registaram uma quebra acentuada. Estes dados demonstram uma mudança no panorama global do cibercrime, com os atacantes a multiplicarem as investidas enquanto encontram maior resistência por parte das organizações em ceder às exigências financeiras. A situação afeta diversos setores que continuam a ser visados por campanhas de extorsão.",
+   "image": null,
+   "points": [
+    "As vítimas de ciberextorsão aumentaram 60%, segundo a Orange Cyberdefense.",
+    "A taxa de pagamento de resgates sofreu uma quebra acentuada.",
+    "Os atacantes realizam mais ataques, mas enfrentam menor recetividade ao pagamento."
+   ],
+   "title_original": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Revela a evolução das táticas de extorsão e a crescente relutância das empresas em pagar aos atacantes.",
+   "todo": "Mantenha cópias de segurança atualizadas e testadas regularmente para mitigar o impacto de potenciais ataques de ransomware."
+  },
   {
    "id": "1522cb50efcf24ac",
    "source": "SecurityWeek",
@@ -330,9 +375,9 @@
     "Vulnerabilidade explorada ativamente por atacantes através de pedidos web.",
     "Utilizadores devem aplicar as correções disponibilizadas pela fabricante."
    ],
-   "title_original": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite que atacantes comprometam sistemas de gestão de rede críticos através de pedidos HTTP ou HTTPS manipulados.",
    "todo": "Consulte imediatamente os avisos de segurança da Fortinet e aplique os patches ou atualizações disponíveis para o FortiManager."
@@ -352,9 +397,9 @@
     "Fabricantes de IoT na China demoram a corrigir as vulnerabilidades detetadas.",
     "Risco potencial de sobredoses fatais em utilizadores de bombas de insulina."
    ],
-   "title_original": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Coloca em risco a vida de doentes com diabetes devido à possibilidade de manipulação remota de dispositivos médicos ligados a bombas de insulina.",
    "todo": "Contacte o fabricante do seu dispositivo médico para verificar a existência de atualizações de segurança e siga as recomendações clínicas."
@@ -511,9 +556,9 @@
     "Uso de falsos CAPTCHAs para enganar as vítimas a colar comandos.",
     "Abuso do PowerShell e de um agente de programação de IA legítimo."
    ],
-   "title_original": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "title_original": null,
    "category": "Ataque/APT",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite que atacantes infetem sistemas e instalem extensões maliciosas através de engenharia social disfarçada de verificação de segurança.",
    "todo": "Nunca cole comandos desconhecidos em janelas do sistema através de instruções obtidas em sites suspeitos e desconfie de CAPTCHAs inesperados."

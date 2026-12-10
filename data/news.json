@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T14:44:15.166248+00:00",
+ "updated": "2026-12-10T15:06:25.791944+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -238,13 +238,13 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -283,8 +283,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -309,14 +309,78 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 117,
-  "unenriched": 5,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 9,
+  "pending": 112,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "ab18dea5b4d2c21a",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+   "published": "2026-12-10T14:57:05+00:00",
+   "title": "Aviso de segurança da Fortinet (AV26-1256)",
+   "summary": "A Fortinet divulgou alertas sobre vulnerabilidades que afetam vários produtos, incluindo o FortiAnalyzer, FortiAuthenticator, FortiManager, FortiOS, FortiSIEM e FortiWeb. A empresa confirmou que a falha identificada como CVE-2026-147577 está a ser ativamente explorada por atacantes. O impacto abrange múltiplas versões destas soluções de segurança e gestão. Recomenda-se a consulta dos avisos oficiais para aplicação de atualizações.",
+   "image": null,
+   "points": [
+    "Vários produtos da Fortinet foram afetados por falhas de segurança.",
+    "A vulnerabilidade CVE-2026-147577 está a ser explorada ativamente em ataques.",
+    "O Centro Cibernético aconselha a aplicação urgente de atualizações disponíveis."
+   ],
+   "title_original": "Fortinet security advisory (AV26-1256)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite mitigar falhas críticas e a exploração ativa de vulnerabilidades nos sistemas Fortinet.",
+   "todo": "Consulte os links oficiais da Fortinet e aplique os patches de atualização necessários nos produtos afetados."
+  },
+  {
+   "id": "bc5c1afccea8dc9e",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+   "published": "2026-12-10T14:50:46+00:00",
+   "title": "Fortinet, F5 e Palo Alto Networks confirmam ataques aos seus produtos",
+   "summary": "Várias empresas de cibersegurança confirmaram que os seus produtos estão a ser alvo de ataques ativos por parte de piratas informáticos. A Fortinet alertou para a exploração da falha CVE-2026-147577 no FortiManager, enquanto a F5 indicou ataques ao BIG-IP APM e AI Guardrails. A Palo Alto Networks também reportou tentativas de exploração relacionadas com validação incorreta de assinaturas no PAN-OS. O impacto afeta a integridade e segurança destas plataformas empresariais.",
+   "image": null,
+   "points": [
+    "Fortinet, F5 e Palo Alto confirmam ataques ativos a produtos próprios.",
+    "A Fortinet reportou exploração no FortiManager através da CVE-2026-147577.",
+    "A F5 e a Palo Alto identificaram alvos como o BIG-IP APM e o PAN-OS."
+   ],
+   "title_original": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita o comprometimento de infraestruturas de rede críticas devido a explorações ativas conhecidas.",
+   "todo": "Verifique os advisories dos fabricantes e instale imediatamente as correções de segurança recomendadas."
+  },
+  {
+   "id": "dca6835cf0b6ff9e",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255",
+   "published": "2026-12-10T14:45:39+00:00",
+   "title": "Aviso de segurança da Apache (AV26-1255)",
+   "summary": "A Apache Software Foundation reportou uma vulnerabilidade crítica que afeta o Apache HTTP Server em versões iguais ou anteriores a 2.4.72. O problema, registado como CVE-2026-137827, envolve a execução remota de código através de consultas de nomes de anfitrião no mod_http2. Esta falha representa um risco severo para os servidores web que utilizam as versões vulneráveis. A entidade aconselha a monitorização e a atualização do software.",
+   "image": null,
+   "points": [
+    "O Apache HTTP Server até à versão 2.4.72 foi afetado por uma falha crítica.",
+    "A vulnerabilidade CVE-2026-137827 permite execução remota de código via mod_http2.",
+    "O Centro Cibernético incentiva a revisão de links e aplicação de atualizações."
+   ],
+   "title_original": "Apache security advisory (AV26-1255)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege servidores web contra a execução remota de código não autorizado.",
+   "todo": "Atualize o Apache HTTP Server para uma versão segura e reveja os avisos do fornecedor."
+  },
   {
    "id": "b274388757a09a59",
    "source": "Cyber Centre Canadá",
@@ -324,15 +388,20 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
    "published": "2026-12-10T14:36:21+00:00",
-   "title": "GitLab security advisory (AV26-1254)",
-   "summary": "",
+   "title": "Aviso de segurança da GitLab (AV26-1254)",
+   "summary": "A GitLab lançou novas versões de correção para as edições Community Edition (CE) e Enterprise Edition (EE) devido a vulnerabilidades detetadas. As atualizações visam proteger as versões anteriores a 19.6.3, 19.5.10 e 19.4.12. O impacto destas falhas afeta a segurança geral das instâncias da plataforma. Os utilizadores e administradores são incentivados a atualizar os sistemas o mais rapidamente possível.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A GitLab corrigiu falhas nas edições CE e EE.",
+    "As versões anteriores a 19.6.3, 19.5.10 e 19.4.12 foram afetadas.",
+    "Foram lançados patches de segurança para mitigar as vulnerabilidades."
+   ],
+   "title_original": "GitLab security advisory (AV26-1254)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial number: AV26-1254 Date: December 10, 2026 As of December 9, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.3 Prior to 19.5.10 Prior to 19.4.12 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12 GitLab release notes"
+   "translated": true,
+   "enriched": true,
+   "why": "Garante a integridade e confidencialidade dos repositórios e dados armazenados no GitLab.",
+   "todo": "Atualize o GitLab para as versões corrigidas mais recentes disponibilizadas pela marca."
   },
   {
    "id": "eb249068d1e7de31",
@@ -387,15 +456,20 @@
    "lang": "en",
    "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
    "published": "2026-12-10T14:28:05+00:00",
-   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.",
+   "title": "Falha no Kernel do Linux visada em ataques assistidos por IA adicionada ao KEV da CISA",
+   "summary": "Foi adicionada ao catálogo KEV da CISA uma falha de condição de corrida no kernel do Linux, identificada como CVE-2026-52910. Esta vulnerabilidade pode ser utilizada em ataques assistidos por inteligência artificial para alcançar a execução arbitrária de código com privilégios de root. O impacto representa um risco elevado de compromisso total do sistema operativo afetado. A situação exige atenção redobrada por parte dos administradores de sistemas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A falha CVE-2026-52910 no kernel do Linux foi adicionada ao KEV da CISA.",
+    "Permite execução arbitrária de código com privilégios de root.",
+    "A vulnerabilidade tem sido visada em ataques assistidos por LLM."
+   ],
+   "title_original": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges."
+   "translated": true,
+   "enriched": true,
+   "why": "Previne o acesso total não autorizado a sistemas operativos Linux através de privilégios de root.",
+   "todo": "Aplique as correções de segurança do kernel do Linux disponibilizadas para o seu sistema."
   },
   {
    "id": "d5e0b38c394a8606",
@@ -404,15 +478,20 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
    "published": "2026-12-10T14:21:45+00:00",
-   "title": "Palo Alto Networks security advisory (AV26-1253)",
-   "summary": "",
+   "title": "Aviso de segurança da Palo Alto Networks (AV26-1253)",
+   "summary": "A Palo Alto Networks emitiu um aviso sobre vulnerabilidades que afetam o PAN-OS e o Prisma Access em várias versões. A empresa confirmou que a falha CVE-2026-0342, de validação incorreta de assinatura, está a ser explorada em ataques reais. Adicionalmente, foi identificada a falha CVE-2026-0343 que permite execução remota de código autenticado. O impacto destas falhas compromete a segurança dos gateways e soluções de acesso da marca.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O PAN-OS e o Prisma Access foram afetados por múltiplas vulnerabilidades.",
+    "A falha CVE-2026-0342 está a ser ativamente explorada por atacantes.",
+    "Existe também o risco de execução remota de código autenticado (CVE-2026-0343)."
+   ],
+   "title_original": "Palo Alto Networks security advisory (AV26-1253)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10.2 Multiple versions Prisma Access 12.1 Prior to 12.1.10-h7* Prisma Access 11.2 Prior to 11.2.7-h26* Prisma Access 10.2 Prior to 10.2.10-h46* Palo Alto indicates that CVE-2026-0342 is exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Palo Alto Networks Security Advisories"
+   "translated": true,
+   "enriched": true,
+   "why": "Mitiga o risco de exploração ativa e invasão de redes protegidas por equipamentos Palo Alto.",
+   "todo": "Atualize o PAN-OS e o Prisma Access para as versões corrigidas indicadas pelo fabricante."
   },
   {
    "id": "e4915617cbe5d4fa",
@@ -421,15 +500,20 @@
    "lang": "en",
    "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
    "published": "2026-12-10T14:21:00+00:00",
-   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-   "summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
+   "title": "Nestlé confirma violação de dados após dois grupos de piratas informáticos reivindicarem a autoria",
+   "summary": "A multinacional suíça Nestlé confirmou ter sofrido uma violação de segurança e roubo de dados nos seus sistemas. A confirmação surgiu depois de dois grupos cibercriminosos diferentes terem reivindicado a responsabilidade pelo ciberataque à gigante da alimentação e bebidas. A empresa optou por não adiantar pormenores adicionais sobre o incidente. O impacto afeta a confidencialidade da informação detida pela organização.",
    "image": "https://cms.therecord.media/uploads/nescafe_daniele_d_andreti_unsplash_1bb2fb654f.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Nestlé confirmou uma violação de dados nos seus sistemas.",
+    "Dois grupos de piratas informáticos reivindicaram a autoria do ciberataque.",
+    "A empresa não revelou detalhes específicos sobre a extensão do roubo."
+   ],
+   "title_original": "Nestlé confirms data breach after two hacking groups claim responsibility",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics."
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para os riscos de ataques direcionados a grandes empresas do setor alimentar.",
+   "todo": "Reforce a monitorização de acessos e adote uma política rigorosa de deteção de intrusões."
   },
   {
    "id": "82e3c5a66d328a2c",
@@ -460,15 +544,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
    "published": "2026-12-10T14:05:40+00:00",
-   "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
-   "summary": "Daryna Antoniuk reports: Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international law enforcement operation targeting the criminal network. The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated under the names BlackSuit...",
+   "title": "Polícia alemã desmantela rede de ransomware Chaos na \"Operação Checkmate\" e quatro são detidos na Ucrânia",
+   "summary": "A polícia cibernética ucraniana deteve quatro suspeitos de integrar o gangue de ransomware Chaos, no âmbito de uma operação internacional. Coordenada pelas autoridades alemãs e designada por \"Operação Checkmate\", a acção policial conseguiu desmantelar a infraestrutura online do grupo criminoso. Os investigadores acreditam que esta rede operava anteriormente sob o nome BlackSuit. O impacto traduz-se no corte das operações de uma proeminente ameaça de ransomware.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Autoridades da Alemanha e Ucrânia desmantelaram a rede de ransomware Chaos.",
+    "Quatro suspeitos foram detidos na Ucrânia durante a \"Operação Checkmate\".",
+    "A investigação aponta que o grupo operava anteriormente como BlackSuit."
+   ],
+   "title_original": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
    "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Daryna Antoniuk reports: Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international law enforcement operation targeting the criminal network. The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated under the names BlackSuit..."
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra o impacto da cooperação policial internacional contra redes de cibercrime e ransomware.",
+   "todo": "Mantenha cópias de segurança offline atualizadas para mitigar eventuais incidentes de ransomware."
   },
   {
    "id": "fc8150cb31ac7f64",
@@ -491,6 +580,28 @@
    "enriched": true,
    "why": "A exposição de dados de parceiros e consumidores abre portas a fraudes e campanhas de phishing direcionadas.",
    "todo": "Monitore a atividade de contas e reforce os controlos de acesso e autenticação multifator (MFA) em toda a cadeia corporativa."
+  },
+  {
+   "id": "1cd8bdcd92662058",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "published": "2026-12-10T14:00:57+00:00",
+   "title": "Falha crítica NemesIIS no ASP.NET sob exploração massiva afeta mais de 2200 anfitriões",
+   "summary": "Uma vulnerabilidade crítica no ASP.NET e no servidor web Internet Information Services (IIS) da Microsoft, batizada de NemesIIS, está a ser amplamente explorada. Descoberta por um investigador e registada como CVE-2026-142748 com uma pontuação CVSS de 9.8, a falha tem sido alvo de ataques massivos logo após a sua divulgação pública. O impacto estende-se a mais de 2.200 anfitriões vulneráveis em todo o mundo. A situação exige uma correção imediata por parte dos administradores web.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png",
+   "points": [
+    "A vulnerabilidade NemesIIS (CVE-2026-142748) afeta o ASP.NET e o IIS da Microsoft.",
+    "A falha possui uma pontuação CVSS crítica de 9.8.",
+    "Mais de 2.200 anfitriões foram impactados por explorações generalizadas."
+   ],
+   "title_original": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Previne o controlo não autorizado de servidores web e aplicações ASP.NET vulneráveis.",
+   "todo": "Aplique imediatamente o patch de correção para a falha NemesIIS nos servidores afetados."
   },
   {
    "id": "ffaf797e8ad1f9bc",

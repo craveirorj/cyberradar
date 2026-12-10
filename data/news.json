@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:04:59.248033+00:00",
+ "updated": "2026-12-10T08:23:52.621129+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Schneier on Security",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 5,
   "pending": 110,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "2ceb9cfa19e5e2b3",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "published": "2026-12-10T08:15:13+00:00",
+   "title": "CISA adiciona falhas do WhatsApp, Kernel Linux, Microsoft .NET Framework, F5 e Cisco Secure Email Gateway ao catálogo de vulnerabilidades exploradas",
+   "summary": "A agência norte-americana CISA adicionou novas vulnerabilidades ao seu catálogo de vulnerabilidades conhecidas exploradas, abrangendo software de empresas como Meta, Microsoft, Cisco e F5. Entre os problemas destaca-se uma falha no WhatsApp para Android que permitia a divulgação de endereços IP através de mensagens publicitárias maliciosas. Outras vulnerabilidades incluem falhas graves no Kernel Linux, no Cisco Secure Email Gateway, no Microsoft .NET Framework e em produtos F5. Estas inclusões evidenciam o aproveitamento ativo destas portas de entrada por parte de atacantes em cenários reais.",
+   "image": null,
+   "points": [
+    "A CISA atualizou o catálogo KEV com várias falhas críticas e ativamente exploradas.",
+    "O WhatsApp para Android continha uma falha de validação de entradas que divulgava o IP.",
+    "Foram também incluídas vulnerabilidades no Kernel Linux, Cisco, Microsoft .NET e F5.",
+    "O impacto varia entre fugas de informação e execução de código potencialmente remoto."
+   ],
+   "title_original": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que softwares populares continuam a ser ativamente visados por agentes maliciosos no terreno.",
+   "todo": "Consulte o catálogo da CISA e aplique imediatamente as atualizações de segurança fornecidas pelos fabricantes afetados."
+  },
   {
    "id": "081b0cf5ae6e8a5a",
    "source": "BleepingComputer",
@@ -337,6 +360,29 @@
    "enriched": true,
    "why": "Mostra como ataques a portais públicos essenciais afetam serviços críticos aos cidadãos e motivam investigações criminais federais.",
    "todo": "Monitorize regularmente as contas em portais públicos e utilize palavras-passe fortes e autenticação multifator para evitar acessos indevidos."
+  },
+  {
+   "id": "62dc4d6d7314e9cb",
+   "source": "WIRED Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+   "published": "2026-12-10T08:00:00+00:00",
+   "title": "Dados de passaporte de líderes mundiais expostos por falhas em sistemas de fronteira",
+   "summary": "Várias vulnerabilidades em sistemas de controlo de fronteiras deixaram expostos dados altamente sensíveis de milhões de viajantes. Entre os afetados encontram-se figuras públicas proeminentes, como altos funcionários governamentais, executivos de topo e celebridades. Em determinados cenários, as falhas detetadas poderiam mesmo permitir que atacantes alterassem as informações armazenadas. Esta situação representa uma grave falha na segurança de dados pessoais e governamentais de grande sensibilidade.",
+   "image": "https://media.wired.com/photos/6b19cbf9ca618d1f3bf2decd/master/pass/Security_Exclusive-FlawsinPassportVisaandImmigratio-ezgif.com-video-to-gif-converter.gif",
+   "points": [
+    "Sistemas de fronteira apresentavam falhas que expuseram dados de milhões de viajantes.",
+    "Governamentais, executivos e celebridades foram apanhados pela exposição de dados.",
+    "Os atacantes podiam, nalguns casos, alterar a informação contida nos sistemas.",
+    "O incidente comprometeu dados altamente sensíveis de caráter internacional."
+   ],
+   "title_original": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como falhas em infraestruturas críticas de fronteiras podem comprometer a privacidade de figuras de topo.",
+   "todo": "As entidades gestoras devem auditar e corrigir imediatamente os seus sistemas de controlo de fronteiras."
   },
   {
    "id": "421b0cb417cb95d5",
@@ -385,6 +431,29 @@
    "todo": "Instale rapidamente as atualizações de segurança disponibilizadas pela Microsoft para mitigar o risco."
   },
   {
+   "id": "921bc8301b099a2b",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "published": "2026-12-10T07:27:01+00:00",
+   "title": "Apache corrige falha crítica de HTTP/2 que pode permitir execução remota de código em servidores com pesquisas DNS inversas",
+   "summary": "A Apache Software Foundation lançou a versão 2.4.72 para corrigir uma vulnerabilidade crítica no módulo HTTP/2 do Servidor HTTP Apache. A falha permite que um atacante remoto corrompa a memória do servidor e provoque a falha de um dos processos filhos. O problema afeta especificamente servidores que mantêm o protocolo HTTP/2 ativo e realizam pesquisas DNS inversas do endereço do cliente. Caso seja explorada com sucesso, esta anomalia pode conduzir à execução remota de código.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg",
+   "points": [
+    "A Apache corrigiu uma falha crítica no módulo HTTP/2 do seu servidor web.",
+    "O problema afeta servidores com HTTP/2 ativo e pesquisas DNS inversas ativadas.",
+    "Um atacante pode corromper a memória e causar quedas de processos ou execução de código.",
+    "Foi disponibilizada a versão 2.4.72 para resolver definitivamente o problema."
+   ],
+   "title_original": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Protege os servidores web contra corrupção de memória e potenciais invasões remotas completas.",
+   "todo": "Atualize o Servidor HTTP Apache para a versão 2.4.72 o mais rapidamente possível."
+  },
+  {
    "id": "9c413f739b2c5dc0",
    "source": "Help Net Security",
    "region": "EU",
@@ -408,6 +477,29 @@
    "todo": "Centralize e standardize os registos de segurança da sua organização para garantir uma visibilidade completa às ferramentas de análise."
   },
   {
+   "id": "5023c3acf983c4e7",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "published": "2026-12-10T06:41:22+00:00",
+   "title": "Atacantes visam Ivanti ITSM apenas um dia após o lançamento de correção para falha de RCE com CVSS 10.0",
+   "summary": "Empresas de inteligência de ameaças detetaram tentativas de intrusão em plataformas Ivanti IT Service Management logo após a divulgação de patches de segurança. A atividade maliciosa foi registada através de redes globais de honeypots a capturar pedidos HTTP POST direcionados contendo cargas úteis em formato .NET baseadas em JSON. Esta investida imediata sublinha a rapidez com que os cibercriminosos aproveitam novas vulnerabilidades críticas. O objetivo passa por executar código arbitrário nos sistemas afetados antes que estes sejam atualizados.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg",
+   "points": [
+    "Alvos com Ivanti ITSM foram atacados um dia após a publicação de uma correção de RCE.",
+    "A atividade foi detetada por telemetria através de redes de honeypots globais.",
+    "Os ataques utilizaram pedidos HTTP POST construídos com cargas úteis .NET em JSON.",
+    "O intuito dos atacantes é executar código arbitrário nas plataformas vulneráveis."
+   ],
+   "title_original": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o perigo do intervalo de tempo em que as organizações demoram a aplicar patches críticos.",
+   "todo": "Aplique patches de segurança em sistemas críticos imediatamente após a sua disponibilização."
+  },
+  {
    "id": "f92854daadad5029",
    "source": "Help Net Security",
    "region": "EU",
@@ -429,6 +521,29 @@
    "enriched": true,
    "why": "Mostra que o código gerado por inteligência artificial pode conter falhas graves de segurança mesmo após passar nos testes automáticos.",
    "todo": "Reveja e audite sempre o código gerado por ferramentas de IA antes de o implementar em ambientes de produção."
+  },
+  {
+   "id": "d9556e38583ac45e",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "published": "2026-12-10T06:25:53+00:00",
+   "title": "F5 alerta para duas falhas ativamente exploradas, incluindo vulnerabilidade crítica de RCE no BIG-IP",
+   "summary": "A empresa F5 emitiu um aviso alertando que duas vulnerabilidades de segurança estão a ser ativamente exploradas por atacantes. Os problemas afetam o F5 BIG-IP Access Policy Manager, além das ferramentas F5 AI Guardrails e AI Red Team. Uma das falhas atinge a interface web do AI Guardrails, enquanto a outra afeta componentes do BIG-IP APM. A descoberta reforça a necessidade urgente de mitigação e atualização destas soluções tecnológicas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
+   "points": [
+    "A F5 reportou duas falhas de segurança sob exploração ativa no terreno.",
+    "Os produtos afetados incluem o BIG-IP APM, AI Guardrails e AI Red Team.",
+    "Uma das falhas decorre de configurações específicas na interface web do AI Guardrails.",
+    "A exploração destas falhas coloca em risco a integridade dos sistemas afetados."
+   ],
+   "title_original": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Sinaliza que atacantes estão a explorar ativamente falhas recentes em soluções de gestão de acesso e IA da F5.",
+   "todo": "Consulte os avisos de segurança da F5 e aplique as orientações de mitigação ou patches oficiais."
   },
   {
    "id": "226662514f447c08",

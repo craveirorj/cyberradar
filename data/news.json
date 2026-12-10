@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:05:50.958002+00:00",
+ "updated": "2026-12-10T14:23:57.081409+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -143,13 +143,13 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": true,
-   "added": 3
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -204,12 +204,12 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -309,12 +309,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 118,
-  "unenriched": 5,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 10,
+  "pending": 113,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
   {
@@ -364,21 +362,136 @@
    "todo": "Aplique o hotfix de engenharia fornecido pela F5 com máxima urgência, dando prioridade aos sistemas acessíveis a partir da internet."
   },
   {
+   "id": "82e3c5a66d328a2c",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+   "published": "2026-12-10T14:10:00+00:00",
+   "title": "Grande cadeia de supermercados australiana desativa plataformas online após incidente cibernético",
+   "summary": "Uma importante cadeia de supermercados australiana viu-se obrigada a desligar as suas plataformas online devido a um incidente cibernético. Durante uma conferência de imprensa, o diretor-executivo da empresa afirmou que ainda não existe uma previsão para a recuperação e o restabelecimento dos sistemas afetados. Este corte operacional está a afetar a prestação de serviços digitais aos clientes da marca.",
+   "image": "https://cms.therecord.media/uploads/Woolworths_Kilkenny_SA_2024_1_79cbfcae04.jpg",
+   "points": [
+    "O quê: Incidente cibernético forçou a desativação de plataformas online.",
+    "Quem: Uma grande cadeia de supermercados australiana e o seu CEO.",
+    "Impacto: Sistemas desligados sem prazo definido para a recuperação."
+   ],
+   "title_original": "Major Australian grocery chain takes down online platforms following cyber incident",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A interrupção de plataformas online paralisa a atividade comercial e afeta diretamente os clientes.",
+   "todo": "Garanta planos de continuidade de negócio e backups offline robustos para mitigar o impacto de paralisações súbitas."
+  },
+  {
+   "id": "fc8150cb31ac7f64",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "published": "2026-12-10T14:04:41+00:00",
+   "title": "Nestlé confirma ciberataque com impacto em dados de clientes e parceiros",
+   "summary": "A Nestlé confirmou publicamente ter sido vítima de um ciberataque que resultou no acesso não autorizado aos seus sistemas. Os atacantes conseguiram aceder a informações confidenciais pertencentes a colaboradores, consumidores e parceiros de negócio da multinacional. A empresa está a avaliar a extensão da violação de dados resultante desta intrusão.",
+   "image": null,
+   "points": [
+    "O quê: Ciberataque e acesso não autorizado a sistemas.",
+    "Quem: A multinacional Nestlé.",
+    "Impacto: Informações de empregados, consumidores e parceiros foram acedidas por atacantes."
+   ],
+   "title_original": "Nestlé confirms cyberattack impacting customer, partner data",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados de parceiros e consumidores abre portas a fraudes e campanhas de phishing direcionadas.",
+   "todo": "Monitore a atividade de contas e reforce os controlos de acesso e autenticação multifator (MFA) em toda a cadeia corporativa."
+  },
+  {
+   "id": "ffaf797e8ad1f9bc",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+   "published": "2026-12-10T14:00:31+00:00",
+   "title": "Vulnerabilidade crítica RCE em Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "summary": "A Microsoft corrigiu uma falha crítica de execução remota de código no ASP.NET e no servidor IIS, batizada de NemesIIS e registada como CVE-2026-142748. A vulnerabilidade permite que um atacante não autenticado execute código arbitrário através de um único pedido HTTP especialmente criado. Pouco depois da divulgação, surgiram exploits públicos e relatos de exploração ativa em cenários reais.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/10135247/MS-NemesIIS-scaled-1.jpg",
+   "points": [
+    "O quê: Correção de uma falha crítica de execução remota de código (NemesIIS).",
+    "Quem: A Microsoft e utilizadores de servidores IIS com ASP.NET.",
+    "Impacto: Permite a execução de código no servidor sem autenticação, já com exploração ativa."
+   ],
+   "title_original": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Trata-se de uma falha de gravidade máxima (CVSS 9.8) que está a ser ativamente explorada por atacantes na internet.",
+   "todo": "Aplique imediatamente as atualizações de segurança disponibilizadas pela Microsoft para os sistemas afetados."
+  },
+  {
    "id": "f61127f7a4854105",
    "source": "Tenable",
    "region": "US",
    "lang": "en",
    "link": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
    "published": "2026-12-10T14:00:00+00:00",
-   "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
-   "summary": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later. Organizations that closed their exposure quic",
+   "title": "Log4Shell 5 anos depois: O que aprendemos e onde continuamos a falhar",
+   "summary": "Cinco anos após o impacto do Log4Shell, novas variantes como o PHP2Shell e o HTTP2Shell demonstram que os atacantes evoluíram, mas os hábitos de atualização das empresas continuam deficientes. Dados indicam que cerca de metade dos ativos vulneráveis detetados continuam por corrigir trinta dias mais tarde. Contudo, a adoção de maior visibilidade de ativos e a resposta rápida a vulnerabilidades conhecidas têm ajudado algumas organizações.",
    "image": "https://www.tenable.com/sites/default/files/images/articles/Log4Shell%205%20year%20anniversary.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Persistência de vulnerabilidades em componentes partilhados após cinco anos do Log4Shell.",
+    "Quem: Organizações e equipas de segurança a nível global.",
+    "Impacto: Metade dos ativos vulneráveis permanece sem correção um mês após a deteção."
+   ],
+   "title_original": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later. Organizations that closed their exposure quickly had three things in common: continuous asset visibility, clear owners, and compensating controls that bought time. What I wrote in 2021 In December 2021, I wrote that the hardest question in security that week was, “how do I know if I have this out there?” Log4j was inside code, and inside the software supply chain. But most vendors didn’t provide a software bill of materials (SBOM), leaving security leaders to call suppliers one by one while attackers moved. I also wrote that once the initial crisis passed, the temptation would be to declare “mission accomplished” and walk away, and that doing so would be a catastrophic mistake. Five years later, I wish I could say you proved me wrong. How response has changed since Log4Shell Some things are better. For instance, AI is now speeding up how flaws are found and chained together (although that cuts both ways). In addition, CISA now adds exploited flaws to its Known Exploited Vulnerabilities (KEV) catalog within days: PHP2Shell on Oct. 26 and HTTP2Shell on Oct. 27, each less than a week after patches shipped. And the share of Log4j downloads that were still vulnerable fell from 65% in 2021 to about 13% in 2025, according to Sonatyp"
+   "translated": true,
+   "enriched": true,
+   "why": "A falta de inventário de software e de rapidez na correção deixa portas abertas a explorações repetidas.",
+   "todo": "Mantenha um inventário contínuo de ativos e componentes de software e priorize a correção de falhas divulgadas."
+  },
+  {
+   "id": "e71878e10974eeee",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
+   "published": "2026-12-10T14:00:00+00:00",
+   "title": "Malwarebytes ganha prémios de escolha dos editores e leitores da PCMag e pontuação perfeita no AV-TEST",
+   "summary": "A solução Malwarebytes obteve vários galardões de destaque no final do ano, incluindo a distinção de Escolha dos Editores pela PCMag com uma pontuação de 4,5 em 5. A ferramenta obteve excelentes resultados em testes de deteção de malware e proteção contra phishing, além de se destacar junto dos leitores da revista. Adicionalmente, alcançou a pontuação máxima de 18 em 18 nos testes de segurança do laboratório AV-TEST para Windows 11.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/04/CNET_Editors_Choice.png?w=819",
+   "points": [
+    "O quê: Distinções de cibersegurança e pontuações máximas em testes de laboratório.",
+    "Quem: A ferramenta Malwarebytes e a publicação PCMag.",
+    "Impacto: Validação da eficácia da solução contra malware e ameaças de phishing."
+   ],
+   "title_original": "Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Avaliações independentes ajudam os utilizadores e pequenas empresas a escolher ferramentas de proteção eficazes.",
+   "todo": "Utilize soluções de segurança antivírus testadas e certificadas para proteger os dispositivos corporativos e pessoais."
+  },
+  {
+   "id": "a1c4a6f166c67eea",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
+   "published": "2026-12-10T14:00:00+00:00",
+   "title": "Coloque os seus dados de segurança a trabalhar nas ferramentas de IA da sua escolha",
+   "summary": "A Rapid7 lançou o MCP Gateway, uma solução que liga dados de ferramentas SIEM a sistemas de Inteligência Artificial aprovados pelas equipas de segurança. Através do Protocolo de Contexto de Modelo, os analistas podem fazer perguntas em linguagem natural e cruzar registos para investigar incidentes suspeitos com maior rapidez. A ferramenta utiliza os acessos e permissões já existentes do analista para garantir a segurança operacional.",
+   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt98d925967333762e/67e11b88cb02413a6941c197/AI-security.jpg",
+   "points": [
+    "O quê: Integração de dados de SIEM em ferramentas de IA através de gateways dedicadas.",
+    "Quem: A empresa Rapid7 e analistas de cibersegurança.",
+    "Impacto: Aceleração da investigação de alertas e verificação de evidências de segurança."
+   ],
+   "title_original": "Put Your Security Data to Work in the AI Tools You Choose",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "A integração de IA na análise de registos ajuda a detetar ameaças mais depressa, embora exija validação humana.",
+   "todo": "Valide sempre os resultados gerados por ferramentas de IA e assegure que o acesso aos dados segue o princípio do privilégio mínimo."
   },
   {
    "id": "474b843f3d2f989d",
@@ -387,15 +500,20 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
    "published": "2026-12-10T13:56:40+00:00",
-   "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
-   "summary": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →",
+   "title": "BitGo expande experiência em segurança de ativos digitais para revisões de código e testes de intrusão",
+   "summary": "A BitGo introduziu o serviço BitGo Managed Security, destinado a apoiar empresas elegíveis na auditoria de infraestruturas e códigos informáticos. Engenheiros da empresa avaliam o código dos clientes para identificar vulnerabilidades e ajudar a priorizar correções face a riscos operacionais. Esta iniciativa surge num momento em que a IA acelera a descoberta de falhas e o ecossistema antecipa desafios futuros.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Lançamento de um serviço de segurança gerida focado em revisões de código e testes.",
+    "Quem: A empresa BitGo e as empresas clientes.",
+    "Impacto: Identificação e priorização de vulnerabilidades em ativos e infraestruturas."
+   ],
+   "title_original": "BitGo brings digital asset security expertise to code reviews and penetration testing",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "A realização de auditorias regulares ao código previne a exploração de falhas por agentes maliciosos.",
+   "todo": "Realize auditorias de segurança e testes de intrusão periódicos para detetar debilidades antes que sejam exploradas."
   },
   {
    "id": "bd942c00c9e64a22",
@@ -404,15 +522,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
    "published": "2026-12-10T13:55:04+00:00",
-   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-   "summary": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...",
+   "title": "Pelo menos 100 mil pessoas comprometidas num ataque recente ao F.B.I., segundo parlamentar",
+   "summary": "Um recente ataque informático direcionado ao F.B.I. comprometeu dados pessoais de pelo menos 100 mil pessoas, de acordo com as declarações de um alto legislador democrata. A violação vai além dos atuais e antigos funcionários da agência policial federal, atingindo também registos de autorizações de segurança de juízes federais, assessores do Congresso e responsáveis da Casa Branca.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Ciberataque resultou na violação de dados pessoais e de segurança.",
+    "Quem: O F.B.I. e pelo menos 100 mil pessoas afetadas.",
+    "Impacto: Exposição de informações sensíveis de figuras do governo, tribunais e funcionários."
+   ],
+   "title_original": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in..."
+   "translated": true,
+   "enriched": true,
+   "why": "A comprometimento de dados de agências governamentais de topo representa um risco grave para a segurança nacional.",
+   "todo": "Reforce o controlo de acessos a bases de dados sensíveis e implemente monitorização contínua de exfiltração de dados."
   },
   {
    "id": "e01bf6f350cf6b35",
@@ -421,15 +544,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
    "published": "2026-12-10T13:54:57+00:00",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "summary": "Sergiu Gatlan reports: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. Tracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber’s Adam Kues in the ASP.NET Framework and Microsoft’s Internet Information Services (IIS) web server. NemesIIS stems from a chain...",
+   "title": "Falha crítica NemesIIS da Microsoft amplamente explorada em ataques",
+   "summary": "Grupos de atacantes começaram a explorar ativamente a vulnerabilidade crítica no ASP.NET e no IIS, conhecida como NemesIIS, poucas horas após a publicação das correções por parte da Microsoft. Descoberta por um investigador da Searchlight Cyber, a falha afeta múltiplos sistemas operativos Windows Server. A exploração bem-sucedida permite a execução remota de código sem necessidade de autenticação.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Exploração generalizada da vulnerabilidade NemesIIS (CVE-2026-142748).",
+    "Quem: Atores de ameaça e servidores web baseados em IIS/ASP.NET.",
+    "Impacto: Execução remota de código em servidores expostos na internet."
+   ],
+   "title_original": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Sergiu Gatlan reports: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. Tracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber’s Adam Kues in the ASP.NET Framework and Microsoft’s Internet Information Services (IIS) web server. NemesIIS stems from a chain..."
+   "translated": true,
+   "enriched": true,
+   "why": "A rápida exploração de vulnerabilidades críticas por cibercriminosos deixa uma margem muito reduzida para reação.",
+   "todo": "Atualize os servidores IIS afetados com a máxima urgência e verifique os registos em busca de sinais de intrusão."
   },
   {
    "id": "9fe1c1eb88930b5b",
@@ -438,15 +566,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
    "published": "2026-12-10T13:54:42+00:00",
-   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
-   "summary": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is continuing to impact patients and providers: A small Vernon counselling clinic is feeling the financial ripple effect of a Pacific Blue Cross service disruption that has been ongoing since the major health insurance provider suffered...",
+   "title": "BC: Clínica de Vernon procura respostas após ciberataque interromper pagamentos da Pacific Blue Cross",
+   "summary": "Uma clínica de aconselhamento na cidade de Vernon está a enfrentar dificuldades financeiras na sequência de uma interrupção nos serviços da Pacific Blue Cross, o maior fornecedor de benefícios de saúde da região. Esta perturbação decorre de um incidente cibernético sofrido anteriormente pela seguradora de saúde. A situação continua a afetar o funcionamento diário de prestadores de serviços e de pacientes locais.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Interrupção prolongada de pagamentos devido a um ciberataque.",
+    "Quem: Pacific Blue Cross e clínicas locais afetadas.",
+    "Impacto: Dificuldades financeiras e operacionais para prestadores de cuidados de saúde."
+   ],
+   "title_original": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is continuing to impact patients and providers: A small Vernon counselling clinic is feeling the financial ripple effect of a Pacific Blue Cross service disruption that has been ongoing since the major health insurance provider suffered..."
+   "translated": true,
+   "enriched": true,
+   "why": "Os ataques a fornecedores essenciais causam um efeito cascata que prejudica pequenas empresas e clientes dependentes.",
+   "todo": "Diversifique os canais de faturação e salvaguarde reservas financeiras para absorver eventuais paragens de fornecedores externos."
   },
   {
    "id": "4e770fc7d61d6716",
@@ -13025,52 +13158,6 @@
    "enriched": true,
    "why": "Evidencia os riscos associados a métodos de mitigação de incidentes invasivos por parte de fabricantes em equipamentos de clientes.",
    "todo": "Mantenha o firmware dos routers atualizado e monitorize o tráfego de rede para detetar ligações ou endereços IP não autorizados."
-  },
-  {
-   "id": "09ee055036343232",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "published": "2026-12-05T14:10:19+00:00",
-   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "summary": "A CTM360 detetou páginas falsas da Google Play e da App Store que estão a ser utilizadas para promover burlas de casinos online. Esta situação afeta os utilizadores que procuram aplicações legítimas nestas plataformas oficiais. O impacto traduz-se no risco de fraude financeira e roubo de dados pessoais das vítimas. Os alvos são os consumidores que acedem a estas páginas fraudulentas a acreditar que estão a transferir aplicações seguras.",
-   "image": null,
-   "points": [
-    "Páginas falsas imitam a Google Play e a App Store.",
-    "O objetivo é promover esquemas de fraudes de casinos.",
-    "Utilizadores correm riscos de perder dinheiro e dados.",
-    "A ameaça foi identificada pela empresa CTM360."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque estas fraudes enganam os utilizadores ao simularem lojas de aplicações oficiais para roubar dinheiro.",
-   "todo": "Verifique sempre o criador e os links oficiais antes de instalar aplicações e desconfie de ofertas ligadas a casinos."
-  },
-  {
-   "id": "887b286692bd7e4e",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
-   "published": "2026-12-05T14:03:53+00:00",
-   "title": "A fuga de dados do BreachForums foi copiada no dia da transição em agosto e não roubada em novembro",
-   "summary": "A investigação da Ransomnews revelou que a base de dados do BreachForums foi copiada a 11 de agosto e não em novembro, contrariando a versão apresentada por um fórum rival. Os ficheiros foram obtidos durante a passagem de testemunho entre administradores do site, coincidindo com a data em que a atividade registada terminou. Esta fuga inclui o código-fonte em PHP e uma base de dados SQL com milhares de contas de utilizadores e publicações. A análise técnica aos dados e registos de erro confirmou que a cópia é genuína e anterior à data alegada.",
-   "image": null,
-   "points": [
-    "A base de dados do BreachForums foi copiada a 11 de agosto.",
-    "A cronologia da Ransomnews desmente a alegada invasão de novembro.",
-    "O pacote de dados inclui código PHP e milhões de registos SQL.",
-    "A atividade do fórum cessa totalmente no dia da transição."
-   ],
-   "title_original": "BreachForums leak was copied on handover day in August, not stolen in November",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque esclarece a verdadeira origem cronológica de uma fuga de dados de um fórum bastante conhecido.",
-   "todo": "Monitore credenciais expostas associadas aos seus colaboradores e utilize palavras-passe únicas em cada plataforma."
   }
  ]
 }

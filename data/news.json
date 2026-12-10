@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:23:57.081409+00:00",
+ "updated": "2026-12-10T14:44:15.166248+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -143,13 +143,13 @@
   },
   {
    "source": "DataBreaches.net",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,31 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 10,
-  "pending": 113,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 117,
+  "unenriched": 5,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "b274388757a09a59",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254",
+   "published": "2026-12-10T14:36:21+00:00",
+   "title": "GitLab security advisory (AV26-1254)",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Serial number: AV26-1254 Date: December 10, 2026 As of December 9, 2026, GitLab is affected by vulnerabilities in the following product: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.3 Prior to 19.5.10 Prior to 19.4.12 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. GitLab Patch Release: 19.6.3, 19.5.10, 19.4.12 GitLab release notes"
+  },
   {
    "id": "eb249068d1e7de31",
    "source": "CERT-EU",
@@ -362,6 +381,57 @@
    "todo": "Aplique o hotfix de engenharia fornecido pela F5 com máxima urgência, dando prioridade aos sistemas acessíveis a partir da internet."
   },
   {
+   "id": "e0da2740761a6f8e",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "published": "2026-12-10T14:28:05+00:00",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges."
+  },
+  {
+   "id": "d5e0b38c394a8606",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
+   "published": "2026-12-10T14:21:45+00:00",
+   "title": "Palo Alto Networks security advisory (AV26-1253)",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10.2 Multiple versions Prisma Access 12.1 Prior to 12.1.10-h7* Prisma Access 11.2 Prior to 11.2.7-h26* Prisma Access 10.2 Prior to 10.2.10-h46* Palo Alto indicates that CVE-2026-0342 is exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Palo Alto Networks Security Advisories"
+  },
+  {
+   "id": "e4915617cbe5d4fa",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "published": "2026-12-10T14:21:00+00:00",
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
+   "image": "https://cms.therecord.media/uploads/nescafe_daniele_d_andreti_unsplash_1bb2fb654f.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics."
+  },
+  {
    "id": "82e3c5a66d328a2c",
    "source": "The Record",
    "region": "US",
@@ -382,6 +452,23 @@
    "enriched": true,
    "why": "A interrupção de plataformas online paralisa a atividade comercial e afeta diretamente os clientes.",
    "todo": "Garanta planos de continuidade de negócio e backups offline robustos para mitigar o impacto de paralisações súbitas."
+  },
+  {
+   "id": "1c8ca64b94b737a9",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
+   "published": "2026-12-10T14:05:40+00:00",
+   "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
+   "summary": "Daryna Antoniuk reports: Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international law enforcement operation targeting the criminal network. The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated under the names BlackSuit...",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "raw": "Daryna Antoniuk reports: Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international law enforcement operation targeting the criminal network. The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated under the names BlackSuit..."
   },
   {
    "id": "fc8150cb31ac7f64",

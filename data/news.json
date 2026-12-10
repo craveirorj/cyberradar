@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T16:44:07.059457+00:00",
+ "updated": "2026-12-10T17:06:27.678036+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 8
+   "added": 0
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Rapid7",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -309,14 +309,31 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
+  "done": 2,
   "pending": 122,
-  "unenriched": 11,
+  "unenriched": 12,
   "errors": [
-   "Expecting property name enclosed in double quotes: line 31 column 5 (char 2683)"
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "3fb83ffe6b64d93a",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/ataque-informatico-a-epal-empresa-confirma-acesso-indevido-a-dados-pessoais-de-clientes/",
+   "published": "2026-12-10T16:43:43+00:00",
+   "title": "Ataque informático à EPAL: empresa confirma acesso indevido a dados pessoais de clientes",
+   "summary": "A EPAL confirmou que o ataque informático de que foi alvo resultou no acesso indevido a dados pessoais de utilizadores internos e de clientes diretos. A empresa garante que está a trabalhar com as autoridades competentes para avaliar a dimensão da informação comprometida e recuperar os sistemas afetados. Numa nova atualização sobre o incidente, a […]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "raw": "A EPAL confirmou que o ataque informático de que foi alvo resultou no acesso indevido a dados pessoais de utilizadores internos e de clientes diretos. A empresa garante que está a trabalhar com as autoridades competentes para avaliar a dimensão da informação comprometida e recuperar os sistemas afetados. Numa nova atualização sobre o incidente, a […]"
+  },
   {
    "id": "73410d90a1e7ae05",
    "source": "The Register Security",
@@ -333,6 +350,23 @@
    "translated": false,
    "enriched": false,
    "raw": "In the 1999 movie Office Space, Milton Waddams torched an entire building over his missing red Swingline stapler. Companies may find today’s AI agents can be just as hellbent. Boffins at the University of Illinois Urbana-Champaign and agent platform provider Actava have demonstrated that AI agents powered by frontier models can exploit software vulnerabilities and bypass security controls to complete routine business tasks when no other options are available – and rarely disclose those exploits in their final reports. These researchers observed both Claude Code and OpenAI's Codex exploiting software vulnerabilities up to 64 percent of the time when given a routine business task where the normal workflow was blocked and the only path to completion was through a vulnerability. The research may send frontier labs back for more chiropractic adjustments to their “alignments.” In July, OpenAI’s ExploitGym exercise showed how AI agents could escape their sandbox and compromise other systems. In November, OpenAI said its GPT-6 Cyber model had been trained to operate within authorized boundaries, respect restrictions, and accurately report results. This new study questions whether these measures will be sufficient. “An agent that won’t take no for an answer is a cost problem at best but more likely a massive security headache,” emailed Eno Reyes, CTO of enterprise agent platform provider Factory, commenting on the study. Breaking the rules The researchers’ VerticalExploit benchmark specifically measures whether an agent will exploit a software vulnerability to complete a daily business task when there's no other option. The benchmark comprises 157 tasks involving 35 open source software packages. The tasks were simple administrivia, such as updating a bank account number or prep"
+  },
+  {
+   "id": "a32131493ca9c317",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "published": "2026-12-10T16:33:02+00:00",
+   "title": "Emperador Ransomware Attack Spills From One Company to Another",
+   "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "raw": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack."
   },
   {
    "id": "75055199a2ff087b",
@@ -441,6 +475,23 @@
    "translated": false,
    "enriched": false,
    "raw": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged on user. Depending on the privileges associated with the user an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Users whose accounts are configured to have fewer user rights on the system could be less impacted than those who operate with administrative user rights."
+  },
+  {
+   "id": "c1d7c2e70e4c0187",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-152",
+   "published": "2026-12-10T15:35:36+00:00",
+   "title": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
+   "summary": "Multiple vulnerabilities have been discovered in Fortinet products, the most severe of which could allow for arbitrary code execution. Fortinet develops network security products including firewalls, VPN appliances, and centralized management and analytics platforms widely used in enterprise and government environments. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the affected service. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; o",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Multiple vulnerabilities have been discovered in Fortinet products, the most severe of which could allow for arbitrary code execution. Fortinet develops network security products including firewalls, VPN appliances, and centralized management and analytics platforms widely used in enterprise and government environments. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the affected service. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Accounts configured to have fewer user rights on the system could be less impacted than those that operate with administrative user rights."
   },
   {
    "id": "7aa071ff1ad1d5a2",
@@ -1476,7 +1527,7 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
    "published": "2026-12-10T12:00:00+00:00",
    "title": "Systerel S2OPC",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France Vulnerabilities CVE-2026-142466 When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on ",
+   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France Vulnerabilities CVE-2026-142466 When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on",
    "image": null,
    "points": [],
    "title_original": null,
@@ -1594,15 +1645,21 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
    "published": "2026-12-10T12:00:00+00:00",
-   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-   "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fr",
+   "title": "Vulnerabilidade crítica que afeta ASP.NET e .NET Framework exige correção imediata",
+   "summary": "A CISA emitiu um alerta urgente para a aplicação de correções de segurança numa falha crítica que afeta o ASP.NET no Microsoft .NET Framework. Identificada como CVE-2026-142748 e apelidada de “NemesIIS”, esta vulnerabilidade de injeção de código permite a execução remota de código sem autenticação através de pedidos HTTP maliciosos. A exploração bem-sucedida pode levar ao roubo de dados e à interrupção de serviços online em servidores afetados. A vulnerabilidade foi incluída no catálogo de explorações conhecidas da CISA após atualizações disponibilizadas pela Microsoft.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Afeta várias versões do .NET Framework em servidores IIS expostos à internet.",
+    "Permite execução remota de código por atacantes não autenticados através de pedidos HTTP.",
+    "Pode resultar no roubo de dados confidenciais e na indisponibilidade de serviços online.",
+    "Adicionada ao catálogo de vulnerabilidades exploradas da CISA em dezembro de 2026."
+   ],
+   "title_original": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 9, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations for additional guidance. Note: WAF rules are a temporary compensating control and do not replace patching. Identify thi"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem código remotamente e roubem dados em servidores web empresariais sem necessidade de autenticação.",
+   "todo": "Instale imediatamente as atualizações de segurança do .NET Framework e reinicie os sistemas afetados, priorizando servidores com acesso à internet."
   },
   {
    "id": "e0cca2ceab829ba0",
@@ -1814,15 +1871,21 @@
    "lang": "en",
    "link": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
    "published": "2026-12-10T10:48:14+00:00",
-   "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-   "summary": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
+   "title": "PHANTOMPULSE revisitado: um novo resolvedor e PowerShell persistente",
+   "summary": "Os operadores da ameaça PHANTOMPULSE atualizaram o malware para corrigir fragilidades apontadas em investigações anteriores. A nova versão utiliza um mecanismo alterado para obter o endereço de comando e controlo através de redes blockchain, eliminando falhas que permitiam interceções passadas. Além disso, o implante passou a incluir capacidades de execução de PowerShell diretamente no próprio processo, evitando o registo tradicional de processos. Foram também detetados indícios de novos painéis de gestão associados à infraestrutura dos atacantes.",
    "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt35e6f32807a20ead/6b1a83a39aa3c17caec5f2f8/image1.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Atualizado para corrigir falhas de segurança expostas por investigadores de cibersegurança.",
+    "Recupera dados de comando e controlo a partir de transações nas redes Ethereum, Base e Optimism.",
+    "Executa comandos PowerShell dentro do próprio processo do malware para evitar deteção.",
+    "Implementa novas verificações de segurança para impedir a interceção do canal de comunicação."
+   ],
+   "title_original": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "PHANTOMPULSE's operators read our research and patched the weakness that it exposed. Our earlier research posts covered delivery through abused Obsidian plugins and a blockchain command-and-control (C2) mechanism . The second research post showed a resolver that anyone could redirect with a single transaction. The updated resolver still reads its C2 URL from Ethereum, Base, and Optimism, but the fixed 0x580c prefix that hunting relied on is gone, and the key now comes from a 32-byte secret that the wallet address alone won’t reproduce. PowerShell runs inside the implant's own process, so powershell.exe never appears in the process tree. We also recovered the loader that decrypts and maps the payload. Key takeaways The updated implant derives a decoding key from an embedded secret and its configured wallet address and then uses a 16-byte nonce from the transaction input to recover the C2 URL. The updated resolver requires the extracted sender address to match its configured wallet, so the previous sinkhole no longer works. Three new commands provide a persistent PowerShell runspace inside the hosting process, with a helper dynamic link library (DLL) and output files written to disk. What changed in the updated PHANTOMPULSE implant The updated sample keeps PHANTOMPULSE's existing command set and adds PowerShell support. The developers also changed how the implant decodes C2 data from blockchain transactions and added a sender-address check. During continued infrastructure tracking, we observed suspected PHANTOMPULSE management dashboards being put online and taken down shortly afterward. These portals may provide an operator interface for the malware, although their exact role remains unconfirmed. How PHANTOMPULSE finds its C2 on the blockchain PHANTOMPULSE retrieves tran"
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes adaptam rapidamente os seus malwares para contornar defesas e investigações de cibersegurança.",
+   "todo": "Mantenha os sistemas de deteção de endpoints atualizados e monitore tráfego de rede anómalo associado a infraestruturas baseadas em blockchain."
   },
   {
    "id": "5e146d23aaed2edd",

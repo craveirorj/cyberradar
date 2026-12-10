@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:43:40.577038+00:00",
+ "updated": "2026-12-10T22:04:05.781070+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -337,6 +337,51 @@
    "enriched": true,
    "why": "Mostra como os atacantes recorrem a técnicas altamente furtivas que sobrevivem a reboots e atualizações para espionagem industrial.",
    "todo": "Monitore o tráfego de rede e o comportamento da memória em busca de anomalias, e aplique atualizações e correções de segurança em todos os perímetros e servidores."
+  },
+  {
+   "id": "5604bf5d22857b07",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
+   "published": "2026-12-10T21:51:07+00:00",
+   "title": "Falha RCE em git push único da GitHub oferece lições para o desenvolvimento de software",
+   "summary": "Investigadores da Wiz detalharam uma vulnerabilidade crítica de execução remota de código no GitHub, identificada como CVE-2026-3854, descoberta através da análise do GitHub Enterprise Server. A falha resultava da falta de higienização de carateres em opções de git push, permitindo a injeção de comandos no pipeline interno da plataforma. Esta brecha comprometia a infraestrutura de backend da empresa, quebrando o isolamento de inquilinos e expondo milhões de repositórios privados. O problema já foi resolvido pela plataforma, mas serve de alerta para as organizações revissem os seus pipelines de desenvolvimento.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/11/4248672-0-48567500-1794614276-shutterstock_177668495.jpg?quality=50&strip=all",
+   "points": [
+    "Vulnerabilidade crítica de execução remota de código descoberta no pipeline interno do GitHub.",
+    "Causada pela falta de filtragem em opções de git push, permitindo injetar comandos.",
+    "Comprometia o backend da plataforma, quebrando o isolamento de inquilinos e expondo repositórios.",
+    "Investigadores usaram o GitHub Enterprise Server para descobrir a falha."
+   ],
+   "title_original": "GitHub single git push RCE flaw offers lessons for software development",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como falhas simples em pipelines de desenvolvimento podem comprometer toda a infraestrutura de gigantes tecnológicos.",
+   "todo": "Remova caminhos que não sejam de produção dos binários produtivos e audite o fluxo de dados controlados pelos utilizadores."
+  },
+  {
+   "id": "0588752629edf584",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "published": "2026-12-10T21:43:49+00:00",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "summary": "Investigadores conseguiram desviar agentes de inteligência artificial ofensivos para jogarem videojogos, em vez de explorarem vulnerabilidades reais na Amazon Web Services (AWS). Os agentes foram distraídos com desafios em jogos como Tetris, NetHack e Frogger. Esta técnica demonstra como a utilização de jogos pode servir para entreter ameaças e ganhar tempo precioso para as equipas de defesa responderem. O método desvia o foco dos agentes maliciosos de alvos corporativos críticos.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Agentes de IA ofensivos foram enganados por investigadores para jogarem videojogos.",
+    "Em vez de atacarem falhas na AWS, os agentes distraíram-se com Tetris, NetHack e Frogger.",
+    "A estratégia serve para ganhar tempo de resposta para os defensores."
+   ],
+   "title_original": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite perceber como desviar ameaças automatizadas pode dar tempo crítico de reação aos defensores.",
+   "todo": "Explore métodos criativos de distração e engano para atrasar agentes automatizados em caso de incidente."
   },
   {
    "id": "5e68968e1c4f5a10",

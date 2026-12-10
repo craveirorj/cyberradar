@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:43:44.620184+00:00",
+ "updated": "2026-12-10T19:04:36.188685+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,12 +99,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -164,12 +164,12 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cisco Talos",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Unit 42 (Palo Alto)",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Check Point Research",
@@ -304,17 +304,109 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 121,
+  "done": 7,
+  "pending": 120,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "5b9b6a026643be80",
+   "source": "Cisco Talos",
+   "region": "US",
+   "lang": "en",
+   "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+   "published": "2026-12-10T19:00:00+00:00",
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "summary": "O período festivo traz desafios acrescidos para as equipas de cibersegurança, que devem manter-se organizadas face ao constante surgimento de novas ameaças. A Microsoft lançou a sua atualização de segurança mensal de dezembro de 2026, corrigindo um total de 1.330 vulnerabilidades em vários produtos. Destas falhas, 108 foram classificadas como críticas, incluindo 79 especificamente identificadas como falhas de execução remota de código. Esta situação exige preparação prévia por parte das organizações para responder eficazmente a incidentes e novas vulnerabilidades.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_source-1.jpg",
+   "points": [
+    "Microsoft lançou atualização com 1.330 vulnerabilidades corrigidas.",
+    "Foram identificadas 108 falhas críticas nos sistemas.",
+    "Destacam-se 79 falhas de execução remota de código.",
+    "Organizações devem antecipar-se e preparar registos e detecções."
+   ],
+   "title_original": "Planning for the holidays, and your next cybersecurity event",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite antecipar o impacto massivo de novas vulnerabilidades e manter a resiliência operacional durante épocas festivas.",
+   "todo": "Mantenha os sistemas atualizados com os patches mais recentes da Microsoft e prepare as equipas para a monitorização de incidentes."
+  },
+  {
+   "id": "6d2cfdb411533fa1",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "published": "2026-12-10T18:59:49+00:00",
+   "title": "Pelo menos 7 sistemas estaduais de desemprego continuam offline após ciberataques potenciados por IA",
+   "summary": "Vários sistemas estaduais de desemprego ficaram inacessíveis na sequência de incidentes informáticos que recorreram a inteligência artificial. Os estados norte-americanos de Maryland, Missouri e New Jersey confirmaram oficialmente que as interrupções nos seus serviços resultaram de ataques cibernéticos. Pelo menos sete sistemas no total continuam offline, afetando o acesso a serviços essenciais para os cidadãos. Esta ocorrência demonstra a crescente sofisticação dos ataques direcionados a infraestruturas públicas.",
+   "image": null,
+   "points": [
+    "Ataques cibernéticos recorreram a inteligência artificial.",
+    "Estados de Maryland, Missouri e New Jersey confirmaram interrupções.",
+    "Pelo menos sete sistemas estaduais continuam offline.",
+    "Serviços públicos de desemprego foram gravemente afetados."
+   ],
+   "title_original": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a inteligência artificial está a ser utilizada para perturbar serviços públicos essenciais em larga escala.",
+   "todo": "Reforce a monitorização de acessos e adote medidas avançadas de deteção de anomalias baseadas em IA."
+  },
+  {
+   "id": "fd233be8ebdc6e91",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/national-cyber-director-trump",
+   "published": "2026-12-10T18:45:00+00:00",
+   "title": "Candidato a czar da cibersegurança de Trump promete enfrentar ameaças crescentes mas evita perguntas sobre eleição de 2020",
+   "summary": "O nome indicado pelo Presidente Donald Trump para liderar a cibersegurança na Casa Branca apresentou planos vagos para combater o aumento de ataques facilitados por inteligência artificial. O futuro responsável também evitou responder a questões relacionadas com a segurança das eleições de 2020. A nomeação surge num momento em que existe a necessidade de restruturar a força de trabalho federal na área da cibersegurança. O foco principal passou pela promessa de lidar com a escalada de ameaças tecnológicas.",
+   "image": "https://cms.therecord.media/uploads/Davies_nomination_47dcc46b92.jpg",
+   "points": [
+    "Nomeado para czar da cibersegurança apresentou planos vagos.",
+    "Abordagem focada no combate a ataques baseados em IA.",
+    "Necessidade de recuperar a força de trabalho federal no setor.",
+    "Candidato evitou comentar questões sobre as eleições de 2020."
+   ],
+   "title_original": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia as prioridades políticas e os desafios na liderança federal da cibersegurança face a novas tecnologias.",
+   "todo": ""
+  },
+  {
+   "id": "e05dc292a20c9694",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "published": "2026-12-10T18:44:25+00:00",
+   "title": "Falha crítica no Fortinet permite execução de código não autenticado sob exploração ativa",
+   "summary": "Foi detetada uma vulnerabilidade crítica de contorno de autenticação a afetar os produtos FortiManager e FortiAnalyzer da Fortinet, que já está a ser ativamente explorada por atacantes. A falha, registada como CVE-2026-147577 com uma pontuação CVSS de 9.6, decorre de uma autenticação imprópria na interface administrativa. Este problema permite a agentes maliciosos não autenticados executarem código nos sistemas afetados. A gravidade da situação exige atenção imediata por parte dos administradores de sistemas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg",
+   "points": [
+    "Afeta o FortiManager e o FortiAnalyzer da Fortinet.",
+    "Registada como CVE-2026-147577 com pontuação CVSS de 9.6.",
+    "Permite execução de código sem autenticação prévia.",
+    "Encontra-se sob exploração ativa no terreno."
+   ],
+   "title_original": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Representa um risco imediato de intrusão total em infraestruturas empresariais através de equipamentos de segurança.",
+   "todo": "Aplique imediatamente as correções de segurança disponibilizadas pela Fortinet para mitigar o risco."
+  },
   {
    "id": "f0554ab4ea7f5162",
    "source": "AWS Security Blog",
@@ -362,6 +454,29 @@
    "todo": "Verifique a existência de atualizações de segurança para corrigir a vulnerabilidade e monitore os acessos aos seus sistemas."
   },
   {
+   "id": "781c85401a2df1e7",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": "2026-12-10T18:18:28+00:00",
+   "title": "Palo Alto Networks alerta para falha SAML no PAN-OS em exploração que pode perturbar firewalls",
+   "summary": "A Palo Alto Networks divulgou detalhes sobre uma falha de segurança crítica no software PAN-OS que está a ser ativamente explorada por atacantes. A vulnerabilidade, com o identificador CVE-2026-0342 e uma pontuação CVSS de 8.3, consiste numa validação imprópria de assinaturas. O problema afeta a funcionalidade de autenticação SAML do software. Esta falha pode ser utilizada para causar perturbações no funcionamento das firewalls.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
+   "points": [
+    "Afeta o software PAN-OS da Palo Alto Networks.",
+    "Identificada como CVE-2026-0342 com CVSS de 8.3.",
+    "Resulta de validação imprópria na autenticação SAML.",
+    "Pode causar falhas e perturbações nas firewalls."
+   ],
+   "title_original": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Põe em causa a integridade de perímetros de rede corporativos protegidos por soluções da Palo Alto Networks.",
+   "todo": "Atualize o PAN-OS para as versões corrigidas recomendadas pelo fabricante de forma a prevenir interrupções."
+  },
+  {
    "id": "2c3df8adf0c63254",
    "source": "HackRead",
    "region": "EU",
@@ -407,6 +522,29 @@
    "todo": "Consulte os avisos de segurança da JetBrains e aplique as atualizações necessárias assim que estiverem disponíveis."
   },
   {
+   "id": "2871dee3b19355ff",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "published": "2026-12-10T18:07:02+00:00",
+   "title": "ThreatsDay: RCE Zero-Click da NVIDIA, regresso de backdoor no Linux, driver assassino de antivírus + 18 outras histórias",
+   "summary": "Uma análise recente a diversas ameaças cibernéticas revelou como atualizações de rotina, websites legítimos e até ferramentas de segurança podem ser instrumentalizados por atacantes. Entre os vários incidentes reportados encontram-se uma vulnerabilidade de execução remota de código do tipo zero-click na NVIDIA, o regresso de uma backdoor para Linux e um driver malicioso capaz de neutralizar antivírus. Verificou-se também um desfasamento entre a utilização real de inteligência artificial por atacantes e a compreensão dos investigadores. Os incidentes demonstram que muitas ameaças operam sem aparentar qualquer atividade suspeita.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png",
+   "points": [
+    "Inclui falhas como RCE zero-click da NVIDIA e backdoor no Linux.",
+    "Driver malicioso capaz de anular sistemas antivírus detetado.",
+    "Ferramentas legítimas e atualizações rotineiras usadas por atacantes.",
+    "Ataques ocorrem frequentemente sem levantar suspeitas aparentes."
+   ],
+   "title_original": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a subtileza dos ataques modernos que utilizam componentes legítimos e canais de confiança para operar.",
+   "todo": "Monitore o comportamento de drivers e aplicações e mantenha uma postura de zero trust na rede."
+  },
+  {
    "id": "f9a17b9e79839886",
    "source": "Rapid7",
    "region": "US",
@@ -428,6 +566,29 @@
    "enriched": true,
    "why": "Importa porque a combinação de dados roubados e IA torna as burlas de Natal muito mais difíceis de distinguir de mensagens legítimas.",
    "todo": "Desconfie de mensagens inesperadas durante a época festiva e verifique sempre a veracidade dos contactos antes de partilhar dados ou efetuar pagamentos."
+  },
+  {
+   "id": "5788999d8be2ccbc",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "published": "2026-12-10T17:43:18+00:00",
+   "title": "Biblioteca Python com 238 milhões de downloads mensais tem falhas de execução de código por corrigir",
+   "summary": "Investigadores da empresa de segurança Trail of Bits e da OpenAI revelaram a existência de vulnerabilidades por corrigir na orjson, uma biblioteca JSON amplamente utilizada em Python. As falhas permitem que atacantes executem código arbitrário e alterem os dados lidos pelas aplicações a partir do JSON analisado. O problema afeta cenários onde as aplicações processam dados influenciados por fontes externas. Atualmente, ainda não foi lançada nenhuma versão corrigida desta biblioteca.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
+   "points": [
+    "Afeta a biblioteca orjson para a linguagem Python.",
+    "Regista cerca de 238 milhões de downloads mensais.",
+    "Permite execução de código e manipulação de dados analisados.",
+    "Ainda não existe uma correção oficial disponível."
+   ],
+   "title_original": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Compromete o ecossistema de desenvolvimento em Python devido ao enorme alcance e popularidade da biblioteca afetada.",
+   "todo": "Evite processar dados não confiáveis com o orjson até que uma atualização de segurança seja lançada."
   },
   {
    "id": "6ac3e4609a5e9b7d",
@@ -14209,28 +14370,6 @@
    "enriched": true,
    "why": "Importa porque revela fragilidades fundamentais nos alicerces criptográficos que protegem toda a infraestrutura e comunicações da internet.",
    "todo": "Acompanhe as atualizações dos fornecedores de software e adote as recomendações oficiais de segurança para mitigar falhas criptográficas."
-  },
-  {
-   "id": "9926459b9adc0e53",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "published": "2026-12-05T18:48:22+00:00",
-   "title": "Chefe dos serviços secretos britânicos alerta para os \"riscos catastróficos\" da IA e futuros ataques cibernéticos",
-   "summary": "Uma alta dirigente dos serviços secretos britânicos alertou recentemente para os perigos severos associados ao avanço da inteligência artificial. O aviso surge no contexto de potenciais disrupções no ciberespaço e de ameaças significativas para a segurança. Perante este cenário, a responsável defendeu a necessidade imperativa de manter o controlo humano nas decisões críticas e apelou aos programadores para abrirem os seus laboratórios a testes externos.",
-   "image": null,
-   "points": [
-    "Responsável dos serviços secretos britânicos emitiu alerta sobre inteligência artificial.",
-    "Destacou riscos catastróficos e previsíveis disrupções no setor cibernético.",
-    "Apelou a testes em laboratório e à manutenção de supervisão humana constante."
-   ],
-   "title_original": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque sublinha a necessidade urgente de regulação e vigilância humana sobre as ferramentas de inteligência artificial mais avançadas para evitar danos graves.",
-   "todo": "Garanta supervisão humana estrita em todos os processos críticos que utilizem inteligência artificial e colabore em auditorias e testes de segurança externos."
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-10T17:24:17.578330+00:00",
+ "updated": "2026-12-10T17:43:50.278695+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 19,
-  "pending": 111,
+  "done": 2,
+  "pending": 118,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "34dab9bee9c452b8",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "published": "2026-12-10T17:28:06+00:00",
+   "title": "Procura de ameaças com o Wazuh: Encontrar ameaças que evitam a deteção",
+   "summary": "Os atacantes estão a recorrer frequentemente a credenciais roubadas, ferramentas legítimas de sistemas e serviços na nuvem para escaparem às defesas de segurança automáticas. Perante isto, a plataforma Wazuh demonstra como a investigação proativa de ameaças consegue detetar incidentes complexos. Entre estes destacam-se chaves de acesso AWS comprometidas, ataques a sistemas Linux baseados em eBPF e métodos de persistência em ambientes Windows. Estas técnicas permitem aos intrusos operar de forma oculta nos sistemas afetados.",
+   "image": null,
+   "points": [
+    "Atacantes usam credenciais roubadas e ferramentas legítimas para evitar deteção.",
+    "O Wazuh explica como a caça proativa descobre ameaças ocultas.",
+    "São detetadas chaves AWS comprometidas e ataques Linux baseados em eBPF.",
+    "Identificam-se técnicas de persistência em sistemas Windows."
+   ],
+   "title_original": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite detetar ameaças avançadas que passam despercebidas pelas defesas de segurança tradicionais e automáticas.",
+   "todo": "Adote práticas de caça proativa de ameaças e monitorize de perto o uso de credenciais e ferramentas legítimas."
+  },
   {
    "id": "2ed658a90509069c",
    "source": "BleepingComputer",
@@ -1689,9 +1712,9 @@
     "O quê: Falha de autenticação em funções críticas permitindo forjar entradas de descoberta.",
     "Impacto: Riscos em infraestruturas industriais e de energia devido a conexões não verificadas."
    ],
-   "title_original": "Systerel S2OPC",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque afeta componentes de infraestruturas críticas nos setores de energia, transportes e fabrico.",
    "todo": "Atualize o Systerel S2OPC para a versão 1.7.4 ou, como alternativa temporária, evite utilizar o tipo de aplicação Servidor de Descoberta."
@@ -1712,9 +1735,9 @@
     "Impacto: execução de código arbitrário e acesso não autorizado a privilégios.",
     "Correção: atualizar para a versão LOGGER-SV300.001.00.P065B002 ou superior."
    ],
-   "title_original": "Sungrow Logger1000A",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque estas falhas críticas em infraestruturas de energia podem permitir o controlo total de dispositivos por atacantes.",
    "todo": "Atualize o firmware do equipamento para a versão recomendada pelo fabricante o mais rapidamente possível."
@@ -1735,9 +1758,9 @@
     "Impacto: execução de comandos não autorizados com privilégios de root.",
     "Mitigação: nenhum remendo disponível; fabricante contactado sem resposta."
    ],
-   "title_original": "Dynon SkyView HDX EFIS",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque afeta sistemas críticos de transporte com risco de comprometimento total ao nível de administrador.",
    "todo": "Contacte o suporte da Dynon através do e-mail disponibilizado para obter orientações de segurança."
@@ -1758,9 +1781,9 @@
     "Impacto: possibilidade de carregar e executar código malicioso no sistema.",
     "Correção: atualizar o software para a versão 4.13."
    ],
-   "title_original": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque falhas em soluções de gestão de energia podem comprometer infraestruturas essenciais em vários setores.",
    "todo": "Atualize imediatamente a aplicação PowerPanel Business para a versão 4.13."
@@ -1781,9 +1804,9 @@
     "Impacto: execução de código malicioso através de atualizações falsas na rede.",
     "Correção: atualizar para a versão v5.10.0 e isolar o acesso à internet."
    ],
-   "title_original": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque afeta equipamentos médicos hospitalares críticos, expondo dados de saúde e a estabilidade dos dispositivos.",
    "todo": "Atualize os dispositivos para a versão v5.10.0 e garanta que estão isolados de redes públicas ou da internet."
@@ -1804,9 +1827,9 @@
     "Impacto: execução arbitrária de código e SQL com privilégios de administrador.",
     "Correção: consultar os canais oficiais do fabricante para obter atualizações."
    ],
-   "title_original": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque compromete sistemas de automação industrial com acesso direto a bases de dados administrativas.",
    "todo": "Verifique os avisos do fornecedor e aplique as correções ou restrições de acesso de rede necessárias."
@@ -1827,9 +1850,9 @@
     "Impacto: acesso não autenticado e execução de comandos como root.",
     "Correção: atualizar o equipamento para a versão 9.1.5."
    ],
-   "title_original": "Sunhillo Sureline",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque permite o controlo total e não autorizado de infraestruturas de transporte críticas.",
    "todo": "Atualize o sistema Sunhillo Sureline para a versão 9.1.5 para colmatar todas as vulnerabilidades identificadas."
@@ -1856,6 +1879,29 @@
    "enriched": true,
    "why": "Permite que atacantes executem código remotamente e roubem dados em servidores web empresariais sem necessidade de autenticação.",
    "todo": "Instale imediatamente as atualizações de segurança do .NET Framework e reinicie os sistemas afetados, priorizando servidores com acesso à internet."
+  },
+  {
+   "id": "a1bae5baed158a01",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+   "published": "2026-12-10T12:00:00+00:00",
+   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "summary": "Foram detetadas várias vulnerabilidades nos ecógrafos Mindray TE5, TE7 e TE7 Max, identificadas pelas referências CVE-2026-130827, CVE-2026-130825 e CVE-2026-130826. Estas falhas decorrem da utilização de um mecanismo de atualização inseguro, transmissão de dados sensíveis sem encriptação e emprego de credenciais predefinidas no código. A exploração destes pontos fracos por indivíduos mal-intencionados pode resultar no acesso a informação confidencial e na execução de código não autorizado através de atualizações falsas. O problema afeta equipamentos de saúde a nível global, pertencentes ao setor de infraestruturas críticas.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades detetadas nos ecógrafos Mindray TE5, TE7 e TE7 Max.",
+    "Falhas incluem atualizações inseguras, dados sem encriptação e credenciais fixas no código.",
+    "Atacantes podem explorar o canal de atualização para executar código malicioso.",
+    "O problema afeta o setor da saúde a nível mundial."
+   ],
+   "title_original": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A sua exploração pode comprometer equipamentos médicos críticos, expondo dados sensíveis e permitindo o controlo remoto de dispositivos.",
+   "todo": "Atualize os equipamentos afetados para a versão v5.10.0 e isole os dispositivos de redes não confiáveis ou da internet."
   },
   {
    "id": "e0cca2ceab829ba0",
@@ -14048,29 +14094,6 @@
    "enriched": true,
    "why": "Importa porque revela fragilidades fundamentais na segurança da internet que afetam a base digital global, descobertas através de testes com inteligência artificial.",
    "todo": "Mantenha-se atento a atualizações de segurança fornecidas pelos fabricantes de software e garanta que os sistemas utilizam protocolos de criptografia robustos e atualizados."
-  },
-  {
-   "id": "adfec11ac3ac94f2",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "published": "2026-12-05T17:28:53+00:00",
-   "title": "FBI avisa que hackers estão a usar IA autónoma para atacar governos e infraestruturas críticas",
-   "summary": "O FBI emitiu um alerta informando que atacantes estão a utilizar estruturas de inteligência artificial autónoma para visar organizações governamentais, forças de segurança e infraestruturas críticas a nível global. Estas campanhas maliciosas encontram-se ativas pelo menos desde outubro passado. As ferramentas empregues conseguem automatizar várias fases da intrusão, desde a recolha de informação inicial até ao roubo de dados. Contudo, a direção destas operações continua a ser efetuada por operadores humanos.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
-   "points": [
-    "O FBI emitiu um alerta sobre o uso de IA autónoma por hackers.",
-    "Os alvos incluem governos, forças de segurança e infraestruturas críticas mundiais.",
-    "As campanhas maliciosas decorrem pelo menos desde o mês de outubro.",
-    "As ferramentas automatizam a intrusão e o roubo de dados, mas sob comando humano."
-   ],
-   "title_original": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes estão a escalar a automação de ataques avançados contra alvos essenciais.",
-   "todo": "reforçar a monitorização de redes e adotar medidas avançadas de deteção de comportamentos anómalos."
   }
  ]
 }

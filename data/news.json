@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:24:05.787994+00:00",
+ "updated": "2026-12-10T15:44:05.942874+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -309,14 +309,100 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 116,
-  "unenriched": 6,
-  "errors": [
-   "Expecting property name enclosed in double quotes: line 32 column 5 (char 2656)"
-  ]
+  "done": 10,
+  "pending": 111,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "896552123e668020",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "published": "2026-12-10T15:41:23.410525+00:00",
+   "title": "A investigação OpenClaw da CrowdStrike expõe os limites da segurança autónoma em LLMs",
+   "summary": "A CrowdStrike realizou uma investigação denominada OpenClaw para avaliar a eficácia dos mecanismos de segurança automáticos em modelos de linguagem grande (LLMs). O estudo revelou que as defesas internas destas ferramentas apresentam limitações evidentes face a cenários de ameaça reais. O impacto reside na vulnerabilidade destas tecnologias a falhas de desvio, comprometendo a segurança pretendida nos sistemas baseados em inteligência artificial.",
+   "image": null,
+   "points": [
+    "A CrowdStrike investigou a segurança autónoma em modelos de linguagem grande (LLMs).",
+    "O estudo avaliou as falhas e os limites dos mecanismos de proteção integrados.",
+    "O impacto destaca a facilidade de bypass nas defesas automáticas de IA."
+   ],
+   "title_original": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que confiar apenas em defesas internas de IA não é suficiente para garantir a segurança dos sistemas.",
+   "todo": "Implemente camadas de validação e monitorização externas em vez de depender exclusivamente da segurança interna dos modelos."
+  },
+  {
+   "id": "7aa071ff1ad1d5a2",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
+   "published": "2026-12-10T15:35:23+00:00",
+   "title": "Aviso de segurança da Atlassian (AV26-1258)",
+   "summary": "A Atlassian emitiu um aviso de segurança para alertar sobre vulnerabilidades que afetam vários produtos populares de servidores e data centers, incluindo Confluence, Jira, Bamboo e Bitbucket. As falhas foram identificadas em múltiplas versões anteriores dos referidos softwares e exigem atenção imediata por parte dos administradores. O impacto foca-se no risco de exploração destes pontos fracos por atacantes nas infraestruturas empresariais afetadas.",
+   "image": null,
+   "points": [
+    "A Atlassian reportou falhas em vários produtos de servidor e data center.",
+    "Produtos como Jira, Confluence, Bitbucket e Bamboo estão incluídos no aviso.",
+    "O impacto expõe os sistemas a potenciais ataques se não forem atualizados."
+   ],
+   "title_original": "Atlassian security advisory (AV26-1258)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Deixa centenas de servidores corporativos vulneráveis a explorações de segurança críticas.",
+   "todo": "Consulte o boletim oficial da Atlassian e aplique as atualizações de correção recomendadas o mais rapidamente possível."
+  },
+  {
+   "id": "913a412e7d9f6607",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "published": "2026-12-10T15:31:31+00:00",
+   "title": "Exploração de falha no .NET Framework NemesIIS dispara",
+   "summary": "Verificou-se um aumento acentuado na exploração de uma vulnerabilidade no NemesIIS do .NET Framework por parte de atacantes cibernéticos. O incidente já afetou mais de 2.200 servidores distribuídos por mais de 2.000 organizações a nível global. O impacto reflete-se na diversificação de cargas úteis maliciosas implementadas pelos cibercriminosos para comprometer estes alvos.",
+   "image": null,
+   "points": [
+    "Atacantes intensificaram a exploração de uma falha no NemesIIS do .NET Framework.",
+    "Mais de 2.200 servidores em mais de 2.000 organizações foram afetados.",
+    "O impacto inclui a utilização de múltiplos payloads maliciosos nos sistemas."
+   ],
+   "title_original": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a rápida expansão de campanhas maliciosas focadas em vulnerabilidades de frameworks específicas.",
+   "todo": "Atualize os sistemas afetados e monitore o tráfego de rede para detetar sinais de atividade maliciosa nos servidores."
+  },
+  {
+   "id": "ba0b32ef745471ae",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
+   "published": "2026-12-10T15:27:55+00:00",
+   "title": "Carregador Lattice utiliza Deno para entregar RATs a PCs com Windows",
+   "summary": "Foi descoberto um carregador de malware para Windows, designado internamente por Lattice, que distribui vários tipos de ameaças, com destaque para trojans de acesso remoto (RATs). Através da utilização de executáveis construídos com Deno, o software malicioso consegue instalar ameaças como OverLord RAT, PureRAT, XWorm ou QuasarRAT, podendo também recorrer a ferramentas de suporte legítimas como o ScreenConnect. O impacto para as pequenas empresas traduz-se no roubro potencial de credenciais, monitorização de ecrãs e acesso não autorizado a ficheiros corporativos.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/1-3.png",
+   "points": [
+    "O carregador Lattice distribui trojans de acesso remoto (RATs) em computadores Windows.",
+    "Foram identificadas amostras a utilizar Deno para entregar o OverLord RAT e outras ameaças.",
+    "O impacto coloca em risco dados de clientes, credenciais e o controlo total do sistema."
+   ],
+   "title_original": "Lattice loader uses Deno to deliver RATs to Windows PCs",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes obtenham controlo remoto invisível e roubem dados sensíveis em computadores empresariais.",
+   "todo": "Execute análises antivírus profundas se suspeitar da execução de scripts desconhecidos e restrinja ferramentas de controlo remoto não autorizadas."
+  },
   {
    "id": "7bd65704caa7433d",
    "source": "Cyber Centre Canadá",
@@ -324,15 +410,20 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
    "published": "2026-12-10T15:16:55+00:00",
-   "title": "Citrix security advisory (AV26-1257)",
-   "summary": "",
+   "title": "Aviso de segurança da Citrix (AV26-1257)",
+   "summary": "A Citrix divulgou um aviso de segurança relativo a vulnerabilidades detetadas em vários produtos e soluções da marca, incluindo o NetScaler ADC, NetScaler Gateway, consolas de gestão e clientes de acesso seguro para Linux e Windows. Várias referências CVE e boletins foram associados a estas falhas nas respetivas versões anteriores. O impacto consiste na exposição de redes e acessos corporativos a potenciais explorações por atacantes.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Citrix reportou vulnerabilidades em soluções como NetScaler ADC e Gateways.",
+    "Clientes de acesso seguro para Linux e Windows também foram afetados.",
+    "O impacto compromete a segurança de acessos e infraestruturas de rede empresariais."
+   ],
+   "title_original": "Citrix security advisory (AV26-1257)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial number: AV26-1257 Date: December 10, 2026 As of December 10, 2026, Citrix is affected by vulnerabilities in the following products: Citrix EPA Clients for Linux Prior to 26.12.2 NetScaler ADC and NetScaler Gateway Prior to 13.1-64.43 Prior to 14.1-73.64 NetScaler ADC FIPS Prior to 14.1-73.64 FIPS Prior to 13.1-37.296 FIPS & NDcPP NetScaler SVM Prior to 13.1-64.43 Prior to 14.1-73.64 NetScaler Console Prior to 14.1-74.36 Secure Access Client for Linux Prior to 26.12.1 Secure Access Client for Windows Prior to 26.12.1.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CTX697402 - NetScaler Console Security Bulletin for CVE-2026-141122 and CVE-2026-141123 CTX697390 - Citrix NetScaler ADC, Citrix NetScaler Gateway and Citrix NetScaler SVM Security Bulletin CTX697419 - Citrix SecurAccess Client for Linux and Citrix EPA Clients for Linux Security Bulletin for CVE-2026-146641 CTX697414 - Citrix SecurAccess Client for Windows Security Bulletin for CVE-2026-146640 Citrix Security Advisories"
+   "translated": true,
+   "enriched": true,
+   "why": "Afeta componentes críticos de acesso remoto e redes corporativas, exigindo mitigação urgente.",
+   "todo": "Consulte os boletins oficiais da Citrix e atualize imediatamente os softwares NetScaler e clientes de acesso seguro."
   },
   {
    "id": "98c55b5389e4fd4f",
@@ -342,14 +433,19 @@
    "link": "https://pplware.sapo.pt/internet/seguranca/kodak-microfilme/",
    "published": "2026-12-10T15:00:00+00:00",
    "title": "Regresso ao analógico: o plano da Kodak para proteger os dados dos ciberataques",
-   "summary": "A Kodak anunciou o regresso à produção de microfilme, com uma gama completa de nova formulação que estará disponível em todo o mundo a partir de 2027 e que se destina a organizações que procuram uma cópia analógica dos seus arquivos digitais. A Eastman Kodak Company divulgou que vai voltar a fabricar microfilme, numa altura […]",
+   "summary": "A Eastman Kodak Company anunciou o regresso à produção de microfilme através de uma nova gama formulada especificamente para organizações que pretendem criar cópias de segurança analógicas dos seus arquivos digitais. Esta estratégia surge como resposta à crescente ameaça dos ciberataques modernos. O impacto permite que as empresas salvaguardem dados críticos isolando-os da vertente puramente digital.",
    "image": null,
-   "points": [],
+   "points": [
+    "A Kodak vai voltar a fabricar microfilme com uma nova formulação global.",
+    "A solução destina-se a criar cópias analógicas de arquivos digitais em empresas.",
+    "O impacto oferece uma alternativa segura contra ataques informáticos baseados na internet."
+   ],
    "title_original": null,
    "category": "Ataque/APT",
    "translated": false,
-   "enriched": false,
-   "raw": "A Kodak anunciou o regresso à produção de microfilme, com uma gama completa de nova formulação que estará disponível em todo o mundo a partir de 2027 e que se destina a organizações que procuram uma cópia analógica dos seus arquivos digitais. A Eastman Kodak Company divulgou que vai voltar a fabricar microfilme, numa altura […]"
+   "enriched": true,
+   "why": "Oferece um método de resiliência analógica totalmente imune a ataques e extorsões digitais.",
+   "todo": "Avalie a implementação de cópias de segurança isoladas (air-gapped) ou alternativas físicas para dados críticos de arquivo."
   },
   {
    "id": "1a9fe1ffa426cec5",
@@ -359,14 +455,19 @@
    "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-no-whatsapp-utiliza-falso-perfil-verificado-da-tim-para-cobrar-por-suposto-cpf-negativado/",
    "published": "2026-12-10T15:00:00+00:00",
    "title": "Golpe no WhatsApp utiliza falso perfil verificado da Tim para cobrar por suposto CPF negativado",
-   "summary": "A mensagem enviada pelos golpistas para tentar fisgar a vítima.",
+   "summary": "Uma nova fraude no WhatsApp utiliza uma conta falsa que se faz passar pela operadora Tim, exibindo indevidamente um selo de verificação comercial. Os criminosos enviam mensagens a alertar as vítimas sobre um suposto bloqueio do CPF devido a pendências financeiras, direcionando-as para um site malicioso de regularização. O impacto afeta utilizadores incautos que podem ser induzidos em erro pela falsa legitimidade do perfil comercial.",
    "image": "https://www.estadao.com.br/resizer/v2/M4GQ4BS3WBCMBCPWTFBAVKRWRM.jpeg?quality=80&auth=861391af4d098a39c09f58cc575f751e035efb20252d12c270ded3f562cc36c6&width=710",
-   "points": [],
+   "points": [
+    "Cibercriminosos usam um perfil falso do WhatsApp com selo de verificado em nome da Tim.",
+    "As mensagens alertam falsamente sobre o bloqueio do CPF das vítimas por dívidas.",
+    "O impacto visa enganar utilizadores para acederem a sites fraudulentos de pagamento."
+   ],
    "title_original": null,
    "category": "Phishing/Fraude",
    "translated": false,
-   "enriched": false,
-   "raw": "Um novo golpe digital aplicado no mensageiro WhatsApp tem se espalhado nos últimos dias entre brasileiros. A fraude usa uma conta falsa atribuída à operadora de internet e telefonia Tim , mas não tem qualquer relação com a empresa. Tim e Meta foram contatadas pelo TecMundo sobre um posicionamento. A operadora respondeu dizendo que não se pronunciaria sobre o assunto, enquanto Meta ainda não retornou o contato. A tentativa de golpe começa quando uma pessoa recebe uma mensagem da conta falsa, nomeada como se fosse a Tim. O perfil comercial tem o selo de verificação da Meta para uso do WhatsApp Business , o que pode garantir um caráter de oficial para a conversa. A mensagem enviada pelos golpistas para tentar fisgar a vítima. Foto: Estadão/TecMundo A mensagem, que foi recebida por um familiar de uma pessoa que integra a redação do TecMundo, avisa que o cadastro do CPF da vítima estaria bloqueado por alguma pendência financeira , o que resultaria na impossibilidade de realizar operações como pagar contas, pedir crédito e fazer financiamentos. Junto, há um endereço de um site que seria usado para fazer a falsa regularização. Como é possível que a conta falsa tenha um selo de verificado? De acordo com a Meta, há duas categorias elegíveis para as contas comerciais verificadas no WhatsApp: marcas, entidades ou pessoas famosas e quem possui assinaturas de produtos da Meta, como Meta Verified ou Meta One. “ O selo de verificado indica que a conta foi verificada pela Meta com base na atividade em tecnologias da Meta ou em informações e documentos fornecidos. A assinatura do Meta Verified ou do Meta One não significa automaticamente que uma conta receberá um selo de verificado ”, diz a página de suporte da companhia. Nos casos de empresas, a big tech diz que realiza a verificação a"
+   "enriched": true,
+   "why": "Explora a falsa sensação de segurança conferida por selos de verificação em aplicações de mensagens para aplicar fraudes.",
+   "todo": "Desconfie sempre de mensagens sobre pendências financeiras e nunca clique em links enviados por contactos desconhecidos."
   },
   {
    "id": "ab18dea5b4d2c21a",
@@ -531,15 +632,20 @@
    "lang": "en",
    "link": "https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
    "published": "2026-12-10T14:24:00+00:00",
-   "title": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
-   "summary": "Apache fixes a critical HTTP/2 flaw that can corrupt server memory and allow code execution, urging administrators to upgrade to 2.4.72. Apache fixed a critical flaw in its HTTP/2 code for the second time in four weeks, and this one can corrupt server memory and potentially let an attacker run code. The bug, tracked as […]",
+   "title": "Apache HTTP Server 2.4.72 corrige falha crítica e 13 vulnerabilidades adicionais",
+   "summary": "O projeto Apache corrigiu uma falha crítica de segurança no módulo HTTP/2, identificada como CVE-2026-137827, que afeta as versões entre 2.4.17 e 2.4.71. A vulnerabilidade resulta de uma falha de sincronização que pode corromper a memória heap e provocar a execução remota de código, embora afete especificamente servidores com HTTP/2 ativado e configurações de pesquisa DNS inversa. O impacto restringe-se a este cenário de configuração específica, mas acarreta riscos graves de execução de código para os sistemas afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Apache lançou a versão 2.4.72 para corrigir uma falha crítica no módulo HTTP/2.",
+    "A vulnerabilidade afeta versões entre 2.4.17 e 2.4.71 sob configurações específicas de DNS.",
+    "O impacto pode permitir a corrupção de memória e a execução remota de código."
+   ],
+   "title_original": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Apache fixes a critical HTTP/2 flaw that can corrupt server memory and allow code execution, urging administrators to upgrade to 2.4.72. Apache fixed a critical flaw in its HTTP/2 code for the second time in four weeks, and this one can corrupt server memory and potentially let an attacker run code. The bug, tracked as CVE-2026-137827, sits in mod_http2, the module that handles HTTP/2 traffic, and it affects versions 2.4.17 through 2.4.71, a range spanning more than a decade. Version 2.4.72, released alongside the disclosure, fixes it. “Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address.” reads the advisory . “Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as “Require host” or “HostnameLookups On”) are affected. All releases of mod_http2 from GitHub are affected by this issue.” The trigger is narrow but not rare. HTTP/2 lets a client send multiple requests in parallel over one connection, and the module fails to coordinate that parallel work when a request reaches a resource that makes the server look up the hostname tied to the client’s IP address. That mismatch can corrupt the heap, the memory the server uses while it runs. The project’s own advisory draws the line clearly. The flaw affects only servers that have HTTP/2 enabled and perform reverse DNS lookups on client IP addresses, for example through the Require host directive or by enabling HostnameLookups . Neither setting is enabled by default. Apache uses HTTP/1.1 unless administrators explicitly ena"
+   "translated": true,
+   "enriched": true,
+   "why": "Protege servidores web contra corrupção de memória e potenciais invasões decorrentes de pedidos HTTP/2 específicos.",
+   "todo": "Atualize o Apache HTTP Server para a versão 2.4.72 e reveja as configurações do módulo HTTP/2 nos servidores."
   },
   {
    "id": "d5e0b38c394a8606",
@@ -992,15 +1098,20 @@
    "lang": "en",
    "link": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
    "published": "2026-12-10T13:13:46+00:00",
-   "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
-   "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services. These flaws allow server-side request forgery (SSRF), arbitrary file writes and two independent routes to comma",
+   "title": "A quebra da fronteira entre documentos e serviços: SSRF e execução remota de código no Zimbra (Parte 3)",
+   "summary": "A Rapid7 divulgou a terceira parte da sua análise de segurança ao Zimbra Collaboration Suite, focando-se em quatro vulnerabilidades encontradas nos serviços externos e de edição de documentos. As falhas detetadas envolvem falsificação de pedidos do lado do servidor (SSRF), escrita arbitrária de ficheiros e rotas para execução de comandos através da conta de sistema operativo zimbra. O impacto manifesta-se no risco de comprometimento da infraestrutura de correio eletrónico empresarial a partir de documentos ou acessos anónimos.",
    "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt4c30aa9b78d96a6a/6b1a98dd9b1a11fa002ae233/part-3-figure-01-editor-token-flow.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Rapid7 detalhou quatro novas vulnerabilidades nos serviços de documentos do Zimbra.",
+    "As falhas permitem SSRF, escrita arbitrária de ficheiros e execução remota de comandos.",
+    "O impacto afeta a integridade e segurança de servidores de email corporativos."
+   ],
+   "title_original": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services. These flaws allow server-side request forgery (SSRF), arbitrary file writes and two independent routes to command execution as the zimbra operating-system account. An existing public Office document can expose the document-service flaws without a Zimbra account. An ordinary mailbox account provides a second route, while stored XSS can reach the same operations through a recipient's signed-in browser. Selected document-service findings and attack chains appeared in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure . Part 4 of this blog series, scheduled for December 17, will cover local privilege escalation from zimbra to root . The live technical tracker contains the complete analyses, PoCs and attack chains. CVE Finding Rapid7 CVSS Patch status CVE-2026-93632 DataSource connection-test SSRF 5.0 Medium No public fix through 10.1.22 CVE-2026-93644 Response-readable OnlyOffice SSRF 5.3 Medium No public fix through 10.1.22 CVE-2026-93643 OnlyOffice arbitrary write and RCE Anonymous: 9.8 Critical Authenticated: 8.8 High 10.1.21 blocks the demonstrated library write; administrator-run zmfixperms -e restores vulnerable ownership CVE-2026-93646 Editor token accepted by DocBuilder Anonymous: 9.8 Critical Authenticated: 8.8 High ZCS 10.1.21 bl"
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe vetores críticos de ataque que podem conceder controlo total sobre plataformas de colaboração de correio eletrónico.",
+   "todo": "Consulte os relatórios da Rapid7 e aplique as correções e atualizações de segurança disponíveis para o Zimbra."
   },
   {
    "id": "d5d6e766b0651416",
@@ -2390,15 +2501,20 @@
    "lang": "en",
    "link": "https://www.cybersecuritydive.com/news/uk-links-iran-july-industrial-device-hack/876911/",
    "published": "2026-12-09T23:01:30+00:00",
-   "title": "UK formally links Iran to July industrial device hack",
-   "summary": "Officials also rolled out a long awaited cyber resilience plan to bolster defenses against rising attacks.",
+   "title": "Reino Unido liga formalmente o Irão a ciberataque contra dispositivos industriais em julho",
+   "summary": "As autoridades britânicas atribuíram formalmente ao Irão a responsabilidade por um ciberataque direcionado a dispositivos industriais ocorrido em julho. Em simultâneo, foram divulgadas novas medidas e planos de resiliência cibernética para reforçar a defesa contra o aumento da frequência de ataques. O impacto destaca a responsabilização estatal em incidentes de infraestruturas críticas e a necessidade de maior preparação defensiva.",
    "image": "https://imgproxy.divecdn.com/mK9XjMe3-qehWYJcB5f-VJ5vv9SiEtsFZjOYXqT3y7k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4OTU4ODcyLmpwZw==.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O governo britânico responsabilizou formalmente o Irão por um ataque a dispositivos industriais.",
+    "O incidente ocorreu no mês de julho e visou infraestruturas específicas.",
+    "O impacto impulsionou o lançamento de um plano governamental de resiliência cibernética."
+   ],
+   "title_original": "UK formally links Iran to July industrial device hack",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Officials also rolled out a long awaited cyber resilience plan to bolster defenses against rising attacks."
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a crescente atribuição geopolítica de ciberataques direcionados a setores industriais.",
+   "todo": "Reforce a segurança de sistemas industriais (OT) e adote as orientações nacionais de resiliência cibernética."
   },
   {
    "id": "7a8c622882fba4de",

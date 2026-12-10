@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:23:54.739766+00:00",
+ "updated": "2026-12-10T13:44:38.917670+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "CyberScoop",
@@ -149,7 +149,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -229,7 +229,7 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Infosecurity Magazine",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Security Affairs",
@@ -309,12 +309,172 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 7,
   "pending": 113,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "eb249068d1e7de31",
+   "source": "CERT-EU",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+   "published": "2026-12-10T14:36:06+00:00",
+   "title": "2026-026: Vulnerabilidade Crítica de Injeção de Código no Cisco Secure Email Gateway",
+   "summary": "A Cisco emitiu um aviso de segurança a alertar para uma falha de injeção de código no motor Anti-Spam do software Cisco AsyncOS para Secure Email Gateway. Um atacante remoto não autenticado pode explorar esta fragilidade enviando um e-mail manipulado para executar comandos arbitrários com privilégios de root no sistema operativo. O CERT-EU e o PSIRT da Cisco reportam que esta vulnerabilidade está a ser ativamente explorada em ataques reais. A recomendação passa por verificar indicadores de compromisso, preservar registos e atualizar o motor Anti-Spam para uma versão corrigida.",
+   "image": null,
+   "points": [
+    "Afeta o motor Anti-Spam do Cisco AsyncOS para Secure Email Gateway.",
+    "Permite a execução remota de código e comandos com privilégios de root.",
+    "Existe exploração ativa da falha a ser reportada pelas autoridades.",
+    "Exige a atualização imediata para uma versão corrigida e análise de logs."
+   ],
+   "title_original": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes assumam o controlo total de gateways de e-mail afetados através de explorações ativas.",
+   "todo": "Atualize o motor Anti-Spam do equipamento para uma versão corrigida o mais rapidamente possível e reveja os registos à procura de sinais de invasão."
+  },
+  {
+   "id": "47cfcce55aebdc67",
+   "source": "CERT-EU",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+   "published": "2026-12-10T14:35:33+00:00",
+   "title": "2026-025: Vulnerabilidade Crítica no F5 BIG-IP Access Policy Manager",
+   "summary": "A F5 divulgou um alerta de segurança sobre uma falha crítica que afeta o BIG-IP Access Policy Manager configurado com um perfil de Infraestrutura de Desktop Virtual. A vulnerabilidade permite que um atacante remoto e não autenticado execute código arbitrário nos sistemas afetados. A empresa confirmou que esta falha já está a ser ativamente explorada por atacantes. O CERT-EU recomenda a aplicação urgente da correção da F5, priorizando os dispositivos expostos à internet.",
+   "image": null,
+   "points": [
+    "Afeta o F5 BIG-IP Access Policy Manager com perfil VDI configurado.",
+    "Possibilita a execução remota de código por atacantes sem autenticação.",
+    "A vulnerabilidade está a ser explorada ativamente em cenários reais.",
+    "Requer a aplicação prioritária de correções em sistemas virados para a internet."
+   ],
+   "title_original": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falha possibilita a execução remota de código em dispositivos críticos expostos à internet que já estão sob ataque.",
+   "todo": "Aplique o hotfix de engenharia fornecido pela F5 com máxima urgência, dando prioridade aos sistemas acessíveis a partir da internet."
+  },
+  {
+   "id": "4e770fc7d61d6716",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+   "published": "2026-12-10T13:39:08+00:00",
+   "title": "ITRS adiciona investigação conversacional de incidentes ao Agentic SRE",
+   "summary": "A ITRS expandiu as capacidades da sua ferramenta Agentic SRE com a introdução do Insights, uma funcionalidade de investigação conversacional. Esta novidade permite que as equipas questionem telemetria em direto utilizando linguagem natural. Adicionalmente, foi lançado um novo servidor MCP para integrar o Agentic SRE nas ferramentas de IA já utilizadas pelas empresas. Ambas as funcionalidades encontram-se atualmente disponíveis em versão beta.",
+   "image": null,
+   "points": [
+    "A ITRS atualizou a plataforma Agentic SRE com novas funcionalidades.",
+    "O Insights permite interrogar telemetria em direto através de linguagem natural.",
+    "Foi lançado um novo servidor MCP para integração com ferramentas de IA existentes.",
+    "As novas capacidades estão disponíveis em fase beta para as equipas."
+   ],
+   "title_original": "ITRS adds conversational incident investigation to Agentic SRE",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Facilita a análise de telemetria e a investigação de incidentes pelas equipas técnicas através de linguagem natural e IA.",
+   "todo": ""
+  },
+  {
+   "id": "8c66b20305a5b7fe",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+   "published": "2026-12-10T13:32:38+00:00",
+   "title": "HCP Terraform comprometido, HashiCorp suspende serviço para conter intrusão",
+   "summary": "A subsidiária da IBM, HashiCorp, suspendeu o serviço em nuvem HCP Terraform após detetar acesso não autorizado dentro da plataforma. A suspensão ocorre poucos dias depois de a empresa ter reportado atividade maliciosa nos seus sistemas de compilação. Encontra-se a decorrer uma investigação interna para conter a intrusão, seguindo os procedimentos padrão de resposta a incidentes. O HCP Terraform é o serviço em nuvem da empresa para a ferramenta de gestão de infraestruturas Terraform.",
+   "image": null,
+   "points": [
+    "A plataforma em nuvem HCP Terraform sofreu um acesso não autorizado.",
+    "A HashiCorp suspendeu o serviço para conseguir conter a intrusão.",
+    "O incidente surge dias após alertas sobre atividade maliciosa nos sistemas de compilação.",
+    "Uma investigação interna está a decorrer para apurar os contornos do sucedido."
+   ],
+   "title_original": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Afeta a segurança de um serviço em nuvem amplamente utilizado por empresas para gerir infraestruturas tecnológicas.",
+   "todo": "Monitore os seus ambientes de infraestrutura e aguarde por orientações oficiais da HashiCorp sobre a recuperação do serviço."
+  },
+  {
+   "id": "e8a306d3c5fd790b",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/gchq-recruitment-problem-getting-worse",
+   "published": "2026-12-10T13:30:00+00:00",
+   "title": "Problema de recrutamento da GCHQ agrava-se, mostram dados de organismo de fiscalização",
+   "summary": "A GCHQ reduziu a sua meta de recrutamento pelo terceiro ano consecutivo devido a dificuldades persistentes na contratação. A informação foi revelada através de dados de relatórios anteriores do Comité de Inteligência e Segurança do Parlamento. Esta tendência reflete os desafios contínuos que a agência enfrenta para atrair novos talentos. A situação demonstra que o organismo tem vindo a ajustar os seus objetivos operacionais de pessoal face ao cenário adverso.",
+   "image": "https://cms.therecord.media/uploads/GCHQ_at_Cheltenham_Gloucestershire_MOD_45154333_1_35865e73e4.jpg",
+   "points": [
+    "A agência GCHQ reduziu o objetivo de recrutamento pelo terceiro ano consecutivo.",
+    "Os dados foram divulgados com base em relatórios do Parlamento.",
+    "A entidade enfrenta dificuldades persistentes para atrair novos profissionais."
+   ],
+   "title_original": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia as dificuldades contínuas de recrutamento numa das principais agências de segurança do Estado.",
+   "todo": ""
+  },
+  {
+   "id": "f6bf0aa00d33e392",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "published": "2026-12-10T13:30:00+00:00",
+   "title": "Polícia alemã desmantela rede de ransomware Chaos e quatro suspeitos são detidos na Ucrânia",
+   "summary": "A polícia cibernética ucraniana deteve quatro suspeitos de integrar o conhecido grupo de ransomware Chaos. As detenções ocorreram no âmbito de uma operação internacional que incluiu também a desmobilização da infraestrutura do grupo pelas autoridades alemãs. A ação conjunta permitiu desmantelar a rede criminosa responsável por ataques baseados neste tipo de malware. A cooperação policial internacional visou diretamente os operadores e os recursos tecnológicos da fação.",
+   "image": "https://cms.therecord.media/uploads/padlock_1_abd8ec786c.jpg",
+   "points": [
+    "Quatro suspeitos do grupo Chaos foram detidos na Ucrânia.",
+    "A operação policial internacional contou com a intervenção da polícia alemã.",
+    "A infraestrutura tecnológica da rede de ransomware foi desmantelada.",
+    "A ação resultou de uma colaboração entre autoridades de diferentes países."
+   ],
+   "title_original": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Representa um golpe significativo contra uma operação ativa de ransomware a nível internacional.",
+   "todo": "Mantenha cópias de segurança offline atualizadas e utilize soluções de segurança robustas para mitigar ameaças de ransomware."
+  },
+  {
+   "id": "aaf0b90572f2548e",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "published": "2026-12-10T13:25:16+00:00",
+   "title": "Nestlé confirma que hackers acederam a dados de funcionários e consumidores",
+   "summary": "A multinacional do setor alimentar e de bebidas Nestlé confirmou a ocorrência de um acesso não autorizado aos seus dados empresariais. Na sequência do incidente, a empresa iniciou o processo de notificação às autoridades competentes e aos indivíduos afetados. A organização está a lidar com a violação de segurança seguindo os protocolos de comunicação aplicáveis a este tipo de ocorrência. Os dados comprometidos abrangem informações relativas tanto a trabalhadores como a consumidores.",
+   "image": null,
+   "points": [
+    "A Nestlé foi alvo de um acesso não autorizado aos seus dados.",
+    "A violação afetou informações relativas a funcionários e consumidores.",
+    "A empresa começou a alertar as autoridades e as pessoas afetadas.",
+    "A organização confirmou o incidente e ativou os procedimentos de resposta."
+   ],
+   "title_original": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe dados sensíveis de colaboradores e clientes de uma grande empresa global a potenciais utilizações indevidas.",
+   "todo": "Se foi contactado como afetado, esteja atento a tentativas de phishing e proteja as suas contas pessoais com autenticação multifator."
+  },
   {
    "id": "52a2fa2e9e850b58",
    "source": "The Record",

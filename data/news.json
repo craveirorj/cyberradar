@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:24:07.158709+00:00",
+ "updated": "2026-12-10T18:43:44.620184+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -269,7 +269,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 121,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "f0554ab4ea7f5162",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+   "published": "2026-12-10T18:30:33+00:00",
+   "title": "Introdução do Security Architect Agent para AWS: Um servidor MCP para alinhamento com a AWS SRA",
+   "summary": "A Amazon Web Services lançou o Security Architect Agent para AWS, um servidor de código aberto baseado no Model Context Protocol. Esta ferramenta liga assistentes de inteligência artificial de programação às melhores práticas da AWS Security Reference Architecture. O sistema analisa o ambiente da empresa e gera planos de implementação e arquitetura personalizados diretamente no ambiente de desenvolvimento. O objetivo é acelerar a criação de arquiteturas seguras e reduzir o tempo de implementação de meses para horas.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/09/fig1-1.png",
+   "points": [
+    "A AWS lançou o agente SA3 de código aberto.",
+    "A ferramenta liga assistentes de IA às práticas da AWS SRA.",
+    "O sistema gera planos de segurança personalizados dentro do ambiente de desenvolvimento.",
+    "Reduz o tempo de implementação de arquiteturas de meses para horas."
+   ],
+   "title_original": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite às equipas de desenvolvimento integrar rapidamente práticas avançadas de segurança na cloud sem sair do seu ambiente de trabalho.",
+   "todo": "Considere adotar o assistente SA3 para alinhar o seu ambiente na cloud com as orientações de segurança oficiais da AWS."
+  },
+  {
+   "id": "b63fc48dd6130d37",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33600",
+   "published": "2026-12-10T18:27:32+00:00",
+   "title": "Atualização sobre o NemesIIS: O que os nossos honeypots estão a observar até agora (CVE-2026-142748)",
+   "summary": "Foi detetada exploração ativa da vulnerabilidade NemesIIS, associada à referência CVE-2026-142748, levando à elevação do nível de alerta para amarelo. Os sensores registam uma atividade constante de testes e scans à procura de sistemas vulneráveis na internet, embora ainda não tenha sido identificado um comportamento do tipo worm. Os ataques partem tanto de infraestrutura nova como de dispositivos comprometidos, como routers antigos. Há registo de sistemas afetados por estes ataques em curso.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade NemesIIS (CVE-2026-142748) está a ser ativamente explorada.",
+    "Sensores registam scans constantes por centenas de fontes por hora.",
+    "Até ao momento, não foi detetada propagação autónoma em forma de worm.",
+    "Muitas origens dos scans utilizam infraestrutura nova ou dispositivos comprometidos."
+   ],
+   "title_original": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exploração ativa desta falha representa um risco imediato de comprometimento de sistemas expostos à internet.",
+   "todo": "Verifique a existência de atualizações de segurança para corrigir a vulnerabilidade e monitore os acessos aos seus sistemas."
+  },
   {
    "id": "2c3df8adf0c63254",
    "source": "HackRead",
@@ -14185,28 +14231,6 @@
    "enriched": true,
    "why": "Importa porque sublinha a necessidade urgente de regulação e vigilância humana sobre as ferramentas de inteligência artificial mais avançadas para evitar danos graves.",
    "todo": "Garanta supervisão humana estrita em todos os processos críticos que utilizem inteligência artificial e colabore em auditorias e testes de segurança externos."
-  },
-  {
-   "id": "bbd1d8ba2324b329",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
-   "published": "2026-12-05T18:35:57+00:00",
-   "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
-   "summary": "O Instituto de Contabilistas Certificados de Hong Kong (HKICPA) sofreu uma violação de cibersegurança que comprometeu dados pessoais de cerca de 110.000 membros, atuais e antigos. Os registos exfiltrados foram colocados à venda na dark web por um valor reduzido, acompanhados por supostas credenciais de administrador. Esta situação coloca em risco a privacidade dos afetados e a integridade dos sistemas da instituição.",
-   "image": null,
-   "points": [
-    "HKICPA foi vítima de um incidente de cibersegurança.",
-    "Cerca de 110.000 registos de membros atuais e antigos foram expostos.",
-    "Dados roubados e credenciais de administrador estão à venda na dark web por 300 dólares."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como a exposição de dados e credenciais administrativas pode colocar em risco imediato milhares de utilizadores e a reputação de uma organização.",
-   "todo": "Implemente autenticação multifator (MFA) em todos os acessos administrativos e monitorize regularmente os sistemas para detetar acessos não autorizados."
   }
  ]
 }

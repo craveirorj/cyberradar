@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:23:33.535560+00:00",
+ "updated": "2026-12-10T00:43:35.410733+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -169,7 +169,7 @@
   {
    "source": "Cisco Talos",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Unit 42 (Palo Alto)",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -315,6 +315,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "151c951ed8f922ff",
+   "source": "Cisco Talos",
+   "region": "US",
+   "lang": "en",
+   "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+   "published": "2026-12-10T00:22:19+00:00",
+   "title": "CVE-2026-142748 (NemesIIS) e CVE-2026-145705 (IIS2Bleed)",
+   "summary": "A Microsoft divulgou e corrigiu duas vulnerabilidades em servidores IIS e ASP.NET que já registram exploração ativa após o surgimento de código de teste. A falha CVE-2026-142748, chamada NemesIIS, permite a execução remota de código sem autenticação através de injeção num pipeline de compilação. A segunda falha, CVE-2026-145705 ou IIS2Bleed, afeta o controlador HTTP.sys e causa fugas de informação e negação de serviço. O impacto principal recai sobre servidores expostos à internet, que correm o risco de sofrer acessos não autorizados e comprometimento dos sistemas.",
+   "image": "https://storage.ghost.io/c/af/a0/afa04ee3-414f-4481-8d23-7e7c146f192e/content/images/2026/12/threat_advisory.png",
+   "points": [
+    "Microsoft corrigiu duas falhas graves em ASP.NET e HTTP.sys a 8 de dezembro de 2026.",
+    "A vulnerabilidade NemesIIS permite execução remota de código sem autenticação.",
+    "A falha IIS2Bleed provoca divulgação de informação sensível e negação de serviço.",
+    "Foram detetados códigos de teste e exploração ativa destas vulnerabilidades."
+   ],
+   "title_original": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas permitem o controlo remoto de servidores web e a exposição de dados sensíveis, estando já a ser exploradas ativamente.",
+   "todo": "Instale imediatamente as atualizações de segurança disponibilizadas pela Microsoft e priorize os servidores IIS expostos à internet."
+  },
   {
    "id": "494c3d38e2346ebd",
    "source": "The Register Security",
@@ -11760,29 +11783,6 @@
    "enriched": true,
    "why": "Importa porque as ferramentas de cópia de segurança guardam toda a infraestrutura e dados críticos, servindo de alvo prioritário para os atacantes.",
    "todo": "Atualize imediatamente os plugins afetados para as versões seguras recomendadas pelo fornecedor e verifique os planos de proteção à procura de alterações suspeitas."
-  },
-  {
-   "id": "1b612fe5f95c5be4",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
-   "published": "2026-12-05T00:30:35+00:00",
-   "title": "Homem do Bronx detido por esquema de falso apoio técnico da Coinbase no valor de 6 milhões de dólares",
-   "summary": "As autoridades norte-americanas acusaram um homem do Bronx por orquestrar um esquema fraudulento que simulava o apoio ao cliente da plataforma Coinbase. Através desta fraude, os criminosos conseguiram roubar mais de seis milhões de dólares em criptomoedas a mais de cinquenta utilizadores. O impacto incidiu diretamente sobre os investidores afetados que perderam os seus fundos digitais.",
-   "image": null,
-   "points": [
-    "Um homem do Bronx foi acusado por procuradores dos EUA.",
-    "O esquema simulava o apoio técnico da Coinbase.",
-    "Foram roubados mais de 6 milhões de dólares em criptomoedas.",
-    "Mais de 50 utilizadores da Coinbase foram vítimas."
-   ],
-   "title_original": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os burlões utilizam falsos suportes técnicos para roubar somas avultadas em criptomoedas aos utilizadores.",
-   "todo": "Desconfie sempre de contactos não solicitados que afirmem ser do suporte técnico de plataformas de criptomoedas e nunca partilhe credenciais de acesso."
   }
  ]
 }

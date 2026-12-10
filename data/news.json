@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T20:43:04.198636+00:00",
+ "updated": "2026-12-10T21:04:29.325922+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -104,12 +104,12 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft MSRC",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Rapid7",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,18 +299,18 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
+   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 124,
+  "done": 5,
+  "pending": 122,
   "unenriched": 0,
   "errors": []
  },
@@ -337,6 +337,116 @@
    "enriched": true,
    "why": "Mostra como os atacantes recorrem a técnicas altamente furtivas que sobrevivem a reboots e atualizações para espionagem industrial.",
    "todo": "Monitore o tráfego de rede e o comportamento da memória em busca de anomalias, e aplique atualizações e correções de segurança em todos os perímetros e servidores."
+  },
+  {
+   "id": "ddd1c90d53036937",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "published": "2026-12-10T21:01:57.690826+00:00",
+   "title": "Novos detalhes surgem sobre a campanha global ARTEX em curso do VAPOR PANDA",
+   "summary": "O grupo VAPOR PANDA continua a promover a sua campanha global ARTEX, com novos detalhes recentemente revelados sobre a respetiva atividade maliciosa. A ameaça tem evoluído e merecido a atenção da comunidade de cibersegurança devido à rápida transição de ferramentas para fins ofensivos. Este tipo de campanha global afeta vários setores e exige uma vigilância redobrada por parte das organizações. O impacto traduz-se no aumento do risco operacional e na necessidade de adaptação rápida das defesas.",
+   "image": null,
+   "points": [
+    "O VAPOR PANDA prossegue com a campanha global ARTEX.",
+    "Novos detalhes foram divulgados sobre a atividade do grupo.",
+    "Ataques aproveitam ferramentas de código aberto rapidamente."
+   ],
+   "title_original": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os grupos de ameaças convertem rapidamente projetos abertos em ferramentas de ataque ativas.",
+   "todo": "Monitorize os alertas de segurança e mantenha as equipas informadas sobre as táticas conhecidas do VAPOR PANDA."
+  },
+  {
+   "id": "e2abf1141dae7f55",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+   "published": "2026-12-10T20:44:55+00:00",
+   "title": "Aviso de segurança da Microsoft (AV26-1260)",
+   "summary": "A Microsoft emitiu um aviso de segurança referente a uma vulnerabilidade que afeta várias versões dos sistemas operativos Windows e Windows Server. A falha, identificada como CVE-2026-105519, está a ser ativamente explorada em ataques reais. A vulnerabilidade afeta componentes dos Serviços de Informação Internet (IIS) da Microsoft e permite a execução remota de código. O impacto abrange múltiplos utilizadores e administradores que utilizam os produtos afetados, exigindo a aplicação urgente de atualizações.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-105519 afeta sistemas Windows e Windows Server.",
+    "A falha está a ser explorada ativamente em ataques no terreno.",
+    "O problema permite a execução remota de código em servidores IIS."
+   ],
+   "title_original": "Microsoft security advisory (AV26-1260)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha está a ser explorada ativamente e coloca em risco os servidores e sistemas operativos afetados.",
+   "todo": "Consulte os guias de atualização da Microsoft e aplique os patches de segurança necessários o mais rapidamente possível."
+  },
+  {
+   "id": "93a90930f7253a34",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/",
+   "published": "2026-12-10T20:42:47+00:00",
+   "title": "Senadores questionam candidata a diretora cibernética nacional sobre criptografia pós-quântica, conflitos de interesse e pessoal federal",
+   "summary": "A candidata de Donald Trump a diretora cibernética nacional, Kirsten Davies, afirmou perante o Senado que a estimativa governamental de 7,1 mil milhões de dólares para migrar os sistemas federais para a criptografia pós-quântica é insuficiente. Durante a audiência na Comissão de Segurança Interna e Assuntos Governamentais, Davies destacou a falta de investimento histórico na modernização das infraestruturas informáticas. Sublinhou ainda a urgência de manter a liderança tecnológica face aos concorrentes na inteligência artificial e na realidade pós-quântica. O impacto reflete-se na necessidade de financiamento adicional e de uma modernização profunda do setor público.",
+   "image": null,
+   "points": [
+    "Kirsten Davies considerou subdimensionada a estimativa de custos para a criptografia pós-quântica.",
+    "A candidata apontou a falta de investimento na modernização de infraestruturas informáticas.",
+    "A urgência em dominar a corrida tecnológica foi discutida no Senado."
+   ],
+   "title_original": "Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia os desafios financeiros e estruturais na transição governamental para a segurança pós-quântica.",
+   "todo": ""
+  },
+  {
+   "id": "901aa98df3c5d5a8",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "published": "2026-12-10T20:37:18+00:00",
+   "title": "Do primeiro alerta ao resultado verificado: como operacionalizar a Microsoft Perception",
+   "summary": "A Microsoft apresentou a Perception, um sistema de segurança multiagente que coordena equipes vermelhas, azuis e verdes para detetar e mitigar ameaças à velocidade da máquina. A ferramenta demonstrou a capacidade de transformar relatórios de ameaças isolados em verificações de exposição e correções priorizadas, como aconteceu no caso da campanha ARTEX. Para ajudar as equipas a adotar a tecnologia, foi publicado um guia operacional estruturado em cinco passos essenciais. O impacto traduz-se numa maior agilidade e eficiência na resposta a incidentes, mantendo o controlo humano.",
+   "image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDI0LUFiTlMxVg?image-dimensions=999x560&amp;revision=5",
+   "points": [
+    "A Microsoft Perception é um sistema de segurança multiagente automatizado.",
+    "A tecnologia acelera a deteção, investigação e mitigação de ameaças.",
+    "Um novo guia operacional ajuda as equipas a adotar a ferramenta."
+   ],
+   "title_original": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque oferece uma abordagem baseada em agentes para automatizar e acelerar a resposta a incidentes nas organizações.",
+   "todo": "Estabeleça a prontidão operacional e comece por testar cenários de alto valor no centro de operações de segurança (SOC)."
+  },
+  {
+   "id": "97698b6629a1b408",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/virtual-brand-hosts-conomics-of-content-production/",
+   "published": "2026-12-10T20:31:30+00:00",
+   "title": "Como os Anfitriões de Marcas Virtuais Estão a Mudar a Economia da Produção de Conteúdos",
+   "summary": "As marcas de consumo estão a debater nas suas reuniões de planeamento criativo novas formas de produção de conteúdos através de anfitriões virtuais. Esta mudança altera significativamente os custos e a dinâmica económica associada à criação de material publicitário e de comunicação. O impacto desta evolução tecnológica reflete-se na forma como as empresas interagem com o público e gerem os seus recursos criativos. A tendência aponta para uma transformação contínua nos métodos tradicionais de produção.",
+   "image": null,
+   "points": [
+    "Marcas de consumo discutem a adoção de anfitriões virtuais.",
+    "A economia da produção de conteúdos está a sofrer alterações.",
+    "A estratégia impacta a criação e gestão de campanhas."
+   ],
+   "title_original": "How Virtual Brand Hosts Are Changing the Economics of Content Production",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela como a inovação digital e os novos recursos alteram os custos na produção de conteúdos.",
+   "todo": "Avalie o impacto das tecnologias emergentes na estratégia de comunicação e produção de conteúdos da sua organização."
   },
   {
    "id": "df5ee73f28a96a51",

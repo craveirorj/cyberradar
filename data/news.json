@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:43:55.475778+00:00",
+ "updated": "2026-12-10T11:05:41.552359+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TugaTech",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "The Record",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -228,13 +228,13 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -309,12 +309,82 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 8,
-  "pending": 114,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 119,
+  "unenriched": 5,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "d315ea190eeb86a1",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+   "published": "2026-12-10T11:00:00+00:00",
+   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains."
+  },
+  {
+   "id": "6decf2022111c41e",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "published": "2026-12-10T10:52:26+00:00",
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]"
+  },
+  {
+   "id": "6d5d9caaf06381c0",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+   "published": "2026-12-10T10:51:00+00:00",
+   "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+   "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information"
+  },
+  {
+   "id": "5e146d23aaed2edd",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "published": "2026-12-10T10:47:11+00:00",
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks."
+  },
   {
    "id": "79399f7df1e66bc0",
    "source": "SANS ISC",
@@ -423,6 +493,23 @@
    "enriched": true,
    "why": "Expõe sistemas dependentes do .NET Framework a campanhas de exploração em massa.",
    "todo": "Instale as correções e patches de segurança recomendados para o .NET Framework."
+  },
+  {
+   "id": "b26483ad620782ba",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+   "published": "2026-12-10T10:00:00+00:00",
+   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+   "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "The critical infrastructure security company extends its access controls to enterprise AI agents."
   },
   {
    "id": "8dc63a0c5663d0e1",
@@ -12394,28 +12481,6 @@
    "enriched": true,
    "why": "Importa porque a exploração ativa destas falhas em sistemas de gestão pode comprometer gravemente a infraestrutura das empresas.",
    "todo": "Atualize imediatamente os softwares afetados para as versões corrigidas disponibilizadas pelos fornecedores."
-  },
-  {
-   "id": "257eea4bb8f93ac5",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-05T11:01:05+00:00",
-   "title": "CISA dos EUA adiciona falhas da API do Microsoft Azure e do Ping Identity PingIDM ao catálogo de vulnerabilidades exploradas conhecidas",
-   "summary": "A agência norte-americana CISA adicionou falhas críticas de segurança ao seu catálogo de vulnerabilidades conhecidas e exploradas. Estão em causa vulnerabilidades no Ping Identity PingIDM (incluindo CVE-2026-80325 e CVE-2026-80326) e na API do Microsoft Azure (CVE-2026-139934). Estas falhas permitem a execução de scripts arbitrários, desvio de controlos de acesso e potencial escalativo de privilégios por utilizadores com baixos privilégios.",
-   "image": null,
-   "points": [
-    "A CISA adicionou falhas do Ping Identity PingIDM e da API do Microsoft Azure ao catálogo KEV.",
-    "As vulnerabilidades permitem a execução de scripts e o desvio de controlos de acesso por utilizadores com poucos privilégios.",
-    "O Ping Identity disponibilizou atualizações e orientações de configuração para mitigar o problema."
-   ],
-   "title_original": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque estas falhas críticas estão a ser ativamente exploradas e podem conceder a atacantes controlo não autorizado sobre aplicações.",
-   "todo": "Aplique as atualizações de segurança e siga as orientações de configuração fornecidas pelos fabricantes."
   }
  ]
 }

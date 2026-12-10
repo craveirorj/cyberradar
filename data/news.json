@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:44:38.917670+00:00",
+ "updated": "2026-12-10T14:05:50.958002+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -94,12 +94,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Malwarebytes Labs",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 2
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -309,10 +309,12 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 7,
-  "pending": 113,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 118,
+  "unenriched": 5,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
   {
@@ -360,6 +362,91 @@
    "enriched": true,
    "why": "A falha possibilita a execução remota de código em dispositivos críticos expostos à internet que já estão sob ataque.",
    "todo": "Aplique o hotfix de engenharia fornecido pela F5 com máxima urgência, dando prioridade aos sistemas acessíveis a partir da internet."
+  },
+  {
+   "id": "f61127f7a4854105",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
+   "published": "2026-12-10T14:00:00+00:00",
+   "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
+   "summary": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later. Organizations that closed their exposure quic",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/Log4Shell%205%20year%20anniversary.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not. Key takeaways Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package. Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later. Organizations that closed their exposure quickly had three things in common: continuous asset visibility, clear owners, and compensating controls that bought time. What I wrote in 2021 In December 2021, I wrote that the hardest question in security that week was, “how do I know if I have this out there?” Log4j was inside code, and inside the software supply chain. But most vendors didn’t provide a software bill of materials (SBOM), leaving security leaders to call suppliers one by one while attackers moved. I also wrote that once the initial crisis passed, the temptation would be to declare “mission accomplished” and walk away, and that doing so would be a catastrophic mistake. Five years later, I wish I could say you proved me wrong. How response has changed since Log4Shell Some things are better. For instance, AI is now speeding up how flaws are found and chained together (although that cuts both ways). In addition, CISA now adds exploited flaws to its Known Exploited Vulnerabilities (KEV) catalog within days: PHP2Shell on Oct. 26 and HTTP2Shell on Oct. 27, each less than a week after patches shipped. And the share of Log4j downloads that were still vulnerable fell from 65% in 2021 to about 13% in 2025, according to Sonatyp"
+  },
+  {
+   "id": "474b843f3d2f989d",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
+   "published": "2026-12-10T13:56:40+00:00",
+   "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
+   "summary": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "BitGo has announced the launch of BitGo Managed Security, available to eligible businesses. BitGo engineers assess client code and infrastructure, explain how vulnerabilities could affect their assets or operations, and help them determine what to address first. As AI increases the speed and scale at which attackers can identify vulnerabilities, the discussion around quantum computing has also brought renewed attention to longer-term security risks. BitGo designed Managed Security to complement institutions’ existing security and engineering … More →"
+  },
+  {
+   "id": "bd942c00c9e64a22",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+   "published": "2026-12-10T13:55:04+00:00",
+   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+   "summary": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in..."
+  },
+  {
+   "id": "e01bf6f350cf6b35",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "published": "2026-12-10T13:54:57+00:00",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "summary": "Sergiu Gatlan reports: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. Tracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber’s Adam Kues in the ASP.NET Framework and Microsoft’s Internet Information Services (IIS) web server. NemesIIS stems from a chain...",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Sergiu Gatlan reports: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. Tracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber’s Adam Kues in the ASP.NET Framework and Microsoft’s Internet Information Services (IIS) web server. NemesIIS stems from a chain..."
+  },
+  {
+   "id": "9fe1c1eb88930b5b",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+   "published": "2026-12-10T13:54:42+00:00",
+   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+   "summary": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is continuing to impact patients and providers: A small Vernon counselling clinic is feeling the financial ripple effect of a Pacific Blue Cross service disruption that has been ongoing since the major health insurance provider suffered...",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is continuing to impact patients and providers: A small Vernon counselling clinic is feeling the financial ripple effect of a Pacific Blue Cross service disruption that has been ongoing since the major health insurance provider suffered..."
   },
   {
    "id": "4e770fc7d61d6716",

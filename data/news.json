@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T17:43:50.278695+00:00",
+ "updated": "2026-12-10T18:04:20.852303+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -184,7 +184,7 @@
   {
    "source": "Google Project Zero",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CrowdStrike Blog",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 2
   },
   {
    "source": "The Hacker News",
@@ -309,12 +309,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 118,
+  "done": 3,
+  "pending": 119,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "6ac3e4609a5e9b7d",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/hackers-pose-customers-emails-purehvnc-malware/",
+   "published": "2026-12-10T17:41:40+00:00",
+   "title": "Hackers fingem ser clientes insatisfeitos em emails para distribuir o malware PureHVNC",
+   "summary": "Cibercriminosos estão a enviar mensagens de correio eletrónico falsas a simular reclamações de clientes descontentes. Estes emails contêm ligações fraudulentas para o Google Drive que descarregam o malware PureHVNC. Caso o ficheiro seja executado pela vítima, os atacantes ganham acesso remoto completo a computadores com o sistema operativo Windows.",
+   "image": null,
+   "points": [
+    "Atacantes enviam emails falsos de reclamações de clientes.",
+    "O objetivo é descarregar o malware PureHVNC através de links do Google Drive.",
+    "A execução do ficheiro concede acesso remoto a computadores Windows."
+   ],
+   "title_original": "Hackers Pose as Unhappy Customers in Emails to Deliver PureHVNC Malware",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque abre portas a acessos remotos não autorizados em computadores Windows através de esquemas de engenharia social.",
+   "todo": "Desconfie de emails inesperados de supostos clientes com links para download e evite executar ficheiros desconhecidos."
+  },
+  {
+   "id": "09728ed14f661fe4",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
+   "published": "2026-12-10T17:30:06+00:00",
+   "title": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+   "summary": "A empresa Insignary, sediada em Toronto, no Canadá, lançou a dez de dezembro de 2026 uma nova solução designada Clarity RX. A ferramenta tem como objetivo principal identificar e mostrar quais os softwares vulneráveis que se encontram em execução e expostos. O anúncio foi divulgado através da plataforma CyberNewswire.",
+   "image": null,
+   "points": [
+    "A empresa Insignary lançou a ferramenta Clarity RX.",
+    "A solução identifica software vulnerável em execução e exposto.",
+    "O anúncio ocorreu a dez de dezembro de 2026 em Toronto, Canadá."
+   ],
+   "title_original": "Insignary Launches Clarity RX to Show Which Vulnerable Software Is Running and Exposed",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda organizações a detetar de forma célere aplicações vulneráveis expostas no seu ambiente tecnológico.",
+   "todo": "Mantenha um inventário rigoroso do software em execução e utilize ferramentas de monitorização para detetar componentes vulneráveis."
+  },
   {
    "id": "34dab9bee9c452b8",
    "source": "BleepingComputer",
@@ -1896,9 +1940,9 @@
     "Atacantes podem explorar o canal de atualização para executar código malicioso.",
     "O problema afeta o setor da saúde a nível mundial."
    ],
-   "title_original": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "A sua exploração pode comprometer equipamentos médicos críticos, expondo dados sensíveis e permitindo o controlo remoto de dispositivos.",
    "todo": "Atualize os equipamentos afetados para a versão v5.10.0 e isole os dispositivos de redes não confiáveis ou da internet."
@@ -2534,6 +2578,29 @@
    "enriched": true,
    "why": "Demonstra como falhas em infraestruturas críticas de fronteiras podem comprometer a privacidade de figuras de topo.",
    "todo": "As entidades gestoras devem auditar e corrigir imediatamente os seus sistemas de controlo de fronteiras."
+  },
+  {
+   "id": "b9bd5c62ea7cb591",
+   "source": "Google Project Zero",
+   "region": "US",
+   "lang": "en",
+   "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+   "published": "2026-12-10T08:00:00+00:00",
+   "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+   "summary": "Um especialista em segurança analisou os desafios na auditoria de parsers binários complexos, como bibliotecas de compressão e descodificadores multimédia, onde testar hipóteses consome muito tempo. Para melhorar a testabilidade, foram criados agentes para desenvolver sintetizadores e fuzzers baseados em linguagens intermédias, utilizando a biblioteca zlib como primeiro caso de estudo com a ferramenta ZForge. O artigo aborda os detalhes da descompressão da zlib, examina uma falha anterior identificada como CVE-2005-1849 e explora novas abordagens de teste.",
+   "image": "https://projectzero.google/images/2026-12-10-ubiquitous-binary-zip-image1.png",
+   "points": [
+    "Auditoria de formatos binários complexos é difícil e demorada.",
+    "Desenvolvimento de agentes para criar sintetizadores e fuzzers para testes.",
+    "Uso da ferramenta ZForge na biblioteca zlib para testar fluxos DEFLATE.",
+    "Análise da vulnerabilidade histórica CVE-2005-1849 na descompressão."
+   ],
+   "title_original": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra novas abordagens baseadas em agentes e fuzzing para detetar falhas de segurança em parsers binários essenciais.",
+   "todo": "Atualize regularmente bibliotecas de compressão e componentes de baixo nível para as versões mais recentes recomendadas pelos fabricantes."
   },
   {
    "id": "421b0cb417cb95d5",

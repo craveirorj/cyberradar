@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:04:36.188685+00:00",
+ "updated": "2026-12-10T19:23:51.757916+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,12 +99,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
@@ -138,18 +138,18 @@
   },
   {
    "source": "SANS ISC",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "source": "DataBreaches.net",
    "ok": false,
    "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
-   "source": "DataBreaches.net",
-   "ok": true,
-   "added": 0
-  },
-  {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -169,7 +169,7 @@
   {
    "source": "Cisco Talos",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Unit 42 (Palo Alto)",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -304,17 +304,40 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
+   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 7,
-  "pending": 120,
+  "done": 2,
+  "pending": 121,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "0ef5fff9c44ea762",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+   "published": "2026-12-10T19:18:10+00:00",
+   "title": "O site da Allstate está novamente em baixo, enquanto os agentes se queixam de falhas contínuas",
+   "summary": "A empresa Allstate está a enfrentar uma falha técnica contínua que provocou a indisponibilidade do seu website. Vários agentes relataram que o software interno que utilizam continua afetado por estes problemas. Esta situação demonstra o impacto que as interrupções tecnológicas podem ter na operação diária das organizações. Os agentes continuam a lidar com constrangimentos nos seus sistemas de trabalho.",
+   "image": null,
+   "points": [
+    "A Allstate enfrenta falhas técnicas prolongadas.",
+    "O website principal da empresa ficou novamente inacessível.",
+    "O software interno utilizado pelos agentes continua afetado.",
+    "A operacionalidade diária dos agentes sofreu perturbações."
+   ],
+   "title_original": "Allstate’s website is down again, while agents complain of continued outages",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como falhas tecnológicas podem paralisar canais digitais e ferramentas internas de uma empresa.",
+   "todo": "Tenha planos de contingência operacionais para minorar o impacto de falhas prolongadas nos sistemas internos."
+  },
   {
    "id": "5b9b6a026643be80",
    "source": "Cisco Talos",
@@ -331,9 +354,9 @@
     "Destacam-se 79 falhas de execução remota de código.",
     "Organizações devem antecipar-se e preparar registos e detecções."
    ],
-   "title_original": "Planning for the holidays, and your next cybersecurity event",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite antecipar o impacto massivo de novas vulnerabilidades e manter a resiliência operacional durante épocas festivas.",
    "todo": "Mantenha os sistemas atualizados com os patches mais recentes da Microsoft e prepare as equipas para a monitorização de incidentes."
@@ -406,6 +429,29 @@
    "enriched": true,
    "why": "Representa um risco imediato de intrusão total em infraestruturas empresariais através de equipamentos de segurança.",
    "todo": "Aplique imediatamente as correções de segurança disponibilizadas pela Fortinet para mitigar o risco."
+  },
+  {
+   "id": "d0c96d02323b03b4",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
+   "published": "2026-12-10T18:34:17+00:00",
+   "title": "Extensão maliciosa do Chrome redireciona secretamente a sua transferência bancária",
+   "summary": "Investigadores descobriram o WalletLink, um kit de fraude baseado numa extensão maliciosa do Chrome capaz de alterar o destinatário e o montante de transferências bancárias. A ameaça visa 14 aplicações bancárias e é propagada através de métodos como emails de phishing com anexos falsos que abrem processos ocultos do PowerShell. Estes processos modificam as políticas do navegador para forçar a instalação da extensão. O impacto resulta na alteração silenciosa dos dados de pagamento inseridos pelos utilizadores.",
+   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/BG_Block.png",
+   "points": [
+    "O WalletLink é um kit de fraude com uma extensão maliciosa para o Chrome.",
+    "A ameaça altera o destinatário e o valor de transferências bancárias.",
+    "Foram identificadas 14 aplicações bancárias visadas por esta ferramenta.",
+    "O malware é distribuído através de emails de phishing com anexos falsos e comandos PowerShell."
+   ],
+   "title_original": "Malicious Chrome extension secretly redirects your bank transfer",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como atacantes conseguem manipular silenciosamente transações financeiras através do navegador web.",
+   "todo": "Confirme sempre o beneficiário, o número de conta e o montante diretamente na sua aplicação bancária antes de aprovar uma transferência."
   },
   {
    "id": "f0554ab4ea7f5162",

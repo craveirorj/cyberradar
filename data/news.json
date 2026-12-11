@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:04:56.376949+00:00",
+ "updated": "2026-12-11T21:23:42.816381+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -99,12 +99,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -315,6 +315,51 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "cc911b581f27512f",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+   "published": "2026-12-11T21:14:28+00:00",
+   "title": "Especialistas em criptografia imploram à OpenAI e à Anthropic acesso a supermodelos de IA",
+   "summary": "Mais de cem investigadores de criptografia de renome mundial assinaram uma carta aberta dirigida à OpenAI e à Anthropic. O grupo contesta as novas restrições impostas por estas empresas no uso de modelos de inteligência artificial avançados, argumentando que prejudicam a investigação na área. Esta reação surge depois de a OpenAI e a Anthropic terem restringido o acesso aos seus modelos e apertado a segurança por terem detetado vulnerabilidades em sistemas criptográficos da internet. Como resultado, a Anthropic proibiu nos seus termos a utilização do Claude para criar métodos que quebrem a criptografia, gerando preocupação na comunidade científica.",
+   "image": "https://image.theregister.com/?imageId=5316242&width=800",
+   "points": [
+    "Mais de 100 investigadores assinaram uma carta aberta contra restrições da IA.",
+    "OpenAI e Anthropic restringiram modelos após detetarem falhas em criptografia da internet.",
+    "Anthropic proibiu usar o Claude para desenvolver ataques a sistemas criptográficos.",
+    "Criptógrafos receiam que as limitações dificultem a descoberta de vulnerabilidades."
+   ],
+   "title_original": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque as restrições à investigação em IA podem limitar a capacidade dos especialistas de detetar e corrigir falhas antes de serem exploradas.",
+   "todo": "As empresas devem acompanhar os avisos governamentais e acelerar a migração planeada para a criptografia pós-quântica."
+  },
+  {
+   "id": "8df47c6e1f14b2ae",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "published": "2026-12-11T21:02:00+00:00",
+   "title": "Ciberataque à gigante de investimentos Principal impede milhões de acederem a contas de reforma",
+   "summary": "A empresa de investimentos Principal sofreu um ciberataque que a obrigou a desligar os seus sistemas direcionados aos clientes no dia 3 de dezembro. Desde então, a organização tem passado mais de uma semana a tentar repor a normalidade dos serviços. Esta situação deixou milhões de clientes sem conseguir aceder às suas contas de reforma.",
+   "image": "https://cms.therecord.media/uploads/principal_sign_57c9b2d9d1.jpg",
+   "points": [
+    "A Principal foi alvo de um ciberataque que afetou os sistemas para clientes.",
+    "A empresa desligou as plataformas a 3 de dezembro e tenta recuperá-las há mais de uma semana.",
+    "Milhões de pessoas ficaram sem acesso às respetivas contas de reforma."
+   ],
+   "title_original": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como um ciberataque a uma grande instituição financeira pode cortar o acesso de milhões de cidadãos aos seus fundos de reforma.",
+   "todo": "As organizações devem garantir planos robustos de resposta a incidentes e salvaguardar cópias de segurança isoladas para assegurar a continuidade operacional."
+  },
   {
    "id": "0e08f2f5c4efde93",
    "source": "CyberScoop",
@@ -17380,52 +17425,6 @@
    "enriched": true,
    "why": "Permite aos utilizadores atualizarem o seu software de análise de rede para a versão mais recente.",
    "todo": "Atualize o Wireshark para a versão mais recente e verifique as notas de lançamento oficiais para conhecer as novas funcionalidades e melhorias."
-  },
-  {
-   "id": "089c2661583f3dee",
-   "source": "MS-ISAC (CIS)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
-   "published": "2026-12-06T21:18:44+00:00",
-   "title": "Uma vulnerabilidade no Microsoft Azure API Management pode permitir a escalação de privilégios",
-   "summary": "Foi descoberta uma falha de segurança nos escalões Classic do Microsoft Azure API Management que coloca em risco a gestão de APIs das organizações. Um atacante remoto e não autenticado pode explorar esta fragilidade enviando pedidos maliciosos para executar operações administrativas e gerir segredos confidenciais. O impacto varia consoante as permissões da conta afetada, podendo permitir a instalação de programas, a alteração ou eliminação de dados, e a criação de novas contas com privilégios totais. Esta falha compromete serviços geridos na nuvem que armazenam chaves de subscrição e credenciais importantes.",
-   "image": null,
-   "points": [
-    "Falha detetada nos escalões Classic do Microsoft Azure API Management.",
-    "Atacantes remotos não autenticados podem executar operações administrativas e aceder a segredos.",
-    "O impacto inclui manipulação de dados, instalação de software e criação de contas com plenos direitos.",
-    "Contas com menos privilégios sofrem um impacto potencialmente menor."
-   ],
-   "title_original": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque permite a atacantes assumirem o controlo administrativo e acederem a credenciais críticas armazenadas na nuvem.",
-   "todo": "Atualize os serviços afetados e reveja regularmente as permissões e privilégios atribuídos às contas na nuvem."
-  },
-  {
-   "id": "aed2d28d20a6af93",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "published": "2026-12-06T21:01:30+00:00",
-   "title": "Liberty Mutual investiga violação de dados após hackers enviarem emails a clientes",
-   "summary": "A empresa Liberty Mutual está a investigar uma violação de dados que afetou um fornecedor externo. Um grupo de extorsão de dados recém-surgido, chamado Redwire, contactou vários clientes por email para reivindicar o roubo e a fuga de informação pessoal. A situação gerou preocupação quanto à segurança dos dados geridos por parceiros terceiros. As investigações decorrem para apurar a extensão do impacto nos clientes.",
-   "image": null,
-   "points": [
-    "Liberty Mutual investiga incidente de segurança.",
-    "Fornecedor externo foi o ponto de origem.",
-    "Grupo Redwire contactou clientes diretamente.",
-    "Dados pessoais foram alegadamente roubados e divulgados."
-   ],
-   "title_original": "Liberty Mutual investigates data breach after hackers email customers",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como uma falha num fornecedor terceirizado pode expor diretamente os clientes e comprometer a reputação de uma empresa.",
-   "todo": "Audite regularmente a segurança dos fornecedores externos e reforce os controlos de acesso aos dados partilhados com parceiros."
   }
  ]
 }

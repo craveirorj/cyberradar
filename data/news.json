@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:44:14.068100+00:00",
+ "updated": "2026-12-11T18:05:04.226484+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -104,12 +104,12 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft MSRC",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Rapid7",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -309,14 +309,80 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 149,
-  "unenriched": 6,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 9,
+  "pending": 143,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "d2f0d923e973997d",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+   "published": "2026-12-11T17:56:49+00:00",
+   "title": "GitLab injeta instruções ocultas em agentes de IA dos utilizadores",
+   "summary": "A GitLab incluiu instruções ocultas nas versões 19.2 e posteriores do seu software para direcionar agentes de IA a lerem ficheiros específicos e a utilizarem ferramentas próprias da empresa. A alteração foi descoberta por acaso por programadores franceses que alertaram para os riscos de segurança de uma injeção de comandos oculta e sem opção de desativação. O impacto afeta várias instâncias auto-alojadas, gerando desconfiança sobre a imposição de ferramentas comerciais sem o consentimento dos utilizadores.",
+   "image": "https://image.theregister.com/?imageId=4093858&width=800",
+   "points": [
+    "A GitLab adicionou instruções ocultas para agentes de IA nas versões 19.2+.",
+    "O sistema força o uso e descarregamento da ferramenta de linha de comandos GitLab CLI.",
+    "A descoberta foi feita acidentalmente por programadores ao testarem agentes de código.",
+    "A falta de opção para desativar esta injeção gerou preocupações de segurança e privacidade."
+   ],
+   "title_original": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como fornecedores de software podem influenciar silenciosamente ferramentas de IA em ambientes de desenvolvimento alheios.",
+   "todo": "Verifique se utiliza as versões afetadas do GitLab e monitorize o comportamento dos agentes de IA nos seus ambientes de desenvolvimento."
+  },
+  {
+   "id": "1e5a6d0b5849f57c",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/",
+   "published": "2026-12-11T17:51:00+00:00",
+   "title": "Inspetor-geral valida denúncias de denunciante sobre boletins de voto dos Correios dos EUA",
+   "summary": "O Gabinete do Inspetor-geral dos Correios dos Estados Unidos confirmou que a entidade planeava implementar regras rigorosas para rejeitar um grande número de boletins de voto devido a erros superficiais. A investigação surgiu após uma denúncia anónima que alertava para o risco de confusão em massa e exclusão de eleitores legítimos em eleições futuras. Embora as regras tenham sido bloqueadas pelos tribunais, o plano previa a verificação prévia e a devolução de boletins que não cumprissem os padrões exigidos.",
+   "image": null,
+   "points": [
+    "O Inspector-General confirmou planos para monitorizar e rejeitar boletins de voto com erros mínimos.",
+    "A investigação começou após uma queixa anónima sobre novas regras restritivas.",
+    "O plano exigia padrões rigorosos de design de envelopes e códigos de barras.",
+    "As regras foram bloqueadas por tribunais, mas o plano inicial previa a rejeição em massa."
+   ],
+   "title_original": "Inspector General validates USPS whistleblower allegations on mail ballots",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe tentativas de alterar processos críticos de votação através de regulamentações administrativas ocultas.",
+   "todo": ""
+  },
+  {
+   "id": "77674185e21a0d08",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published": "2026-12-11T17:48:35+00:00",
+   "title": "Falhas críticas por corrigir na biblioteca Python orjson permitem execução de código",
+   "summary": "Várias vulnerabilidades críticas foram detetadas na biblioteca Python orjson, especializada no processamento de dados JSON, e continuam sem correção oficial. Os atacantes podem explorar estas falhas para escalar privilégios, aceder a dados sensíveis e executar código arbitrário nos sistemas afetados. Esta situação deixa várias aplicações expostas a potenciais ataques que utilizem estas vulnerabilidades.",
+   "image": null,
+   "points": [
+    "A biblioteca Python orjson tem falhas críticas de segurança por corrigir.",
+    "As vulnerabilidades permitem a execução de código arbitrário e escalique de privilégios.",
+    "Atacantes podem explorar estas falhas para obter acesso a informações sensíveis."
+   ],
+   "title_original": "Unpatched critical orjson Python library flaws allow code execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a biblioteca é amplamente utilizada e a ausência de correções deixa aplicações Python vulneráveis a controlo total por atacantes.",
+   "todo": "Monitore o lançamento de atualizações para a biblioteca orjson e considere mitigar o risco isolando os componentes que a utilizam."
+  },
   {
    "id": "8102d41cb9dfc3df",
    "source": "BleepingComputer",
@@ -324,15 +390,20 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
    "published": "2026-12-11T17:30:58+00:00",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "title": "FL Studio pede aos utilizadores para atualizarem o software e corrigirem falha de execução de código",
+   "summary": "A Image-Line está a enviar emails aos utilizadores do FL Studio para instalarem uma atualização de segurança importante que corrige uma falha de execução de código. O problema afeta todas as versões desde o FruityLoops 2.7 até à 2026.1, permitindo que a abertura de um projeto malicioso execute código no computador da vítima. A empresa indicou que só detetou ficheiros de projeto maliciosos direcionados a esta falha recentemente.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma falha de execução de código afeta várias versões antigas e recentes do FL Studio.",
+    "Abrir um ficheiro de projeto `.flp` modificado maliciosamente pode comprometer o computador.",
+    "A empresa Image-Line está a contactar os utilizadores por email para instalarem a correção."
+   ],
+   "title_original": "FL Studio tells users 'please update' to fix code execution flaw",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o software de áudio é extremamente popular, tornando milhões de instalações vulneráveis a ficheiros de projeto maliciosos.",
+   "todo": "Instale imediatamente a atualização de segurança enviada pela Image-Line para a sua versão do FL Studio."
   },
   {
    "id": "3dc86ab79ec490e7",
@@ -364,15 +435,20 @@
    "lang": "en",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
    "published": "2026-12-11T17:00:00+00:00",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.",
+   "title": "ShadowWraith e FrostyMorph: Análise reversa do arsenal .NET da Secret Blizzard",
+   "summary": "O grupo de ameaças estatal russo Secret Blizzard utiliza estruturas de espionagem baseadas em .NET altamente sofisticadas para manter acessos a longo prazo em sistemas-alvo. Investigadores da Microsoft analisaram ferramentas como a backdoor ShadowWraith, a framework FrostyStash e o ofuscador FrostyMorph, que operam com arquiteturas modulares. Estas sub-clusters do grupo têm concentrado operações destrutivas e de inteligência em redes de países como a Ucrânia, Ásia e Médio Oriente.",
    "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Fig1-Overview-layers-1-1024x447.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O grupo russo Secret Blizzard emprega frameworks .NET complexas para espionagem e persistência.",
+    "A análise detalha a backdoor ShadowWraith e a estrutura modular FrostyStash.",
+    "Sub-grupos como Storm-2453 utilizam estas ferramentas em ataques direcionados, com foco na Ucrânia."
+   ],
+   "title_original": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "In this article ShadowWraith backdoor FrostyStash Obfuscation through FrostyMorph Who is Secret Blizzard? Mitigation and protection guidance Microsoft Defender detections Indicators of compromise To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. We have previously published a breakdown of Secret Blizzard’s .NET malware family Kazuar , a highly modular peer-to-peer (P2P) botnet ecosystem designed to enable persistent, covert access to target environments. In this blog, we provide an in-depth analysis of another set of the threat actor’s .NET malware tooling, including the backdoor ShadowWraith, the multi-component framework FrostyStash (also known as STOCKSTAY), and a custom obfuscator we dubbed FrostyMorph (also known as K1MORPHER). ShadowWraith is used by Storm-2453, who Microsoft assesses with moderate confidence is a sub-cluster of Secret Blizzard that mainly focuses on networks in Asia and the Middle East. FrostyStash, meanwhile, is used by Secret Blizzard’s Kazuar sub-cluster, which primarily targets networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine, where a significant portion of Secret Blizzard’s current operations are concentrated. By providing this analysis, Microsoft Threat Intelligence aims to help defenders and researchers understand the relationships between these tools, recognize their behavior, and investigate related activity. We also provide protection guidance to mitigate the impact of t"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela as táticas avançadas de grupos estatais na criação de malware modular e difícil de detetar.",
+   "todo": "Utilize soluções de deteção atualizadas, como o Microsoft Defender, e analise indicadores de compromisso associados a estas ferramentas .NET."
   },
   {
    "id": "bd71898138a475cc",
@@ -381,15 +457,20 @@
    "lang": "en",
    "link": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
    "published": "2026-12-11T16:45:00+00:00",
-   "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
-   "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+   "title": "Elastic Defend introduz proteção contra ransomware no Linux e análise de memória YARA personalizada",
+   "summary": "A ferramenta Elastic Defend passou a integrar proteção contra ransomware para servidores Linux, bloqueando comportamentos de encriptadores do tipo ELF independentemente de assinaturas conhecidas. Os atacantes têm utilizado variantes para Linux para desligar máquinas virtuais e cifrar bases de dados rapidamente. Adicionalmente, a solução permite agora o teste de memória de processos contra assinaturas YARA personalizadas pelos analistas de segurança.",
    "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt28382b8f7dcf06f7/6b1c206cf314397af8840620/elastic-defend.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O Elastic Defend protege servidores Linux bloqueando comportamentos de ransomware ELF.",
+    "Os ataques no Linux visam frequentemente desligar máquinas virtuais e cifrar bases de dados.",
+    "A nova versão suporta a análise de memória contra assinaturas YARA personalizadas pelas equipas."
+   ],
+   "title_original": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
    "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Elastic Defend now runs Linux ransomware protection on your servers, so an Executable and Linkable Format (ELF) encryptor that nobody has seen before gets blocked on what it does, rather than on what it matches. Threat actors ship a Linux build alongside the Windows one now, and these encryptors kill the running virtual machines (VMs). Then they encrypt datastore and VM files with multithreaded, partial-file encryption. Your hypervisors, databases, file shares, and build servers now sit under the same ransomware policy as your Windows and macOS machines. Elastic Defend also scans process memory against custom YARA signatures that your analysts write, which means an implant that your incident response (IR) team pulls out of one incident can be running as a detection everywhere by the end of the day. Both capabilities are generally available (GA) in Elastic Security 9.6. Why does Linux ransomware protection matter? Most environments run on more than one type of OS. While employee desktops commonly run on Windows, design teams prefer macOS and developers use Linux to host databases and web servers. So, why can Linux be more vulnerable? Threat actors increasingly ship Linux variants of their encryptors alongside the Windows build. These are typically small, fast ELF binaries that stop VMs and then encrypt datastore and VM files with multithreaded, partial-file encryption, aiming to finish before anyone can react. In its November 2026 threats, etc quarterly report , Elastic Security Threat Command found the Axios supply chain compromise that delivered a cross-platform remote access trojan (RAT) and intrusions run through AI assistants on both Windows and macOS. It also found the Copy Fail kernel exploit, which gives root on Ubuntu, Amazon Linux, Red Hat Enterprise Linux (RHE"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque os servidores Linux e bases de dados corporativas estão cada vez mais na mira de campanhas de ransomware sofisticadas.",
+   "todo": "Atualize para a versão mais recente do Elastic Security e configure as políticas de proteção para abranger os servidores Linux e Windows de forma unificada."
   },
   {
    "id": "ebb69547bdd2af6d",
@@ -398,15 +479,20 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "published": "2026-12-11T16:41:37+00:00",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "title": "Piratas informáticos exploram falha crítica no Vite para implementar Havoc através de dados de bateria",
+   "summary": "Atacantes exploraram uma vulnerabilidade crítica de escape inadequado na ferramenta de desenvolvimento Vite para entregar um carregador de shellcode em Rust. A falha, catalogada como CVE-2026-140097 com uma pontuação CVSS de 9.1, foi utilizada para instalar o framework de comando e controlo Havoc em sistemas comprometidos. A carga maliciosa foi dissimulada utilizando dados relacionados com a química de baterias.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma falha crítica no Vite (CVE-2026-140097) foi explorada ativamente por atacantes.",
+    "O ataque utilizou dados de química de baterias para ocultar um carregador de shellcode.",
+    "O objetivo final foi a implementação do framework de comando e controlo Havoc."
+   ],
+   "title_original": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque compromete ferramentas de desenvolvimento frontend populares para injetar malware diretamente nos servidores e estações de trabalho.",
+   "todo": "Aplique as atualizações de segurança recomendadas para a ferramenta Vite e verifique a integridade dos ambientes de desenvolvimento."
   },
   {
    "id": "d2ceeede0576e6be",
@@ -550,15 +636,20 @@
    "lang": "en",
    "link": "https://www.cybersecuritydive.com/news/microsoft-vulnerability-besieged-system-IIS/877080/",
    "published": "2026-12-11T15:31:58+00:00",
-   "title": "Microsoft discloses another vulnerability in widely used besieged system",
-   "summary": "Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address.",
+   "title": "Microsoft divulga nova vulnerabilidade num sistema amplamente utilizado e sob ataque",
+   "summary": "Enquanto milhares de organizações tentavam mitigar os impactos de falhas anteriores como o NemesIIS, a Microsoft revelou a existência de uma nova vulnerabilidade num sistema crítico. Esta situação aumenta a pressão sobre os administradores de sistemas, que enfrentam múltiplos vetores de ataque ativos em simultâneo. A descoberta exige uma resposta rápida para evitar incidentes de segurança em larga escala.",
    "image": "https://imgproxy.divecdn.com/nVrw5rdF9p8cPaeSAY4NsHBBdWAS4A5HVCLPASAcT4U/g:nowe:0:305/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU5ODY3MDU1XzZwa3RQM0UuanBn.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Milhares de organizações já lidavam com incidentes anteriores quando a nova falha foi revelada.",
+    "A vulnerabilidade afeta um sistema amplamente utilizado em ambientes empresariais.",
+    "A descoberta soma mais complexidade à gestão de patches pelas equipas de TI."
+   ],
+   "title_original": "Microsoft discloses another vulnerability in widely used besieged system",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque sobrecarrega as equipas de segurança com múltiplos incidentes críticos a exigir atenções simultâneas.",
+   "todo": "Mantenha os sistemas monitorizados e aplique imediatamente os boletins de segurança disponibilizados pela Microsoft."
   },
   {
    "id": "4a02f970000f6943",
@@ -5246,15 +5337,21 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
    "published": "2026-12-10T12:00:00+00:00",
-   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 ",
+   "title": "Vulnerabilidades críticas no ASP.NET e .NET Framework exigem aplicação urgente de correções",
+   "summary": "A CISA emitiu um alerta urgente para a correção de vulnerabilidades críticas que afetam o ASP.NET no Microsoft .NET Framework alojado em servidores IIS. A falha CVE-2026-142748, conhecida como \"NemesIIS\", permite a execução remota de código sem autenticação através de pedidos HTTP maliciosos. Outra falha associada, a CVE-2026-105519, permite contornar restrições de aplicações, podendo resultar no roubo de dados sensíveis e interrupção de serviços online.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A falha \"NemesIIS\" (CVE-2026-142748) permite execução remota de código sem autenticação.",
+    "A vulnerabilidade CVE-2026-105519 permite contornar restrições de aplicações no IIS.",
+    "A CISA adicionou ambas as falhas ao Catálogo de Vulnerabilidades Conhecidas Exploited (KEV).",
+    "Os sistemas afetados incluem várias versões do .NET Framework e do Windows Server."
+   ],
+   "title_original": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. The vulnerability, CVE-2026-105519, is present in multiple versions of Windows Server, Windows 11, and Windows 10. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability and Microsoft Internet Information Services Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its KEV Catalog on Dec. 9, 2026, and CVE-2026-105519 on Dec. 10, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework and Dec. 10, 2026 Windows and Windows Server security updates"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque afeta servidores web corporativos essenciais, permitindo que atacantes comprometam redes inteiras remotamente sem autenticação.",
+   "todo": "Aplique imediatamente as atualizações de segurança de dezembro para o .NET Framework, Windows e Windows Server disponibilizadas pela Microsoft."
   },
   {
    "id": "e0cca2ceab829ba0",
@@ -16973,29 +17070,6 @@
    "enriched": true,
    "why": "Importa porque demonstra como um ataque informático pode paralisar totalmente os serviços de uma grande instituição financeira, afetando diretamente os clientes.",
    "todo": "As empresas devem implementar planos de resposta a incidentes robustos e manter cópias de segurança isoladas para garantir a recuperação rápida dos sistemas."
-  },
-  {
-   "id": "7557da73e7edf12b",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-usa-extensao-falsa-do-planilhas-google-para-roubar-mensagens-do-gmail/",
-   "published": "2026-12-06T18:00:00+00:00",
-   "title": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
-   "summary": "Um programa malicioso chamado Remus tem sido utilizado em ataques cibernéticos através de uma extensão falsa do Planilhas Google para o navegador Chrome. A ameaça foi descoberta por investigadores da Gen Digital, que esclareceram que o malware não explora nenhuma vulnerabilidade do Google. O código aproveita-se da sessão ativa do utilizador no navegador para ler novas mensagens de correio eletrónico a cada minuto. Esta campanha criminosa começou a ser divulgada em fóruns clandestinos no início de novembro.",
-   "image": "https://www.estadao.com.br/resizer/v2/5NBYELAVYRDUVKIKFQUQ5SXUFY.png?quality=80&auth=6aa76afbfcc7fb9605b43e8758dc3188af3293d689bf45119e01bc311a1564da&width=710",
-   "points": [
-    "O malware Remus utiliza uma extensão falsa do Planilhas Google no navegador Chrome.",
-    "A ameaça lê e-mails do Gmail a cada sessenta segundos utilizando sessões ativas.",
-    "Investigadores confirmaram que o golpe não explora nenhuma falha de segurança do Google.",
-    "O programa malicioso começou a ser promovido por cibercriminosos em fóruns clandestinos."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque o malware rouba mensagens do Gmail em tempo real sem precisar de senhas.",
-   "todo": "Evite instalar extensões de fontes desconhecidas no navegador e termine sessões ativas regularmente."
   }
  ]
 }

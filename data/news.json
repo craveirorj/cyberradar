@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:44:05.192586+00:00",
+ "updated": "2026-12-11T19:04:16.261767+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -309,12 +309,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 143,
+  "done": 2,
+  "pending": 144,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "b639bf07d0081fe0",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33616",
+   "published": "2026-12-11T18:57:58+00:00",
+   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+   "summary": "O nível de alerta Infocon foi reposto no patamar \"Verde\" devido à estabilização das incidências associadas às vulnerabilidades \"NemesIIS\" e \"IIS2Bleed\". As entidades responsáveis decidiram transitar para este estado de normalidade após constatarem que os problemas atingiram um ritmo constante. A monitorização contínua mantém-se ativa para detetar eventuais alterações significativas que obriguem a subidas futuras do nível de alerta. O impacto decorrente destas falhas encontra-se agora monitorizado e controlado.",
+   "image": null,
+   "points": [
+    "Nível de alerta Infocon desceu para o estado Verde.",
+    "Vulnerabilidades associadas incluem NemesIIS e IIS2Bleed.",
+    "Situação atingiu um estado estável sem novos desenvolvimentos críticos.",
+    "Monitorização contínua permanece ativa por precaução."
+   ],
+   "title_original": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite perceber que o risco imediato associado a estas falhas estabilizou, justificando a descida do nível de alerta.",
+   "todo": "Continue a monitorizar os avisos de segurança oficiais e mantenha os sistemas atualizados para prevenir novos vetores de ataque."
+  },
+  {
+   "id": "58fef6e03dd8180d",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service_2026-156",
+   "published": "2026-12-11T18:26:56+00:00",
+   "title": "Uma vulnerabilidade no PAN-OS da Palo Alto Networks pode permitir negação de serviço",
+   "summary": "Foi detetada uma vulnerabilidade no software PAN-OS da Palo Alto Networks que afeta firewalls e aparelhos Panorama com perfis de autenticação SAML ativos. A exploração bem-sucedida desta falha pode provocar o reinício inesperado do equipamento de rede, obrigando-o a entrar em modo de manutenção. Este problema gera interrupções no serviço e afeta a estabilidade operacional das organizações que utilizam estes sistemas. O risco pode ser mitigado restringindo o acesso à interface de gestão e ao portal de autenticação exclusivamente a endereços IP internos de confiança.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade detetada no PAN-OS da Palo Alto Networks.",
+    "Afeta firewalls e dispositivos Panorama com autenticação SAML ativa.",
+    "A exploração pode causar reinícios e negação de serviço.",
+    "Restringir acessos a IPs confiáveis mitiga parcialmente o risco."
+   ],
+   "title_original": "A Vulnerability in Palo Alto Networks PAN-OS Could Allow for Denial of Service",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha pode derrubar firewalls críticas, interrompendo o acesso à rede das empresas.",
+   "todo": "Restrinja o acesso à interface de gestão e ao portal de autenticação apenas a IPs internos seguros e aplique as correções recomendadas pelo fabricante."
+  },
   {
    "id": "cd1b6540d11ada62",
    "source": "Dark Reading",
@@ -331,9 +377,9 @@
     "O objetivo principal é encontrar chaves ASP.NET.",
     "A aplicação de patches pode ser insuficiente para a proteção total."
    ],
-   "title_original": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque a vulnerabilidade está a ser ativamente explorada à escala massiva e a correção tradicional pode não bastar.",
    "todo": "Aplique imediatamente as correções de segurança disponíveis e monitorize os sistemas em busca de acessos não autorizados a chaves ASP.NET."

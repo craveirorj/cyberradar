@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T00:05:19.003029+00:00",
+ "updated": "2026-12-11T00:23:49.216404+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "520 Server Error:  for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "BleepingComputer",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "DataBreaches.net",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -309,12 +309,65 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 124,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 129,
+  "unenriched": 3,
+  "errors": [
+   "Expecting value: line 5 column 9 (char 103)"
+  ]
  },
  "items": [
+  {
+   "id": "cb3dae09b941ca0e",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33604",
+   "published": "2026-12-11T00:05:04+00:00",
+   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+   "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date."
+  },
+  {
+   "id": "509bdddb693acd84",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33602",
+   "published": "2026-12-11T00:04:25+00:00",
+   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+   "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary."
+  },
+  {
+   "id": "5dc2d153a488cc07",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
+   "published": "2026-12-11T00:00:31+00:00",
+   "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+   "summary": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Key Takeaways CVE-2026-105519 is a Critical-rated remote code execution vulnerability in IIS with a CVSSv3 score of 8.1. As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft fixed CVE-2026-105519 in out-of-band Windows updates released December 10. Mi",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/CVE-2026-105519-microsoft-iis-zero-day-vulnerability-exploited.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Key Takeaways CVE-2026-105519 is a Critical-rated remote code execution vulnerability in IIS with a CVSSv3 score of 8.1. As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft fixed CVE-2026-105519 in out-of-band Windows updates released December 10. Microsoft's advisory does not list the December 8 .NET Framework updates for NemesIIS (CVE-2026-142748) as a fix for it. Background Tenable's Research Special Operations (RSO) team has compiled this blog to answer Frequently Asked Questions (FAQ) regarding CVE-2026-105519, an exploited vulnerability in Microsoft Internet Information Services (IIS). This blog is updated as new information is published. Current status As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Question Answer As of Which applications are at risk? IIS applications that use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, according to Microsoft . Microsoft notes that not every deployment uses these settings. December 10, 2026 Has it been exploited in the wild? Yes. Microsoft lists it as exploited and publicly disclosed. December 10, 2026 Is it in CISA's KEV catalog? Yes. CISA added it on December 10, with a due date of December 13, 2026, for federal agencies. December 10, 2026 Is a patch available? Yes. Microsoft released out-of-band Windows updates on December 10 and sa"
+  },
   {
    "id": "c860c2569709d306",
    "source": "MS-ISAC (CIS)",
@@ -331,9 +384,9 @@
     "A exploração bem-sucedida permite executar código e comprometer dados ou criar contas.",
     "Contas com menos privilégios reduzem o potencial impacto destrutivo da vulnerabilidade."
    ],
-   "title_original": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque permite a atacantes assumirem o controlo remoto de servidores web vulneráveis.",
    "todo": "Aplique imediatamente as atualizações de segurança disponibilizadas pela Microsoft e reveja os privilégios das contas de utilizador."
@@ -354,9 +407,9 @@
     "A exploração também pode provocar um estado de negação de serviço e falhas nos sistemas.",
     "Ambientes com implementações híbridas Secure Private Access encontram-se igualmente vulneráveis."
    ],
-   "title_original": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque compromete a estabilidade e a segurança de plataformas críticas de acesso remoto e gestão de redes.",
    "todo": "Instale as correções de segurança oficiais fornecidas pela Citrix para os produtos afetados e monitorize o tráfego de rede."

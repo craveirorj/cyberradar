@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:04:11.685739+00:00",
+ "updated": "2026-12-11T09:23:57.289328+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -234,7 +234,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Graham Cluley",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "HackRead",
@@ -309,12 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 131,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "1e0f6f027e3537a6",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
+   "published": "2026-12-11T09:02:40+00:00",
+   "title": "Integrar o MCP na gestão de identidades e acessos",
+   "summary": "As empresas modernizaram os seus sistemas de identidade com a nuvem, SSO e MFA, mas a interação diária dos utilizadores e gestores continua lenta e burocrática. O protocolo MCP surge para transformar esta realidade ao permitir que agentes de inteligência artificial utilizem ferramentas padronizadas para aceder e gerir sistemas de identidade. Esta tecnologia atua como uma porta de entrada para simplificar pedidos de acesso em linguagem natural e fundamentar auditorias. O impacto traduz-se numa nova classe de atores que a gestão de acessos passa a ter de governar e supervisionar ativamente.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4194548-0-80831300-1783591399-Access-Management-Systems-sind-offene-Turen-fur-Hacker-2.jpg?quality=50&strip=all",
+   "points": [
+    "O protocolo MCP altera a interface e o ator na gestão de identidades e acessos.",
+    "Permite que agentes processem pedidos de acesso e preparem auditorias através de linguagem natural.",
+    "As empresas precisam de planear a governação desta nova classe de agentes autónomos.",
+    "Simplifica a integração com aplicações que não suportam SCIM."
+   ],
+   "title_original": "Embedding MCP into identity and access management",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a introdução de agentes de IA na gestão de identidades altera profundamente a forma como os acessos são solicitados e governados.",
+   "todo": "Avalie a implementação de servidores MCP para automatizar tarefas repetitivas de IAM, garantindo que os acessos dos agentes são rigorosamente monitorizados."
+  },
   {
    "id": "e6847ce9b93c8358",
    "source": "Infosecurity Magazine",
@@ -352,9 +375,9 @@
     "A vulnerabilidade estava a ser ativamente explorada por atacantes.",
     "Afeta milhões de servidores e propriedades web em todo o mundo."
    ],
-   "title_original": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Protege os milhões de servidores IIS expostos na Internet contra explorações ativas da nova falha de segurança.",
    "todo": "Aplicar imediatamente a atualização de segurança disponibilizada pela Microsoft nos servidores afetados."
@@ -403,6 +426,29 @@
    "enriched": true,
    "why": "Importa porque afeta diretamente o acesso seguro e quotidiano dos utilizadores às suas contas corporativas ou pessoais.",
    "todo": "Verifique a instalação das atualizações mais recentes e aguarde pelo lançamento oficial da correção por parte da Microsoft."
+  },
+  {
+   "id": "38cc0b5e2c26fc5b",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205244/security/vulnerability-findings-management-and-remediation-tracking-tools-what-earns-a-ticket-and-what-closes-one.html",
+   "published": "2026-12-11T08:21:10+00:00",
+   "title": "Ferramentas de Gestão de Vulnerabilidades e Acompanhamento de Correção: O que Gera um Ticket e o que o Fecha?",
+   "summary": "O fecho de um ticket de segurança não garante que uma vulnerabilidade tenha sido efetivamente resolvida, sendo obrigatório realizar um novo teste de confirmação. As ferramentas de gestão e acompanhamento recolhem dados de scanners para atribuir responsabilidades, monitorizar prazos e reportar o progresso às lideranças. No entanto, muitas plataformas registam o início e o fim dos processos sem testar a eficácia real das correções aplicadas. O impacto manifesta-se no risco de manter falhas ativas apesar de os registos indicarem o oposto.",
+   "image": null,
+   "points": [
+    "Ferramentas de gestão centralizam dados de scanners, atribuem donos e monitorizam prazos de correção.",
+    "Um ticket só deve ser aberto com base em evidências técnicas que validem o impacto.",
+    "O fecho de um registo exige um reteste bem-sucedido associado ao respetivo alvo afetado.",
+    "Plataformas como Jira ou ServiceNow ajudam a gerir fluxos de trabalho e incumprimentos de SLA."
+   ],
+   "title_original": "Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One?",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque confiar apenas no estado de fecho de um ticket pode deixar sistemas vulneráveis sem que a equipa de segurança o perceba.",
+   "todo": "Exija sempre um reteste técnico com evidências validadas antes de permitir o fecho de qualquer ticket de vulnerabilidade."
   },
   {
    "id": "3ca338a17dbacf65",

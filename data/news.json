@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:23:58.021440+00:00",
+ "updated": "2026-12-11T12:43:17.459925+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,12 +9,12 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -94,7 +94,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -134,17 +134,17 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -304,17 +304,86 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 7,
-  "pending": 134,
+  "done": 4,
+  "pending": 136,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "6c5485e8905f19e3",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
+   "published": "2026-12-11T12:30:30+00:00",
+   "title": "Microsoft lança correção urgente para nova falha no IIS após caso NemesIIS",
+   "summary": "A Microsoft disponibilizou uma atualização de segurança fora do calendário habitual para corrigir uma vulnerabilidade remota no Internet Information Services, conhecida como CVE-2026-105519. A empresa alerta que a falha já está a ser explorada ativamente por atacantes para executar código em servidores afetados. Este problema está relacionado com o recente caso NemesIIS e decorre da resolução incorreta de equivalência de caminhos. O impacto afeta servidores expostos que utilizem autenticação específica e restrições de acesso baseadas em configuração.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4259799-0-83762100-1796992228-shutterstock_2662877349.jpg?quality=50&strip=all",
+   "points": [
+    "A Microsoft lançou uma correção urgente fora do ciclo regular para o IIS.",
+    "A vulnerabilidade CVE-2026-105519 está a ser ativamente explorada por atacantes.",
+    "A exploração remota permite a execução de código em servidores vulneráveis.",
+    "A falha exige requisitos específicos de configuração e autenticação para ser explorada."
+   ],
+   "title_original": "Microsoft rushes out-of-bound fix for another IIS flaw, just days after NemesIIS",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha já está a ser explorada ativamente por atacantes para executar código em servidores vulneráveis.",
+   "todo": "Aplique imediatamente as atualizações de segurança nos servidores afetados, restrinja o acesso exposto à internet e verifique os registos de atividade à procura de pedidos suspeitos."
+  },
+  {
+   "id": "f0d57cebec4bde28",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+   "published": "2026-12-11T12:22:50+00:00",
+   "title": "Sembi ASPM scans code and config files for exposed credentials",
+   "summary": "A Sembi lançou a plataforma Sembi ASPM, alimentada pelo Kiuwan, para ajudar as equipas de desenvolvimento e segurança na gestão da postura de segurança de aplicações. A nova ferramenta integra capacidades de análise de segredos juntamente com soluções já existentes de testes estáticos e análise de composição de software. O objetivo é detetar credenciais expostas ou hardcoded que entram no código durante o desenvolvimento de rotina. Desta forma, as equipas conseguem priorizar a correção destas falhas antes que sejam descobertas em auditorias ou incidentes.",
+   "image": null,
+   "points": [
+    "A Sembi lançou a plataforma de segurança Sembi ASPM potenciada pelo Kiuwan.",
+    "A ferramenta integra novas funcionalidades de deteção de segredos e credenciais expostas.",
+    "O sistema ajuda a identificar credenciais inseridas por rotina no código-fonte.",
+    "A solução permite priorizar a correção de vulnerabilidades antes de incidentes."
+   ],
+   "title_original": "Sembi ASPM scans code and config files for exposed credentials",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda as organizações a detetar credenciais hardcoded e segredos expostos no código antes que possam ser explorados.",
+   "todo": "Adote ferramentas automatizadas de inspeção de código para detetar e remover credenciais expostas ou hardcoded antes de avançar para produção."
+  },
+  {
+   "id": "3ff484d82b955543",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/mega-leak-expoe-dados-de-passaportes-de-harry-meghan-e-bill-gates/",
+   "published": "2026-12-11T12:19:13+00:00",
+   "title": "Mega leak expõe dados de passaportes de Harry, Meghan e Bill Gates",
+   "summary": "Uma falha de segurança nos sistemas de imigração de seis países resultou no acesso não autorizado a milhões de registos de passaportes, vistos e dados pessoais de viajantes. Entre as personalidades alegadamente atingidas por esta fuga de informação encontram-se figuras públicas como o príncipe Harry, Meghan Markle, Bill Gates e Sam Altman. O incidente de segurança foi descoberto e revelado por um investigador. A situação expõe dados sensíveis de identificação geridos por entidades estatais.",
+   "image": null,
+   "points": [
+    "Uma falha em sistemas de imigração de seis países expôs milhões de dados de viagens.",
+    "Foram comprometidos registos de passaportes, vistos e informações pessoais de viajantes.",
+    "Figuras públicas como o príncipe Harry e Bill Gates foram alegadamente afetadas.",
+    "O caso de fugas de dados foi descoberto e divulgado por um investigador."
+   ],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra como falhas em infraestruturas governamentais podem expor dados sensíveis de milhões de cidadãos e figuras públicas.",
+   "todo": ""
+  },
   {
    "id": "3049ecb46af97488",
    "source": "SecurityWeek",
@@ -374,9 +443,9 @@
     "Alvos incluíram setores de telecomunicações e aeroespacial na América do Norte e Europa.",
     "Atacantes usaram o bootkit FLASHHILL para manter acesso persistente sem deixar rasto."
    ],
-   "title_original": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia campanhas de espionagem avançadas que visam infraestruturas críticas e servidores empresariais com técnicas furtivas.",
    "todo": "Aplique patches de segurança com máxima urgência e verifique os perímetros de rede quanto a acessos não autorizados."
@@ -424,6 +493,29 @@
    "enriched": true,
    "why": "Demonstra um método de engenharia social altamente eficaz que explora a complexidade e irreversibilidade das transações criptográficas.",
    "todo": "Verifique sempre todos os caracteres de um endereço de criptomoeda antes de confirmar qualquer transferência."
+  },
+  {
+   "id": "bee9ab83ba403439",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33608",
+   "published": "2026-12-11T12:00:14+00:00",
+   "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+   "summary": "O Dr. Johannes Ullrich vai retirar-se e abandonar o cargo de Diretor do Internet Storm Center no final de dezembro. A publicação recente no diário da organização serve como uma nota de agradecimento e reflexão por parte de um dos operadores. O texto destaca o impacto duradouro que o estilo de liderança e a abordagem de Ullrich tiveram na comunidade de cibersegurança e nos próprios diários do projeto. Não são abordadas vulnerabilidades técnicas, campanhas de phishing ou incidentes específicos nesta mensagem.",
+   "image": null,
+   "points": [
+    "O Dr. Johannes Ullrich vai deixar o cargo de Diretor do Internet Storm Center.",
+    "A saída oficial está marcada para o final de dezembro.",
+    "A publicação do diário funciona como uma homenagem ao seu legado na área.",
+    "O artigo foca-se no reconhecimento profissional e não em novas ameaças técnicas."
+   ],
+   "title_original": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque marca a saída de uma figura fundamental na partilha de conhecimento e análise de ameaças na comunidade de cibersegurança.",
+   "todo": ""
   },
   {
    "id": "4939b7216228d009",
@@ -1116,9 +1208,9 @@
     "Falha na Palo Alto Networks permite ataques de negação de serviço e reinicialização de firewalls.",
     "Vulnerabilidades estão a ser ativamente exploradas por atacantes."
    ],
-   "title_original": "U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Sinaliza que vulnerabilidades específicas estão a ser ativamente exploradas no terreno, exigindo correção imediata.",
    "todo": "Atualize urgentemente os softwares e dispositivos afetados para as versões disponibilizadas pelos fabricantes."

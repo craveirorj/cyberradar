@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T23:03:53.650403+00:00",
+ "updated": "2026-12-11T23:24:03.632784+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -98,8 +98,8 @@
   },
   {
    "source": "The Record",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "520 Server Error: <none> for url: https://therecord.media/feed"
   },
   {
    "source": "CyberScoop",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -308,13 +308,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 146,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "8397e87ec25383b9",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+   "published": "2026-12-11T23:08:44+00:00",
+   "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+   "summary": "Uma falha de segurança na plataforma de pagamentos Apexx expôs dados pessoais de cerca de 500.000 passageiros da Ryanair. O incidente, ocorrido nos sistemas da Apexx e não da companhia aérea, revelou nomes, contactos e números de referência de reservas, embora os dados bancários tenham ficado a salvo. A Ryanair começou a alertar os clientes afetados e bloqueou temporariamente as alterações online nas reservas para evitar adulterações. Esta exposição de dados abre portas a possíveis campanhas de phishing direcionadas contra os passageiros.",
+   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-19.png?resize=592%2C506&#038;ssl=1",
+   "points": [
+    "Cerca de 500.000 passageiros da Ryanair afetados por incidente na Apexx.",
+    "Dados expostos incluem nomes, contactos e referências de reserva.",
+    "Informações de pagamento e sistemas internos da Ryanair não foram comprometidos.",
+    "Alterações online nas reservas foram bloqueadas para proteger os clientes."
+   ],
+   "title_original": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de dados de contacto e de reservas expõe meio milhão de passageiros a tentativas de phishing altamente convincentes.",
+   "todo": "Os passageiros afetados devem desconfiar de quaisquer contactos recebidos sobre os seus voos e evitar clicar em links suspeitos."
+  },
   {
    "id": "c3fd1eb128b55780",
    "source": "Cybersecurity Dive",
@@ -17464,73 +17487,6 @@
    "enriched": true,
    "why": "Aumenta a capacidade e o protagonismo europeu na coordenação da segurança da informação mundial.",
    "todo": ""
-  },
-  {
-   "id": "f69ffe79c283d3e8",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
-   "published": "2026-12-06T23:15:50+00:00",
-   "title": "ParrotOS 7.5 atualiza o Metasploit, Burp Suite e a pilha de scanners GVM",
-   "summary": "Foi lançada a versão 7.5 do ParrotOS, trazendo várias melhorias técnicas e novas ferramentas para os utilizadores. A atualização reorganiza as configurações do repositório APT num novo formato e corrige falhas na instalação de pacotes OpenVAS/GVM na edição Echo. Além disso, foi adicionado o ambiente de trabalho Hyprland e os utilizadores da versão anterior podem atualizar diretamente sem reinstalar o sistema. Esta alteração visa otimizar a gestão de fontes de software e o funcionamento geral da distribuição.",
-   "image": null,
-   "points": [
-    "Atualização do sistema operativo ParrotOS para a versão 7.5.",
-    "Correção de falhas na instalação de pacotes OpenVAS e GVM.",
-    "Migração das definições de repositório APT para o novo formato deb822.",
-    "Adição do ambiente de trabalho Hyprland e suporte para atualização direta."
-   ],
-   "title_original": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque melhora a estabilidade, a segurança e a gestão de pacotes desta distribuição Linux muito usada em cibersegurança.",
-   "todo": "Execute o comando de atualização apropriado e verifique as configurações caso utilize um espelho personalizado."
-  },
-  {
-   "id": "7944793a66cb2bcc",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
-   "published": "2026-12-06T23:14:29+00:00",
-   "title": "Bangkok Dusit Medical Services emite comunicado após ciberataques a hospitais afiliados",
-   "summary": "A empresa Bangkok Dusit Medical Services confirmou que vários hospitais afiliados sofreram ciberataques nas últimas semanas. O comunicado surgiu na sequência de publicações online que tentavam vender dados pessoais alegadamente pertencentes a utentes. A organização reagiu publicamente a estas alegações divulgadas em diferentes plataformas digitais.",
-   "image": null,
-   "points": [
-    "A BDMS confirmou ciberataques recentes em hospitais afiliados.",
-    "Surgiram anúncios online a vender dados pessoais de utentes.",
-    "A empresa emitiu um comunicado oficial no início de dezembro de 2026."
-   ],
-   "title_original": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a exfiltração de dados em unidades de saúde pode ser usada por atacantes para extorsão ou venda ilícita.",
-   "todo": "Monitorize regularmente os sistemas de acesso a dados sensíveis de clientes e implemente controlos rigorosos de privacidade."
-  },
-  {
-   "id": "75e8a1084f27f3a6",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
-   "published": "2026-12-06T23:11:53+00:00",
-   "title": "Principal Financial Group atingido por ciberataque obriga a desligar sistemas",
-   "summary": "A gigante dos seguros Principal Financial Group sofreu uma violação de segurança que obrigou a desligar todos os sistemas informáticos. Esta paragem provocou perturbações significativas nos serviços prestados aos clientes ao longo de vários dias. O incidente afetou o acesso ao website e às plataformas online da empresa que serve milhões de clientes globalmente.",
-   "image": null,
-   "points": [
-    "A Principal Financial Group sofreu uma grave violação de segurança informástica.",
-    "A empresa desligou preventivamente todos os seus sistemas para conter o problema.",
-    "O ataque causou interrupções prolongadas no serviço ao cliente e no website oficial."
-   ],
-   "title_original": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o impacto severo que uma interrupção forçada de sistemas pode ter na prestação de serviços financeiros a milhões de pessoas.",
-   "todo": "Garanta a existência de planos de resposta a incidentes robustos e cópias de segurança isoladas para minimizar o tempo de inatividade."
   }
  ]
 }

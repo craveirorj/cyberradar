@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:24:07.735584+00:00",
+ "updated": "2026-12-11T10:43:45.597494+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,12 +9,12 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TugaTech",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -239,12 +239,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -309,14 +309,81 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 135,
-  "unenriched": 4,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 11,
+  "pending": 131,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "1bd9c724c274bb7c",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
+   "published": "2026-12-11T10:39:54+00:00",
+   "title": "Falhas por corrigir no orjson expõem aplicações Python a execução de código e falsificação de tokens",
+   "summary": "Investigadores da Trail of Bits e da OpenAI revelaram vulnerabilidades graves por corrigir na biblioteca Python orjson, com milhões de descargas diárias. As falhas, que afetam a serialização e a desserialização de dados, podem causar corrupção de memória, negação de serviço ou execução remota de código. O criador da biblioteca não disponibilizou correções oficiais ao longo de mais de quatro meses de avisos. O impacto estende-se a milhares de pacotes de software que dependem direta ou indiretamente da biblioteca.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4259694-0-31467500-1796985593-original.jpg?quality=50&strip=all",
+   "points": [
+    "Afeta a biblioteca Python orjson em versões desde julho de 2024 até 3.13.0.",
+    "Descobertas falhas de corrupção de memória e falsificação de tokens por investigadores da Trail of Bits e OpenAI.",
+    "Permite a atacantes provocar negação de serviço ou potencial execução remota de código.",
+    "Não existem correções oficiais disponíveis por parte do programador."
+   ],
+   "title_original": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A forte dependência do ecosistema Python em relação ao orjson deixa milhares de aplicações expostas a riscos críticos sem alternativa de correção imediata.",
+   "todo": "Evite recorrer ao downgrade como solução temporária e monitore a eventual disponibilização de um lançamento corrigido pelo fabricante."
+  },
+  {
+   "id": "f142342981459695",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+   "published": "2026-12-11T10:30:49+00:00",
+   "title": "Microsoft lança correção de emergência para nova vulnerabilidade explorada no IIS (CVE-2026-105519)",
+   "summary": "A Microsoft emitiu um alerta urgente para a exploração ativa de uma nova falha de segurança nos servidores Internet Information Services (IIS). A vulnerabilidade, identificada como CVE-2026-105519, consiste num erro de equivalência de caminhos com uma pontuação CVSS de 8.1. Um atacante não autenticado pode contornar as restrições de acesso enviando um pedido manipulado. Esta atualização surge logo após outro pacote de correções lançado para o mesmo serviço.",
+   "image": null,
+   "points": [
+    "Nova falha CVE-2026-105519 afeta servidores Microsoft IIS com exploração ativa.",
+    "Trata-se de um erro de equivalência de caminhos com pontuação CVSS de 8.1.",
+    "Permite a atacantes sem autenticação contornar restrições de acesso às aplicações.",
+    "A Microsoft disponibilizou uma atualização de emergência fora do ciclo habitual."
+   ],
+   "title_original": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração ativa por parte de atacantes exige a instalação imediata da correção para evitar a exposição de dados sensíveis.",
+   "todo": "Aplique a correção de segurança disponibilizada pela Microsoft nos servidores IIS afetados com a máxima urgência."
+  },
+  {
+   "id": "5b00c3dfc8327ab1",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/portugal-desmantelado-esquema-que-permitia-carregar-carros-eletricos-sem-pagar/",
+   "published": "2026-12-11T10:30:00+00:00",
+   "title": "Portugal: desmantelado esquema que permitia carregar carros elétricos sem pagar",
+   "summary": "A Polícia Judiciária desmantelou uma rede criminosa responsável por um esquema de carregamentos gratuitos e fraudulentos de veículos elétricos através de perfis falsos de cliente. A operação policial culminou numa detenção e na constituição de 12 arguidos. A atividade ilícita causou prejuízos financeiros diretos a várias empresas comercializadoras de energia dedicadas à mobilidade elétrica.",
+   "image": null,
+   "points": [
+    "Operação da Polícia Judiciária desmantelou rede de carregamentos elétricos fraudulentos.",
+    "Esquema utilizava a criação de perfis de cliente falsos para evitar pagamentos.",
+    "Resultou numa detenção e 12 arguidos constituídos.",
+    "Lesou empresas comercializadoras de energia para a mobilidade elétrica."
+   ],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": true,
+   "why": "Ilustra como fraudes direcionadas a serviços digitais e de utilidade podem causar danos financeiros significativos a empresas do setor energético.",
+   "todo": "As empresas devem reforçar os mecanismos de validação de identidade e auditoria no registo de novos perfis de utilizador."
+  },
   {
    "id": "aba20bd7f3d3aa35",
    "source": "The Register Security",
@@ -325,14 +392,20 @@
    "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
    "published": "2026-12-11T10:15:00+00:00",
    "title": "GAIA-X needs a product, a price and a support desk. Fast",
-   "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+   "summary": "A iniciativa europeia GAIA-X enfrenta forte pressão para simplificar o acesso aos seus espaços de dados e reduzir a dependência tecnológica face aos gigantes norte-americanos. Apesar de projetos de destaque como o Catena-X e o DECADE-X, a adoção por parte de pequenas e médias empresas tem sido lenta devido à complexidade da integração manual. Os responsáveis apontam que o apoio financeiro estatal não resolve o problema a longo prazo, sendo urgente automatizar o processo de adesão.",
    "image": "https://image.theregister.com/?imageId=5308746&width=800",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Iniciativa europeia GAIA-X promove a soberania digital e espaços de dados seguros.",
+    "Adoção por pequenas e médias empresas tem sido dificultada pela complexidade técnica e integração manual.",
+    "Projetos como Catena-X e DECADE-X contam com apoio de grandes marcas industriais.",
+    "Liderança reconhece a necessidade de simplificar e automatizar a adesão sem depender de subsídios."
+   ],
+   "title_original": "GAIA-X needs a product, a price and a support desk. Fast",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "GAIA-X is under pressure to productize data spaces so that smaller suppliers can exchange information as easily as their larger counterparts. It’s tech team has been told to deliver, and some funders are running out of patience. The European initiative was launched in 2019 by the French and German governments to promote digital sovereignty and reduce reliance on US big tech. It has had some successes, but progress has been glacial Catena-X, a decentralised data infrastructure letting carmakers, suppliers and service providers share data under a digitally sovereign European framework, is the flagship example. BMW, Mercedes-Benz and Renault are among the roughly 1,000 companies on board since the 2021 launch, a small fraction of the 250,000 suppliers in the ecosystem. Adoption only picked up after the German government invested €23 million to bring in more companies, mostly small and medium-sized ones. DECADE-X, an aerospace and defense ecosystem co-founded by Airbus, has 300 suppliers on its data space, against 10,000 firms in Airbus's supply chain. Outgoing CEO Ulrich Ahle admitted that larger organizations had driven adoption, and said subsidies can't be the long-term answer. \"For the future this should not be necessary anymore to provide financial support for organizations to join because it must become easier,\" he told The Register. GAIA-X spent years defining the architecture of sovereign digital ecosystems based on a federated cloud infrastructure, the technical foundation of data spaces. What it didn't do was make joining simple. Manual integration is still required. Ahle pointed to the “lighthouse projects”, but conceded the barrier for SMEs: “Is it nearly automated? Can I join a digital ecosystem? Can I join a data space as easily as joining the World Wide Web? "
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que a soberania digital europeia e a partilha segura de dados dependem da simplificação tecnológica para atrair pequenas empresas.",
+   "todo": "Adotar abordagens normalizadas e modulares na integração de ecossistemas de dados empresariais."
   },
   {
    "id": "290638ca8dee859f",
@@ -342,14 +415,20 @@
    "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
    "published": "2026-12-11T10:00:07+00:00",
    "title": "How we use ML tools to detect lateral movement",
-   "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
+   "summary": "O movimento lateral constitui uma tática em que os atacantes utilizam credenciais comprometidas para navegar entre sistemas na mesma rede, tirando partido de ferramentas legítimas como RDP, SMB, WinRM ou WMI. Como as regras de correlação tradicionais geram demasiados falsos alertas devido à diversidade de ambientes administrativos, uma equipa de analistas desenvolveu um modelo baseado em machine learning. A solução foca-se na deteção de anomalias em eventos de início de sessão, monitorizando endereços IP e hosts inéditos para cada utilizador.",
    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/10123440/lateral-movement-with-ml-featured-image.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Movimento lateral utiliza ferramentas legítimas de administração para navegar na rede com credenciais roubadas.",
+    "Regras de correlação tradicionais geram excesso de alertas em ambientes variados.",
+    "Abordagem baseada em machine learning deteta anomalias em eventos de início de sessão.",
+    "Monitorização foca-se em novos endereços IP e novos hosts acedidos por cada utilizador."
+   ],
+   "title_original": "How we use ML tools to detect lateral movement",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Introduction Lateral movement is a MITRE ATT&CK tactic ( TA0008 ) where attackers move between compromised systems within the same network. At this stage, the attackers already have a valid compromised account, which they use to access other, potentially more interesting hosts in the victim’s infrastructure. To stay hidden, attackers may rely on legitimate tools for lateral movement, such as RDP, SMB, WinRM, or WMI. Administrators, service accounts, and regular users all use these same tools, so telling a malicious logon apart from a legitimate one is a difficult detection problem. That is why we decided to develop our own ML-based approach to detecting lateral movement. Our SOC and Data Science teams ran this experiment together, working side by side at every stage of the research. In this post, we share our experience building the ML model, what worked and what did not, and the final solution we arrived at and integrated into our analysts’ workflows. First steps: naive algorithm An MDR service covers many different infrastructures, each with its own approaches to IT administration. This makes it hard to create correlation rules for detecting lateral movement. What makes this tactic distinctive is a large number of logon events across many hosts, over either a long or a short period of time. In this situation, simple, non-tailored correlation rules would generate a huge number of alerts, so we decided to develop an approach that looks for anomalies in logon events. We started with two ML hypotheses: New IP addresses: out of all the IP addresses a user logs on from, we track new ones that the user has not logged on from before. New hosts: out of all the hosts a user logs on to, we track new ones that the user has not logged on to before. We searched Windows events with "
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a distinguir atividades legítimas de administração de comportamentos maliciosos ocultos em ferramentas comuns.",
+   "todo": "Implemente monitorização comportamental de acessos e análise de anomalias nos registos de autenticação da rede."
   },
   {
    "id": "5f2c1dce16535928",
@@ -359,14 +438,20 @@
    "link": "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
    "published": "2026-12-11T09:59:24+00:00",
    "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
-   "summary": "The NSA’s December 2, 2026 Cybersecurity Advisory, “Immediate Actions to Push Toward Post-Quantum,” has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on systems that protect data requiring long-term confidentiality, support mission-critical functions, ar",
+   "summary": "Uma diretoria de cibersegurança da NSA instou os operadores de sistemas críticos a acelerar a transição para a criptografia pós-quântica e a identificar dependências criptográficas vulneráveis. As orientações destacam a necessidade de inventariar sistemas com requisitos de confidencialidade a longo prazo e infraestruturas de difícil atualização. Ferramentas como o Rapid7 Vulnerability Management ajudam as organizações a recolher dados criptográficos através de análises de rede para mapear o uso de algoritmos vulneráveis.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Conselho da NSA exige ação imediata rumo à criptografia pós-quântica em sistemas críticos.",
+    "Foco em proteger dados de longa confidencialidade e infraestruturas de difícil alteração.",
+    "NIST propõe coexistência temporária de algoritmos atuais e pós-quânticos.",
+    "Ferramentas de gestão de vulnerabilidades permitem inventariar o uso criptográfico atual."
+   ],
+   "title_original": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "The NSA’s December 2, 2026 Cybersecurity Advisory, “Immediate Actions to Push Toward Post-Quantum,” has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on systems that protect data requiring long-term confidentiality, support mission-critical functions, are internet-facing, or are widely depended on across the environment. It also highlights quantum-resistant firmware signatures and hardware roots of trust, where cryptographic choices may be difficult or impossible to change after acquisition. For many security teams, the first leadership conversation will be practical: where are we still relying on cryptography that will need to transition, which systems should be assessed first, and can we show that migration planning is based on evidence from the environment rather than assumption? NIST IR 8547 sets out a broader transition path in which current and post-quantum algorithms will coexist for some time, reinforcing the need to begin inventory and readiness assessment before migration deadlines arrive. Rapid7 Vulnerability Management already gives teams a practical starting point for that work by collecting cryptographic data from the network scans and assessments many practitioners are already running. That information can help teams understand where PQC support exists today, where quantum-vulnerable key exchange or public-key cryptography remains, and where further migration planning is needed. Build a cryptographic inventory from "
+   "translated": true,
+   "enriched": true,
+   "why": "Permite antecipar a obsolescência criptográfica face ao futuro surgimento de computadores quânticos capazes de quebrar cifras atuais.",
+   "todo": "Inicie o inventário de ativos e dependências criptográficas na organização para planear a futura migração para algoritmos pós-quânticos."
   },
   {
    "id": "593f531963769155",
@@ -465,14 +550,20 @@
    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
    "published": "2026-12-11T09:19:37+00:00",
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+   "summary": "Investigadores da Google Threat Intelligence Group e da Mandiant descobriram que uma falha de segurança no Microsoft SharePoint Server foi explorada ativamente como zero-day por um grupo de cibespionagem ligado à China, denominado Plume Castle, dois meses antes de a Microsoft lançar a respetiva correção. O incidente reflete a sofisticação das campanhas de intrusão prolongadas contra alvos empresariais e governamentais.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5uFmVTHzM05TEsInu6bUllNof1v3bgxmZAjGxxDZYgdEhjUlMQTzEaZIwqfCj7n_P26fEdBmd6c2jP2gRCKpRVjH2IS4ARH39wjYiP3Az1Pbqh2CofY4b5Tk1Ge_0Wv0hA_1-43Ebtw2MNMkgOSh8zGagp6xxJD7smM3pUzQqrpV4eIpb9wJthnHttJur/s1600/share-citrix.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Vulnerabilidade no Microsoft SharePoint Server explorada como zero-day antes de ser corrigida.",
+    "Atividade atribuída ao grupo de cibespionagem Plume Castle (ex-UNC6851).",
+    "Investigação conduzida pela Google Threat Intelligence Group e Mandiant.",
+    "Campanha envolveu intrusões prolongadas ao longo de vários meses."
+   ],
+   "title_original": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting"
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o risco crítico de vulnerabilidades zero-day exploradas por grupos avançados antes de existirem correções disponíveis.",
+   "todo": "Mantenha sistemas críticos isolados da internet sempre que possível e reforce a monitorização de comportamentos anómalos em servidores web."
   },
   {
    "id": "1e0f6f027e3537a6",
@@ -1128,6 +1219,52 @@
    "enriched": true,
    "why": "Importa porque se trata de uma falha zero-day crítica a ser explorada ativamente, exigindo intervenção imediata para evitar intrusões.",
    "todo": "Instale as atualizações extraordinárias disponibilizadas pela Microsoft e verifique se os seus servidores utilizam as configurações afetadas."
+  },
+  {
+   "id": "0718d495e28e7f90",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/compliance/2027-transforma-consolidacao-regulatoria-num-teste-a-ciberseguranca",
+   "published": "2026-12-11T00:00:00+00:00",
+   "title": "2027 transforma consolidação regulatória num teste à cibersegurança",
+   "summary": "O ano de 2027 trará novos desafios regulamentares às organizações, combinando a aplicação do Regime Jurídico da Cibersegurança, as exigências do Cyber Resilience Act e os riscos associados à inteligência artificial. As empresas deixarão de poder limitar-se ao cumprimento teórico de normas, sendo obrigadas a demonstrar provas concretas da eficácia das suas defesas. Este cenário exige uma adaptação profunda dos processos de segurança e governação.",
+   "image": null,
+   "points": [
+    "Novas exigências incluem o Regime Jurídico da Cibersegurança e o Cyber Resilience Act.",
+    "Riscos da inteligência artificial aumentam a complexidade regulatória em 2027.",
+    "Exigência de provas concretas de eficácia de segurança em vez de mero cumprimento formal.",
+    "Desafio transversal para a conformidade e resiliência das empresas."
+   ],
+   "title_original": null,
+   "category": "Regulação",
+   "translated": false,
+   "enriched": true,
+   "why": "Aproxima o cumprimento legal da capacidade operacional real, punindo a falta de provas de eficácia de segurança.",
+   "todo": "Antecipe a conformidade com as novas diretivas regulatórias através de auditorias regulares e testes práticos de resiliência."
+  },
+  {
+   "id": "244e2717f879f56d",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/slabs/admiravel-mundo-novo-seguranca-desde-a-concecao-a-escala-da-inteligencia-artificial",
+   "published": "2026-12-11T00:00:00+00:00",
+   "title": "Admirável Mundo Novo: segurança desde a conceção, à escala da inteligência artificial",
+   "summary": "A adoção generalizada de ferramentas de inteligência artificial nas organizações acelera a produção de código e a tomada de decisões, mas introduz riscos operacionais e de segurança significativos. Tal como na obra de Aldous Huxley, o conforto proporcionado pela automatização pode encobrir vulnerabilidades graves geradas por sistemas que operam sem supervisão adequada. As empresas devem ponderar o equilíbrio entre a velocidade de execução e a segurança desde a conceção.",
+   "image": null,
+   "points": [
+    "Adoção de IA acelera processos e geração de código nas organizações.",
+    "O conforto da automatização pode mascarar riscos e falhas de segurança ocultas.",
+    "Sistemas autónomos operam frequentemente sem validação ou supervisão humana rigorosa.",
+    "Necessidade de aplicar o princípio de segurança desde a conceção face à IA."
+   ],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": true,
+   "why": "Alerta para o perigo de delegar decisões críticas e código em sistemas de IA sem salvaguardas de segurança adequadas.",
+   "todo": "Garanta validação humana e controlos de segurança rigorosos em todo o código e processos gerados por inteligência artificial."
   },
   {
    "id": "c860c2569709d306",
@@ -4932,6 +5069,52 @@
    "enriched": true,
    "why": "Importa porque reflete a necessidade urgente de resiliência e independência tecnológica para empresas e governos na Europa.",
    "todo": "Promova a capacitação interna em tecnologias seguras e reduza a dependência de fornecedores externos não verificados."
+  },
+  {
+   "id": "2f069b6fee843825",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/analysis/ia-amplia-desfasamento-entre-detecao-e-correcao-de-vulnerabilidades",
+   "published": "2026-12-10T00:00:00+00:00",
+   "title": "IA amplia desfasamento entre deteção e correção de vulnerabilidades",
+   "summary": "Um relatório da Capgemini revela que a utilização de inteligência artificial está a acelerar a descoberta de vulnerabilidades a um ritmo superior à capacidade de resposta de quase três em cada quatro organizações. Esta discrepância alarga perigosamente o intervalo temporal entre a identificação das falhas e a implementação das respetivas correções. Como resultado, as empresas encontram-se mais expostas a ataques informáticos, exigindo uma reformulação urgente das estratégias de ciberdefesa.",
+   "image": null,
+   "points": [
+    "Inteligência artificial acelera a descoberta de vulnerabilidades a um ritmo inédito.",
+    "Quase três em cada quatro organizações não conseguem acompanhar a velocidade de correção.",
+    "Alargamento do intervalo temporal entre deteção e remediação aumenta o risco.",
+    "Capgemini aponta para a necessidade de repensar as estratégias de ciberdefesa."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Demonstra que a automação na descoberta de falhas beneficia os atacantes se as defesas internas continuarem lentas na correção.",
+   "todo": "Automatize os processos de gestão de patches e priorize a correção rápida de vulnerabilidades críticas detetadas."
+  },
+  {
+   "id": "7809bc302f2a8d58",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/nova-vulnerabilidade-zero-day-em-gateways-de-email-sob-exploracao",
+   "published": "2026-12-10T00:00:00+00:00",
+   "title": "Nova vulnerabilidade zero-day em gateways de email sob exploração",
+   "summary": "Foi identificada uma vulnerabilidade zero-day em gateways de email baseados em AsyncOS, permitindo a execução de comandos com privilégios de root sem necessidade de autenticação. A gravidade da falha levou a CISA a incluí-la imediatamente no seu catálogo de vulnerabilidades ativamente exploradas. Os sistemas afetados encontram-se sob ataque direto por parte de agentes maliciosos.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade zero-day afeta gateways de email com AsyncOS.",
+    "Permite execução de comandos com privilégios de root sem autenticação.",
+    "Já foi integrada no catálogo de falhas ativamente exploradas da CISA.",
+    "Exige atenção imediata por parte dos administradores de sistemas afetados."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Representa um vetor de ataque crítico em perímetros de rede empresariais altamente sensíveis, como o fluxo de correio eletrónico.",
+   "todo": "Aplique urgentemente as atualizações de segurança ou mitigações recomendadas pelo fabricante para os gateways AsyncOS."
   },
   {
    "id": "ba87271cef277d6e",
@@ -15744,28 +15927,6 @@
    "enriched": true,
    "why": "Importa porque evidencia os riscos contínuos de extorsão e roubo de dados financeiros a que as empresas do setor fintech estão expostas.",
    "todo": "Assegure cópias de segurança seguras e isoladas e estabeleça um plano de resposta a incidentes para casos de extorsão e exfiltração de dados."
-  },
-  {
-   "id": "c66fd9d518bae844",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/204767/security/security-affairs-newsletter-round-607-by-pierluigi-paganini-international-edition.html",
-   "published": "2026-12-06T10:31:55+00:00",
-   "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini – INTERNATIONAL EDITION",
-   "summary": "Foi publicada a nova edição da newsletter semanal Security Affairs, compilada por Pierluigi Paganini. Esta publicação compila vários destaques do setor de cibersegurança a nivel global. A edição abrange incidentes recentes, alertas de agências governamentais e novas campanhas de malware. O impacto destas ocorrências afeta a estabilidade de sistemas corporativos e governamentais.",
-   "image": null,
-   "points": [
-    "Agregador semanal com as principais notícias de cibersegurança a nível internacional.",
-    "Inclusão de alertas da CISA sobre vulnerabilidades ativamente exploradas.",
-    "Destaque para campanhas de malware, incidentes de dados e falhas em plataformas."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Permite acompanhar de forma rápida as principais ameaças e vulnerabilidades críticas reportadas globalmente durante a semana.",
-   "todo": "Subscrever fontes de informação fidedignas sobre cibersegurança e monitorizar regularmente alertas de agências oficiais."
   }
  ]
 }

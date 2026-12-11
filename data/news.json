@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T07:43:46.613246+00:00",
+ "updated": "2026-12-11T08:05:17.659210+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -309,7 +309,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 3,
   "pending": 129,
   "unenriched": 0,
   "errors": []
@@ -339,6 +339,52 @@
    "todo": "Adote políticas de rotação frequente de credenciais e chaves de API nos seus sistemas."
   },
   {
+   "id": "b8d2019336fb97bc",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "published": "2026-12-11T07:19:57+00:00",
+   "title": "iPhone do líder da oposição tailandesa hackeado com spyware capaz de sobreviver a reinícios e atualizações do iOS",
+   "summary": "O iPhone de Natthaphong Ruengpanyawut, líder da oposição na Tailândia, foi alvo de pelo menos cinco ataques com spyware desenvolvido pela Paragon entre fevereiro e junho. A investigação foi divulgada num relatório publicado pelo Citizen Lab, da Universidade de Toronto. Algumas capacidades do software malicioso, como o roubo de mensagens, conseguiam persistir mesmo após reinícios do equipamento e atualizações do sistema operativo iOS. O laboratório não conseguiu atribuir a autoria dos ataques a nenhum cliente específico da empresa criadora do spyware.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg",
+   "points": [
+    "O iPhone de Natthaphong Ruengpanyawut foi infetado cinco vezes entre fevereiro e junho.",
+    "O ataque utilizou spyware desenvolvido pela empresa Paragon.",
+    "Algumas funções maliciosas sobreviviam a reinícios do telefone e a atualizações do iOS.",
+    "O Citizen Lab não identificou qual o cliente responsável por utilizar o spyware."
+   ],
+   "title_original": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ferramentas de espionagem sofisticadas podem comprometer dispositivos móveis de figuras públicas e persistir após atualizações de segurança.",
+   "todo": "Mantenha o sistema operativo e as aplicações atualizados, e utilize modos de segurança avançados nos dispositivos caso seja um alvo de elevado risco."
+  },
+  {
+   "id": "a51ebae2e51f3e13",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "published": "2026-12-11T07:06:30+00:00",
+   "title": "Citrix corrige seis vulnerabilidades críticas no NetScaler que permitem execução remota de código e bypass de autenticação",
+   "summary": "A Citrix lançou atualizações de segurança para corrigir várias falhas graves que afetam os produtos NetScaler ADC, NetScaler Gateway e NetScaler Console geridos pelos clientes. Estas vulnerabilidades podiam permitir a execução remota de código e a circumvalação de mecanismos de autenticação nos sistemas afetados. Para detetar preventivamente estes problemas, a empresa integrou análises de código assistidas por inteligência artificial no seu ciclo de desenvolvimento. Os administradores de sistemas devem aplicar os patches disponibilizados com a máxima brevidade.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+   "points": [
+    "A Citrix corrigiu seis falhas críticas em produtos NetScaler.",
+    "As vulnerabilidades podiam resultar em execução remota de código e bypass de autenticação.",
+    "Os problemas afetam NetScaler ADC, NetScaler Gateway e NetScaler Console geridos por clientes.",
+    "A empresa utilizou análise de código com inteligência artificial para detetar potenciais falhas."
+   ],
+   "title_original": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam infraestruturas de rede críticas através de falhas não corrigidas em equipamentos de acesso e gestão.",
+   "todo": "Atualize de imediato os produtos NetScaler afetados com as correções de segurança disponibilizadas pelo fabricante."
+  },
+  {
    "id": "f905860283a33988",
    "source": "BleepingComputer",
    "region": "US",
@@ -359,6 +405,29 @@
    "enriched": true,
    "why": "Mostra que mesmo as organizações militares mais protegidas do mundo podem ser vulneráveis a ataques cibernéticos sofisticados.",
    "todo": "Reforçar a monitorização de acessos privilegiados e implementar uma estratégia rigorosa de defesa em profundidade."
+  },
+  {
+   "id": "7a2c7fe020c7b7e6",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "published": "2026-12-11T06:35:13+00:00",
+   "title": "Hackers usam extensão maliciosa do Chrome para intercetar transferências bancárias e ocultar fraude",
+   "summary": "Piratas informáticos estão a utilizar uma extensão maliciosa para o navegador Google Chrome destinada a assumir o controlo de sessões de banca online. De acordo com a empresa de prevenção de fraudes Cleafy, o kit de ferramentas, batizado de WalletLink, opera em computadores Windows infetados. O malware altera de forma silenciosa o destinatário e, por vezes, o montante das transferências efetuadas pelas próprias vítimas. O objetivo principal é desviar fundos durante as operações bancárias sem levantar suspeitas imediatas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg",
+   "points": [
+    "Atacantes utilizam uma extensão maliciosa do Chrome chamada WalletLink.",
+    "O malware afeta computadores Windows e sessões de banca online.",
+    "A ferramenta altera o destinatário e o montante das transferências feitas pelas vítimas.",
+    "A atividade foi descoberta e divulgada pela empresa de prevenção de fraudes Cleafy."
+   ],
+   "title_original": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como ameaças baseadas no browser conseguem manipular transações financeiras diretamente a partir do computador da vítima.",
+   "todo": "Reveja e remova extensões desconhecidas ou desnecessárias do navegador web e confirme sempre os dados do destinatário antes de concluir transferências."
   },
   {
    "id": "d696d2782519af8f",

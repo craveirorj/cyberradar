@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T23:43:31.634271+00:00",
+ "updated": "2026-12-11T00:05:19.003029+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "520 Server Error:  for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "BleepingComputer",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -308,13 +308,59 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 124,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "c860c2569709d306",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155",
+   "published": "2026-12-10T23:24:31+00:00",
+   "title": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+   "summary": "Foi detetada uma falha de segurança no servidor web Microsoft IIS que pode ser explorada por atacantes remotos sem autenticação. Esta vulnerabilidade permite contornar restrições de acesso e executar código arbitrário no servidor afetado, dependendo da configuração da aplicação. O impacto varia conforme os privilégios da conta associada, podendo ir desde a modificação e eliminação de dados até à criação de novas contas com plenos poderes ou instalação de programas. Contas com privilégios limitados mitigam parcialmente o risco de um impacto total no sistema.",
+   "image": null,
+   "points": [
+    "Falha detetada no servidor web Microsoft IIS afeta a segurança de sistemas Windows.",
+    "Atacantes remotos não autenticados conseguem contornar restrições de acesso às aplicações.",
+    "A exploração bem-sucedida permite executar código e comprometer dados ou criar contas.",
+    "Contas com menos privilégios reduzem o potencial impacto destrutivo da vulnerabilidade."
+   ],
+   "title_original": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a atacantes assumirem o controlo remoto de servidores web vulneráveis.",
+   "todo": "Aplique imediatamente as atualizações de segurança disponibilizadas pela Microsoft e reveja os privilégios das contas de utilizador."
+  },
+  {
+   "id": "12ee709158c03ded",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154",
+   "published": "2026-12-10T23:22:00+00:00",
+   "title": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+   "summary": "",
+   "image": null,
+   "points": [
+    "Várias falhas detetadas em produtos Citrix NetScaler afetam dispositivos de rede e acesso remoto.",
+    "A vulnerabilidade mais grave possibilita a execução remota de código por atacantes.",
+    "A exploração também pode provocar um estado de negação de serviço e falhas nos sistemas.",
+    "Ambientes com implementações híbridas Secure Private Access encontram-se igualmente vulneráveis."
+   ],
+   "title_original": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque compromete a estabilidade e a segurança de plataformas críticas de acesso remoto e gestão de redes.",
+   "todo": "Instale as correções de segurança oficiais fornecidas pela Citrix para os produtos afetados e monitorize o tráfego de rede."
+  },
   {
    "id": "f0e9c2128744a038",
    "source": "CERT-EU",
@@ -14974,28 +15020,6 @@
    "enriched": true,
    "why": "Importa porque demonstra como a infraestrutura digital do Estado e os dados sensíveis dos cidadãos podem ser vulneráveis a intrusões prolongadas.",
    "todo": "As organizações devem implementar monitorização contínua para detetar acessos não autorizados antes que estes causem interrupções nos serviços."
-  },
-  {
-   "id": "b8518add25a39af6",
-   "source": "IT Security",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://www.itsecurity.pt/news/analysis/seguranca-iot-66-dos-profissionais-apontam-falhas-na-avaliacao-de-riscos-e-responsabilidades",
-   "published": "2026-12-06T00:00:00+00:00",
-   "title": "Segurança IoT: 66% dos profissionais apontam falhas na avaliação de riscos e responsabilidades",
-   "summary": "Um estudo recente revelou que uma larga maioria dos profissionais de tecnologia admite que as respetivas empresas ainda não analisaram por completo as cadeias de fornecimento IoT nem definiram claramente as responsabilidades de segurança. Embora existam investimentos financeiros na área da proteção, continuam a existir falhas significativas na visibilidade dos dispositivos ligados à rede e na preparação para cumprir novas exigências legais. Esta situação deixa as organizações mais vulneráveis a potenciais incidentes de cibersegurança e a coimas regulamentares.",
-   "image": null,
-   "points": [
-    "Mais de 66% das organizações falham na avaliação de riscos da cadeia IoT.",
-    "Faltam visibilidade sobre dispositivos ligados e clareza nas responsabilidades.",
-    "Investimentos em proteção coexistem com lacunas na conformidade regulamentar."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a falta de controlo sobre os dispositivos IoT deixa a porta aberta a brechas de segurança e falhas regulamentares.",
-   "todo": "Faça um inventário completo de todos os dispositivos IoT ligados à rede e defina claramente quem é o responsável pela sua segurança."
   }
  ]
 }

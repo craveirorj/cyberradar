@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:04:01.527960+00:00",
+ "updated": "2026-12-11T10:24:07.735584+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Tenable",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -309,12 +309,65 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 131,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 135,
+  "unenriched": 4,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "aba20bd7f3d3aa35",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+   "published": "2026-12-11T10:15:00+00:00",
+   "title": "GAIA-X needs a product, a price and a support desk. Fast",
+   "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+   "image": "https://image.theregister.com/?imageId=5308746&width=800",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "GAIA-X is under pressure to productize data spaces so that smaller suppliers can exchange information as easily as their larger counterparts. It’s tech team has been told to deliver, and some funders are running out of patience. The European initiative was launched in 2019 by the French and German governments to promote digital sovereignty and reduce reliance on US big tech. It has had some successes, but progress has been glacial Catena-X, a decentralised data infrastructure letting carmakers, suppliers and service providers share data under a digitally sovereign European framework, is the flagship example. BMW, Mercedes-Benz and Renault are among the roughly 1,000 companies on board since the 2021 launch, a small fraction of the 250,000 suppliers in the ecosystem. Adoption only picked up after the German government invested €23 million to bring in more companies, mostly small and medium-sized ones. DECADE-X, an aerospace and defense ecosystem co-founded by Airbus, has 300 suppliers on its data space, against 10,000 firms in Airbus's supply chain. Outgoing CEO Ulrich Ahle admitted that larger organizations had driven adoption, and said subsidies can't be the long-term answer. \"For the future this should not be necessary anymore to provide financial support for organizations to join because it must become easier,\" he told The Register. GAIA-X spent years defining the architecture of sovereign digital ecosystems based on a federated cloud infrastructure, the technical foundation of data spaces. What it didn't do was make joining simple. Manual integration is still required. Ahle pointed to the “lighthouse projects”, but conceded the barrier for SMEs: “Is it nearly automated? Can I join a digital ecosystem? Can I join a data space as easily as joining the World Wide Web? "
+  },
+  {
+   "id": "290638ca8dee859f",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
+   "published": "2026-12-11T10:00:07+00:00",
+   "title": "How we use ML tools to detect lateral movement",
+   "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/10123440/lateral-movement-with-ml-featured-image.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Introduction Lateral movement is a MITRE ATT&CK tactic ( TA0008 ) where attackers move between compromised systems within the same network. At this stage, the attackers already have a valid compromised account, which they use to access other, potentially more interesting hosts in the victim’s infrastructure. To stay hidden, attackers may rely on legitimate tools for lateral movement, such as RDP, SMB, WinRM, or WMI. Administrators, service accounts, and regular users all use these same tools, so telling a malicious logon apart from a legitimate one is a difficult detection problem. That is why we decided to develop our own ML-based approach to detecting lateral movement. Our SOC and Data Science teams ran this experiment together, working side by side at every stage of the research. In this post, we share our experience building the ML model, what worked and what did not, and the final solution we arrived at and integrated into our analysts’ workflows. First steps: naive algorithm An MDR service covers many different infrastructures, each with its own approaches to IT administration. This makes it hard to create correlation rules for detecting lateral movement. What makes this tactic distinctive is a large number of logon events across many hosts, over either a long or a short period of time. In this situation, simple, non-tailored correlation rules would generate a huge number of alerts, so we decided to develop an approach that looks for anomalies in logon events. We started with two ML hypotheses: New IP addresses: out of all the IP addresses a user logs on from, we track new ones that the user has not logged on from before. New hosts: out of all the hosts a user logs on to, we track new ones that the user has not logged on to before. We searched Windows events with "
+  },
+  {
+   "id": "5f2c1dce16535928",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+   "published": "2026-12-11T09:59:24+00:00",
+   "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+   "summary": "The NSA’s December 2, 2026 Cybersecurity Advisory, “Immediate Actions to Push Toward Post-Quantum,” has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on systems that protect data requiring long-term confidentiality, support mission-critical functions, ar",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "The NSA’s December 2, 2026 Cybersecurity Advisory, “Immediate Actions to Push Toward Post-Quantum,” has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on systems that protect data requiring long-term confidentiality, support mission-critical functions, are internet-facing, or are widely depended on across the environment. It also highlights quantum-resistant firmware signatures and hardware roots of trust, where cryptographic choices may be difficult or impossible to change after acquisition. For many security teams, the first leadership conversation will be practical: where are we still relying on cryptography that will need to transition, which systems should be assessed first, and can we show that migration planning is based on evidence from the environment rather than assumption? NIST IR 8547 sets out a broader transition path in which current and post-quantum algorithms will coexist for some time, reinforcing the need to begin inventory and readiness assessment before migration deadlines arrive. Rapid7 Vulnerability Management already gives teams a practical starting point for that work by collecting cryptographic data from the network scans and assessments many practitioners are already running. That information can help teams understand where PQC support exists today, where quantum-vulnerable key exchange or public-key cryptography remains, and where further migration planning is needed. Build a cryptographic inventory from "
+  },
   {
    "id": "593f531963769155",
    "source": "SAPO Tek",
@@ -403,6 +456,23 @@
    "enriched": true,
    "why": "Importa porque ajuda as organizações a evitar erros administrativos e alterações não autorizadas em configurações críticas de segurança.",
    "todo": "Explore a funcionalidade de políticas de recursos no Microsoft Entra para definir regras que protejam as suas configurações críticas."
+  },
+  {
+   "id": "1108d4cb65c7c097",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "published": "2026-12-11T09:19:37+00:00",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5uFmVTHzM05TEsInu6bUllNof1v3bgxmZAjGxxDZYgdEhjUlMQTzEaZIwqfCj7n_P26fEdBmd6c2jP2gRCKpRVjH2IS4ARH39wjYiP3Az1Pbqh2CofY4b5Tk1Ge_0Wv0hA_1-43Ebtw2MNMkgOSh8zGagp6xxJD7smM3pUzQqrpV4eIpb9wJthnHttJur/s1600/share-citrix.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting"
   },
   {
    "id": "1e0f6f027e3537a6",

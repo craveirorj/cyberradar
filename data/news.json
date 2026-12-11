@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:23:38.236007+00:00",
+ "updated": "2026-12-11T17:44:14.068100+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -154,7 +154,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft MSRC",
@@ -199,7 +199,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -309,12 +309,31 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 144,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 149,
+  "unenriched": 6,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "8102d41cb9dfc3df",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published": "2026-12-11T17:30:58+00:00",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]"
+  },
   {
    "id": "3dc86ab79ec490e7",
    "source": "BleepingComputer",
@@ -337,6 +356,57 @@
    "enriched": true,
    "why": "Mostra a eficácia da cooperação policial internacional na desativação de infraestruturas críticas de grupos de ransomware.",
    "todo": "Mantenha cópias de segurança atualizadas e offline para mitigar o impacto de potenciais ataques de ransomware."
+  },
+  {
+   "id": "374d4439d3e6d69c",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "published": "2026-12-11T17:00:00+00:00",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Fig1-Overview-layers-1-1024x447.webp",
+   "points": [],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": false,
+   "raw": "In this article ShadowWraith backdoor FrostyStash Obfuscation through FrostyMorph Who is Secret Blizzard? Mitigation and protection guidance Microsoft Defender detections Indicators of compromise To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. We have previously published a breakdown of Secret Blizzard’s .NET malware family Kazuar , a highly modular peer-to-peer (P2P) botnet ecosystem designed to enable persistent, covert access to target environments. In this blog, we provide an in-depth analysis of another set of the threat actor’s .NET malware tooling, including the backdoor ShadowWraith, the multi-component framework FrostyStash (also known as STOCKSTAY), and a custom obfuscator we dubbed FrostyMorph (also known as K1MORPHER). ShadowWraith is used by Storm-2453, who Microsoft assesses with moderate confidence is a sub-cluster of Secret Blizzard that mainly focuses on networks in Asia and the Middle East. FrostyStash, meanwhile, is used by Secret Blizzard’s Kazuar sub-cluster, which primarily targets networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine, where a significant portion of Secret Blizzard’s current operations are concentrated. By providing this analysis, Microsoft Threat Intelligence aims to help defenders and researchers understand the relationships between these tools, recognize their behavior, and investigate related activity. We also provide protection guidance to mitigate the impact of t"
+  },
+  {
+   "id": "bd71898138a475cc",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+   "published": "2026-12-11T16:45:00+00:00",
+   "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+   "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt28382b8f7dcf06f7/6b1c206cf314397af8840620/elastic-defend.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "raw": "Elastic Defend now runs Linux ransomware protection on your servers, so an Executable and Linkable Format (ELF) encryptor that nobody has seen before gets blocked on what it does, rather than on what it matches. Threat actors ship a Linux build alongside the Windows one now, and these encryptors kill the running virtual machines (VMs). Then they encrypt datastore and VM files with multithreaded, partial-file encryption. Your hypervisors, databases, file shares, and build servers now sit under the same ransomware policy as your Windows and macOS machines. Elastic Defend also scans process memory against custom YARA signatures that your analysts write, which means an implant that your incident response (IR) team pulls out of one incident can be running as a detection everywhere by the end of the day. Both capabilities are generally available (GA) in Elastic Security 9.6. Why does Linux ransomware protection matter? Most environments run on more than one type of OS. While employee desktops commonly run on Windows, design teams prefer macOS and developers use Linux to host databases and web servers. So, why can Linux be more vulnerable? Threat actors increasingly ship Linux variants of their encryptors alongside the Windows build. These are typically small, fast ELF binaries that stop VMs and then encrypt datastore and VM files with multithreaded, partial-file encryption, aiming to finish before anyone can react. In its November 2026 threats, etc quarterly report , Elastic Security Threat Command found the Axios supply chain compromise that delivered a cross-platform remote access trojan (RAT) and intrusions run through AI assistants on both Windows and macOS. It also found the Copy Fail kernel exploit, which gives root on Ubuntu, Amazon Linux, Red Hat Enterprise Linux (RHE"
+  },
+  {
+   "id": "ebb69547bdd2af6d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11T16:41:37+00:00",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve"
   },
   {
    "id": "d2ceeede0576e6be",
@@ -472,6 +542,23 @@
    "enriched": true,
    "why": "Importa porque a exposição de dados sensíveis de funcionários federais e juízes compromete gravemente a segurança nacional e expõe indivíduos a potenciais coações.",
    "todo": "As organizações devem reforçar a segurança e a monitorização dos portais públicos de recrutamento e dos sistemas de gestão de recursos humanos."
+  },
+  {
+   "id": "7544e8615dbb869e",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/microsoft-vulnerability-besieged-system-IIS/877080/",
+   "published": "2026-12-11T15:31:58+00:00",
+   "title": "Microsoft discloses another vulnerability in widely used besieged system",
+   "summary": "Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address.",
+   "image": "https://imgproxy.divecdn.com/nVrw5rdF9p8cPaeSAY4NsHBBdWAS4A5HVCLPASAcT4U/g:nowe:0:305/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU5ODY3MDU1XzZwa3RQM0UuanBn.webp",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address."
   },
   {
    "id": "4a02f970000f6943",
@@ -5151,6 +5238,23 @@
    "enriched": true,
    "why": "Identifica falhas que estão ativamente a ser usadas por cibercriminosos para atacar sistemas reais.",
    "todo": "Consulte o catálogo KEV da CISA e priorize a correção imediata de vulnerabilidades conhecidas no seu parque tecnológico."
+  },
+  {
+   "id": "a248d9f05fd70f8f",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "published": "2026-12-10T12:00:00+00:00",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 ",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. CVE-2026-105519 is an improper resolution of path equivalence in IIS that can allow for unauthenticated threat actors to bypass certain application restrictions, allowing for remote code execution. Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services. The vulnerability, CVE-2026-142748, is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. The vulnerability, CVE-2026-105519, is present in multiple versions of Windows Server, Windows 11, and Windows 10. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability and Microsoft Internet Information Services Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its KEV Catalog on Dec. 9, 2026, and CVE-2026-105519 on Dec. 10, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework and Dec. 10, 2026 Windows and Windows Server security updates"
   },
   {
    "id": "e0cca2ceab829ba0",
@@ -16892,51 +16996,6 @@
    "enriched": true,
    "why": "Importa porque o malware rouba mensagens do Gmail em tempo real sem precisar de senhas.",
    "todo": "Evite instalar extensões de fontes desconhecidas no navegador e termine sessões ativas regularmente."
-  },
-  {
-   "id": "5b34c57d6be26f28",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
-   "published": "2026-12-06T17:40:09+00:00",
-   "title": "Violações de dados no Hong Kong Baptist Hospital sob investigação",
-   "summary": "O Departamento de Saúde de Hong Kong está a investigar um incidente de segurança cibernética comunicado pelo Hong Kong Baptist Hospital. A falha ocorreu no website da instituição e resultou no acesso não autorizado a dados pessoais. O governo local manifestou grande preocupação com a situação e iniciou imediatamente as averiguações necessárias para apurar os factos.",
-   "image": null,
-   "points": [
-    "O Hong Kong Baptist Hospital sofreu um incidente de cibersegurança no seu website.",
-    "Houve acesso não autorizado a dados pessoais de utilizadores.",
-    "O Departamento de Saúde foi notificado a 4 de dezembro e iniciou uma investigação oficial."
-   ],
-   "title_original": "HK: Hong Kong Baptist Hospital data breaches under investigation",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como as infraestruturas de saúde continuam a ser alvo de acessos indevidos, expondo dados pessoais sensíveis.",
-   "todo": "Os hospitais e pequenas empresas devem auditar regularmente a segurança dos seus websites e restringir o acesso a dados sensíveis."
-  },
-  {
-   "id": "af6bbfa027ecd5ce",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "published": "2026-12-06T17:23:14+00:00",
-   "title": "FBI insta a defesas automatizadas contra ciberataques alimentados por IA",
-   "summary": "O FBI emitiu um alerta global a informar que os piratas informáticos estão a recorrer à inteligência artificial para automatizar ciberataques contra entidades públicas e empresas privadas. Esta evolução tecnológica permite aos atacantes operar a uma velocidade muito superior, apanhando os alvos desprevenidos. Como resposta a esta ameaça acrescida, a agência policial aconselha as organizações a implementarem defesas automáticas para reagirem com a mesma rapidez. O impacto direto afeta a segurança de infraestruturas governamentais e do setor privado em todo o mundo.",
-   "image": null,
-   "points": [
-    "Piratas informáticos utilizam inteligência artificial para automatizar ataques.",
-    "Alvos incluem organismos governamentais e empresas do setor privado.",
-    "Ataques ocorrem a uma velocidade que exige respostas tecnológicas avançadas.",
-    "Defensores devem automatizar a resposta a incidentes para mitigar o perigo."
-   ],
-   "title_original": "FBI urges automated defenses against AI-powered cyberattacks",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a IA acelera os ciberataques, tornando os métodos de defesa manuais insuficientes para proteger organizações públicas e privadas.",
-   "todo": "Automatize os sistemas de resposta a incidentes de segurança e adote ferramentas de defesa baseadas em inteligência artificial para acompanhar a velocidade dos ataques."
   }
  ]
 }

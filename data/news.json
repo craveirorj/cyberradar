@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:23:49.216404+00:00",
+ "updated": "2026-12-11T00:43:42.713357+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "ACSC Austrália",
@@ -309,14 +309,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 129,
-  "unenriched": 3,
-  "errors": [
-   "Expecting value: line 5 column 9 (char 103)"
-  ]
+  "done": 4,
+  "pending": 126,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "7a646f23fa7748ed",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
+   "published": "2026-12-11T00:26:44+00:00",
+   "title": "AL26-031 - Vulnerabilidade com impacto no Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+   "summary": "Foi detetada uma falha de segurança grave que afeta o Microsoft Internet Information Services, conhecida como CVE-2026-105519. Um atacante remoto sem autenticação pode aproveitar esta fragilidade para contornar restrições de acesso e potencialmente executar código malicioso. A vulnerabilidade afeta servidores expostos à Internet que utilizam autenticação ASP.NET Forms. A Microsoft já disponibilizou atualizações extraordinárias para corrigir o problema, uma vez que existem registos de exploração ativa. As organizações devem identificar rapidamente os sistemas afetados e aplicar as correções necessárias.",
+   "image": null,
+   "points": [
+    "Alerta emitido sobre vulnerabilidade no Microsoft Internet Information Services com a referência CVE-2026-105519.",
+    "Atacantes remotos podem contornar restrições de acesso e executar código em sistemas vulneráveis.",
+    "Servidores ligados à Internet com autenticação ASP.NET Forms estão particularmente em risco.",
+    "A Microsoft lançou atualizações de segurança urgentes após confirmação de exploração em ataques reais."
+   ],
+   "title_original": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a vulnerabilidade está a ser ativamente explorada por atacantes e pode permitir o controlo remoto de servidores web expostos.",
+   "todo": "Identifique e atualize de imediato todos os servidores Microsoft IIS afetados com as correções de segurança disponibilizadas pela Microsoft."
+  },
   {
    "id": "cb3dae09b941ca0e",
    "source": "SANS ISC",
@@ -324,15 +345,20 @@
    "lang": "en",
    "link": "https://isc.sans.edu/diary/rss/33604",
    "published": "2026-12-11T00:05:04+00:00",
-   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-   "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.",
+   "title": "O Melhor Presente para Esta Época Festiva: Uma Rede Segura",
+   "summary": "Um investigador alertou para os perigos de manter equipamento de rede desatualizado, recordando um caso em que um router Netgear antigo foi explorado para instalar malware de mineração de criptomoedas. A vulnerabilidade em questão, identificada como CVE-2024-12847, já era conhecida há vários anos antes de receber uma atribuição formal. Esta situação demonstra os riscos associados a falhas por corrigir em dispositivos de rede domésticos e empresariais. A recomendação principal passa por verificar regularmente o estado dos equipamentos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Router Netgear com doze anos explorado para instalar minerador de criptomoeda Monero.",
+    "Vulnerabilidade antiga catalogada formalmente como CVE-2024-12847 com pontuação CVSS elevada.",
+    "Dispositivos de rede desatualizados representam portas de entrada fáceis para agentes maliciosos."
+   ],
+   "title_original": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque os routers desatualizados continuam a ser alvos fáceis para comprometer a segurança de toda a rede.",
+   "todo": "Verifique regularmente se os routers e dispositivos de rede possuem o firmware mais recente instalado."
   },
   {
    "id": "509bdddb693acd84",
@@ -341,15 +367,19 @@
    "lang": "en",
    "link": "https://isc.sans.edu/diary/rss/33602",
    "published": "2026-12-11T00:04:25+00:00",
-   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-   "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary.",
+   "title": "Carregamento de Malware NemesiIIS",
+   "summary": "Foi detetado o carregamento de uma nova amostra de malware, designada por NemesiIIS, através de sistemas de armadilhahoneypot. A ameaça surgiu num contexto de alertas recentes relacionados com falhas críticas em servidores web. Esta ocorrência reforça a necessidade de acompanhar os avisos de segurança mais recentes. Os administradores de sistemas devem cruzar esta informação com os patches de emergência disponibilizados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Novo carregamento de malware NemesiIIS detetado em honeypots.",
+    "A descoberta coincide com a divulgação de alertas e patches de emergência para servidores web."
+   ],
+   "title_original": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra a atividade contínua de ameaças direcionadas a vulnerabilidades em servidores web.",
+   "todo": "Monitore os registos dos servidores web e aplique prontamente os patches de emergência recomendados."
   },
   {
    "id": "5dc2d153a488cc07",
@@ -358,15 +388,21 @@
    "lang": "en",
    "link": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
    "published": "2026-12-11T00:00:31+00:00",
-   "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
-   "summary": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Key Takeaways CVE-2026-105519 is a Critical-rated remote code execution vulnerability in IIS with a CVSSv3 score of 8.1. As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft fixed CVE-2026-105519 in out-of-band Windows updates released December 10. Mi",
+   "title": "CVE-2026-105519: Perguntas frequentes sobre a vulnerabilidade zero-day no Microsoft IIS corrigida fora do ciclo habitual",
+   "summary": "A vulnerabilidade zero-day CVE-2026-105519 afeta o Microsoft Internet Information Services e permite a execução remota de código por atacantes sem autenticação. A falha foi incluída no catálogo de vulnerabilidades exploradas da CISA, exigindo atenção redobrada por parte das entidades afetadas. Aplicações que utilizam autenticação ASP.NET Forms e restrições de configuração específicas são as mais vulneráveis. A Microsoft emitiu atualizações extraordinárias para mitigar este risco que já afeta sistemas em todo o mundo.",
    "image": "https://www.tenable.com/sites/default/files/images/articles/CVE-2026-105519-microsoft-iis-zero-day-vulnerability-exploited.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Vulnerabilidade crítica CVE-2026-105519 classificada como zero-day no Microsoft IIS.",
+    "Adicionada ao catálogo de vulnerabilidades conhecidas e exploradas da CISA.",
+    "Afeta configurações específicas com autenticação ASP.NET Forms em servidores expostos.",
+    "Correções de segurança extraordinárias já foram publicadas pela Microsoft em dezembro."
+   ],
+   "title_original": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely. Key Takeaways CVE-2026-105519 is a Critical-rated remote code execution vulnerability in IIS with a CVSSv3 score of 8.1. As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft fixed CVE-2026-105519 in out-of-band Windows updates released December 10. Microsoft's advisory does not list the December 8 .NET Framework updates for NemesIIS (CVE-2026-142748) as a fix for it. Background Tenable's Research Special Operations (RSO) team has compiled this blog to answer Frequently Asked Questions (FAQ) regarding CVE-2026-105519, an exploited vulnerability in Microsoft Internet Information Services (IIS). This blog is updated as new information is published. Current status As of December 10, 2026, Microsoft lists CVE-2026-105519 as exploited, and CISA has added it to its Known Exploited Vulnerabilities (KEV) catalog. Question Answer As of Which applications are at risk? IIS applications that use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, according to Microsoft . Microsoft notes that not every deployment uses these settings. December 10, 2026 Has it been exploited in the wild? Yes. Microsoft lists it as exploited and publicly disclosed. December 10, 2026 Is it in CISA's KEV catalog? Yes. CISA added it on December 10, with a due date of December 13, 2026, for federal agencies. December 10, 2026 Is a patch available? Yes. Microsoft released out-of-band Windows updates on December 10 and sa"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque se trata de uma falha zero-day crítica a ser explorada ativamente, exigindo intervenção imediata para evitar intrusões.",
+   "todo": "Instale as atualizações extraordinárias disponibilizadas pela Microsoft e verifique se os seus servidores utilizam as configurações afetadas."
   },
   {
    "id": "c860c2569709d306",

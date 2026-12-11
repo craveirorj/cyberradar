@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T20:43:53.316099+00:00",
+ "updated": "2026-12-11T21:04:56.376949+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -59,7 +59,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Alertas (KEV)",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -308,13 +308,35 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 146,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "0e08f2f5c4efde93",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
+   "published": "2026-12-11T20:41:17+00:00",
+   "title": "CISA aprovou ferramentas cibernéticas para agências sem testes adequados, conclui auditoria",
+   "summary": "Uma auditoria concluiu que a CISA aprovou ferramentas de cibersegurança sem realizar os testes adequados para as agências federais. Este programa fornece soluções de gestão de ativos, identidades e segurança de rede a quase uma centena de entidades federais. A falha nos testes pode comprometer a eficácia da proteção destas redes críticas.",
+   "image": null,
+   "points": [
+    "A CISA aprovou ferramentas cibernéticas sem testes adequados.",
+    "O programa apoia 96 agências federais norte-americanas.",
+    "As ferramentas incluem gestão de ativos, identidades e redes."
+   ],
+   "title_original": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que a falta de testes em ferramentas de segurança oficiais pode deixar infraestruturas críticas vulneráveis.",
+   "todo": "Verifique e teste sempre externamente qualquer solução de segurança antes de a implementar na sua rede."
+  },
   {
    "id": "ffc870c783df91a7",
    "source": "Cyber Centre Canadá",
@@ -1794,6 +1816,29 @@
    "enriched": true,
    "why": "Sublinha os riscos persistentes de segurança na cadeia de fornecimento de grandes plataformas de desenvolvimento.",
    "todo": "Reveja regularmente as permissões de acesso e monitorize a atividade em repositórios de código sensíveis."
+  },
+  {
+   "id": "ba3f53ba5ba504f6",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-11T12:00:00+00:00",
+   "title": "CISA adiciona uma nova vulnerabilidade conhecida e explorada ao Catálogo",
+   "summary": "A CISA integrou a falha CVE-2026-140097, relacionada com codificação ou escape inadequado de dados no Vite, no seu catálogo de vulnerabilidades exploradas. Esta inclusão baseia-se em provas de que a brecha está a ser ativamente utilizada por atacantes maliciosos. As agências federais são obrigadas a priorizar a correção destas falhas de alto risco em ativos expostos.",
+   "image": null,
+   "points": [
+    "A CISA adicionou a falha CVE-2026-140097 ao catálogo KEV.",
+    "A vulnerabilidade afeta o Vite devido a problemas de codificação.",
+    "Existem provas de exploração ativa desta falha por atacantes.",
+    "As agências federais devem aplicar correções urgentes nestes ativos."
+   ],
+   "title_original": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a priorizar a correção de falhas que já estão a ser usadas ativamente por cibercriminosos.",
+   "todo": "Consulte regularmente o catálogo KEV da CISA e aplique patches de segurança prioritários em vulnerabilidades sob ataque ativo."
   },
   {
    "id": "4939b7216228d009",
@@ -17381,29 +17426,6 @@
    "enriched": true,
    "why": "Mostra como uma falha num fornecedor terceirizado pode expor diretamente os clientes e comprometer a reputação de uma empresa.",
    "todo": "Audite regularmente a segurança dos fornecedores externos e reforce os controlos de acesso aos dados partilhados com parceiros."
-  },
-  {
-   "id": "3ab7284b137b1126",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
-   "published": "2026-12-06T20:41:25.792168+00:00",
-   "title": "Como o roubo de tokens de sessão funciona e como a CrowdStrike o bloqueia",
-   "summary": "O roubo de tokens de sessão permite aos atacantes contornar a autenticação multifator e aceder a sistemas empresariais sem precisar de palavras-passe. A CrowdStrike atua para travar este tipo de ameaça, protegendo as organizações contra acessos não autorizados. Este método foca-se na captura de credenciais ativas diretamente no ambiente digital. O impacto traduz-se no risco de comprometer contas corporativas e dados sensíveis.",
-   "image": null,
-   "points": [
-    "Atacantes roubam tokens de sessão para evitar a autenticação multifator.",
-    "O método permite entrar em sistemas sem usar palavras-passe.",
-    "A CrowdStrike intervém para bloquear este tipo de ameaça digital.",
-    "O impacto inclui o acesso indevido a contas e dados corporativos."
-   ],
-   "title_original": "How Session Token Theft Works and How CrowdStrike Stops It",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o roubo de tokens anula as defesas tradicionais de palavras-passe e autenticação multifator.",
-   "todo": "Monitorize sessões ativas e utilize soluções de segurança avançadas para detetar comportamentos anómalos nos acessos."
   }
  ]
 }

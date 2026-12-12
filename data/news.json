@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T22:23:37.253638+00:00",
+ "updated": "2026-12-12T22:44:08.130184+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -98,8 +98,8 @@
   },
   {
    "source": "The Record",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "520 Server Error: <none> for url: https://therecord.media/feed"
   },
   {
    "source": "CyberScoop",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -354,7 +354,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -8898,6 +8898,23 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUR2TzBuZGhoN2hmYV93X0owemhYdTI0SlVTYzZ1ejhrNW92MmlGYWhOZU5jRXlEVmxtdjFQMWRNaUxHdlFVN3NLQUpJTDAxMnJzZHh6aHQ1NWxzTVNHWXBHYU03TlIxQVBWS2dhR3pWU09VVWlGWHZfM0xySlNJWWdLZ3pkdkk5Y2lQaWM3bw?oc=5",
    "published": "2026-12-10T13:40:00+00:00",
    "title": "Como evitar fraudes na internet: dicas de segurança para proteger seus dados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "ffa330d507b2219d",
+   "source": "Serasa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSMHJwcUN3ZWdRcHRJNjBTMTZ0ODBnT0VCdDhZS1NmV0pleFJ2QTY5U0VzbEpjVFQ4ZTZOeURuTEREbzdWR0RzSmVTMWdrZkxDR1dUdkZZcWI0Z1BYWVRWUFhpYW96T1Fl?oc=5",
+   "published": "2026-12-10T13:40:00+00:00",
+   "title": "Golpe do CPF: como criminosos atuam e como se proteger",
    "summary": "",
    "image": null,
    "points": [],
@@ -19224,52 +19241,6 @@
    "enriched": true,
    "why": "Importa porque alerta as organizações para falhas ativas em serviços em nuvem amplamente utilizados.",
    "todo": "Garanta que todas as atualizações de segurança e correções da plataforma Azure estão devidamente aplicadas."
-  },
-  {
-   "id": "4bc01ed2f167acf7",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
-   "published": "2026-12-07T22:38:15+00:00",
-   "title": "Bots de IA começam a falsificar credenciais de início de sessão após aprenderem com ataques anteriores",
-   "summary": "Um atacante desconhecido utilizou ferramentas de inteligência artificial para comprometer o serviço de autenticação única Apereo CAS em três organizações diferentes. A intrusão ocorreu ao longo de cinco dias e afetou uma empresa de logística dos EUA, uma seguradora multinacional e outra prestadora de seguros americana. O invasor adaptou-se rapidamente aos ambientes e executou ações maliciosas a uma velocidade impressionante. O vetor de acesso inicial terá sido uma vulnerabilidade de injeção Spring Expression Language não autenticada no Apereo CAS, sem identificador CVE atribuído. Como impacto, foram roubadas chaves secretas e outras credenciais de acesso.",
-   "image": "https://image.theregister.com/?imageId=5263094&width=800",
-   "points": [
-    "Atacante desconhecido atacou três organizações usando IA entre 4 e 9 de outubro.",
-    "Ataques afetaram uma empresa de logística e duas seguradoras.",
-    "Exploração de falha SpEL não documentada no Apereo CAS sem CVE atribuído.",
-    "Roubo de chaves secretas e credenciais de início de sessão a velocidade de máquina."
-   ],
-   "title_original": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes já utilizam inteligência artificial avançada para automatizar e acelerar intrusões complexas em segundos.",
-   "todo": "Atualize o software Apereo CAS e verifique se existem patches ou recomendações de segurança disponíveis para o seu ambiente."
-  },
-  {
-   "id": "6f738bba5922a48e",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "published": "2026-12-07T22:32:02+00:00",
-   "title": "Hackers inundam o GitHub com falsas aplicações do Windows para disseminar 'infostealers'",
-   "summary": "Vários grupos de atacantes estão a inundar a plataforma GitHub com centenas de repositórios falsos que fingem ser aplicações populares para Windows. O objetivo desta campanha é distribuir software malicioso do tipo roubador de informação através de ataques do tipo ClickFix. Esta estratégia engana os utilizadores ao descarregarem ficheiros achando que se trata de programas legítimos. Como resultado, as vítimas ficam expostas ao roubo de dados sensíveis armazenados nos seus dispositivos.",
-   "image": null,
-   "points": [
-    "Atacantes multiplicam repositórios falsos de software popular no GitHub.",
-    "Falsificação de aplicações legítimas para Windows direcionadas a utilizadores comuns.",
-    "Distribuição de malware roubador de dados através de esquemas ClickFix.",
-    "Compromisso da confidencialidade e dados pessoais dos utilizadores afetados."
-   ],
-   "title_original": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra o uso abusivo de plataformas de desenvolvimento legítimas para enganar utilizadores e propagar malware de forma massiva.",
-   "todo": "Descarregue software exclusivamente a partir dos sites oficiais dos fabricantes e evite links de fontes desconhecidas ou não verificadas no GitHub."
   }
  ]
 }

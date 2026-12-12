@@ -151,6 +151,43 @@ def fetch_feed(url: str):
     raise last
 
 
+def fetch_ransomware_live(url: str, limit: int = 40):
+    """Vítimas em Portugal do Ransomware.live (API pública). Devolve notícias já no formato interno."""
+    r = requests.get(url, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=25)
+    r.raise_for_status()
+    data = r.json()
+    if isinstance(data, dict):
+        data = data.get("victims") or data.get("data") or []
+    if not data:
+        raise RuntimeError("resposta sem vítimas")
+    out = []
+    for v in data:
+        name = clean(str(v.get("victim") or v.get("post_title") or "")).strip()
+        group = clean(str(v.get("group") or v.get("group_name") or "")).strip()
+        when = v.get("discovered") or v.get("published") or v.get("attackdate") or ""
+        if not name or not when:
+            continue
+        try:
+            ts = datetime.fromisoformat(str(when).replace("Z", "+00:00").replace(" ", "T"))
+        except ValueError:
+            continue
+        if ts.tzinfo is None:
+            ts = ts.replace(tzinfo=timezone.utc)
+        link = str(v.get("permalink") or "")
+        if not link.startswith("https://www.ransomware.live"):
+            link = "https://www.ransomware.live/map/PT"
+        sector = clean(str(v.get("activity") or "")).strip()
+        extra = f" (setor: {sector})" if sector and sector.lower() not in ("not found", "n/a") else ""
+        out.append({
+            "title": f"Ransomware: {name} foi reivindicada pelo grupo {group}" if group else f"Ransomware: {name}",
+            "summary": f"O grupo criminoso {group or 'de ransomware'} publicou {name}{extra} na sua lista de vítimas. "
+                       "É uma reivindicação do grupo, ainda não confirmada pela organização.",
+            "link": link, "ts": ts, "uid_seed": f"{name}|{group}|{when}",
+        })
+    out.sort(key=lambda x: x["ts"], reverse=True)
+    return out[:limit]
+
+
 # ---------------------------------------------------------------- IA (Gemini)
 def gemini_batch(batch, key, state):
     payload = [
@@ -329,6 +366,31 @@ def main() -> int:
     status = []
     for feed in feeds:
         name = feed["name"]
+        if feed.get("type") == "ransomware_live":
+            try:
+                rows = fetch_ransomware_live(feed["url"], feed.get("max", 40))
+            except Exception as exc:
+                msg = str(exc)[:140]
+                print(f"[FALHOU] {name}: {msg}")
+                status.append({"source": name, "ok": False, "error": msg})
+                continue
+            added = 0
+            for row in rows:
+                if row["ts"] < cutoff:
+                    continue
+                uid = hashlib.sha1(row["uid_seed"].encode()).hexdigest()[:16]
+                if uid in items:
+                    continue
+                items[uid] = {
+                    "id": uid, "source": name, "region": feed["region"], "lang": feed["lang"],
+                    "link": row["link"], "published": row["ts"].isoformat(), "title": row["title"],
+                    "summary": row["summary"], "image": None, "points": [], "title_original": None,
+                    "category": "Ransomware", "translated": True, "enriched": True,
+                }
+                added += 1
+            print(f"[OK] {name}: +{added}")
+            status.append({"source": name, "ok": True, "added": added})
+            continue
         try:
             entries = fetch_feed(feed["url"])
         except Exception as exc:
@@ -339,7 +401,7 @@ def main() -> int:
 
         added = 0
         kw = feed.get("keywords")
-        for e in entries[:40]:
+        for e in entries[:feed.get("max", 40)]:
             link = e.get("link")
             title = clean(e.get("title", ""))
             if not link or not title:
@@ -347,7 +409,16 @@ def main() -> int:
             published = entry_time(e)
             if published < cutoff:
                 continue
-            excerpt = strip_boiler(clean(e.get("summary", "")))
+            publisher = None
+            if feed.get("publisher_from_title"):  # Google Notícias: "Título - Jornal"
+                publisher = clean((e.get("source") or {}).get("title", "")) or None
+                suffix = f" - {publisher}" if publisher else None
+                if suffix and title.endswith(suffix):
+                    title = title[: -len(suffix)].strip()
+                elif " - " in title:
+                    title, _, publisher = title.rpartition(" - ")
+                    publisher = publisher.strip() or None
+            excerpt = "" if feed.get("no_ai") else strip_boiler(clean(e.get("summary", "")))
             content = strip_boiler(clean(" ".join(c.get("value", "") for c in (e.get("content") or []))))
             body = content if len(content) > len(excerpt) else excerpt
             if kw and not re.search("|".join(kw), f"{title} {body[:800]}".lower()):
@@ -357,7 +428,7 @@ def main() -> int:
                 continue
             items[uid] = {
                 "id": uid,
-                "source": name,
+                "source": publisher or name,
                 "region": feed["region"],
                 "lang": feed["lang"],
                 "link": link,
@@ -371,7 +442,9 @@ def main() -> int:
                 "translated": False,
                 "enriched": False,
             }
-            if has_key:  # o texto serve só de entrada para a IA e é apagado depois de resumido
+            if feed.get("no_ai"):  # só título + ligação: sem resumo de IA (não há texto fiável para resumir)
+                items[uid]["no_ai"] = True
+            elif has_key:  # o texto serve só de entrada para a IA e é apagado depois de resumido
                 items[uid]["raw"] = body[:1800]
             added += 1
         print(f"[OK] {name}: +{added}")
@@ -383,7 +456,7 @@ def main() -> int:
     provider, done = "nenhum", 0
     diag = {"errors": []}
     if key:
-        todo = by_date(i for i in items.values() if not i["enriched"])[:MAX_AI_PER_RUN]
+        todo = by_date(i for i in items.values() if not i["enriched"] and not i.get("no_ai"))[:MAX_AI_PER_RUN]
         if todo:
             provider, done = "gemini", enrich_gemini(todo, key, diag)
     else:
@@ -396,7 +469,7 @@ def main() -> int:
         extra = translate_google(left)
         print(f"[IA] reserva Google: {extra} títulos traduzidos")
     pending = sum(1 for i in items.values() if i["lang"] != "pt" and not i["translated"])
-    unenriched = sum(1 for i in items.values() if not i["enriched"])
+    unenriched = sum(1 for i in items.values() if not i["enriched"] and not i.get("no_ai"))
     print(f"[IA] {provider}: {done} tratadas agora | {pending} por traduzir | {unenriched} sem resumo")
 
     kept = [i for i in items.values() if datetime.fromisoformat(i["published"]) >= cutoff]

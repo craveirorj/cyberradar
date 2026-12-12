@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:43:42.831942+00:00",
+ "updated": "2026-12-12T15:05:12.335969+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -319,17 +319,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -344,7 +344,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -368,13 +368,86 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 152,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a7f7d3ce218ca63d",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+   "published": "2026-12-12T15:01:54.653963+00:00",
+   "title": "Campanha assistida por LLM contra o Apereo CAS demonstra capacidades iterativas de IA",
+   "summary": "Foi detetada uma campanha de ataques direcionada ao software Apereo CAS que utilizou inteligência artificial para melhorar iterativamente as operações maliciosas. Esta ação evidencia a evolução no uso de modelos de linguagem de grande escala por parte dos atacantes para otimizar os seus processos. O impacto foca-se na vulnerabilidade do sistema afetado e na crescente sofisticação tecnológica das ameaças cibernéticas. Não foram divulgados detalhes adicionais sobre o alcance exato ou as identidades das vítimas.",
+   "image": null,
+   "points": [
+    "Ataques direcionados contra o software Apereo CAS.",
+    "Uso de inteligência artificial e LLMs para melhorar os ataques.",
+    "Demonstração de capacidades iterativas por parte dos atacantes."
+   ],
+   "title_original": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela como os atacantes estão a utilizar a inteligência artificial para refinar e tornar os seus ataques mais sofisticados.",
+   "todo": "Mantenha os sistemas e softwares atualizados e reforce a monitorização de atividades suspeitas na rede."
+  },
+  {
+   "id": "435ebbb8a349b11e",
+   "source": "Pplware",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDc0U3NJMUdRbUduakh5dkRVZDkxUURRT1dZclVfbkZuQ2hZM0lMT3hFb0ZjS0p5SDRidThndnVOX3c1ODl5bllYQTJiTHpudlpPWXd6NXo0OFlIUVRxMHcwRDRsV0o3SEhNdFB4aGtwUlNSQkd4d1dheVluYy1tQ3Y3OFJWcVh2MWpLSHNtZUpoaHpxRjVNZFd2SdIBoAFBVV95cUxQZ044d2NHRld6eHRQbko0dHJJdmNvazN5clpHMmROM0FpQTkwSjdSY3h3cE5WSWVnaEFvcm9vX2laQkNNTDVnUEFJSENERXN1cXQzRlZhY2ZFdzF0UzVnZkYyOTdmZUZNalhEbGxGY3NmVlVIVEkxc3dkcVU3YkNRQ0VqdXVSVE44Um1rb1lhQU5nRmZOQlY2cUJ2eEU2bFVS?oc=5",
+   "published": "2026-12-12T15:00:00+00:00",
+   "title": "Ciberataque aos Jogos Santa Casa expôs dados de apostadores",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "ac3bc5f62f7f341e",
+   "source": "CA Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lUUk4MWNlR1NGZW0xZ2JEeExIQ3g3ZHRUZlgwNk43a0xSdnBwT3NBT0l5aDZCWlMyY2kzcWtjV2g4OThrVTgxZkRrbVd2dE5nT3ZLMEFaUjJERms?oc=5",
+   "published": "2026-12-12T14:50:00+00:00",
+   "title": "Gmail novidades dezembro: o que muda e o alerta aos utilizadores",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "230d9b86150d85fe",
+   "source": "Postal do Algarve",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzItaE43bkFuNEl0Y0pZbEVMTU1PMGpveGRGbjlNdDBNamxVS0FiNnU4eDNEQTAzTXE3WFJReFN3V2ttUmUwZ28yR3RlQXdiMF9YdDRUeGFrd1QxRl9qZHMwSFZmTGhDekQyYjlJRlFVaVlfUjJ6R0hqZFNKSEpsVUlFLTgyZUltMGI1WC1sd2Q0UmJJOHNrU1NXS3dHeG5TNmh3ZXlZSWZjNUNSVUNpajFn?oc=5",
+   "published": "2026-12-12T14:45:29+00:00",
+   "title": "Ryanair confirma fuga de dados de 500 mil passageiros: estas informações ficaram expostas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "45b7d51f5c3cf2f8",
    "source": "BleepingComputer",
@@ -19398,186 +19471,6 @@
    "enriched": true,
    "why": "Evidencia a diversidade e o alcance global dos ciberataques contra setores críticos e empresas.",
    "todo": "Atualize regularmente os sistemas e reforce a monitorização de acessos e credenciais."
-  },
-  {
-   "id": "cfee0fa1eeb2844b",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "published": "2026-12-07T15:00:10+00:00",
-   "title": "Grande Roubo de Acesso: Como o GTA VI Se Tornou um Isco num Ecossistema de Cibercrime",
-   "summary": "Criminosos informáticos estão a tirar partido do interesse no jogo GTA VI para espalhar infostealers e malware de acesso remoto. Esta estratégia visa roubar dados de pagamento e comprometer computadores de jogos. Como resultado, esta situação pode expor credenciais e sessões corporativas de utilizadores infetados.",
-   "image": null,
-   "points": [
-    "Cibercriminosos exploram o lançamento do GTA VI como isco.",
-    "Utilização de infostealers e malware de acesso remoto.",
-    "Roubo de informações de pagamento e credenciais.",
-    "Computadores de jogos comprometidos podem expor dados empresariais."
-   ],
-   "title_original": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como o entusiasmo por entretenimento popular é usado para comprometer a segurança digital e empresarial.",
-   "todo": "Evite descarregar conteúdos de fontes não oficiais e proteja os dispositivos usados para fins profissionais e pessoais."
-  },
-  {
-   "id": "c7c72cf36cc803b3",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/",
-   "published": "2026-12-07T15:00:00+00:00",
-   "title": "OpenAI e Anthropic Encontram Fraquezas na Criptografia da Internet",
-   "summary": "As empresas OpenAI e Anthropic anunciaram a descoberta de falhas em sistemas de encriptação amplamente utilizados. O problema surge numa altura em que os navegadores web estão a abandonar o protocolo P-256. Esta descoberta levanta preocupações sobre a robustez atual da segurança online. O impacto afeta a infraestrutura de segurança digital global.",
-   "image": null,
-   "points": [
-    "OpenAI e Anthropic identificaram falhas em sistemas de encriptação.",
-    "O problema afeta tecnologias amplamente utilizadas na internet.",
-    "A descoberta ocorre durante a transição dos navegadores para fora do P-256."
-   ],
-   "title_original": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela vulnerabilidades fundamentais na encriptação que protege a navegação e a comunicação online.",
-   "todo": "Mantenha os navegadores e sistemas informáticos atualizados com as versões mais recentes."
-  },
-  {
-   "id": "9d57e02c7d13dc58",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/lg-retoma-atividades-apos-ataque-cibernetico-o-que-se-sabe-sobre-o-caso-ate-agora/",
-   "published": "2026-12-07T15:00:00+00:00",
-   "title": "LG retoma atividades após ataque cibernético; o que se sabe sobre o caso até agora",
-   "summary": "A LG Energy Solution retomou parcialmente as suas operações após um ciberataque ter paralisado todas as suas fábricas globais. A invasão detetada levou a empresa a desligar preventivamente a infraestrutura de rede e a suspender as atividades em quinze parques industriais. Sete unidades situadas nos Estados Unidos já voltaram a produzir baterias de forma gradual. A interrupção poderá gerar perdas financeiras significativas, sobretudo no segmento de armazenamento de energia.",
-   "image": "https://www.estadao.com.br/resizer/v2/VXXGVPPBWJF3NNO65SNY4INLL4.jpg?quality=80&auth=78ffccd9ab4dfae9767713abe90eede1f9b43d92fd20b87a8a6d44eda6958cc5&width=710",
-   "points": [
-    "LG Energy Solution sofreu um ataque cibernético global.",
-    "A empresa desligou a rede por precaução, paralisando 15 fábricas.",
-    "Sete unidades nos EUA já retomaram a produção de baterias.",
-    "O incidente pode causar prejuízos avultados em receitas."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Demonstra o impacto económico e operacional severo que um ciberataque pode infligir a uma multinacional industrial.",
-   "todo": "Implemente planos de contingência e segmentação de rede para mitigar paralisações totais em caso de incidente."
-  },
-  {
-   "id": "a127ecd0208e7cd4",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "published": "2026-12-07T14:51:42+00:00",
-   "title": "Pirataria informática à DoorDash expôs alegadamente 274 milhões de endereços de correio eletrónico",
-   "summary": "O serviço de notificação de violações Have I Been Pwned recebeu 274 milhões de endereços de e-mail únicos. Estes dados terão sido obtidos através de um ataque cibernético à plataforma DoorDash, divulgado na semana passada. A fuga compromete um volume massivo de contactos de utilizadores. O impacto centra-se na exposição massiva de dados pessoais.",
-   "image": null,
-   "points": [
-    "O serviço Have I Been Pwned obteve 274 milhões de e-mails.",
-    "Os dados foram alegadamente obtidos num ataque à DoorDash.",
-    "A violação de segurança foi divulgada na semana passada."
-   ],
-   "title_original": "DoorDash hack allegedly exposed 274 million email addresses",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe milhões de utilizadores a potenciais campanhas de phishing e fraudes associadas.",
-   "todo": "Verifique se o seu endereço de e-mail foi afetado e utilize palavras-passe fortes e únicas em cada serviço."
-  },
-  {
-   "id": "da2a59db87c3d9e9",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-   "published": "2026-12-07T14:45:00+00:00",
-   "title": "Chaves de segurança da HashiCorp alegadamente roubadas em ataque ao GitHub",
-   "summary": "Atacantes utilizaram duas contas de bot da HashiCorp para injetar código malicioso em repositórios do GitHub. O incidente comprometeu credenciais de sistemas de integração contínua, chaves de assinatura de produção e segredos de distribuição. Os investigadores aconselham os utilizadores de Terraform e Vault a suspender temporariamente as atualizações de software. O impacto afeta a integridade da cadeia de fornecimento de software da empresa e dos seus produtos.",
-   "image": "https://image.theregister.com/?imageId=1681829&width=800",
-   "points": [
-    "Atacantes comprometeram contas de bot da HashiCorp no GitHub.",
-    "Foram roubadas credenciais de sistemas de distribuição e assinaturas.",
-    "Investigadores recomendam suspender atualizações de Terraform e Vault.",
-    "Segredos foram expostos através de fluxos do GitHub Actions."
-   ],
-   "title_original": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o roubo de chaves de assinatura de software pode permitir a distribuição de atualizações maliciosas aos clientes.",
-   "todo": "Suspenda temporariamente a aplicação de atualizações do Terraform e do Vault até haver novas orientações de segurança."
-  },
-  {
-   "id": "dbafb4c5f1ccb6b7",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
-   "published": "2026-12-07T14:44:52+00:00",
-   "title": "Violação de dados da DoorDash divulga moradas de mais de 273 milhões de clientes",
-   "summary": "O serviço de entregas DoorDash foi alvo de um ataque cibernético e roubo de dados em novembro. A violação afetou mais de 273 milhões de clientes, de acordo com o investigador Troy Hunt através do Have I Been Pwned. Entre os dados roubados encontram-se nomes e endereços de correio eletrónico dos utilizadores. O impacto consiste na exposição em massa de informações privadas de clientes.",
-   "image": null,
-   "points": [
-    "A DoorDash sofreu uma violação de dados em novembro.",
-    "Mais de 273 milhões de clientes foram afetados pelo ataque.",
-    "Dados roubados incluem nomes e e-mails de utilizadores."
-   ],
-   "title_original": "DoorDash data breach leaks over 273M customers’ addresses",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe informações pessoais de uma vasta base de utilizadores a riscos de engenharia social.",
-   "todo": "Esteja atento a comunicações suspeitas em nome da DoorDash e proteja as suas contas com autenticação multifator."
-  },
-  {
-   "id": "3a19f3efd337e79b",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/noticias/computadores/artigos/agencia-de-seguranca-dos-eua-quer-controlar-descobertas-de-ia-relacionadas-com-a-criptografia/",
-   "published": "2026-12-07T14:40:51+00:00",
-   "title": "Agência de segurança dos EUA quer controlar descobertas de IA relacionadas com a criptografia",
-   "summary": "A NSA está a analisar a implementação de restrições direcionadas à investigação no domínio da criptografia que seja apoiada por inteligência artificial. Esta medida poderá incluir a introdução de autorizações de segurança obrigatórias para os investigadores da área. O objetivo passa por controlar o impacto e o desenvolvimento tecnológico neste setor sensível.",
-   "image": null,
-   "points": [
-    "NSA avalia impor restrições à investigação em criptografia com IA.",
-    "Podem vir a ser exigidas autorizações de segurança a investigadores.",
-    "A iniciativa foca-se no controlo de novas descobertas tecnológicas."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque antecipa um maior controlo estatal e restrições legais sobre a investigação em segurança e inteligência artificial.",
-   "todo": ""
-  },
-  {
-   "id": "582007a8abe0e6b5",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
-   "published": "2026-12-07T14:40:49+00:00",
-   "title": "Zero-day do Exchange Server OWA explorado através de e-mails manipulados, sem correção disponível (CVE-2026-145693)",
-   "summary": "A equipa da Microsoft alertou para uma nova vulnerabilidade de tipo cross-site scripting (XSS) no Outlook Web Access em servidores Exchange locais. A falha, identificada como CVE-2026-145693, já está a ser explorada ativamente por atacantes. Um atacante não autenticado pode enviar um e-mail malicioso para executar código JavaScript arbitrário se o utilizador abrir a mensagem e cumprir certas condições. O impacto afeta servidores Exchange no local que ainda não possuem correção de segurança.",
-   "image": null,
-   "points": [
-    "Uma falha XSS no OWA de servidores Exchange está a ser explorada.",
-    "A vulnerabilidade possui a referência CVE-2026-145693.",
-    "Atacantes enviam e-mails manipulados para executar código se abertos.",
-    "Ainda não existe um remendo de correção disponível."
-   ],
-   "title_original": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque permite a execução de código malicioso em servidores empresariais sem exigir autenticação prévia.",
-   "todo": "Monitore os registos de acesso aos servidores Exchange e restrinja a leitura de e-mails suspeitos no OWA até existir correção."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T14:23:38.119545+00:00",
+ "updated": "2026-12-13T14:43:52.083308+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -339,7 +339,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -368,13 +368,53 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 128,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "d4271482ae939c48",
+   "source": "24Horas.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU5HMzNTOXl6bFhvUGRFZGcwYWlBVUFqTW9TUmFpbjdGb1l6NzFKbDBpUEd0S21Lc3RmRTV5Qk5GTGthMEJCYjlzTEVhTGxITDM3VXJJdTB6SUtTNHhPd0VnYXAyMm9MRlBMemdDQVZ3WlVoMkJBTXZqZWhydWZvUk9nR1hSeFgxXzN3Yw?oc=5",
+   "published": "2026-12-13T14:30:00+00:00",
+   "title": "NOVO CIBERATAQUE ATINGE OS SERVIÇOS FINANCEIROS DE FRANÇA",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d7c5898b1ed2c9b5",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+   "published": "2026-12-13T13:27:34+00:00",
+   "title": "CISA dos EUA adiciona falha do Vite ao catálogo de vulnerabilidades exploradas",
+   "summary": "A Agência de Cibersegurança e Segurança de Infraestrutura dos EUA (CISA) adicionou a vulnerabilidade CVE-2026-140097 ao seu catálogo KEV. Esta falha crítica de execução remota de código, com uma pontuação CVSS de 9.1, afeta o framework de desenvolvimento de código aberto Vite. A vulnerabilidade resulta de uma codificação e escape inadequados de identificadores de módulos no servidor de desenvolvimento. O impacto principal afeta ambientes de desenvolvimento com servidores acessíveis na rede, permitindo que atacantes leiam ficheiros sensíveis e executem código arbitrário.",
+   "image": null,
+   "points": [
+    "A CISA adicionou a falha CVE-2026-140097 ao catálogo de vulnerabilidades conhecidas.",
+    "O problema afeta o framework de desenvolvimento JavaScript Vite devido a falhas de escape em identificadores.",
+    "Atacantes não autenticados podem explorar a falha através de pedidos HTTP maliciosos para executar código.",
+    "A vulnerabilidade põe em risco ambientes de desenvolvimento expostos à internet ou redes."
+   ],
+   "title_original": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha permite que atacantes externos executem código arbitrário e acedam a dados sensíveis em ambientes de desenvolvimento expostos.",
+   "todo": "Garanta que os servidores de desenvolvimento Vite não estão diretamente expostos à internet pública e restrinja o acesso à rede."
+  },
   {
    "id": "1c0aca10c25f2571",
    "source": "4gnews",
@@ -8869,6 +8909,23 @@
    "enriched": true,
    "why": "Afeta componentes críticos de acesso remoto e redes corporativas, exigindo mitigação urgente.",
    "todo": "Consulte os boletins oficiais da Citrix e atualize imediatamente os softwares NetScaler e clientes de acesso seguro."
+  },
+  {
+   "id": "6071497f15959ade",
+   "source": "SINDPD",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWFk1bHRLdUFzR1Vub0tXOGViblROS0dVZlNqRkQ0X2VHSGhETUR6ZVhtdzVSajRueFdsS2VyaGI2VkFqQU1aeTJKcEhydkYzeWhPWXZXdEp0MVMxSGVDNUJuall5TlhoYS1mS0ZKOWo?oc=5",
+   "published": "2026-12-10T15:04:18+00:00",
+   "title": "Brasil supera média global e registra mais de 4 mil ataques digitais por semana",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "98c55b5389e4fd4f",
@@ -17927,72 +17984,6 @@
    "enriched": true,
    "why": "Mostra que a segurança dos dados também depende da proteção dos fornecedores terceiros.",
    "todo": "Avalie e audite regularmente as práticas de cibersegurança dos fornecedores externos com acesso aos seus dados."
-  },
-  {
-   "id": "bcbbb637782027ae",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/munich-re-cyber-insurance-offline",
-   "published": "2026-12-08T14:40:00+00:00",
-   "title": "Gigante dos seguros cibernéticos Munich Re fica offline em todo o mundo após ataques",
-   "summary": "A empresa Munich Re detetou e geriu ciberataques direcionados a várias entidades do grupo. Como medida de precaução, a organização decidiu colocar os seus sistemas offline a nível mundial. A empresa iniciou posteriormente um processo de reinício controlado dos serviços.",
-   "image": "https://cms.therecord.media/uploads/Aerial_image_of_the_headquarters_of_Munich_Re_view_from_the_southeast_521223822c.jpg",
-   "points": [
-    "A Munich Re foi alvo de ciberataques em várias entidades.",
-    "Os sistemas foram desativados globalmente por precaução.",
-    "A empresa iniciou um reinício controlado dos serviços afetados."
-   ],
-   "title_original": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Ilustra que mesmo grandes multinacionais de segurança e seguros podem ser forçadas a desligar sistemas após ataques.",
-   "todo": "Tenha um plano de resposta a incidentes testado para desligar sistemas de forma segura em caso de ataque."
-  },
-  {
-   "id": "a1f031812a4b6846",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
-   "published": "2026-12-08T14:30:00+00:00",
-   "title": "Violação de dados na Australia Post afeta cinco milhões de clientes e colaboradores",
-   "summary": "A Australia Post sofreu um incidente de segurança que resultou no acesso não autorizado a dados pessoais. Foram expostas informações referentes a cerca de cinco milhões de clientes e 335.000 funcionários. O impacto direto traduz-se na potencial exposição de dados confidenciais destas pessoas.",
-   "image": null,
-   "points": [
-    "Alvo: Australia Post.",
-    "O quê: Acesso não autorizado a dados.",
-    "Impacto: Dados de cinco milhões de clientes e 335.000 funcionários acedidos."
-   ],
-   "title_original": "Australia Post Breach Hits Five Million Customers and Staff",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra a vulnerabilidade de grandes bases de dados corporativas a incidentes de acesso indevido.",
-   "todo": "Monitorize os seus dados pessoais e mantenha-se atento a comunicações suspeitas caso seja cliente ou funcionário da entidade."
-  },
-  {
-   "id": "a8cdd3bcc6e32f85",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237",
-   "published": "2026-12-08T14:21:41+00:00",
-   "title": "Aviso de segurança da TeamViewer (AV26-1237)",
-   "summary": "A TeamViewer divulgou um comunicado sobre falhas de segurança detetadas em vários produtos e versões. O aviso abrange diversas edições do software, incluindo clientes completos, ferramentas de suporte e aplicações para diferentes sistemas operativos. Os utilizadores e administradores são aconselhados a consultar os links oficiais para aplicar as atualizações necessárias.",
-   "image": null,
-   "points": [
-    "Entidade: TeamViewer.",
-    "O quê: Alerta de vulnerabilidade em múltiplos produtos.",
-    "Impacto: Diversas versões e plataformas afetadas."
-   ],
-   "title_original": "TeamViewer security advisory (AV26-1237)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que administradores identifiquem softwares desatualizados expostos a falhas.",
-   "todo": "Consulte os boletins de segurança da TeamViewer e atualize imediatamente todas as versões vulneráveis do software."
   }
  ]
 }

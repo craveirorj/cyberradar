@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:23:47.590430+00:00",
+ "updated": "2026-12-13T17:43:39.018422+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -17613,29 +17613,6 @@
    "enriched": true,
    "why": "Importa porque a segurança dos agentes de inteligência artificial é crucial para evitar novas vulnerabilidades nas empresas.",
    "todo": "Acompanhe as evoluções dos padrões abertos de segurança e avalie os riscos ao integrar ferramentas de inteligência artificial."
-  },
-  {
-   "id": "9346da816f4f8b15",
-   "source": "CERT/CC (Carnegie Mellon)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://kb.cert.org/vuls/id/691395",
-   "published": "2026-12-08T17:39:53+00:00",
-   "title": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
-   "summary": "Foram detetadas vulnerabilidades de estouro de memória baseadas em 'heap' na biblioteca Python orjson, identificadas como CVE-2026-120505 e CVE-2026-120506. Um atacante pode explorar estas falhas fornecendo estruturas de dados maliciosas, como matrizes aninhadas profundas ou arrays NumPy float64 manipulados, durante a serialização. Esta falha pode resultar numa corrupção de memória que provoca a negação de serviço ou até a execução de código indesejado. O impacto afeta aplicações que utilizam versões vulneráveis deste pacote para serialização de JSON.",
-   "image": null,
-   "points": [
-    "Detetadas falhas de estouro de 'heap' na biblioteca Python orjson.",
-    "Exploração ocorre através de matrizes aninhadas ou arrays NumPy float64 manipulados.",
-    "O impacto inclui negação de serviço e potencial execução de código.",
-    "Envolve as vulnerabilidades CVE-2026-120505 e CVE-2026-120506."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque estas falhas na biblioteca orjson podem comprometer a estabilidade e a segurança de aplicações Python.",
-   "todo": "Atualize a biblioteca orjson para uma versão corrigida e valide os dados de entrada passados para as funções de serialização."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T15:04:12.366838+00:00",
+ "updated": "2026-12-13T15:24:01.062555+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -119,7 +119,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -238,8 +238,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -309,7 +309,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISO Advisor",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,7 +344,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -369,12 +369,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 1,
   "pending": 128,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "32293f17b78a9578",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33618",
+   "published": "2026-12-13T15:02:32+00:00",
+   "title": "ArtexPot: Defesa por Engodo",
+   "summary": "A ferramenta ARTEX demonstra o surgimento de atividades de intrusão geridas por inteligência artificial, onde a recolha de informações, exploração e decisões subsequentes são coordenadas com intervenção humana reduzida. A principal questão defensiva passa por descobrir como observar e interromper estas sequências adaptativas antes que cheguem aos sistemas de produção. Este cenário evidencia a evolução das ameaças automatizadas para ambientes corporativos.",
+   "image": null,
+   "points": [
+    "ARTEX mostra intrusões orquestradas por IA com pouca intervenção humana.",
+    "O processo inclui reconhecimento, exploração e tomada de decisões automatizada.",
+    "O desafio central é observar e parar estas sequências adaptativas.",
+    "A proteção deve atuar antes que os ataques cheguem aos sistemas de produção."
+   ],
+   "title_original": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a automação por IA acelera os ataques e exige novas defesas preventivas.",
+   "todo": "Monitorize os sistemas de produção e implemente mecanismos de engodo para detetar comportamentos automatizados precocemente."
+  },
   {
    "id": "cbe46b60749eb7c4",
    "source": "4gnews",
@@ -460,6 +483,23 @@
    "enriched": true,
    "why": "Importa porque a falha permite que atacantes externos executem código arbitrário e acedam a dados sensíveis em ambientes de desenvolvimento expostos.",
    "todo": "Garanta que os servidores de desenvolvimento Vite não estão diretamente expostos à internet pública e restrinja o acesso à rede."
+  },
+  {
+   "id": "14655f928a1c3972",
+   "source": "AEROIN",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW05OFp1TmkwVm5NTjRKMVg5cWNqQVhUeXlteU9tT0FqUC03ZmFXWjVZNzFNNFA5MWM5d09OVms4dUdRMElPb2Z6b0UtbWhha0s4Ni1XTUhsVlJwcmpuLTV3YjlMV3RXX3kzRk0tR0E3V0FFN0h2LW03dW1MWTZTbHVkYzhVckpKSzRXcUdlSk9rQU5pWXFweDlMaVhNT3NROElaWnJ2WnlwWWNrVVVIdTNIajNQNWpLaVJIRHhkWTU4RTJCVnNoTC15a9IBywFBVV95cUxNTW05OFp1TmkwVm5NTjRKMVg5cWNqQVhUeXlteU9tT0FqUC03ZmFXWjVZNzFNNFA5MWM5d09OVms4dUdRMElPb2Z6b0UtbWhha0s4Ni1XTUhsVlJwcmpuLTV3YjlMV3RXX3kzRk0tR0E3V0FFN0h2LW03dW1MWTZTbHVkYzhVckpKSzRXcUdlSk9rQU5pWXFweDlMaVhNT3NROElaWnJ2WnlwWWNrVVVIdTNIajNQNWpLaVJIRHhkWTU4RTJCVnNoTC15aw?oc=5",
+   "published": "2026-12-13T13:19:38+00:00",
+   "title": "Aeroporto de Singapura confirma roubo de dados de passaportes de 1,7 milhão de passageiros em ataque cibernético",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "1c0aca10c25f2571",
@@ -2159,6 +2199,23 @@
    "points": [],
    "title_original": null,
    "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "905b51daa8d659c9",
+   "source": "RTP",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNW5IZHhHemRibmM1Ukl0bjh4dHBVNkpKS3RILTBRZGMyQzZXamtmLWt4SW9BY1NNT0hXZ0Z3S0NLdzNTVHZWV1JhYmhGaDFyRkI5X0RXTjlDaXF1NVVZd3BxN3hJTTU3Z3doUUlzdHJLQUt5TjV4OEVjT0lwMWNpZVhCeVBoMGpKeXVtbFNTZEs1M0QtVFkteHlaVVFHNC1BeGt1cm5qT2l1WWJPVTRJ?oc=5",
+   "published": "2026-12-12T09:32:29+00:00",
+   "title": "Maryland declara estado de emergência devido a ciberataques nos EUA",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -6277,6 +6334,23 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "2ecb85b69ceef5c2",
+   "source": "TugaTech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3E1a1d6VFc4c1lCY214aXE4Z1gyY1NXTnZUeHNxbGdhMlk5d3BOUXZoOUlqc3J5bW1CNXN2ZEl1NnpZM24wVUNGdFhsMjQ3LVpzMm43UnBrSXlkVkVzNkpxdHRiWFhlVVRJajBvMUVYYWtPZDB2TU5NeWRtcHM2a1Uzam1MMm56dTNPRUVvamtwZkZpMENEblU0VjlvSHMzU1FQSnc1VXRzbFh4?oc=5",
+   "published": "2026-12-11T08:00:00+00:00",
+   "title": "Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -17832,94 +17906,6 @@
    "enriched": true,
    "why": "Importa porque revela que os utilizadores de macOS estão cada vez mais na mira de ameaças sofisticadas que ignoram as defesas tradicionais ao manipular diretamente sessões ativas de navegadores.",
    "todo": "Transfira aplicações exclusivamente de fontes oficiais e fidedignas, e utilize soluções de segurança atualizadas para detetar comportamentos anómalos no sistema."
-  },
-  {
-   "id": "747fb8ed275d27fa",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-   "published": "2026-12-08T15:08:00+00:00",
-   "title": "Legisladores da Califórnia impulsione nova legislação agressiva de segurança em IA",
-   "summary": "Foi apresentada no início da nova sessão legislativa da Califórnia uma proposta de lei sobre segurança na inteligência artificial. A medida exige que os criadores de IA publiquem relatórios periódicos sobre o tempo dedicado a esforços de segurança. Além disso, determina a contratação de entidades terceiras independentes para avaliar esses modelos. Esta iniciativa visa aumentar a transparência e o controlo sobre o desenvolvimento tecnológico no estado.",
-   "image": "https://cms.therecord.media/uploads/digital_ai_26c6ab4b2b.jpg",
-   "points": [
-    "Legisladores da Califórnia propuseram nova lei de segurança em IA.",
-    "Desenvolvedores devem publicar relatórios periódicos de segurança.",
-    "Exige-se a contratação de avaliadores terceiros independentes."
-   ],
-   "title_original": "California lawmakers push aggressive new AI safety legislation",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque estabelece obrigações rigorosas de supervisão e transparência para os criadores de inteligência artificial.",
-   "todo": "Os desenvolvedores de IA devem preparar processos de auditoria independente e documentar todas as medidas de segurança adotadas."
-  },
-  {
-   "id": "5391739d3b081f29",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-   "published": "2026-12-08T15:02:56+00:00",
-   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-   "summary": "A empresa de software SAP lançou as suas atualizações de segurança mensais, disponibilizando 38 novas notas e avisos de segurança. Estas correções endereçam um total de 58 vulnerabilidades identificadas nos seus sistemas. A ação destina-se a proteger as infraestruturas dos utilizadores contra potenciais explorações destes pontos fracos. Os administradores de sistemas devem aplicar os patches para mitigar riscos de cibersegurança.",
-   "image": null,
-   "points": [
-    "A SAP lançou 38 novas notas e avisos de segurança.",
-    "Foram corrigidas no total 58 vulnerabilidades.",
-    "As atualizações visam proteger os sistemas contra explorações."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque corrige dezenas de vulnerabilidades que podiam comprometer a segurança dos utilizadores de software SAP.",
-   "todo": "Os administradores devem aplicar urgentemente as notas e avisos de segurança disponibilizados pela SAP."
-  },
-  {
-   "id": "b24b17d7ac8c71a0",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
-   "published": "2026-12-08T15:01:49.221639+00:00",
-   "title": "CrowdStrike Nomeada Líder no Frost Radar™ para Segurança de Endpoints de 2026",
-   "summary": "A empresa CrowdStrike foi distinguida como líder na edição de 2026 do relatório Frost Radar dedicado à segurança de endpoints. Esta menção destaca a posição de destaque da organização no setor tecnológico. O reconhecimento evidencia a relevância das soluções disponibilizadas pela marca.",
-   "image": null,
-   "points": [
-    "A CrowdStrike foi destacada como líder de mercado.",
-    "A distinção ocorreu no relatório Frost Radar de 2026.",
-    "O foco da avaliação foi a segurança de endpoints."
-   ],
-   "title_original": "CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra quais as empresas que se destacam na proteção de dispositivos no mercado atual.",
-   "todo": ""
-  },
-  {
-   "id": "02d9e4e0324b11e5",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "published": "2026-12-08T15:01:11+00:00",
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "summary": "Os ataques de dia zero deixam os prestadores de serviços geridos em dificuldades para proteger os clientes quando ainda não existe correção do fabricante. A Acronis analisou cinco camadas de defesa que estas entidades podem adotar para detetar explorações e conter incidentes. Estas medidas ajudam a limitar o impacto nos sistemas afetados e permitem uma recuperação segura. O objetivo é garantir a resiliência operacional face a ameaças desconhecidas.",
-   "image": null,
-   "points": [
-    "Ataques de dia zero deixam clientes sem patches disponíveis.",
-    "A Acronis analisou cinco camadas de defesa para prestadores de serviços.",
-    "As defesas ajudam a detetar, conter e recuperar sistemas afetados."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque fornece estratégias de defesa essenciais para proteger ambientes empresariais contra falhas desconhecidas sem correção.",
-   "todo": "Implemente múltiplas camadas de segurança e monitorização para detetar comportamentos anómalos quando não existem patches."
   }
  ]
 }

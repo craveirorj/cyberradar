@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:43:40.071555+00:00",
+ "updated": "2026-12-13T01:04:25.034837+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
@@ -138,8 +138,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -354,7 +354,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -368,13 +368,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 149,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "41b480da15072e8e",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/cisa-confirma-exploracao-de-vulnerabilidade-no-kernel-linux-em-ataques-apoiados-por-ia",
+   "published": "2026-12-13T00:00:00+00:00",
+   "title": "CISA confirma exploração de vulnerabilidade no kernel Linux em ataques apoiados por IA",
+   "summary": "A agência CISA adicionou uma falha de segurança no kernel Linux ao seu catálogo de vulnerabilidades ativamente exploradas. Esta vulnerabilidade, catalogada como CVE-2026-52910 e com uma pontuação CVSS de 7,8, permite que utilizadores locais elevem os seus privilégios até ao nível de root. A brecha foi detetada em ataques direcionados a sistemas Ubuntu que utilizaram inteligência artificial e modelos de linguagem. O impacto principal consiste no risco de comprometo total do sistema afetado.",
+   "image": null,
+   "points": [
+    "Falha CVE-2026-52910 afeta o kernel Linux com pontuação CVSS de 7,8.",
+    "Permite a atacantes locais obter privilégios de root nos sistemas.",
+    "Identificada em tentativas de ataque baseadas em inteligência artificial contra Ubuntu.",
+    "Adicionada ao catálogo de vulnerabilidades exploradas da CISA."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra que os atacantes estão a usar inteligência artificial para explorar falhas graves em sistemas operativos comuns.",
+   "todo": "Atualize o kernel Linux e os sistemas Ubuntu para as versões mais recentes que corrigem a vulnerabilidade."
+  },
   {
    "id": "20d1378a1bfd2e32",
    "source": "Pasquale Pillitteri",
@@ -4374,6 +4397,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjdFU1ZXZHNaN0E3UER5bWVaWU1XZmgyTTlpOTF4eXB5YTRxbG96bmozaFBqd1FUVmszc2Y0UGJnOGQxSGpqcUYzYlBlelRZZnliUEV0VEpsRmZoUHhBM3FqMnFTODZfRi10QmZzaVRHN1Y3cU9saXh6UWNlRGppRGxpVnllbTVRMG8yekM2NXlpMFFidGNSRnI3VWtoWnVRNlp4WE9rVjJTZEJ1S19KbEZrcw?oc=5",
+   "published": "2026-12-11T13:10:58+00:00",
+   "title": "Nestlé confirma ataque hacker e acesso a dados de funcionários e consumidores",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4b1f58df9ad78d92",
+   "source": "TI INSIDE Online",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTEs4ZUszYVNTNEx5ZTRCc3Zhck9vQXhMT3FydUxGYWo5Z0d5Y2hDREczSmFiNFhNdDdvZXpweTE3S2VmUmJoa2JyaWtDcGwwRUw3TjVNRzlwN1BPYzRoZFBvTDBObHl2U2M0TmxQZzVtLUFJODJ3S2ZDanFjV1ZHUVZxMjhiUTN2OUM5Z0FjbFdZQ0hESnI2dER5bjkzWlRDTlBGTGx4cXMzZmx5MDB1S0RoMlBqYTA?oc=5",
    "published": "2026-12-11T13:10:58+00:00",
    "title": "Nestlé confirma ataque hacker e acesso a dados de funcionários e consumidores",
    "summary": "",
@@ -19158,28 +19198,6 @@
    "enriched": true,
    "why": "Mostra como a evolução rápida da inteligência artificial está a forçar organizações a parar serviços para reavaliar a segurança.",
    "todo": "Monitorize os seus próprios sistemas face a alterações tecnológicas rápidas e reavalie as defesas de IA regularmente."
-  },
-  {
-   "id": "2b2964d7732cde98",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html",
-   "published": "2026-12-08T00:46:35+00:00",
-   "title": "A vulnerabilidade crítica de execução remota de código no TeamViewer pode dar aos atacantes acesso às empresas",
-   "summary": "A empresa alemã TeamViewer divulgou uma cadeia de vulnerabilidades crítica com a pontuação máxima de 10 em 10, identificada como CVE-2026-125690. Esta falha afeta produtos essenciais como o TeamViewer Remote, TeamViewer Tensor e TeamViewer ONE, permitindo a execução remota de código sem necessidade de interação do utilizador. Embora não existam indicações de exploração ativa, o problema coloca em risco milhões de dispositivos e redes empresariais em todo o mundo. A empresa já aplicou medidas de proteção do lado do servidor que exigem aprovação para novas ligações.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4257731-0-47591300-1796690792-TeamViewer.jpg?quality=50&strip=all",
-   "points": [
-    "Afecta o TeamViewer Remote, Tensor e ONE através da CVE-2026-125690.",
-    "Permite execução remota de código sem exigir interação do utilizador.",
-    "A empresa implementou proteções no servidor para aprovar novas ligações."
-   ],
-   "title_original": "TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falha de gravidade máxima afeta ferramentas de acesso remoto amplamente utilizadas em ambientes empresariais, expondo os sistemas a acessos não autorizados.",
-   "todo": "Atualize imediatamente o software TeamViewer para as versões corrigidas indicadas pela empresa."
   }
  ]
 }

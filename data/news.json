@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:43:47.848047+00:00",
+ "updated": "2026-12-13T21:05:07.602696+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -228,8 +228,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -309,7 +309,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -368,13 +368,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 119,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "e2655a957ee96449",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/ha-milhares-de-portugueses-que-podem-receber-mais-134-euros-por-mes-da-seguranca-social-e-nem-sabem/",
+   "published": "2026-12-13T21:00:01+00:00",
+   "title": "Há milhares de portugueses que podem receber mais 134 euros por mês da Segurança Social e nem sabem",
+   "summary": "Beneficiários de subsídio de desemprego ou com contratos suspensos por salários em atraso podem acumular este apoio com um pagamento extra de 134 euros mensais através da medida +Ativação. Em troca, os participantes realizam tarefas de utilidade social em entidades públicas ou sem fins lucrativos, como autarquias ou hospitais. A iniciativa garante ainda subsídio de alimentação e mantém o direito à procura ativa de emprego durante dois dias por mês. O impacto traduz-se num reforço financeiro mensal para quem está inscrito no IEFP, cumprindo um contrato temporário de nove meses.",
+   "image": "https://cdn.4gnews.pt/imagens/ha-milhares-de-portugueses-que-podem-receber-mais-134-euros-por-mes-da-seguranca-social-e-nem-sabem-og.jpg",
+   "points": [
+    "Destinado a inscritos no IEFP a receber subsídio de desemprego ou com salários em atraso.",
+    "Atribuição de uma bolsa mensal correspondente a 25% do Indexante dos Apoios Sociais.",
+    "Participação em atividades de utilidade social em entidades públicas ou sem fins lucrativos.",
+    "Inclusão de subsídio de alimentação e manutenção do direito de procurar emprego."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque permite aos desempregados em Portugal aumentar os seus rendimentos mensais enquanto colaboram com entidades locais.",
+   "todo": "Consulte o IEFP para verificar a elegibilidade para a medida +Ativação e confirme os procedimentos de inscrição."
+  },
   {
    "id": "d085e95d0393003c",
    "source": "www.radio96fmns.com.br",
@@ -17017,50 +17040,6 @@
    "enriched": true,
    "why": "Demonstra como os atacantes manipulam plataformas de código para distribuir software malicioso em larga escala.",
    "todo": "Verifique a reputação e a origem dos repositórios de código antes de descarregar ou integrar bibliotecas de terceiros."
-  },
-  {
-   "id": "2bc4ae3d49c21a0f",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "published": "2026-12-08T20:55:48+00:00",
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "summary": "Um ataque à cadeia de abastecimento comprometeu os feeds de notificação de oito plugins WordPress da ExtendThemes. Esta ação maliciosa executou JavaScript perigoso para criar contas de administrador falsas sem o conhecimento dos utilizadores. O incidente afeta diretamente a segurança dos sites que utilizam estes componentes, permitindo o acesso indevido por parte de terceiros. A situação demonstra os riscos associados a vulnerabilidades em plugins de terceiros no ecossistema WordPress.",
-   "image": null,
-   "points": [
-    "Oito plugins WordPress da ExtendThemes foram alvo de um ataque à cadeia de abastecimento.",
-    "Foram injetados scripts maliciosos para criar contas de administrador falsas.",
-    "O impacto resulta no compromisso da segurança e controlo dos sites afetados."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como a vulnerabilidade em plugins de terceiros pode comprometer totalmente a segurança e o acesso a um site WordPress.",
-   "todo": "Atualize imediatamente todos os plugins afetados e reveja a lista de contas de administrador para detetar acessos não autorizados."
-  },
-  {
-   "id": "089b2bbca6e3a06a",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
-   "published": "2026-12-08T20:49:55+00:00",
-   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
-   "summary": "A atualização Patch Tuesday de dezembro da Microsoft corrigiu um total de 1.329 vulnerabilidades em vários produtos, destacando-se duas falhas que já estão a ser exploradas ativamente. Entre os produtos afetados encontram-se o Windows, o Office, o SQL Server e ferramentas de desenvolvimento, sendo o Windows a plataforma com mais falhas corrigidas. Duas das falhas ativas afetam o Azure API Management e o Exchange Server, permitindo a elevação de privilégios e falsificação. Adicionalmente, foram corrigidas falhas públicas conhecidas, incluindo uma que afeta o Microsoft Entra Connect e que pode permitir o controlo de identidades na nuvem.",
-   "image": null,
-   "points": [
-    "A Microsoft corrigiu 1.329 vulnerabilidades na atualização de dezembro, incluindo duas sob exploração ativa.",
-    "As falhas ativas afetam o Azure API Management e o Exchange Server.",
-    "Foram resolvidas vulnerabilidades públicas no Windows Narrator e no Microsoft Entra Connect, conhecido como Syncjacking."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque corrige falhas críticas que estão ativamente a ser exploradas por atacantes e que podem comprometer sistemas locais e na nuvem.",
-   "todo": "Aplique rapidamente todas as atualizações de segurança disponibilizadas pela Microsoft para os produtos afetados na sua organização."
   }
  ]
 }

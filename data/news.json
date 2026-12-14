@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:43:58.183999+00:00",
+ "updated": "2026-12-14T07:04:25.787151+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -369,14 +369,29 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 117,
-  "unenriched": 2,
-  "errors": [
-   "Expecting value: line 5 column 10 (char 92)"
-  ]
+  "done": 2,
+  "pending": 115,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "b1d27b19970dc278",
+   "source": "jtm.com.mo",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pb1NVWE93SUlxbHRMd195WnRBVXBMV1ZOQWU2TU5pRnFhRkhWVTlRSnpkMThUM05ubDlEa05pdE9FSFlMbzRLc0tNT2tQcXFoWUVZb0FMSmtHZ2pmUE5oQ01XTWdidlJoX2IyT1g4VVBtYUo1bUNFajAwN0xCQQ?oc=5",
+   "published": "2026-12-14T06:58:45+00:00",
+   "title": "PJ alerta para “situação grave” da cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "06a85b7f21924239",
    "source": "SANS ISC",
@@ -384,15 +399,21 @@
    "lang": "en",
    "link": "https://isc.sans.edu/diary/rss/33622",
    "published": "2026-12-14T06:30:32+00:00",
-   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
-   "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+   "title": "Phishing em vários estágios com isco guardado num ficheiro HTML",
+   "summary": "Foi detetado um e-mail de phishing com o tema de bónus salarial de dezembro que continha um ficheiro HTML anexado. O anexo não incluía nenhum binário de malware direto, mas escondia um kit focado no roubo de credenciais. Esta técnica visa enganar os utilizadores para obter os seus dados de acesso de forma maliciosa. O impacto principal é a exposição e o furto de informações confidenciais das vítimas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "E-mail malicioso com o tema de bónus de dezembro.",
+    "Anexo HTML sem binário de malware.",
+    "Uso de kit integrado para roubo de credenciais.",
+    "Ataque direcionado ao furto de dados de utilizadores."
+   ],
+   "title_original": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como os atacantes usam ficheiros HTML inofensivos em aparência para roubar credenciais de forma silenciosa.",
+   "todo": "Desconfie de anexos inesperados em e-mails sobre bónus ou pagamentos e verifique sempre a origem antes de abrir ficheiros HTML."
   },
   {
    "id": "9d838a254882ec37",
@@ -401,15 +422,21 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
    "published": "2026-12-14T06:30:18+00:00",
-   "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
-   "summary": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet holders, along with the services that collect their data. EU member … More →",
+   "title": "Suborno de identidade digital é possível com credenciais da carteira da UE, demonstram investigadores",
+   "summary": "Investigadores demonstraram que as credenciais assinadas de sistemas de identidade digital, como a Carteira de Identidade Digital da UE, podem ser utilizadas para provas em subornos automatizados. Para provar a falha, foram criados quatro ataques funcionais que combinam registos assinados com contratos inteligentes ou hardware seguro para pagar automaticamente. Os principais afetados por esta vulnerabilidade são os titulares das carteiras e os serviços que recolhem os respetivos dados. O impacto reside no risco de utilização indevida destas identidades em esquemas financeiros ilícitos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Investigadores provam risco de suborno com identidade digital.",
+    "Uso de credenciais da Carteira de Identidade Digital da UE.",
+    "Criação de quatro ataques funcionais com contratos inteligentes.",
+    "Titulares de carteiras e serviços de dados ficam expostos."
+   ],
+   "title_original": "Digital identity bribery is possible with EU wallet credentials, researchers show",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet holders, along with the services that collect their data. EU member … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela uma falha crítica em sistemas de identidade digital que pode permitir a sua exploração em esquemas de corrupção automatizados.",
+   "todo": "Monitore a utilização de identidades digitais e acompanhe as atualizações de segurança fornecidas pelas autoridades competentes sobre a carteira da UE."
   },
   {
    "id": "4db73e3e7ccc4952",
@@ -5044,6 +5071,23 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkFZZnBoZzlMTGNsbnVoQjM2TXVyQllsa0tYNjNiWFlIbTVGa1RNaGFuSDlOSENSMVctWEZaX3YzdF9wN0Y0SXYzUjk2cGJHR0MxWjc0SFZadC1GaEF3SnlhVklBaTRzcDBaZzFjUG5mRGlGbF9TQWU2R0diWG5XY25lVUZSTjBnQzRGNEo0eTZVOUtyOFAwalc2dzdPVnBQTGc?oc=5",
    "published": "2026-12-11T15:17:52+00:00",
    "title": "Jogos Santa Casa alvo de ciberataque. Apostas estão salvaguardadas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4c12d4b7822dbf12",
+   "source": "contacto.lu",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ25EOUM4amN4MlBMN1cxNktTR2k2c09tdjVCV044NkhTS3ZtNVRlSFRNa2RpTDFBdElGRV9qQ3poMHhMNUE5SDA0LTZkR29kMXVLbGZ2d04yMUdrdkZQTEF4Q3U3Y2dkaklKUmNOWGtrY0U2T0lIbkktTW9WWnU2N3VsOXNIcEp1MzN6b3VpX3BXTkNsT3Q0eFdpcDkxdTkza2dJTWJSdHdPai1JcEE?oc=5",
+   "published": "2026-12-11T15:11:24+00:00",
+   "title": "Ciberataque a portal do FBI comprometeu dados de 100 mil pessoas",
    "summary": "",
    "image": null,
    "points": [],
@@ -16614,52 +16658,6 @@
    "enriched": true,
    "why": "Permite que atacantes externos executem comandos remotamente sem precisar de credenciais.",
    "todo": "Atualize os servidores Windows e os componentes afetados com os patches mais recentes da Microsoft."
-  },
-  {
-   "id": "f2da1e1da7932205",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
-   "published": "2026-12-09T07:00:50+00:00",
-   "title": "RawTrail: Ferramenta de código aberto regista a atividade do Claude Code num Mac",
-   "summary": "Foi criada uma ferramenta para macOS chamada RawTrail que monitoriza a atividade gerada por agentes de programação de inteligência artificial. O programa regista processos, alterações de ficheiros e ligações de rede associando-os à respetiva sessão do Claude Code. A ferramenta emite alertas caso sejam acedidas chaves SSH ou credenciais por programas não autorizados. No modo de proteção, o acesso a esses elementos é mesmo bloqueado.",
-   "image": null,
-   "points": [
-    "Ferramenta RawTrail monitoriza a atividade do Claude Code no macOS.",
-    "Regista processos, alterações de ficheiros e ligações de rede.",
-    "Gera alertas para acessos não autorizados a chaves SSH ou credenciais.",
-    "Bloqueia o acesso de programas não autorizados quando configurada em modo de proteção."
-   ],
-   "title_original": "RawTrail: Open-source tool records what Claude Code does on a Mac",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Ajuda a proteger credenciais e ficheiros sensíveis contra acessos indevidos por agentes de IA.",
-   "todo": "Utilize ferramentas de monitorização para vigiar a atividade de aplicações de IA e restrinja o acesso a credenciais sensíveis."
-  },
-  {
-   "id": "134cf6f58fbcfa18",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "published": "2026-12-09T06:42:54+00:00",
-   "title": "Microsoft corrige falha crítica no ASP.NET (9.8) que permite RCE sem autenticação através de um único pedido HTTP",
-   "summary": "Uma vulnerabilidade crítica no framework ASP.NET clássico afeta servidores Internet Information Services que tenham esta tecnologia ativa. A falha possibilita a execução de código por atacantes sem necessidade de login prévio. A Microsoft corrigiu o problema, conhecido como NemesIIS e registado como CVE-2026-142748, durante as atualizações mensais de segurança. Até ao momento, não existem registos de exploração desta vulnerabilidade em ataques.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
-   "points": [
-    "Vulnerabilidade crítica detetada no ASP.NET clássico em servidores IIS.",
-    "Permite execução de código sem autenticação através de um único pedido HTTP.",
-    "Identificada como CVE-2026-142748 e batizada de NemesIIS.",
-    "A Microsoft já lançou a correção de segurança, sem ataques reportados."
-   ],
-   "title_original": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Compromete gravemente servidores web ao permitir execução remota de código sem credenciais.",
-   "todo": "Aplique imediatamente as atualizações mensais de segurança da Microsoft nos sistemas afetados."
   }
  ]
 }

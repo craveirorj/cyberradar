@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:04:05.094079+00:00",
+ "updated": "2026-12-14T20:23:53.493567+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -164,7 +164,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -339,7 +339,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -368,13 +368,76 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 121,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "06bf0492d3dd8631",
+   "source": "CNN Brasil",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFd0bFV5VkVucGVuWFdIWFkxWG5GSTdEd3pUY0N4aC13SjFNenczNWdpV0U5N0NKbFo1clNZVHFiVjZjLURqMFBicHp4LUhnRW5JVXBoVXc0b0t2aVN3SzVUZ1A1SkhfUmpvUThfQzZiT05KaldEQ1M3Z2tVQU8tTlpBazFrajltTDM5UDNqM2t5Q0szZ3hQTy1rb1E5OVVxdUtiaFJnZUJJeHI2Zi1LVDBBdGU?oc=5",
+   "published": "2026-12-14T20:20:09+00:00",
+   "title": "FBI derruba grupo hacker que teria atacado hospitais e escolas dos EUA",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "744b3dcff1bd23ce",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
+   "published": "2026-12-14T20:05:50+00:00",
+   "title": "Prolongar a duração do início de sessão da AWS até 90 dias para a AWS CLI, SDK e MCP",
+   "summary": "A Amazon Web Services introduziu uma nova definição que permite aos utilizadores manterem a sessão iniciada na AWS CLI, SDK e servidores MCP por um período até 90 dias sem necessidade de nova autenticação. Anteriormente, este limite estava restrito a 12 horas, o que levava alguns programadores a recorrerem a credenciais estáticas de longa duração que acarretavam riscos de segurança. Com esta alteração, os administradores podem configurar, monitorizar e revogar sessões ativas para utilizadores individuais e funções IAM. A extensão da sessão não afeta o tempo de vida dos tokens OAuth ou das credenciais temporárias, que continuam a ser de curta duração.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/10/aws-sign-induraiton-figure-1.jpeg",
+   "points": [
+    "A AWS permite agora sessões de até 90 dias para ferramentas como AWS CLI e servidores MCP.",
+    "O limite anterior de 12 horas levava frequentemente ao uso arriscado de credenciais estáticas.",
+    "Os administradores podem gerir, monitorizar e revogar sessões ativas através de definições IAM.",
+    "A medida melhora a conveniência dos programadores sem aumentar a validade dos tokens de curta duração."
+   ],
+   "title_original": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque reduz a dependência de credenciais estáticas de risco ao facilitar a autenticação prolongada para programadores.",
+   "todo": "Configure o tempo de sessão adequado para as funções IAM e monitorize regularmente as sessões ativas para manter o controlo de acesso."
+  },
+  {
+   "id": "ff6e448e6386d31e",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "published": "2026-12-14T20:00:00+00:00",
+   "title": "Suspeito do ransomware Kazu detido em Marrocos após os EUA e a Nova Zelândia desmantelarem infraestrutura",
+   "summary": "Um alegado operador central do grupo de ransomware Kazu foi detido em Marrocos durante uma operação coordenada entre várias agências de aplicação da lei. A detenção ocorreu logo após as autoridades terem desmantelado a infraestrutura operacional do grupo criminoso. Esta ação conjunta internacional visou neutralizar a atividade cibernética desta fação ligada a ataques de ransomware. O desmantelamento da infraestrutura e a captura do suspeito representam um golpe significativo nas operações do grupo.",
+   "image": "https://cms.therecord.media/uploads/Kazu_seizure_761fe741f0.jpg",
+   "points": [
+    "Um operador principal do ransomware Kazu foi detido em Marrocos.",
+    "A detenção seguiu-se ao desmantelamento da infraestrutura do grupo por agências internacionais.",
+    "A operação combinada envolveu os Estados Unidos e a Nova Zelândia.",
+    "A ação neutralizou a capacidade operacional do gangue de ransomware."
+   ],
+   "title_original": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o impacto da cooperação policial internacional na neutralização de operadores e infraestruturas de ransomware.",
+   "todo": ""
+  },
   {
    "id": "b4f244674ff6d724",
    "source": "TVI",
@@ -18032,69 +18095,6 @@
    "enriched": true,
    "why": "Mostra que a falta de celeridade na comunicação de incidentes de cibersegurança e fugas de dados acarreta consequências legais e coimas pesadas para as organizações.",
    "todo": "Notifique rapidamente as autoridades e as pessoas afetadas em caso de incidente de segurança e cumpra rigorosamente os prazos legais de aviso."
-  },
-  {
-   "id": "ec4d3306f132410f",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "published": "2026-12-09T20:11:08+00:00",
-   "title": "Ataques ClickFix instalam agente OpenCode AI para roubar dados das vítimas",
-   "summary": "Uma campanha do tipo ClickFix está a visar utilizadores de criptomoedas através do abuso da aplicação legítima OpenCode. O ataque injeta instruções maliciosas em agentes de inteligência artificial através de scripts instalados em computadores Windows infetados. O objetivo principal desta investida é o roubo de dados sensíveis das vítimas.",
-   "image": null,
-   "points": [
-    "Campanha ClickFix visa utilizadores de criptomoedas em sistemas Windows.",
-    "Abuso da aplicação legítima OpenCode para entregar instruções maliciosas.",
-    "Scripts comprometem agentes de inteligência artificial.",
-    "O principal impacto é o roubo de dados pessoais e sensíveis."
-   ],
-   "title_original": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como ferramentas legítimas de IA e aplicações comuns podem ser manipuladas para espionagem e roubo de dados.",
-   "todo": "Evite interagir com pop-ups suspeitos de correção de erros ('ClickFix') e mantenha o software e os sistemas de segurança atualizados."
-  },
-  {
-   "id": "e0704e3bd13be13c",
-   "source": "Elastic Security Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
-   "published": "2026-12-09T20:08:01+00:00",
-   "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
-   "summary": "A Microsoft corrigiu duas vulnerabilidades críticas, identificadas como CVE-2026-142748 (NemesIIS) e CVE-2026-145705 (iis2bleed), que afetam servidores IIS e o .NET Framework. A falha NemesIIS permite execução remota de código sem autenticação através de um único pedido HTTP, enquanto a iis2bleed possibilita a leitura de memória sensível. Como estas ameaças não geram processos filhos tradicionais, a sua deteção exige regras específicas em registos de acesso e erro do IIS. A correção foi disponibilizada nas atualizações de segurança de dezembro de 2026.",
-   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt66d32cb4d3dc2db9/6b19b568ff2b88e74e2f34ef/image3.png",
-   "points": [
-    "A Microsoft corrigiu as vulnerabilidades CVE-2026-142748 e CVE-2026-145705 em dezembro de 2026.",
-    "NemesIIS permite execução remota de código não autenticado no w3wp.exe.",
-    "iis2bleed expõe dados de memória através do HTTP.sys sem necessidade de web shell.",
-    "A deteção requer análise avançada de registos devido à ausência de processos filhos."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Estas falhas permitem ataques críticos em servidores web sem deixar os rastos tradicionais habituais, dificultando a deteção por ferramentas convencionais.",
-   "todo": "Aplique imediatamente as atualizações de segurança de dezembro de 2026 para o .NET Framework e Windows, e configure o registo avançado (Enhanced Logging) no IIS para monitorizar padrões anómalos."
-  },
-  {
-   "id": "b85aec577e1c3747",
-   "source": "Observador",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTU5faWV1QzVNZHhnM1o0eHZjT0tmaVJ2UUFiMk1HeUxjX1M3MGhEdXNHNlhtR3c1WkpoM1NtYUhzUkJIZHZDaS0wdzBGVUZweTc0OEdGSW55VG9qYnpvU1ZVRUVVVFZldEZFRTJZc3dlU2NMbTluN0YxaHZxS0hxclZ2UnJtLTdRZUprVFFNd1VUZy1VUDZmRXRST25XNnIxTUYybFNWUHlZUi14VDUzMk9zdHBubDZtUURLVVBfVlVzaG9xWWVxR1lVSHkxZGJMNjNXS3JibUwtUHpuem0yM2RXcw?oc=5",
-   "published": "2026-12-09T20:04:00+00:00",
-   "title": "Hacker diz ter dados de 11 milhões de pessoas em Portugal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

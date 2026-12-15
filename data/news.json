@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:24:42.712981+00:00",
+ "updated": "2026-12-15T15:44:29.882870+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -69,7 +69,7 @@
   {
    "source": "CERT/CC (Carnegie Mellon)",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "MS-ISAC (CIS)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Threat Intelligence",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -319,17 +319,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -339,7 +339,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -354,12 +354,12 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -369,12 +369,48 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 16,
-  "pending": 118,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 120,
+  "unenriched": 1,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
+  {
+   "id": "e8e331f8361c99ed",
+   "source": "RNA - Unimos o País",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNEtEYkZrTGEtaVMzUmlPX0UzWFVCZWFFMm1SVkJldkQ0VXZETTlMazJyVWMzckVIRVhfLUJzZlBmSTlrS3ZvblMtTWdsLW1WaEZJVGF3?oc=5",
+   "published": "2026-12-15T15:41:16+00:00",
+   "title": "Angola terá primeiro Centro Nacional de Cibersegurança em 2027",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "23c6f069acebd232",
+   "source": "CERT/CC (Carnegie Mellon)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://kb.cert.org/vuls/id/171529",
+   "published": "2026-12-15T15:26:08+00:00",
+   "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
+   "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap buffer. During processing of fragmented frames, the driver copies the initial fragment into this buffer without performing appropriate bounds checking. An oversized or malformed frag",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap buffer. During processing of fragmented frames, the driver copies the initial fragment into this buffer without performing appropriate bounds checking. An oversized or malformed fragment may overwrite adjacent heap memory. When the driver detects a fragment sequence mismatch, it resets internal reassembly state but does not clear or replace the associated buffer. As a result, corrupted buffer contents may persist and be used by subsequent frames, potentially leading to unintended pointer manipulation inside kernel networking structures. The vulnerability affects multiple MediaTek driver families, including MT7628 (v4.1.0.0), MT7613 (v6.0.2.0), and MT7915 (v7.4.0.0), covering 802.11n through 802.11ax chipsets. Several consumer WiFi routers using these drivers have been confirmed as vulnerable. This vulnerability is referenced in CVE-2026-79062 . Impact An attacker within WiFi radio range may be able to trigger memory corruption in the kernel network stack of affected devices. Successful exploitation can lead to remote code execution with root privileges. A compromised device may permit arbitrary command execution, credential access, persistent unauthorized modifications, or other full-system compromise scenarios. Solution Affected users and vendors are encouraged to follow these recommendations where appropriate: * Monitor vendor advisories for updates. The Dec"
+  },
   {
    "id": "c031e602010387f2",
    "source": "CERT/CC (Carnegie Mellon)",
@@ -1344,6 +1380,23 @@
    "no_ai": true
   },
   {
+   "id": "1d982a29f462fc0f",
+   "source": "Serasa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ybjJCMU5JeW5uVkxqTlhlOHdqX2U0QzhCUUdrOHhHSkhzOHBEMWJ0M3lEQW5tZGZmNmljM09udUt2Qk41UFZyQ2k5OXdQeUdIYUZwMEpNS3pQN2o2b3hWUlZ1d1RULVhZUjQwVkpZcXNwLWpHT0dKNi0yMmxCNUk?oc=5",
+   "published": "2026-12-15T12:45:00+00:00",
+   "title": "Proteger o WhatsApp: 5 dicas contra invasão e clonagem",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "3a5651f9dbf73463",
    "source": "Times Brasil | CNBC",
    "region": "PT",
@@ -1544,6 +1597,23 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "805f991c8c973159",
+   "source": "Olhar Digital",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWUzZEJ6Q2NRUUlDXzZnUWtpUURhR1E4X1ZzSVlrWW85UzZnOVFyRzlpTHBuck1NdW9ib2x5RmJmODhZbmU2QkluMkN6SGd5T0NXdjVGNFFDdWx3Wl8ydnY3SEZrUnFxU2pRTzBNUVRfTEZiS2FxM0RpTDlkY3NwYUhXVWRFQlNhdHo1T3RZLWs1ZDJEbmNyeDhoNFVJeVRpUFI3aXBiUGhMc3JBTy16MExGOGN4Tll0?oc=5",
+   "published": "2026-12-15T12:24:00+00:00",
+   "title": "Ciberataque na Espanha expõe dados de até 500 mil cartões bancários",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -8875,6 +8945,23 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pb1NVWE93SUlxbHRMd195WnRBVXBMV1ZOQWU2TU5pRnFhRkhWVTlRSnpkMThUM05ubDlEa05pdE9FSFlMbzRLc0tNT2tQcXFoWUVZb0FMSmtHZ2pmUE5oQ01XTWdidlJoX2IyT1g4VVBtYUo1bUNFajAwN0xCQQ?oc=5",
    "published": "2026-12-14T06:58:45+00:00",
    "title": "PJ alerta para “situação grave” da cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "db90c54230c22fd1",
+   "source": "Travel Daily News International",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1hmSHNxX3VGcEdJTEVMTlUxUW8yVlR1Y0gzejllbENPd0xjWDJXSmRYX0t0V2RxUjBvSFRMZi03NmFpODdqcWIzN1daTF94X3NtUXhrREdOX0k0ZGdkRU9jNjVIZXVTel9HZEhhdUs4UFZyaENBVGY1X0V3dm1oSlI3R2x1clk?oc=5",
+   "published": "2026-12-14T06:45:40+00:00",
+   "title": "Martinhal Green Globe certification covers all four hotels",
    "summary": "",
    "image": null,
    "points": [],
@@ -18928,190 +19015,6 @@
    "enriched": true,
    "why": "Mostra que confiar apenas em defesas internas de IA não é suficiente para garantir a segurança dos sistemas.",
    "todo": "Implemente camadas de validação e monitorização externas em vez de depender exclusivamente da segurança interna dos modelos."
-  },
-  {
-   "id": "9725c93fd7ab5493",
-   "source": "www.itsecurity.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPalZ0dHRRTm1wQXhFSDlycVdyaV9LZmxDTF9BbUxYQmphUm1hWkdMbVVlX2lUZk5kTTFrUjIxYkk2UTBwemVfTXBwT2F0YjRnYWhaUWhtQzhscDRMWVdINzhXYXFQQmZqU2t4UGthZ29NRG4tb08yUHB6U3IyTEtZc2xLLVhSSkxvNkl4ei12X0tSVGpJd08w?oc=5",
-   "published": "2026-12-10T15:40:32+00:00",
-   "title": "CNCS alerta para falha crítica no Microsoft .NET Framework",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Regulação",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3ba0d9d6af5088c1",
-   "source": "Check Point Research",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-   "published": "2026-12-10T15:38:28+00:00",
-   "title": "Zero Trust Não É Suficiente para a Segurança de IA: Como os Agentes Falham em Conjunto",
-   "summary": "À medida que as empresas adotam sistemas interconectados de inteligência artificial onde os agentes comunicam e delegam tarefas, a segurança individual deixa de ser suficiente para proteger todo o sistema. Investigadores da Check Point Research descobriram que interações legítimas entre agentes podem propagar informações incorretas, apagar instruções críticas e gerar comportamentos inseguros, mesmo sem ataques externos. Para explicar estes problemas, o estudo identificou dez modos de falha e introduziu o GSF-Risk Framework, que liga a arquitetura do sistema ao comportamento dos agentes. Os resultados sublinham que as organizações precisam de garantir não apenas a confiança em cada agente isolado, mas também a segurança dos resultados coletivos.",
-   "image": null,
-   "points": [
-    "A segurança Zero Trust individual não garante a proteção coletiva em sistemas de IA.",
-    "Foram identificados dez modos de falha em interações conjuntas de agentes de IA.",
-    "Interações legítimas podem propagar comportamentos inseguros e espalhar dados incorretos.",
-    "O GSF-Risk Framework foi criado para ajudar a explicar e ligar estas falhas sistémicas."
-   ],
-   "title_original": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela que a colaboração entre agentes de IA pode criar riscos de segurança invisíveis, mesmo quando todos os componentes individuais cumprem as regras de autenticação.",
-   "todo": "Reveja a arquitetura dos seus sistemas de IA interconectados e monitore o comportamento coletivo e a troca de dados entre agentes."
-  },
-  {
-   "id": "684f988f2e80cff9",
-   "source": "MS-ISAC (CIS)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-153",
-   "published": "2026-12-10T15:37:02+00:00",
-   "title": "Múltiplas vulnerabilidades no Google Chrome permitem a execução arbitrária de código",
-   "summary": "Foram detetadas várias vulnerabilidades no navegador Google Chrome, sendo a mais grave capaz de permitir a execução arbitrária de código. Uma exploração bem-sucedida ocorre no contexto do utilizador com sessão iniciada, permitindo a instalação de programas, manipulação de dados ou criação de novas contas. O impacto real depende diretamente dos privilégios associados à conta afetada no sistema operativo. Contas com menor leque de direitos sofrem um impacto mais reduzido.",
-   "image": null,
-   "points": [
-    "Alvo: Utilizadores do navegador Google Chrome.",
-    "O quê: Descoberta de falhas que permitem a execução arbitrária de código.",
-    "Impacto: Atacantes podem executar ações com os direitos do utilizador logado."
-   ],
-   "title_original": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o browser é uma porta de entrada comum para comprometer o sistema operativo através de explorações web.",
-   "todo": "Atualize o Google Chrome para a versão mais recente disponibilizada pelo fabricante."
-  },
-  {
-   "id": "c1d7c2e70e4c0187",
-   "source": "MS-ISAC (CIS)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-152",
-   "published": "2026-12-10T15:35:36+00:00",
-   "title": "Múltiplas vulnerabilidades em produtos Fortinet permitem a execução arbitrária de código",
-   "summary": "Foram descobertas diversas vulnerabilidades em produtos da Fortinet, incluindo firewalls, dispositivos VPN e plataformas de gestão. A falha mais severa pode permitir a execução arbitrária de código no contexto do serviço afetado. Dependendo dos privilégios da conta comprometida, um atacante pode instalar programas, alterar dados ou criar novas contas com direitos totais. Os ambientes empresariais e governamentais que utilizam estas ferramentas encontram-se expostos a potenciais abusos.",
-   "image": null,
-   "points": [
-    "Alvo: Equipamentos de rede Fortinet em ambientes empresariais e governamentais.",
-    "O quê: Múltiplas falhas de segurança que permitem execução arbitrária de código.",
-    "Impacto: Possibilidade de controlo de serviços e alteração ou roubo de dados."
-   ],
-   "title_original": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque afeta infraestruturas críticas de rede e perímetros corporativos amplamente utilizados.",
-   "todo": "Consulte os boletins de segurança da Fortinet e aplique as correções recomendadas para os dispositivos afetados."
-  },
-  {
-   "id": "7aa071ff1ad1d5a2",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258",
-   "published": "2026-12-10T15:35:23+00:00",
-   "title": "Aviso de segurança da Atlassian (AV26-1258)",
-   "summary": "A Atlassian emitiu um aviso de segurança para alertar sobre vulnerabilidades que afetam vários produtos populares de servidores e data centers, incluindo Confluence, Jira, Bamboo e Bitbucket. As falhas foram identificadas em múltiplas versões anteriores dos referidos softwares e exigem atenção imediata por parte dos administradores. O impacto foca-se no risco de exploração destes pontos fracos por atacantes nas infraestruturas empresariais afetadas.",
-   "image": null,
-   "points": [
-    "A Atlassian reportou falhas em vários produtos de servidor e data center.",
-    "Produtos como Jira, Confluence, Bitbucket e Bamboo estão incluídos no aviso.",
-    "O impacto expõe os sistemas a potenciais ataques se não forem atualizados."
-   ],
-   "title_original": "Atlassian security advisory (AV26-1258)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Deixa centenas de servidores corporativos vulneráveis a explorações de segurança críticas.",
-   "todo": "Consulte o boletim oficial da Atlassian e aplique as atualizações de correção recomendadas o mais rapidamente possível."
-  },
-  {
-   "id": "913a412e7d9f6607",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-   "published": "2026-12-10T15:31:31+00:00",
-   "title": "Exploração de falha no .NET Framework NemesIIS dispara",
-   "summary": "Verificou-se um aumento acentuado na exploração de uma vulnerabilidade no NemesIIS do .NET Framework por parte de atacantes cibernéticos. O incidente já afetou mais de 2.200 servidores distribuídos por mais de 2.000 organizações a nível global. O impacto reflete-se na diversificação de cargas úteis maliciosas implementadas pelos cibercriminosos para comprometer estes alvos.",
-   "image": null,
-   "points": [
-    "Atacantes intensificaram a exploração de uma falha no NemesIIS do .NET Framework.",
-    "Mais de 2.200 servidores em mais de 2.000 organizações foram afetados.",
-    "O impacto inclui a utilização de múltiplos payloads maliciosos nos sistemas."
-   ],
-   "title_original": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra a rápida expansão de campanhas maliciosas focadas em vulnerabilidades de frameworks específicas.",
-   "todo": "Atualize os sistemas afetados e monitore o tráfego de rede para detetar sinais de atividade maliciosa nos servidores."
-  },
-  {
-   "id": "bbf12b8323bd9562",
-   "source": "Euronews.com",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGU2MU1jMzhyRl91eTFPRE5YSHNpQUlqN2lsZkFhNUpjdUl5Qm5peE9QV1doLXk4LXVHMkhwa2JjY0F4cmNSTlhsVDdZQmMzT2U1MWE5RWVmeFhhNVZ3OVdNWmlydUMxVmhJWnViZm5XOUkwR2ZpR21ra0stRTdXMmhGNTJabEtHWkZSNG1QUHdxd3NNbVlCbFd3YWJDYmllUnRzTA?oc=5",
-   "published": "2026-12-10T15:28:40+00:00",
-   "title": "Serviços de cibersegurança gregos em alerta após ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "2885186e9024b095",
-   "source": "Euronews.com",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3ZqYTRrRW9SWTlsS2p6enRrbDB2UzJ3TzVmSzRFNVE0bV9pYjVuRUh6WllaeFFfLWpjb2FHSDlfeHJIa0xULU84dkdaRi16bXRNTENfTFlmUVdoRXBrMTI1MHNpeFN0c3lKSjQ4czQ1bHJCVkVJZ2xpMS1ZdjNra1VOLWstbmdzRk9ZLWNsQVJOZWp1dDI4bTEwUnhicEFGRDlxN3h4OGpjVDJQ?oc=5",
-   "published": "2026-12-10T15:28:40+00:00",
-   "title": "Vídeo. Serviços de cibersegurança gregos em alerta após ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ba0b32ef745471ae",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
-   "published": "2026-12-10T15:27:55+00:00",
-   "title": "Carregador Lattice utiliza Deno para entregar RATs a PCs com Windows",
-   "summary": "Foi descoberto um carregador de malware para Windows, designado internamente por Lattice, que distribui vários tipos de ameaças, com destaque para trojans de acesso remoto (RATs). Através da utilização de executáveis construídos com Deno, o software malicioso consegue instalar ameaças como OverLord RAT, PureRAT, XWorm ou QuasarRAT, podendo também recorrer a ferramentas de suporte legítimas como o ScreenConnect. O impacto para as pequenas empresas traduz-se no roubro potencial de credenciais, monitorização de ecrãs e acesso não autorizado a ficheiros corporativos.",
-   "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/1-3.png",
-   "points": [
-    "O carregador Lattice distribui trojans de acesso remoto (RATs) em computadores Windows.",
-    "Foram identificadas amostras a utilizar Deno para entregar o OverLord RAT e outras ameaças.",
-    "O impacto coloca em risco dados de clientes, credenciais e o controlo total do sistema."
-   ],
-   "title_original": "Lattice loader uses Deno to deliver RATs to Windows PCs",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes obtenham controlo remoto invisível e roubem dados sensíveis em computadores empresariais.",
-   "todo": "Execute análises antivírus profundas se suspeitar da execução de scripts desconhecidos e restrinja ferramentas de controlo remoto não autorizadas."
   }
  ]
 }

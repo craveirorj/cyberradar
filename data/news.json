@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T17:45:05.420558+00:00",
+ "updated": "2026-12-15T18:05:23.482235+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -89,12 +89,12 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -104,7 +104,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -129,7 +129,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Schneier on Security",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,12 +304,12 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   },
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -348,8 +348,8 @@
   },
   {
    "source": "Google Notícias · CNCS",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Google Notícias · dark web",
@@ -369,15 +369,117 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 145,
-  "unenriched": 19,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 23,
+  "pending": 127,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "bf3bd2ced88ce238",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/burlas-por-sms-estas-sao-as-expressoes-que-te-podem-enganar/",
+   "published": "2026-12-15T18:00:01+00:00",
+   "title": "Burlas por SMS: estas são as expressões que te podem enganar",
+   "summary": "Os burlões utilizam frequentemente mensagens de texto fraudulentas com o objetivo de induzir as vítimas a agir rapidamente sob falsos pretextos. Expressões como «último aviso» ou referências a «pagamento pendente» e contas bloqueadas são usadas para criar um falso sentido de urgência e medo. Estas mensagens simulam entidades legítimas, como a Autoridade Tributária ou operadores, levando os utilizadores a efetuar pagamentos ou partilhar dados sensíveis. O impacto traduz-se em perdas financeiras e roubo de informação pessoal.",
+   "image": "https://cdn.4gnews.pt/imagens/burlas-por-sms-as-expressoes-que-estao-a-enganar-os-portugueses-og.jpg",
+   "points": [
+    "O que acontece: Envio de SMS fraudulentos com prazos falsos e ameaças.",
+    "Como funciona: Uso de frases de urgência e referências Multibanco falsas.",
+    "Impacto: Roubo de dados pessoais e prejuízos financeiros para os cidadãos."
+   ],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": true,
+   "why": "Permite identificar fraudes por SMS baseadas na urgência e evitar pagamentos indevidos.",
+   "todo": "Confirma sempre a veracidade das mensagens nos portais oficiais e nunca efetues pagamentos imediatos através de links ou referências recebidas por SMS."
+  },
+  {
+   "id": "3c81b638093ca0cc",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+   "published": "2026-12-15T17:59:00+00:00",
+   "title": "Sensores detetam vibrações de portáteis para registar o que é digitado",
+   "summary": "Um programador francês demonstrou uma aplicação de código aberto chamada «keytremor», que utiliza os sensores internos de MacBooks com processadores Apple silicon para inferir o que está a ser escrito. A ferramenta baseia-se num ataque de canal lateral denominado BRUTUS, recorrendo ao acelerómetro e ao giroscópio para capturar as vibrações geradas pelas teclas. Através de redes neuronais e modelos de linguagem, o sistema consegue adivinhar o texto introduzido com elevada precisão. O impacto afeta a privacidade dos utilizadores, permitindo registar a digitação sem recorrer a um keylogger tradicional.",
+   "image": "https://image.theregister.com/?imageId=241339&width=800",
+   "points": [
+    "O que aconteceu: Investigadores demonstraram um ataque que infere texto através de sensores do portátil.",
+    "Como funciona: Uso do acelerómetro, giroscópio e modelos de linguagem para interpretar vibrações das teclas.",
+    "Impacto: Compromete a privacidade ao registar o que é digitado sem software malicioso clássico."
+   ],
+   "title_original": "MacBook jiggles caught on sensors let researchers log keystrokes",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como sensores físicos comuns podem ser explorados para recolher dados sensíveis de forma silenciosa.",
+   "todo": "Mantenha o software e o sistema operativo atualizados e evite utilizar dispositivos em superfícies instáveis onde as vibrações possam ser mais facilmente medidas."
+  },
+  {
+   "id": "37bdb3f191809de8",
+   "source": "Estadão Blue Studio",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOS3kxb0c1d0FVUEhBS3ZyUEZLTWZKWmZRSnQwR3NKTGs1V0g1dGdxUEM3TGh4Q1BES0lIMXdlSGRHTDN3cDNJNy14X0RUZGJFTVZncUp1dUVUUy0wSHZsV3NSTmJGaUt5RUhndUhqREpGYTZ5bXFobjA2Nmt1NENXQjdLMGs1c3pudmgwdHhoTnk1c0tjaEJ3bG4tNU1uWHU1THVBcGxBNko0Ui1HTmVlTFRSVmFHRXhaeDI5dEhqYWtFSU1aaTJTZm91X2ZxLUF0M3ZtWVJCMURRaGs2SFJ5Z2t1aXNDOEZxTng3NkZWcE9RTExla05JeVNQZGdJSl9DanZPWlREUlVVSlIwdS0zUDhZaU9wcTZaVUFXd0lDNk8?oc=5",
+   "published": "2026-12-15T17:52:09+00:00",
+   "title": "Agência de Comunicação - Cibersegurança em 2027: inteligência artificial, avanço da regulação e continuidade dos negócios devem nortear investimentos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "647656fb94105549",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+   "published": "2026-12-15T17:51:08+00:00",
+   "title": "Justiça e Tesouro dos EUA sancionam apoiantes de redes de burlas no Sudeste Asiático",
+   "summary": "As autoridades dos Estados Unidos tomaram medidas conjuntas contra indivíduos e empresas acusados de fornecer infraestruturas de comunicações a redes de burlas baseadas no Sudeste Asiático. O Departamento de Justiça acusou um cidadão chinês de gerir a Laos Mobile, uma empresa apontada por prestar serviços de conectividade a criminosos em Mianmar. Em simultâneo, o Departamento do Tesouro aplicou sanções à operadora e a várias empresas de segurança no Camboja ligadas a estes centros de fraudes. O impacto destas operações criminosas inclui milhares de milhões de dólares roubados a vítimas e o recurso a trabalho forçado.",
+   "image": null,
+   "points": [
+    "Quem: Departamentos de Justiça e Tesouro dos EUA contra redes de burlas e infraestruturas.",
+    "O quê: Acusações criminais e sanções a empresas de telecomunicações e segurança.",
+    "Impacto: Combate a redes criminosas que roubam fundos e exploram vítimas no Sudeste Asiático."
+   ],
+   "title_original": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a responsabilização internacional de operadores de infraestruturas que apoiam o cibercrime organizado.",
+   "todo": ""
+  },
+  {
+   "id": "49454a89d2f7939f",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "published": "2026-12-15T17:46:26+00:00",
+   "title": "Worm NemesIIS propaga-se de forma autónoma e ataca servidores vulneráveis",
+   "summary": "O worm AutoHunt NemesIIS foi detetado a acelerar os ataques contra uma falha crítica na tecnologia Microsoft .NET que já se encontra a ser explorada ativamente. Esta ameaça tem a capacidade de se propagar de forma autónoma entre servidores vulneráveis. O impacto desta vaga de ataques foca-se na infraestrutura crítica que utiliza os sistemas afetados.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "O que aconteceu: Surgiu um worm com propagação autónoma focado numa falha do Microsoft .NET.",
+    "Como funciona: Explora vulnerabilidades críticas em servidores para acelerar infeções generalizadas.",
+    "Impacto: Aumento do risco de compromisso em servidores empresariais vulneráveis."
+   ],
+   "title_original": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a rápida proliferação de ameaças automatizadas que exploram falhas conhecidas em servidores.",
+   "todo": "Atualize de imediato os sistemas afetados com os patches de segurança disponibilizados pela Microsoft."
+  },
   {
    "id": "1d17647e2bf465c7",
    "source": "The Register Security",
@@ -385,15 +487,20 @@
    "lang": "en",
    "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
    "published": "2026-12-15T17:33:00+00:00",
-   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-   "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
+   "title": "Mailbird aconselha utilizadores do Windows a reinstalar o SO após malware em downloads oficiais",
+   "summary": "A empresa responsável pelo cliente de correio eletrónico Mailbird detetou que hackers comprometeram os pacotes oficiais de instalação e atualização da versão 4.38.2 do Mailbird Next para Windows, inserindo malware. A empresa lançou uma nova versão para remover o código malicioso, mas aconselhou os utilizadores afetados a realizarem uma instalação limpa do sistema operativo. O objetivo do ataque parece ter sido a obtenção de acessos persistentes aos computadores infetados e não o roubo direto de emails. O impacto afeta utilizadores do Windows que descarregaram ou atualizaram a aplicação durante o período crítico.",
    "image": "https://image.theregister.com/?imageId=5316712&width=800",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Injeção de malware nos instaladores oficiais da aplicação Mailbird para Windows.",
+    "Como funciona: Os ficheiros legítimos foram modificados com código malicioso na versão 4.38.2.",
+    "Impacto: Potencial acesso não autorizado aos computadores e necessidade de reinstalar o Windows."
+   ],
+   "title_original": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears to have given whoever was behind the attack a foothold on infected computers rather than being designed specifically to pilfer emails. \"It was a broad access malware and not specifically targeting Mailbird email/data,\" the company said. \"We cannot confirm whether that potential access was used on any individual computer.\" Affected customers are also being advised to change passwords for email and other sensitive accounts from a separate, trusted device, revoke active sessions and app passwords where possible, and review which applications have access to their accounts. Mailbird said it removed "
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para os riscos de ataques à cadeia de fornecimento de software legítimo.",
+   "todo": "Instale as atualizações de segurança mais recentes fornecidas pelo fabricante e altere as palavras-passe de contas importantes a partir de um dispositivo seguro."
   },
   {
    "id": "7a0e6cce6bf176a6",
@@ -402,15 +509,20 @@
    "lang": "en",
    "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
    "published": "2026-12-15T17:26:33+00:00",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.",
+   "title": "Doppel atinge avaliação de 1.25 mil milhões de dólares com ronda de financiamento",
+   "summary": "A plataforma Doppel angariou 150 milhões de dólares numa ronda de financiamento de Série D, elevando a sua avaliação para 1.25 mil milhões de dólares. A empresa especializa-se na proteção de organizações e utilizadores contra ameaças associadas à inteligência artificial, como impersonação, fraudes e campanhas de phishing. O impacto reflete a crescente procura empresarial por soluções de cibersegurança adaptadas a novas formas de engano digital.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: A plataforma de segurança Doppel.",
+    "O quê: Angariação de 150 milhões de dólares numa ronda de financiamento.",
+    "Impacto: Reforço da capacidade de proteção contra fraudes e impersonação baseadas em IA."
+   ],
+   "title_original": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "raw": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud."
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra o valor de mercado das ferramentas de defesa contra ameaças impulsionadas por inteligência artificial.",
+   "todo": ""
   },
   {
    "id": "16d9258265fee6bd",
@@ -419,15 +531,20 @@
    "lang": "en",
    "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
    "published": "2026-12-15T17:24:20+00:00",
-   "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers",
-   "summary": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+   "title": "Congresso vota renovação dos poderes de espionagem do FBI sem mandado",
+   "summary": "Os legisladores norte-americanos debatem a renovação das autoridades de espionagem do FBI sem necessidade de mandado, com a votação a depender de negociações entre republicanos e democratas. O debate surge num contexto de escrutínio sobre a liderança da agência e a utilização destas ferramentas de vigilância sobre comunicações de cidadãos. O impacto prende-se com o equilíbrio entre a segurança nacional e a privacidade individual.",
    "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Congresso norte-americano vota a extensão de poderes de escጨማሪção sem mandado do FBI.",
+    "Quem: Envolve legisladores republicanos e democratas.",
+    "Impacto: Determina a continuidade de programas de vigilância de comunicações."
+   ],
+   "title_original": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today."
+   "translated": true,
+   "enriched": true,
+   "why": "Destaca o debate político e legislativo em torno dos limites da vigilância estatal e da privacidade.",
+   "todo": ""
   },
   {
    "id": "12a18066d299694e",
@@ -471,6 +588,23 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVck9xazNGUDFNMURRcVk1RTRQdnFKZWY5X0hwM1FXRTdkZjVtVHZwLUdQaWhsY3lUUDkwaUZKRUJnZnF6UUZBYjd1ME90Mm1iZF9jTFRsal9vOVFIVzJnNmNzdHYwYW9YMS1QWmxrcGFmbE5Ddmp6ZkM0bmVwd0U?oc=5",
    "published": "2026-12-15T17:01:24+00:00",
    "title": "Falhas de cibersegurança nas PMEs europeias levam 28% a perder contratos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "70a4432dc5b1d8ca",
+   "source": "Unite.AI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PcThGMHgzbGFUZUM5QTI2OHhLa0ZnYzJYQTJFcHNnMkhIYUlELTBPc1pPaXJKb1Z6em5uU2t0Q2xuYVhrN3Fkc2Y1OUdmZVJwSXJRNWZidjlMQklOM0l3dVp3UkRPQVBxa3BlU08zRFFQb0ZrS2hGdlhWaTMwVkk?oc=5",
+   "published": "2026-12-15T16:39:22+00:00",
+   "title": "Aviatrix torna padrão a troca de chaves pós-quântica entre gateways de nuvem",
    "summary": "",
    "image": null,
    "points": [],
@@ -2516,15 +2650,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
    "published": "2026-12-15T12:00:00+00:00",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or",
+   "title": "Siemens corrige vulnerabilidades no servidor web de controladores SIMATIC S7",
+   "summary": "A Siemens identificou múltiplas falhas de segurança no servidor web integrado de vários dispositivos SIMATIC S7-1500 e controladores associados. As vulnerabilidades, identificadas por CVEs como CVE-2026-133110, podem permitir que atacantes remotos mantenham acessos não autorizados ou executem alterações indevidas em variáveis através de ataques de falsificação de pedidos entre sites (CSRF). O impacto abrange a confidencialidade, integridade e disponibilidade dos equipamentos industriais afetados. A empresa disponibilizou novas versões de firmware e recomenda a respetiva atualização.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Descoberta de falhas de segurança no servidor web de PLCs Siemens SIMATIC.",
+    "Como funciona: Exploração de sessões ativas e pedidos maliciosos para alterar variáveis remotamente.",
+    "Impacto: Risco de compromisso da integridade e disponibilidade em infraestruturas industriais."
+   ],
+   "title_original": "Siemens SIMATIC S7 PLCs Web Server",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/<4.2 (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DK03-0AB0) vers:intdot/<4.2 (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK00-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204) SIMATIC ET 200SP CPU 1"
+   "translated": true,
+   "enriched": true,
+   "why": "Sublinha a necessidade de proteger servidores web integrados em sistemas de controlo industrial.",
+   "todo": "Atualize o firmware dos controladores afetados para as versões mais recentes recomendadas pelo fabricante."
   },
   {
    "id": "baa8b775c7662d6d",
@@ -2533,15 +2672,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
    "published": "2026-12-15T12:00:00+00:00",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Sch",
+   "title": "Vulnerabilidade crítica afeta produtos Schneider Electric em sistemas industriais",
+   "summary": "A Schneider Electric emitiu um aviso sobre uma falha crítica de segurança com o identificador CVE-2026-127148, integrada no projeto de investigação PLC2Shell, que afeta o motor de execução CODESYS Control e vários produtos da marca. O problema resulta de uma validação incorreta de comprimento no tratamento de pacotes de serviços online, permitindo uma escrita fora de limites. Um atacante remoto não autenticado pode explorar esta fragilidade para executar código remotamente. O impacto traduz-se na interrupção de operações normais e no comprometimento de sistemas nos setores de energia e manufatura crítica.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Falha crítica de execução remota de código em equipamentos Schneider Electric.",
+    "Como funciona: Validação incorreta de pacotes que resulta numa escrita fora de limites no CODESYS Control.",
+    "Impacto: Interrupção operacional e compromisso de sistemas de infraestruturas críticas."
+   ],
+   "title_original": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System are affected: Modicon M241 vers:all/* (CVE-2026-127148) Modicon M251 vers:all/* (CVE-2026-127148) Modicon M262 vers:all/* (CVE-2026-127148) Modicon M660 vers:all/* (CVE-2026-127148) PacDrive 3 LMC Eco/Pro/Pro2 vers:all/* (CVE-2026-127148) EcoStruxure Microgrid Operations - Medium (EMO-M) System vers:all/* (CVE-2026-127148) Battery Energy Storage System (BESS) vers:all/* (CVE-2026-127148) Modicon M258/LMC058 vers:all/* (CVE-2026-127148) Modicon LMC078 vers:all/* (CVE-2026-127148) Easy Modicon M310 vers:all/* (CVE-2026-127148) CVSS Vendor Equipment v3 9.8 Schneider Electric Modicon M241 1 Vulnerability Out-of-bounds Write Background Critical Infrastructure Sectors: Energy, Critical Manufacturing, Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-127148 The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system perform improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can e"
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para riscos graves de execução de código em equipamentos de automação industrial amplamente utilizados.",
+   "todo": "Aplique imediatamente as orientações de mitigação e os patches de segurança fornecidos pela Schneider Electric."
   },
   {
    "id": "7c0546592b7ab868",
@@ -2550,15 +2694,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
    "published": "2026-12-15T12:00:00+00:00",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, re",
+   "title": "Schneider Electric afetada por vulnerabilidade na biblioteca de descompressão Google Brotli",
+   "summary": "A Schneider Electric alertou para uma vulnerabilidade crítica na biblioteca de descompressão Google Brotli, conhecida por termos como Node2Shell ou HTTP2Shell, que afeta vários componentes de terceiros integrados nos seus produtos. A falha, identificada como CVE-2026-111497, impacta plataformas como Node.js e Microsoft .NET utilizadas em soluções da marca. Uma exploração bem-sucedida por parte de um atacante não autenticado pode resultar em negação de serviço, fuga de informação sensível ou execução arbitrária de código. O impacto afeta a disponibilidade e a segurança de vários softwares de automação e gestão.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Vulnerabilidade na biblioteca Google Brotli afeta múltiplos produtos da Schneider Electric.",
+    "Como funciona: Falha na descompressão de dados explorada em componentes de terceiros.",
+    "Impacto: Negação de serviço, divulgação de dados ou execução de código em sistemas industriais."
+   ],
+   "title_original": "Schneider Electric Google Brotli Decoder",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. The following versions of Schneider Electric Google Brotli Decoder are affected: CIPOptimize vers:intdot/25.1|26.1 (CVE-2026-111497) Easy Modicon M310 vers:all/* (CVE-2026-111497) Modicon Device Manager vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert Platform vers:all/* (CVE-2026-111497) EcoStruxure™ Automation Expert vers:all/* (CVE-2026-111497) EcoStruxure™ Machine Expert vers:all/* (CVE-2026-111497) EcoSUI WebHMI vers:intdot/<5.1.0.0, 5.1.0.0 (CVE-2026-111497) Cybersecurity Application Platform vers:all/* (CVE-2026-111497) Plant iT vers:intdot/>=9.70 (CVE-2026-111497) Plant Integrate iT vers:intdot/>=9.70 (CVE-2026-111497) Plant iT LMS vers:intdot/>=4.0 (CVE-2026-111497) PowerLogic Engineering Suite (PLES) vers:all/* (CVE-2026-111497) Pro-face GP6000 Advanced vers:all/* (CVE-2026-111497) Pro-face GP-Pro EX vers:intdot/>=5.02.100 (CVE-2026-111497) Pro-face PSA6000/ Harmony PSA6 vers:all/* (CVE-2026-111497) Pro-face PS6000 / Harmony P6 Only_Windows_11 "
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como vulnerabilidades em bibliotecas de software de terceiros podem afetar sistemas de automação.",
+   "todo": "Consulte os avisos do fabricante e aplique as atualizações ou mitigações recomendadas para os produtos afetados."
   },
   {
    "id": "fcfc1b4ea8da8411",
@@ -2567,15 +2716,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
    "published": "2026-12-15T12:00:00+00:00",
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) CVSS Vendor Equipment v3 7.1 Siemens SCALANC",
+   "title": "Siemens atualiza routers industriais SCALANCE LPE para corrigir falhas de memória",
+   "summary": "Os equipamentos Siemens SCALANCE LPE9403 e LPE9423 com firmware até à versão V5.0 contêm vulnerabilidades de corrupção de memória, incluindo escrita fora de limites e subfluxo de inteiros (CVE-2026-101197 e CVE-2026-101198). Estas falhas decorrem de validações insuficientes do comprimento de entrada. Um atacante sem autenticação e com acesso à rede adjacente pode explorar estas fragilidades para provocar uma condição de negação de serviço. O impacto restringe-se à disponibilidade dos dispositivos em setores industriais críticos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Detetadas vulnerabilidades de corrupção de memória em routers industriais Siemens SCALANCE.",
+    "Como funciona: Validação insuficiente de comprimentos de entrada que permite escrita fora de limites.",
+    "Impacto: Risco de negação de serviço em redes industriais com acesso adjacente."
+   ],
+   "title_original": "Siemens SCALANCE LPE9403 and LPE9423",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198) CVSS Vendor Equipment v3 7.1 Siemens SCALANCE LPE9403 (6GK5998-3GS00-2AC2) 2 Vulnerabilities Out-of-bounds Write, Integer Underflow (Wrap or Wraparound) Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-101197 The affected application is vulnerable to an out-of-bounds write due to insufficient validation of input length. This could allow an unauthenticated attacker with adjacent network access to corrupt memory and cause a denial-of-service condition. Read More 2 Affected Products SCALANCE LPE9403 (6GK5998-3GS00-2AC2) Product Status: known_affected Remediations Mitigation Configure DCP in read-only mode using \"sudo ipconfig –dcp=ro\", as described in the official product manual. This prevents exploitation via the affected DCP functionality. Additionally, DCP is automatically switched to read-only mode after the first device login, consistent with the behaviour of our switch devices. No fix planned Currently no fix is planned SCALANCE LPE9423 (6GK5998-3GS10-2AC2) Product Status: known_affected Remediations Mitigation Configure DCP in read-only mode using \"sudo ipconfig –dcp=ro\", as described in the "
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a importância de mitigar falhas de corrupção de memória em dispositivos de rede industrial.",
+   "todo": "Configure a funcionalidade DCP em modo de leitura (read-only) conforme indicado pelo fabricante e restrinja o acesso à rede local."
   },
   {
    "id": "9805d51c4e0e1bd1",
@@ -2584,15 +2738,20 @@
    "lang": "en",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
    "published": "2026-12-15T12:00:00+00:00",
-   "title": "Siemens debsbom",
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/<0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Crit",
+   "title": "Ferramenta Siemens debsbom corrigida devido a falha na verificação de checksum",
+   "summary": "A Siemens detetou uma vulnerabilidade de validação inadequada de valores de integridade (CVE-2026-137897) na ferramenta de software debsbom, afeta em versões anteriores à V0.11.0. A falha na funcionalidade de descarregamento impedia a verificação correta de checksums dos ficheiros de código fonte obtidos. Como resultado, um atacante capaz de manipular os dados descarregados poderia introduzir ficheiros modificados sem ser detetado. O impacto afeta a integridade dos pacotes de código fonte processados pela ferramenta.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O que aconteceu: Detetada falha de verificação de integridade na ferramenta Siemens debsbom.",
+    "Como funciona: Ausência de validação adequada de checksums em ficheiros descarregados.",
+    "Impacto: Risco de introdução e aceitação de código modificado sem deteção prévia."
+   ],
+   "title_original": "Siemens debsbom",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens debsbom are affected: debsbom vers:intdot/<0.11.0 (CVE-2026-137897) CVSS Vendor Equipment v3 3.1 Siemens debsbom 1 Vulnerability Improper Validation of Integrity Check Value Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-137897 Affected versions of debsbom do not properly verify the integrity of downloaded source files. This could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified. Read More 1 Affected Product debsbom < V0.11.0 Product Status: known_affected Remediations Vendor fix Update to V0.11.0 or later version Additional Metrics Relevant CWE: CWE-354 Improper Validation of Integrity Check Value CVSS Version Base Score Base Severity Vector String 3.1 3.1 LOW CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines for Industrial Security (Download: https://www"
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a necessidade de garantir a validação estrita de integridade em ferramentas de desenvolvimento.",
+   "todo": "Atualize a ferramenta debsbom para a versão V0.11.0 ou superior e garanta um ambiente de rede protegido."
   },
   {
    "id": "c36d7b0e99efeb5c",
@@ -2602,14 +2761,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens Tecnomatix Plant Simulation",
-   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/<2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant Sim",
+   "summary": "O software Siemens Tecnomatix Plant Simulation foi afetado por duas vulnerabilidades de análise de ficheiros no formato SPP. Um atacante pode induzir um utilizador a abrir um ficheiro malicioso, provocando a falha da aplicação ou a execução de código arbitrário. A Siemens já disponibilizou novas versões para corrigir estas falhas nos produtos afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Duas vulnerabilidades de análise de ficheiros no formato SPP.",
+    "Como: Através da abertura induzida de um ficheiro SPP malicioso por um utilizador.",
+    "Impacto: Falha da aplicação ou execução de código arbitrário no sistema.",
+    "Quem: Afeta utilizadores das versões vulneráveis do Siemens Tecnomatix Plant Simulation."
+   ],
+   "title_original": "Siemens Tecnomatix Plant Simulation",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Tecnomatix Plant Simulation are affected: Tecnomatix Plant Simulation V2504 vers:intdot/<2504.0021 (CVE-2026-121004, CVE-2026-121005) Tecnomatix Plant Simulation V2606 vers:intdot/<2606.0008 (CVE-2026-121004, CVE-2026-121005) CVSS Vendor Equipment v3 7.8 Siemens Tecnomatix Plant Simulation V2504 2 Vulnerabilities Integer Overflow or Wraparound, Signed to Unsigned Conversion Error Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-121004 The affected application is vulnerable to an integer overflow while parsing bitmap data in specially crafted SPP model files, which can result in a heap-based buffer overflow. This could allow an attacker to execute arbitrary code in the context of the current process if a user is tricked into opening a malicious SPP file Read More 2 Affected Products Tecnomatix Plant Simulation V2504 < V2504.0021 Product Status: known_affected Remediations Vendor fix Update to V2504.0021 or later version Tecnomatix Plant Simulation V2606 < V2606.0008 Product Status: known_affected Remediations Vendor fix Update to V2606.0008 or later version Additional Metrics Relevant CWE: CWE-190 Integer Overflow or Wraparound CVSS Version Base Score Base Severity Vector String 3.1 7.8 HIGH CVSS:"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem código arbitrário através de ficheiros manipulados.",
+   "todo": "Atualize o Siemens Tecnomatix Plant Simulation para as versões mais recentes disponibilizadas pelo fabricante."
   },
   {
    "id": "9e9c476c9df1d083",
@@ -2619,14 +2784,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens Building X Access for Android/iOS",
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/<2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/<2.3.2 (CVE-",
+   "summary": "A aplicação Siemens Building X Access para Android e iOS contém várias vulnerabilidades relacionadas com o tratamento da autorização OAuth. Estas falhas podem permitir que atacantes obtenham tokens de acesso e obtenham acesso não autorizado a dados e funcionalidades. A Siemens lançou novas versões para corrigir o problema nas plataformas afetadas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidades no tratamento da autorização OAuth na aplicação.",
+    "Como: Através da exploração de falhas no fluxo de autenticação e valores de estado fixos.",
+    "Impacto: Obtenção de tokens de acesso e potencial acesso não autorizado a dados.",
+    "Quem: Afeta utilizadores da aplicação Siemens Building X Access em Android e iOS."
+   ],
+   "title_original": "Siemens Building X Access for Android/iOS",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Building X Access for Android/iOS are affected: Building X Access for Android vers:intdot/<2.3.2 (CVE-2026-101194, CVE-2026-101199) Building X Access for iOS vers:intdot/<2.3.2 (CVE-2026-101194, CVE-2026-101199) CVSS Vendor Equipment v3 6.5 Siemens Building X Access for Android 2 Vulnerabilities Reusing a Nonce, Key Pair in Encryption, Insertion of Sensitive Information into Log File Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-101194 The affected application contains insufficiently unpredictable OAuth request state due to use of a fixed state value. An unauthenticated remote attacker who can cause a user to participate in a crafted authorization flow could bypass the intended request-to-callback binding and manipulate the OAuth flow. Read More 2 Affected Products Building X Access for Android < V2.3.2 Product Status: known_affected Remediations Vendor fix Update to V2.3.2 or later version Building X Access for iOS < V2.3.2 Product Status: known_affected Remediations Vendor fix Update to V2.3.2 or later version Additional Metrics Relevant CWE: CWE-323 Reusing a Nonce, Key Pair in Encryption CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N View CVE Details CVE-2026-1"
+   "translated": true,
+   "enriched": true,
+   "why": "Exponde tokens de acesso e dados sensíveis a utilizadores não autorizados.",
+   "todo": "Atualize a aplicação Building X Access para a versão mais recente nas lojas oficiais."
   },
   {
    "id": "15555283e1b44143",
@@ -2636,14 +2807,20 @@
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Advance Care IP Nurse Call System",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Aus",
+   "summary": "O sistema Advance Care IP Nurse Call System possui uma vulnerabilidade de falta de autorização na sua interface de gestão web. Um atacante remoto e não autenticado pode explorar esta falha para alterar definições do dispositivo, incluindo a hora do sistema. O fabricante ainda não disponibilizou nenhuma correção oficial para o problema.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidade de falta de autorização na interface web de gestão.",
+    "Como: Através de acesso remoto não autenticado a funções de configuração.",
+    "Impacto: Modificação não autorizada de definições do dispositivo, como a hora.",
+    "Quem: Afeta o sistema Advance Care IP Nurse Call System globalmente."
+   ],
+   "title_original": "Advance Care IP Nurse Call System",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability Missing Authorization Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Australia, New Zealand, Singapore, and Canada Company Headquarters Location: Australia Vulnerabilities CVE-2026-146700 The Advance Care IP Nurse Call System web management interface contains a missing authorization vulnerability. Certain configuration functions do not enforce authentication, which could allow an unauthenticated remote attacker to modify device settings, including the system time. Read More 1 Affected Product Advance Care IP Nurse Call System (web management interface) vers:all/* Product Status: known_affected Remediations None available Advance Care has not responded to requests to work with CISA to mitigate this vulnerability. User are encouraged to contact Advance Care customer support for additional information. https://www.advancecare.com.au/contact Additional Metrics Relevant CWE: CWE-862 Missing Authorization CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Souvik Kandar reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for "
+   "translated": true,
+   "enriched": true,
+   "why": "Permite alterações não autorizadas em equipamentos médicos e de chamadas de enfermagem.",
+   "todo": "Minimize a exposição do dispositivo na rede e contacte o apoio ao cliente do fabricante."
   },
   {
    "id": "8dcf993564585f6b",
@@ -2653,14 +2830,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Sie",
+   "summary": "Dispositivos SIMATIC S7-1500 contêm duas vulnerabilidades de contrabando de pedidos HTTP no servidor web integrado. Se colocados atrás de um proxy HTTP intermediário, um atacante remoto não autenticado pode causar dessincronização de pedidos. Isto compromete potencialmente a confidencialidade e a integridade dos sistemas afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidades de HTTP request smuggling no servidor web integrado.",
+    "Como: Através de manipulação de pedidos quando o dispositivo está atrás de um proxy HTTP.",
+    "Impacto: Compromisso potencial da confidencialidade e integridade do sistema.",
+    "Quem: Afeta controladores SIMATIC S7-1500 com o servidor web ativo."
+   ],
+   "title_original": "Siemens SIMATIC S7 PLCs Web Server",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7 PLCs Web Server are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK00-0AB0) vers:all/* (CVE-2026-64978, CVE-2026-64979) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK01-0AB0) vers:all/* (CVE-2026-64978, CV"
+   "translated": true,
+   "enriched": true,
+   "why": "Pode comprometer a integridade e confidencialidade de sistemas industriais.",
+   "todo": "Atualize o firmware para as novas versões e evite expor o servidor web diretamente através de proxies vulneráveis sem as devidas mitigações."
   },
   {
    "id": "6094a408a0c15d60",
@@ -2670,14 +2853,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens Private Mendix Platform",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affected: Private Mendix Platform V1.24 vers:intdot/<2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8",
+   "summary": "A plataforma Siemens Private Mendix Platform foi afetada por uma vulnerabilidade crítica no decodificador Base64 acelerado por hardware no OpenJDK HotSpot JVM, conhecida como Java4Shell. Esta falha de escrita fora de limites na memória pode permitir que um atacante remoto não autenticado corrompa a memória e execute código arbitrário. A Siemens disponibilizou atualizações para mitigar este risco.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidade crítica de escrita fora de limites na memória (Java4Shell).",
+    "Como: Através do fornecimento de dados a APIs vulneráveis do decodificador Base64.",
+    "Impacto: Corrupção de memória e potencial execução arbitrária de código.",
+    "Quem: Afeta utilizadores das versões vulneráveis do Siemens Private Mendix Platform."
+   ],
+   "title_original": "Siemens Private Mendix Platform",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. The following versions of Siemens Private Mendix Platform are affected: Private Mendix Platform V1.24 vers:intdot/<2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.0 vers:intdot/<2.8.2 (CVE-2026-114938) Private Mendix Platform V2.8.1 vers:intdot/<2.8.2 (CVE-2026-114938) CVSS Vendor Equipment v3 8.1 Siemens Private Mendix Platform V1.24 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-114938 Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Co"
+   "translated": true,
+   "enriched": true,
+   "why": "Abre a porta ao controlo total do sistema por atacantes remotos.",
+   "todo": "Atualize a plataforma Mendix e os componentes Java afetados para as versões corrigidas."
   },
   {
    "id": "409c5507b52377e2",
@@ -2687,14 +2876,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens SIMATIC S7-1500",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are",
+   "summary": "Os dispositivos SIMATIC S7-1500 apresentam duas vulnerabilidades nas funções PUT/GET e BRCV SFB. Um atacante remoto não autenticado pode explorar estas falhas para divulgar conteúdos de memória não intencionais ou provocar uma condição de negação de serviço. A Siemens disponibilizou novas versões de firmware para resolver estes problemas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Duas vulnerabilidades em funções de comunicação (PUT/GET e BRCV SFB).",
+    "Como: Acedendo remotamente e sem autenticação aos serviços vulneráveis do PLC.",
+    "Impacto: Divulgação de memória ou interrupção do serviço (negação de serviço).",
+    "Quem: Afeta várias versões dos controladores SIMATIC S7-1500."
+   ],
+   "title_original": "Siemens SIMATIC S7-1500",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. The following versions of Siemens SIMATIC S7-1500 are affected: SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SJ01-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP F-1 PN (6ES7510-1SK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DJ01-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1510SP-1 PN (6ES7510-1DK03-0AB0) vers:intdot/<4.2.0 (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK00-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SK01-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1512SP F-1 PN (6ES7512-1SM03-0AB0) vers:intdot/<4.2.0 (CVE-2026-136161, CVE-2026-136162) SIMATIC ET 200SP CPU 1512SP-1 PN (6ES7512-1"
+   "translated": true,
+   "enriched": true,
+   "why": "Pode expor dados sensíveis da memória e afetar a disponibilidade do equipamento industrial.",
+   "todo": "Atualize o firmware dos controladores SIMATIC S7-1500 para as versões mais recentes recomendadas."
   },
   {
    "id": "ef54b160f7331089",
@@ -2704,14 +2899,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens SICAM FCM Configurator",
-   "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countrie",
+   "summary": "O software SICAM FCM Configurator contém uma vulnerabilidade de percurso de diretório que permite a um atacante sobrescrever ficheiros locais. Esta falha pode culminar na execução de código arbitrário no sistema afetado. O fabricante ainda não disponibilizou uma correção oficial, recomendando medidas de resiliência nas redes elétricas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidade de Relative Path Traversal (percurso de diretório).",
+    "Como: Através da manipulação de caminhos de ficheiros para sobrescrever dados locais.",
+    "Impacto: Sobrescrita de ficheiros locais e eventual execução de código arbitrário.",
+    "Quem: Afeta operadores e utilizadores do SICAM FCM Configurator."
+   ],
+   "title_original": "Siemens SICAM FCM Configurator",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879) CVSS Vendor Equipment v3 9.8 Siemens SICAM FCM Configurator 1 Vulnerability Relative Path Traversal Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-121879 Directory Path Traversal that allows an attacker to overwrite local files, which subsequently can lead to arbitrary code execution. Read More 1 Affected Product SICAM FCM Configurator Product Status: known_affected Remediations None available Currently no fix is available Additional Metrics Relevant CWE: CWE-23 Relative Path Traversal CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H View CVE Details Acknowledgments Siemens ProductCERT reported this vulnerability to CISA. General Recommendations Operators of critical power systems (e.g. TSOs or DSOs) worldwide are usually required by regulations to build resilience into the power grids by applying multi-level redundant secondary protection schemes. It is therefore recommended that the operators check whether appropriate resilient protection measures are in place. The risk of cyber incidents impacting the grid's reliability can thus be minimized by virtue of the grid design. Siemens strongly recommends applying the provided security updates using the corresponding tooling "
+   "translated": true,
+   "enriched": true,
+   "why": "Permite a execução de código malicioso através da modificação de ficheiros locais.",
+   "todo": "Implemente esquemas de proteção redundantes nas redes elétricas e siga as recomendações de segurança da Siemens."
   },
   {
    "id": "ef181c3e039465a6",
@@ -2721,14 +2922,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "CISA Malcolm",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before F",
+   "summary": "A ferramenta CISA Malcolm foi afetada por múltiplas vulnerabilidades que incluem credenciais hardcoded, falta de autenticação e falhas de travessia de diretórios. A exploração bem-sucedida destas falhas pode permitir a um atacante obter informações não autorizadas, roubar credenciais e causar negação de serviço. Foi lançada uma nova versão que corrige todas estas vulnerabilidades.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Múltiplas vulnerabilidades, incluindo credenciais hardcoded e falta de autenticação.",
+    "Como: Através da exploração direta de falhas web e de configuração predefinida.",
+    "Impacto: Acesso a informação não autorizada, roubo de credenciais e negação de serviço.",
+    "Quem: Afeta utilizadores do CISA Malcolm nas versões iguais ou anteriores a 26.09.0."
+   ],
+   "title_original": "CISA Malcolm",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311) CVSS Vendor Equipment v3 8.7 CISA Malcolm 9 Vulnerabilities Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before File Access ('Link Following'), Improper Certificate Validation, Synchronous Access of Remote Resource without Timeout, Incorrect Permission Assignment for Critical Resource, Insufficiently Protected Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') Background Critical Infrastructure Sectors: Energy, Information Technology, Water and Wastewater Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-140285 With WISE enabled, ARKIME_ALLOW_WISE_GUI_CONFIG=true set, and the example PIN left unchanged, an attacker who can reach the WISE configuration interface submits WISE2019 when prompted for the configuration PIN and the change is accepted, since the PIN is publicly documented rather than operator-specific. Read More 1 Affected Product CISA Malcolm <=26.09.0 Product Status: known_affected Remediations Vendor fix The vulnerabilities were patched in Malcolm Version 26.10.0 Additional Metrics Relevant CWE: CWE-798 Use of Hard-coded Credentials CVSS Version Base Score Base Severity Vector Str"
+   "translated": true,
+   "enriched": true,
+   "why": "Compromete a segurança global da ferramenta de monitorização de rede.",
+   "todo": "Atualize o CISA Malcolm para a versão 26.10.0 ou posterior."
   },
   {
    "id": "964f2f499f7ec701",
@@ -2738,14 +2945,20 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Mitsubishi Electric GX Works3",
-   "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electr",
+   "summary": "O software Mitsubishi Electric GX Works3 apresenta uma vulnerabilidade de contorno de autenticação na função Block Password. Um atacante local pode contornar esta proteção abrindo diretamente a informação do programa de controlo guardada nos ficheiros de projeto, permitindo visualizar ou alterar o código protegido. O fabricante não planeia lançar uma correção direta, mas disponibilizou orientações e atualizações alternativas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O quê: Vulnerabilidade de contorno de autenticação na função Block Password.",
+    "Como: Acedendo diretamente aos ficheiros de projeto do GX Works3.",
+    "Impacto: Visualização, adulteração ou destruição de programas de controlo protegidos.",
+    "Quem: Afeta utilizadores com acesso local ao Mitsubishi Electric GX Works3."
+   ],
+   "title_original": "Mitsubishi Electric GX Works3",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. The following versions of Mitsubishi Electric GX Works3 are affected: Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787) CVSS Vendor Equipment v3 8.8 Mitsubishi Electric Mitsubishi Electric GX Works3 1 Vulnerability Authentication Bypass Using an Alternate Path or Channel Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Japan Vulnerabilities CVE-2026-128787 Authentication Bypass Using an Alternate Path or Channel (CWE-288) vulnerability in GX Works3 allows a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. Read More 1 Affected Product Mitsubishi Electric GX Works3: vers:all/* Product Status: known_affected Remediations No fix planned There are no plans to release fixed version for GX Works3. For users of this product, refer to the Mitsubishi Electric security advisory \"https://www.mitsubishielectric.com/psirt/vulnerability/pdf/2026-008_en.pdf\" and take the actions described there. Workaround For customers of the affected product, Mitsubishi Electric recommends downloading version 1.096A or later from the link \"https://www.mitsubishielectric.com/fa/download/software/detailsearch.page?mode=sof"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes locais acedam e modifiquem programas industriais protegidos.",
+   "todo": "Consulte o aviso de segurança da Mitsubishi Electric e descarregue a versão recomendada ou aplique as mitigações sugeridas."
   },
   {
    "id": "c04459cbde45aa69",
@@ -4612,14 +4825,20 @@
    "link": "https://www.itsecurity.pt/news/news/ue-sanciona-grupo-iraniano-por-ciberataques-a-sistemas-de-refrigeracao",
    "published": "2026-12-15T00:00:00+00:00",
    "title": "UE sanciona grupo iraniano por ciberataques a sistemas de refrigeração",
-   "summary": "A União Europeia impôs sanções a três cidadãos iranianos e a uma unidade de ciberoperações do Irão, na sequência de ataques contra sistemas de refrigeração de supermercados e instalações hidroelétricas",
+   "summary": "A União Europeia aplicou sanções a três cidadãos iranianos e a uma unidade de ciberoperações do Irão devido à sua participação em ciberataques. Os alvos destas ações maliciosas foram sistemas de refrigeração de supermercados e infraestruturas hidroelétricas. Com esta medida, o bloco comunitário pretende penalizar os responsáveis por perturbações em setores essenciais.",
    "image": null,
-   "points": [],
+   "points": [
+    "O quê: Aplicação de sanções a três cidadãos e a uma unidade de ciberoperações do Irão.",
+    "Como: Através de ciberataques dirigidos a infraestruturas e sistemas industriais.",
+    "Impacto: Perturbação de sistemas de refrigeração em supermercados e instalações hidroelétricas.",
+    "Quem: União Europeia contra atores estatais iranianos."
+   ],
    "title_original": null,
    "category": "Ataque/APT",
    "translated": false,
-   "enriched": false,
-   "raw": "A União Europeia impôs sanções a três cidadãos iranianos e a uma unidade de ciberoperações do Irão, na sequência de ataques contra sistemas de refrigeração de supermercados e instalações hidroelétricas"
+   "enriched": true,
+   "why": "Responsabiliza diplomaticamente e restringe atores envolvidos em ciberataques a infraestruturas críticas.",
+   "todo": ""
   },
   {
    "id": "88d703a523935568",
@@ -4629,14 +4848,20 @@
    "link": "https://www.itsecurity.pt/news/threats/malware-automatiza-exploracao-da-vulnerabilidade-nemesiis",
    "published": "2026-12-15T00:00:00+00:00",
    "title": "Malware automatiza exploração da vulnerabilidade NemesIIS",
-   "summary": "Investigadores da Eset identificaram malware autorreplicante capaz de explorar automaticamente a vulnerabilidade crítica NemesIIS, com potenciais alvos em 74 países",
+   "summary": "Investigadores da Eset detetaram um novo malware autorreplicante concebido para automatizar a exploração da vulnerabilidade crítica NemesIIS. Esta ameaça tem capacidade para atingir alvos espalhados por dezenas de países. A campanha destaca a rápida automatização de falhas graves por parte de agentes maliciosos.",
    "image": null,
-   "points": [],
+   "points": [
+    "O quê: Identificação de um malware autorreplicante e automatizado.",
+    "Como: Explorando automaticamente a vulnerabilidade crítica NemesIIS.",
+    "Impacto: Potencial infeção de alvos em múltiplos países.",
+    "Quem: Detetado por investigadores da Eset."
+   ],
    "title_original": null,
    "category": "Vulnerabilidade",
    "translated": false,
-   "enriched": false,
-   "raw": "Investigadores da Eset identificaram malware autorreplicante capaz de explorar automaticamente a vulnerabilidade crítica NemesIIS, com potenciais alvos em 74 países"
+   "enriched": true,
+   "why": "Acelera a exploração em massa de falhas críticas de segurança à escala global.",
+   "todo": "Garanta que os sistemas vulneráveis à falha NemesIIS estão devidamente identificados e atualizados com as correções de segurança."
   },
   {
    "id": "ddd9860d2aac876c",
@@ -19463,125 +19688,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "f9a17b9e79839886",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
-   "published": "2026-12-10T18:00:00+00:00",
-   "title": "Fraude SantAI: Como os dados roubados e a IA tornam as burlas de Natal mais difíceis de detetar",
-   "summary": "Os burlões estão a aproveitar dados roubados, como nomes, contactos e históricos de reservas, combinados com inteligência artificial generativa, para criar fraudes de Natal altamente convincentes e personalizadas. Incidentes recentes, como o afetado pela Woolworths que envolveu milhões de registos de clientes, alimentam esta vaga de mensagens falsas. O impacto afeta os consumidores que recebem estas mensagens no período festivo, altura em que o volume de comunicações legítimas aumenta consideravelmente. O objetivo dos criminosos é enganar as vítimas fazendo passar as mensagens fraudulentas por comunicações genuínas.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt9fc7a73fd6514d37/683ddbde18a5536a9e686e65/Rapid7-Labs--2020-Naughty-List-Summary-Report-to-Santa.jpg",
-   "points": [
-    "Burlões usam dados roubados e IA para criar mensagens falsas.",
-    "A Woolworths sofreu um incidente que expôs dados de milhões de clientes.",
-    "As fraudes aproveitam a época natalícia e o aumento de comunicações legítimas.",
-    "Os ataques usam contexto real para parecerem comunicações genuínas."
-   ],
-   "title_original": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a combinação de dados roubados e IA torna as burlas de Natal muito mais difíceis de distinguir de mensagens legítimas.",
-   "todo": "Desconfie de mensagens inesperadas durante a época festiva e verifique sempre a veracidade dos contactos antes de partilhar dados ou efetuar pagamentos."
-  },
-  {
-   "id": "ae823dea433d41f3",
-   "source": "Portal do Agronegócio",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOMTZ0UzZyeGVmN0ExZFZZQV92UFdnbXBkZjZYdVhtMWRrb2tUY0ZCNlBsOXdod04yTkRIS2hyT1o2NVFjNTF0SEpUTGdUeU1ZeDVWYjE3MkF4eHVrc2wwY3dpbjJ5V1pUVGpLbjNlR2FxWUprcE1tUmdFejFKU1AtRXp3QUJMVkdDMG9Bc3RTQ2xRSnl4UGo2d19wQ0cxUEQ3U3pNWGFVNmszTjJJVUtsMHZfVlRVZWh3ajdNMmNiQkpVc3hTc0JnR1R3MzlTRVBmY2dwLXlRV29LUnR0bHQ1dVZSYTRRdHBwRjEtMnd2WWZTT1hndTlITEN4VEFGa3c3ckRPYTVrNk80Q3VVeTdwWFIwU0F0M2pqN3NFUWFEQlRHQQ?oc=5",
-   "published": "2026-12-10T18:00:00+00:00",
-   "title": "Ataques cibernéticos na Europa acendem alerta para o agronegócio brasileiro e ameaçam a segurança da produção de alimentos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "7aadf1dc0bf6391a",
-   "source": "Malwarebytes",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd2N5R3U1Tnh6a3kzTGY0eEtURmlNUkdOeXhRU2VkVVc1enlWeEVGZ19JMXh5NDQxRzBsdDJidmhqMW9PQjVrTDBzelkyRVliTHdGXzg2ak5vRTFSd2h0V0M1NXY2dl9lTFI2SmN6bWZIVzUyMFlnZXRNWVRwdHdHMVEtWG9tMGl1bFptT0o5M0JMczFoeXIyWmZRdVk0cWNNWnRTbjU1RldLM01IOFItUFRrRjRHZjJLcHpRLXNGZGw5cXgxS2dLQ043SEctS1QydkxuZjdXRUlWcjYwT0FCZU5R?oc=5",
-   "published": "2026-12-10T17:44:01+00:00",
-   "title": "Malwarebytes Recebeu o prêmio Escolha dos Editores da PCMag, cinco prêmios Escolha dos Leitores e uma pontuação perfeita no AV-TEST.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "5788999d8be2ccbc",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "published": "2026-12-10T17:43:18+00:00",
-   "title": "Biblioteca Python com 238 milhões de downloads mensais tem falhas de execução de código por corrigir",
-   "summary": "Investigadores da empresa de segurança Trail of Bits e da OpenAI revelaram a existência de vulnerabilidades por corrigir na orjson, uma biblioteca JSON amplamente utilizada em Python. As falhas permitem que atacantes executem código arbitrário e alterem os dados lidos pelas aplicações a partir do JSON analisado. O problema afeta cenários onde as aplicações processam dados influenciados por fontes externas. Atualmente, ainda não foi lançada nenhuma versão corrigida desta biblioteca.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
-   "points": [
-    "Afeta a biblioteca orjson para a linguagem Python.",
-    "Regista cerca de 238 milhões de downloads mensais.",
-    "Permite execução de código e manipulação de dados analisados.",
-    "Ainda não existe uma correção oficial disponível."
-   ],
-   "title_original": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Compromete o ecossistema de desenvolvimento em Python devido ao enorme alcance e popularidade da biblioteca afetada.",
-   "todo": "Evite processar dados não confiáveis com o orjson até que uma atualização de segurança seja lançada."
-  },
-  {
-   "id": "6ac3e4609a5e9b7d",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/hackers-pose-customers-emails-purehvnc-malware/",
-   "published": "2026-12-10T17:41:40+00:00",
-   "title": "Hackers fingem ser clientes insatisfeitos em emails para distribuir o malware PureHVNC",
-   "summary": "Cibercriminosos estão a enviar mensagens de correio eletrónico falsas a simular reclamações de clientes descontentes. Estes emails contêm ligações fraudulentas para o Google Drive que descarregam o malware PureHVNC. Caso o ficheiro seja executado pela vítima, os atacantes ganham acesso remoto completo a computadores com o sistema operativo Windows.",
-   "image": null,
-   "points": [
-    "Atacantes enviam emails falsos de reclamações de clientes.",
-    "O objetivo é descarregar o malware PureHVNC através de links do Google Drive.",
-    "A execução do ficheiro concede acesso remoto a computadores Windows."
-   ],
-   "title_original": "Hackers Pose as Unhappy Customers in Emails to Deliver PureHVNC Malware",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque abre portas a acessos remotos não autorizados em computadores Windows através de esquemas de engenharia social.",
-   "todo": "Desconfie de emails inesperados de supostos clientes com links para download e evite executar ficheiros desconhecidos."
-  },
-  {
-   "id": "14874a828fc14b99",
-   "source": "SOC Prime",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVNXeF9lVzgweFZZbk9nd2pVSUl1TkdETWh3VjVDd1ZpV0FldUNma19FdVRGNG5yUjN4c2dobE1CQ0RTM2YyR1FxWjA1NHNwUmdqZUctaU5ORHc1czV6ZGFIQmpwYnp3bFRXeUsxZ2VFWnl1a2VGQzZPTWMwS04zbmVKQ1lHZndfV1pyNTV5aDk?oc=5",
-   "published": "2026-12-10T17:41:02+00:00",
-   "title": "Ransomware JanaWare: Backdoor SoupDealer e Análise",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
    "translated": false,
    "enriched": false,
    "no_ai": true

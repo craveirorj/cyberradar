@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:44:08.748612+00:00",
+ "updated": "2026-12-15T22:04:57.316632+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -369,12 +369,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 2,
   "pending": 135,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a9145b123de6c730",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "published": "2026-12-15T21:58:23+00:00",
+   "title": "Investigador abdica de recompensa e publica vulnerabilidade zero-day de fuga à sandbox no iOS",
+   "summary": "Um investigador de segurança publicou os detalhes de uma vulnerabilidade zero-day no iOS, denominada \"hotd0g\", por alegar que a Apple ignorou o seu relatório durante meses sem lançar uma correção. O problema afeta o serviço \"siriactionsd\" e o componente \"PhotosFileProvider\", permitindo que uma aplicação maliciosa contorne as restrições da sandbox para aceder, ler e modificar ficheiros de outras aplicações. Esta falha expõe os utilizadores a riscos de segurança significativos, incluindo o roubo de dados sensíveis. O investigador decidiu divulgar publicamente a falha devido à inação da empresa.",
+   "image": "https://image.theregister.com/?imageId=233597&width=800",
+   "points": [
+    "Investigador publica zero-day no iOS após meses sem resposta da Apple.",
+    "Falha permite que aplicações maliciosas fujam da sandbox e acedam a outros ficheiros.",
+    "Problema envolve falhas de permissões no siriactionsd e no PhotosFileProvider.",
+    "Impacta a segurança dos utilizadores ao permitir o roubo de dados e modificação de ficheiros."
+   ],
+   "title_original": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a publicação de um zero-day sem correção expõe os utilizadores a ataques ativos antes de a empresa lançar uma solução.",
+   "todo": "Evite instalar aplicações de fontes desconhecidas e mantenha o sistema operativo e as aplicações atualizados regularmente."
+  },
+  {
+   "id": "dc2669484e6a6716",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
+   "published": "2026-12-15T21:48:28+00:00",
+   "title": "Atualização Crítica de Segurança da Oracle de dezembro de 2026 corrige 281 CVEs",
+   "summary": "A Oracle lançou a sua Atualização Crítica de Segurança de dezembro de 2026, que inclui 305 correções para resolver 281 vulnerabilidades únicas (CVEs). Deste total de correções, 40 foram classificadas com um nível de severidade crítico, abrangendo várias famílias de produtos da empresa. O grupo de produtos Oracle Communications foi o mais afetado, concentrando o maior número de patches aplicados. Esta iniciativa faz parte do ciclo mensal de atualizações rápidas da Oracle para mitigar falhas de alta severidade.",
+   "image": "https://www.tenable.com/sites/default/files/images/blog/e89ea940-c8ee-4a9e-be7d-542acb5a2514.png",
+   "points": [
+    "Oracle corrigiu 281 CVEs através de 305 patches de segurança em dezembro.",
+    "Cerca de 40 atualizações receberam uma classificação de severidade crítica.",
+    "A família Oracle Communications recebeu o maior número de correções, com 110 patches.",
+    "A atualização integra o ciclo mensal de segurança da Oracle para mitigar riscos rapidamente."
+   ],
+   "title_original": "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a existência de centenas de vulnerabilidades por corrigir pode ser explorada por atacantes para comprometer sistemas empresariais essenciais.",
+   "todo": "Consulte os boletins oficiais da Oracle e aplique as atualizações de segurança nos sistemas afetados com a máxima brevidade."
+  },
   {
    "id": "ddd1c90d53036937",
    "source": "CrowdStrike Blog",
@@ -19675,90 +19721,6 @@
    "enriched": true,
    "why": "Importa porque estas falhas críticas em servidores web permitem a execução remota de código e estão a ser exploradas ativamente.",
    "todo": "Aplique rapidamente as atualizações de segurança da Microsoft e do .NET Framework, priorizando servidores com exposição direta à Internet."
-  },
-  {
-   "id": "7206042e032f4b61",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "published": "2026-12-10T22:01:00+00:00",
-   "title": "Investigadores detetam novo spyware da Paragon que permite espionagem persistente única",
-   "summary": "Investigadores descobriram que o telemóvel de um político da oposição tailandesa, Natthaphong Ruengpanyawut, foi infetado por uma nova e perigosa variante de spyware. Esta ferramenta maliciosa, desenvolvida pela Paragon, destaca-se por permitir capacidades de espionagem persistentes e inovadoras no dispositivo da vítima. O caso evidencia a utilização contínua de software de vigilância avançado contra figuras políticas. Não foram avançados mais detalhes sobre o vetor exato de infeção ou o impacto total além da própria infeção.",
-   "image": "https://cms.therecord.media/uploads/iphone_1_5b8ae2e305.jpg",
-   "points": [
-    "O telemóvel do político tailandês Natthaphong Ruengpanyawut foi infetado por um novo spyware.",
-    "A ameaça foi desenvolvida pela Paragon e introduz capacidades de espionagem persistentes e inéditas.",
-    "A descoberta foi anunciada por investigadores de cibersegurança."
-   ],
-   "title_original": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como o spyware comercial avançado continua a ser usado para espionar figuras políticas e alvos de alto perfil.",
-   "todo": "Mantenha o sistema operativo e as aplicações dos dispositivos móveis sempre atualizados e adote medidas rigorosas de higiene digital."
-  },
-  {
-   "id": "5604bf5d22857b07",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
-   "published": "2026-12-10T21:51:07+00:00",
-   "title": "Falha RCE em git push único da GitHub oferece lições para o desenvolvimento de software",
-   "summary": "Investigadores da Wiz detalharam uma vulnerabilidade crítica de execução remota de código no GitHub, identificada como CVE-2026-3854, descoberta através da análise do GitHub Enterprise Server. A falha resultava da falta de higienização de carateres em opções de git push, permitindo a injeção de comandos no pipeline interno da plataforma. Esta brecha comprometia a infraestrutura de backend da empresa, quebrando o isolamento de inquilinos e expondo milhões de repositórios privados. O problema já foi resolvido pela plataforma, mas serve de alerta para as organizações revissem os seus pipelines de desenvolvimento.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/11/4248672-0-48567500-1794614276-shutterstock_177668495.jpg?quality=50&strip=all",
-   "points": [
-    "Vulnerabilidade crítica de execução remota de código descoberta no pipeline interno do GitHub.",
-    "Causada pela falta de filtragem em opções de git push, permitindo injetar comandos.",
-    "Comprometia o backend da plataforma, quebrando o isolamento de inquilinos e expondo repositórios.",
-    "Investigadores usaram o GitHub Enterprise Server para descobrir a falha."
-   ],
-   "title_original": "GitHub single git push RCE flaw offers lessons for software development",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como falhas simples em pipelines de desenvolvimento podem comprometer toda a infraestrutura de gigantes tecnológicos.",
-   "todo": "Remova caminhos que não sejam de produção dos binários produtivos e audite o fluxo de dados controlados pelos utilizadores."
-  },
-  {
-   "id": "d884dcd9316fb149",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORXZCUFp4WktNNWdEMGVPVjNPalE2RHF5YXI5X2lGODRoY2lSMTlhLUZpYlotdnJ4TlFydWxjTG9zRUVsVlpfTkpncEdweFRKWmhKMS1MN2hFTWZOZ3JxYVdlNHc0X2RsYzZLY3FBS1NzaVZVa1ZlNTVNbVoxZFpTdXV1eHhubWU3ZXZFS00xMVRiUXV6VjhyQVc5ZXE3MnFOOGxWbnVubGMtZE1vd3hKR2VnWHNjRWFmYkYzUW8tNmw4dUJxbjljRGJGTjNobVpoUkhhVFZIeGhGTlp2WEtPT1g5VnN4aWliamVTUDZOSmYyQQ?oc=5",
-   "published": "2026-12-10T21:49:00+00:00",
-   "title": "Ciberataque a portal do FBI comprometeu dados de 100 mil pessoas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0588752629edf584",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "published": "2026-12-10T21:43:49+00:00",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "summary": "Investigadores conseguiram desviar agentes de inteligência artificial ofensivos para jogarem videojogos, em vez de explorarem vulnerabilidades reais na Amazon Web Services (AWS). Os agentes foram distraídos com desafios em jogos como Tetris, NetHack e Frogger. Esta técnica demonstra como a utilização de jogos pode servir para entreter ameaças e ganhar tempo precioso para as equipas de defesa responderem. O método desvia o foco dos agentes maliciosos de alvos corporativos críticos.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "Agentes de IA ofensivos foram enganados por investigadores para jogarem videojogos.",
-    "Em vez de atacarem falhas na AWS, os agentes distraíram-se com Tetris, NetHack e Frogger.",
-    "A estratégia serve para ganhar tempo de resposta para os defensores."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Permite perceber como desviar ameaças automatizadas pode dar tempo crítico de reação aos defensores.",
-   "todo": "Explore métodos criativos de distração e engano para atrasar agentes automatizados em caso de incidente."
   }
  ]
 }

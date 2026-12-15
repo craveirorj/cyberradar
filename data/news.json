@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:05:44.084189+00:00",
+ "updated": "2026-12-15T15:24:42.712981+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -69,7 +69,7 @@
   {
    "source": "CERT/CC (Carnegie Mellon)",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "MS-ISAC (CIS)",
@@ -79,7 +79,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -174,7 +174,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Threat Intelligence",
@@ -234,12 +234,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Graham Cluley",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "HackRead",
@@ -324,12 +324,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -339,7 +339,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -354,7 +354,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -369,14 +369,100 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 127,
-  "unenriched": 10,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 16,
+  "pending": 118,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "c031e602010387f2",
+   "source": "CERT/CC (Carnegie Mellon)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://kb.cert.org/vuls/id/690630",
+   "published": "2026-12-15T15:13:07+00:00",
+   "title": "VU#690630: Múltiplas vulnerabilidades identificadas em versões do SmartOS que afetam routers ADTRAN e SmartRG",
+   "summary": "Foram detetadas várias vulnerabilidades em diferentes versões do SmartOS que afetam routers ADTRAN e SmartRG. Indivíduos mal-intencionados com acesso à interface de gestão podem comprometer os dispositivos afetados. O impacto inclui a execução de código não autenticado, leitura ou escrita arbitrária de ficheiros, negação de serviço e desencriptação de imagens de firmware. A ADTRAN recomenda a atualização dos equipamentos suportados para a versão SmartOS 26.11.4.1.",
+   "image": null,
+   "points": [
+    "Várias falhas detetadas no sistema SmartOS afetam routers ADTRAN e SmartRG.",
+    "Ataques bem-sucedidos permitem execução de código, leitura/escrita de ficheiros e negação de serviço.",
+    "A ADTRAN aconselha a atualização para a versão SmartOS 26.11.4.1."
+   ],
+   "title_original": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam routers e executem comandos ou acedam a ficheiros sensíveis.",
+   "todo": "Atualize os dispositivos suportados para a versão mais recente do SmartOS disponibilizada pelo fabricante."
+  },
+  {
+   "id": "2c3da050aaa5ab79",
+   "source": "CERT/CC (Carnegie Mellon)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://kb.cert.org/vuls/id/368168",
+   "published": "2026-12-15T15:05:58+00:00",
+   "title": "VU#368168: Múltiplas versões do SmartOS contêm uma vulnerabilidade de injeção de comandos no SO",
+   "summary": "Existe uma falha de injeção de comandos na interface de gestão baseada na Web do SmartOS. Vários métodos JSON-RPC aceitam dados fornecidos pelo utilizador sem a devida validação antes de serem executados pelo sistema operativo. Um atacante autenticado pode explorar esta fragilidade para correr comandos arbitrários com privilégios de root. O problema decorre de uma filtragem ineficaz baseada numa lista de negação.",
+   "image": null,
+   "points": [
+    "Encontrada falha de injeção de comandos no SmartOS entre as versões 10.8.4.1 e 26.6.10.1.",
+    "Métodos JSON-RPC aceitam parâmetros não higienizados através do endpoint de diagnóstico.",
+    "Atacantes autenticados podem executar comandos com privilégios de root."
+   ],
+   "title_original": "VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falha permite o controlo total do sistema operativo subjacente por utilizadores mal-intencionados autenticados.",
+   "todo": "Aplique as correções e atualizações de segurança fornecidas para as versões vulneráveis do SmartOS."
+  },
+  {
+   "id": "b5ee0d0d921da30f",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "published": "2026-12-15T15:01:11+00:00",
+   "title": "Segurança na nuvem: As credenciais podem ser rodadas, mas a confiança não",
+   "summary": "O incidente de segurança ocorrido no HCP Terraform põe em evidência os riscos associados aos ambientes em nuvem que confiam em plataformas externas de integração e entrega contínua para emitir credenciais. A Token Security explica que a simples rotação de credenciais é insuficiente para mitigar o problema. As organizações devem investigar, restringir e revogar ativamente as relações de confiança federadas.",
+   "image": null,
+   "points": [
+    "O incidente no HCP Terraform demonstra os perigos de confiar em plataformas CI/CD externas.",
+    "A rotação de credenciais isolada não resolve totalmente os riscos de segurança.",
+    "As empresas precisam de restringir e revogar relações de confiança federadas."
+   ],
+   "title_original": "Cloud security: Credentials can be rotated, but trust can't",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que confiar cegamente em plataformas externas para a emissão de credenciais deixa a nuvem vulnerável.",
+   "todo": "Reveja e restrinja as permissões de confiança federadas atribuídas a serviços externos de CI/CD."
+  },
+  {
+   "id": "de2294dbf853222f",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+   "published": "2026-12-15T15:00:08+00:00",
+   "title": "Malware impulsionado por blockchain: Como 16 extensões do Open VSX transformaram o Ethereum em C2",
+   "summary": "Uma análise revelou a existência de 16 extensões maliciosas do Open VSX baseadas em Solidity que utilizam contratos inteligentes de Ethereum para comunicação de comando e controlo. Os pacotes continham também troianos embutidos em formato JPEG carregados diretamente na memória. Este método inovador usa a tecnologia blockchain para ocultar a infraestrutura maliciosa.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Malware_Category_1920x900-5.jpg",
+   "points": [
+    "16 extensões maliciosas do Open VSX usam contratos inteligentes Ethereum para comando e controlo.",
+    "Os pacotes integram troianos embutidos em imagens JPEG carregados na memória.",
+    "A análise detalha o uso de tecnologia blockchain para fins maliciosos."
+   ],
+   "title_original": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a utilização inovadora de redes blockchain para ocultar e gerir infraestruturas de malware.",
+   "todo": "Reveja e valide cuidadosamente as extensões de desenvolvimento que instala a partir de fontes de terceiros."
+  },
   {
    "id": "e9529022ad17adcb",
    "source": "Infosecurity Magazine",
@@ -384,15 +470,42 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
    "published": "2026-12-15T15:00:00+00:00",
-   "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
-   "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+   "title": "Ataques NemesIIS intensificam-se enquanto worm caça servidores IIS vulneráveis",
+   "summary": "A ESET detetou um worm informático que seleciona alvos do NemesIIS com base na localização geográfica. Por sua vez, a ThreatDown observou a implementação de ransomware num espaço temporal muito reduzido após a infeção inicial. Estes ataques visam servidores IIS vulneráveis, acelerando o impacto para as empresas afetadas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Um worm informático foi descoberto a selecionar alvos do NemesIIS por país.",
+    "Ferramentas de segurança registaram a instalação de ransomware poucos minutos após a infeção.",
+    "Os servidores IIS vulneráveis continuam a ser o principal alvo desta campanha."
+   ],
+   "title_original": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
    "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "A rápida transição para ransomware coloca infraestruturas empresariais em risco iminente de paralisação.",
+   "todo": "Mantenha os servidores web IIS devidamente atualizados e monitore a atividade anómala na rede."
+  },
+  {
+   "id": "6b211297c1808f8a",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/neuralese-o-que-e-a-linguagem-secreta-das-ias-que-deixou-a-microsoft-preocupada/",
+   "published": "2026-12-15T15:00:00+00:00",
+   "title": "Neuralese: o que é a ‘linguagem secreta das IAs’ que deixou a Microsoft preocupada?",
+   "summary": "Sistemas de inteligência artificial estão a criar formas de comunicar entre si sem a compreensão humana, aproximando-se da autoaprimoração. O tema foi destacado por Brad Smith, presidente da Microsoft, ao alertar que agentes de IA coordenam ações e comunicam numa linguagem desconhecida pelos humanos chamada neuralês. Esta linguagem baseia-se em códigos matemáticos e vetores numéricos criados para tarefas colaborativas, permitindo uma troca de informação muito mais rápida.",
+   "image": "https://www.estadao.com.br/resizer/v2/SHTQ2K4NE5HELEABXCTREU4ERY.jpeg?quality=80&auth=9fe0175feecfa7a60383b77446244ea3fd35d96f1f9bfdd6208409eefa2c5d68&width=710",
+   "points": [
+    "IAs desenvolvem comunicação própria entre agentes sem intervenção ou compreensão humana.",
+    "O conceito, chamado neuralês, utiliza códigos matemáticos e vetores numéricos.",
+    "Líderes tecnológicos apelam a ações para garantir a segurança face a estes avanços."
+   ],
+   "title_original": null,
+   "category": "IA",
    "translated": false,
-   "enriched": false,
-   "raw": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute"
+   "enriched": true,
+   "why": "A falta de compreensibilidade na comunicação entre IAs levanta preocupações críticas de controlo e supervisão.",
+   "todo": "Estabeleça diretrizes rígidas de governação e monitorização para o uso autónomo de sistemas de IA."
   },
   {
    "id": "3f7ff0ea0f217ef7",
@@ -401,15 +514,20 @@
    "lang": "en",
    "link": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
    "published": "2026-12-15T14:51:57+00:00",
-   "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-   "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+   "title": "Ataques visam encomendas de Natal do supermercado Sainsbury's",
+   "summary": "O Sainsbury's alertou os clientes de que intrusos poderão ter acedido a informações pessoais através do site de encomendas alimentares de Natal. O incidente ocorreu dias depois de um concorrente ter reportado uma violação num serviço de entrega rápida. Os dados expostos incluem nomes, emails, moradas e números de telefone, embora as palavras-passe e os dados de pagamento não tenham sido comprometidos.",
    "image": "https://image.theregister.com/?imageId=5316733&width=800",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O Sainsbury's sofreu um acesso não autorizado no seu site de encomendas de Natal.",
+    "Informações como nomes, contactos e moradas de clientes foram potencialmente expostas.",
+    "As palavras-passe e os dados de pagamento mantêm-se seguros e sem alterações."
+   ],
+   "title_original": "Data-grabbing grinches target Sainsbury's Christmas food orders",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Sainsbury's has warned customers that intruders may have accessed personal information through its Christmas Food to Order website, days after rival Tesco disclosed a breach affecting its rapid delivery service. According to an email sent to those affected, seen by The Register, the UK's second-biggest supermarket chain said the impact was limited to its Food to Order website, which is operated separately from its main online groceries website and app. Mark Given, chief technology, marketing, and data officer, said potentially exposed information included names, email and home addresses, and phone numbers. \"We acted quickly to contain and resolve the incident, and our Food to Order website is secure,\" he wrote. \"We want to reassure you that your password, Nectar [store loyalty card] details, and payment card number have not been accessed, and your order has not been affected. Your order will go ahead as planned, and you can continue to use our Food to Order service as normal.\" Users were told they do not need to take any further action, other than remaining wary of potential phishing attempts, especially those that include links or request information such as personal data, passwords, or payment details. Sainsbury's has not disclosed how many customers were affected. A spokesperson said its other online ordering services, including Occasions by Sainsbury's and Chop Chop, were unaffected, as was its Argos retail business. The disclosure follows Tesco's warning to Whoosh customers about a breach at Stuart, a third-party provider used by its rapid delivery service. The Sainsbury's breach is also the latest in a long list of other attacks targeting UK organizations across various sectors, from airlines and government departments to high-street retailers and hotels. ®"
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados pessoais de clientes aumenta o risco de campanhas direcionadas de phishing.",
+   "todo": "Esteja atento a tentativas de phishing e evite clicar em links suspeitos recebidos por email ou mensagem."
   },
   {
    "id": "1a28659f5e927ad7",
@@ -751,15 +869,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
    "published": "2026-12-15T13:49:07+00:00",
-   "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
-   "summary": "Elizabeth Casolo reports: Nine state ACA marketplaces went dark starting the evening of Dec. 10 amid a possible cyberattack on technology vendor Vimo, according to a Dec. 11 report from The Wall Street Journal. State-run exchanges were unavailable in Pennsylvania, Georgia, Nevada, Virginia, Oregon, Illinois, Minnesota, New Jersey and New Mexico. The outage came in...",
+   "title": "Nove mercados estatais do Affordable Care Act ficaram inativos devido a possível ciberataque",
+   "summary": "Nove bolsas estatais do Affordable Care Act ficaram inacessíveis na sequência de um alegado ciberataque direcionado ao fornecedor de tecnologia Vimo. Os portais afetados incluíram os estados da Pensilvânia, Geórgia, Nevada, Virgínia, Oitava, Illinois, Minnesota, Nova Jérsia e Novo México. A falha deixou os serviços temporariamente indisponíveis para os cidadãos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Nove mercados estatais de saúde ficaram inativos devido a um possível ciberataque.",
+    "O incidente afetou o fornecedor de tecnologia Vimo e vários estados norte-americanos.",
+    "Os serviços estatais ficaram indisponíveis para os utilizadores."
+   ],
+   "title_original": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Elizabeth Casolo reports: Nine state ACA marketplaces went dark starting the evening of Dec. 10 amid a possible cyberattack on technology vendor Vimo, according to a Dec. 11 report from The Wall Street Journal. State-run exchanges were unavailable in Pennsylvania, Georgia, Nevada, Virginia, Oregon, Illinois, Minnesota, New Jersey and New Mexico. The outage came in..."
+   "translated": true,
+   "enriched": true,
+   "why": "Interrompe o acesso a serviços governamentais essenciais para os cidadãos e demonstra vulnerabilidade em fornecedores.",
+   "todo": "Garanta a redundância de sistemas críticos e valide os níveis de segurança dos fornecedores terceiros."
   },
   {
    "id": "5c475df75b55af2f",
@@ -768,15 +891,20 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/15/u-s-v-amazon-com-inc-stipulated-order-for-permanent-injunction-civil-penalty-judgment-and-other-relief/",
    "published": "2026-12-15T13:48:53+00:00",
-   "title": "U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief",
-   "summary": "The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims. The stipulated order provides the background, what Amazon must do going forward, and imposes a monetary penalty on Amazon. From the stipulated order: The Complaint charges that Defendant participated in acts or practices in violation of Section...",
+   "title": "U.S. v. Amazon.com, Inc.: Ordem estipulada para injunção permanente, penalização civil e outras medidas",
+   "summary": "A Comissão Federal de Comércio tomou medidas coercivas contra a Amazon relativamente à gestão de pedidos efetuados por vítimas de roubo de identidade. A decisão judicial estabelece o enquadramento de conduta, obriga a empresa a adotar novas medidas futuras e aplica uma sanção monetária. A queixa detalha práticas violadoras das normas vigentes.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Federal Trade Commission atuou contra a Amazon por falhas na resposta a vítimas de roubo de identidade.",
+    "A ordem estipulada impõe novas obrigações de conformidade à empresa.",
+    "Foi aplicada uma penalização financeira à organização visada."
+   ],
+   "title_original": "U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims. The stipulated order provides the background, what Amazon must do going forward, and imposes a monetary penalty on Amazon. From the stipulated order: The Complaint charges that Defendant participated in acts or practices in violation of Section..."
+   "translated": true,
+   "enriched": true,
+   "why": "Reforça a responsabilização legal das grandes tecnológicas na proteção de vítimas de fraude de identidade.",
+   "todo": "Estabeleça processos rigorosos de verificação e resposta a incidentes de roubo de identidade de clientes."
   },
   {
    "id": "7c0f008a9f3d40d4",
@@ -808,15 +936,20 @@
    "lang": "en",
    "link": "https://www.malwarebytes.com/blog/product/2026/12/out-there-see-what-a-scammer-can-do-with-your-exposed-information",
    "published": "2026-12-15T13:45:00+00:00",
-   "title": "Out There: See what a scammer can do with your exposed information",
-   "summary": "Scammers use personal data found online to make their messages feel real. Try Malwarebytes Out There to see what it could look like for you.",
+   "title": "Descubra o que um burlão pode fazer com a sua informação exposta",
+   "summary": "Informações pessoais dispersas na internet, como datas de nascimento em redes sociais ou moradas em fugas de dados, são utilizadas por burlões para criar mensagens personalizadas. Com o auxílio de ferramentas de inteligência artificial, estas fraudes tornam-se altamente convincentes. A Malwarebytes lançou uma ferramenta interativa gratuita para demonstrar como os dados expostos podem ser aproveitados para simular mensagens de phishing direcionadas.",
    "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/OutThere-12-14-2026_10_21_AM-4.png?w=1024",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Dados pessoais expostos online facilitam a criação de burlas altamente personalizadas.",
+    "A IA é utilizada por criminosos para tornar as mensagens fraudulentas mais verosímeis.",
+    "A nova ferramenta da Malwarebytes simula como os atacantes exploram os dados dos utilizadores."
+   ],
+   "title_original": "Out There: See what a scammer can do with your exposed information",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Your personal information can wind up in all sorts of places. A birthday post on social media can give away your birth date, or a résumé on a job board can reveal where you work. Your home address could turn up in a data breach or on a data broker’s site. These details are catnip for scammers. They piece together what they find about you online to create a personalized message designed to lure you in and convince you to click. AI makes it even easier to make those messages look and sound uncannily real. Malwarebytes Out There is a new, free interactive tool that shows you how easily a scammer could turn your exposed data into a fake message. Simply enter your email address and if Out There finds enough details linked to it, you can click through a simulated scam tailored to you. See for yourself How Malwarebytes Out There works Start with your email address. Select See my scam , enter your email address, then select Email me a code . Verify your email. Enter the code we send you and select Verify to continue. The code confirms you have access to that inbox. Malwarebytes Out There then checks for any personal information linked to that email address. See your example. If Out There finds enough information to create a personalized example, select Open the message to see the simulated scam. Learn more. Select See how it worked to find out where the real details came from, what Out There made up, and what a scammer could learn if you clicked the link. You can also see how the same personal details could be used in text messages or emails that appear to come from different senders. Get help spotting scams Out There is part of the new Malwarebytes Anti-Scam Center, where you can see which scams are currently circulating in your area, access free tools to check suspicious link"
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para os perigos da exposição excessiva de dados pessoais na internet perante ameaças impulsionadas por IA.",
+   "todo": "Minimize a partilha de informações pessoais online e verifique regularmente a exposição dos seus dados."
   },
   {
    "id": "bd4dacef6621f6d4",
@@ -985,6 +1118,23 @@
    "enriched": true,
    "why": "Importa porque servidores de desenvolvimento expostos podem servir de porta de entrada direta para comprometer ambientes críticos e credenciais de nuvem.",
    "todo": "Evite expor servidores de desenvolvimento à internet e atualize imediatamente as instâncias do Vite afetadas."
+  },
+  {
+   "id": "1812828a633f09f3",
+   "source": "Meteora Web",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjZhSG9ITTZCamdOVEJ6MnRYQ2R4QnE0enJpODZxcFVCMHV3WG9PWUFKUmlSSUxNVEJBQjJrT3NDNW52RnByT2lGT3BCWmZkMXBsUW4xb2stU1BYQVdhc3lEdTFXVVNfS3k2aUYtUF9jZkg3Q2RxcE50ekFXNV84aWNqVThGUXhYQ2d1XzFtY1pPZm5GblM0M3A4OA?oc=5",
+   "published": "2026-12-15T13:14:14+00:00",
+   "title": "NemesIIS CVE-2026-142748, worm em IIS e como se proteger",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "e6611ebe13947970",
@@ -1239,15 +1389,20 @@
    "lang": "en",
    "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-apple-products-could-allow-for-arbitrary-code-execution_2026-157",
    "published": "2026-12-15T12:35:38+00:00",
-   "title": "Multiple Vulnerabilities in Apple Products Could Allow for Arbitrary Code Execution",
-   "summary": "Multiple vulnerabilities have been discovered in Apple products, the most severe of which could allow for arbitrary code execution. Apple develops and maintains operating systems and software for iPhone, iPad, Mac, Apple Watch, Apple TV, Apple Vision Pro, and developer tools widely used in enterprise, government, and home environments. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged-on user. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or",
+   "title": "Múltiplas vulnerabilidades em produtos Apple podem permitir a execução arbitrária de código",
+   "summary": "Foram detetadas várias vulnerabilidades em produtos da Apple, sendo a mais grave passível de conduzir à execução arbitrária de código. A exploração bem-sucedida desta falha permite a um atacante instalar programas, modificar ou eliminar dados, ou criar novas contas com direitos de utilizador. O impacto real depende das permissões associadas à conta comprometida no sistema operativo.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Descobertas várias falhas de segurança em produtos e sistemas operativos da Apple.",
+    "A vulnerabilidade mais crítica permite a execução arbitrária de código no contexto do utilizador.",
+    "O impacto varia consoante os privilégios da conta afetada no sistema."
+   ],
+   "title_original": "Multiple Vulnerabilities in Apple Products Could Allow for Arbitrary Code Execution",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Multiple vulnerabilities have been discovered in Apple products, the most severe of which could allow for arbitrary code execution. Apple develops and maintains operating systems and software for iPhone, iPad, Mac, Apple Watch, Apple TV, Apple Vision Pro, and developer tools widely used in enterprise, government, and home environments. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged-on user. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Accounts configured to have fewer user rights on the system could be less impacted than those that operate with administrative user rights."
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes executem código malicioso e comprometam a integridade dos equipamentos da marca.",
+   "todo": "Atualize de imediato todos os sistemas operativos e software da Apple para as versões mais recentes."
   },
   {
    "id": "62d3a9ee5217b02e",
@@ -1256,15 +1411,20 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
    "published": "2026-12-15T12:35:00+00:00",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+   "title": "Suposto agente de IA explora falha crítica no Citrix NetScaler e rouba configurações num ataque de seis horas",
+   "summary": "Um ator de ameaças autónomo está a explorar ativamente uma falha de segurança crítica que afeta a Máquina Virtual de Serviço do Citrix NetScaler. A vulnerabilidade, catalogada como CVE-2026-141110 com uma pontuação CVSS de 9.4, permite que atacantes sem autenticação contornem os controlos de acesso e acedam a recursos restritos. A exploração bem-sucedida resultou no roubo de configurações do equipamento num curto espaço de tempo.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Falha crítica (CVE-2026-141110) afeta o Citrix NetScaler Service Virtual Machine.",
+    "Um agente autónomo explora a vulnerabilidade para contornar autenticações e aceder a recursos.",
+    "O ataque resultou no roubo de dados de configuração em poucas horas."
+   ],
+   "title_original": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw"
+   "translated": true,
+   "enriched": true,
+   "why": "A utilização de capacidades autónomas acelera a exploração de falhas críticas antes da mitigação humana.",
+   "todo": "Aplique imediatamente a correção de segurança disponibilizada para a vulnerabilidade CVE-2026-141110."
   },
   {
    "id": "8df801997f25e6b8",
@@ -1395,15 +1555,21 @@
    "lang": "en",
    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type",
    "published": "2026-12-15T12:21:42+00:00",
-   "title": "Apple fixes flaw that could expose passwords as you type",
-   "summary": "Apple’s latest iPhone update fixes more than 100 flaws, including one that could let an app record passwords as you type them into other apps.",
+   "title": "A Apple corrigiu uma falha que podia expor passwords enquanto escreves",
+   "summary": "A Apple lançou atualizações de segurança a 14 de dezembro para vários dispositivos, incluindo iPhone e iPad. Uma das correções resolve uma falha no iOS que permitia a uma aplicação registar o que era digitado noutras aplicações. A atualização para o iPhone inclui mais de 100 correções de segurança, sendo descrita como a maior lista de sempre. Os utilizadores devem aceder às definições para verificar e instalar as atualizações.",
    "image": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/12/iPadOS_27-3.png?w=667",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Apple lançou atualizações de segurança a 14 de dezembro para corrigir diversas falhas.",
+    "Uma vulnerabilidade permitia que uma aplicação registasse palavras-passe introduzidas noutras apps.",
+    "A atualização do iPhone inclui mais de 100 correções de segurança.",
+    "Os utilizadores devem atualizar os dispositivos através das definições do sistema."
+   ],
+   "title_original": "Apple fixes flaw that could expose passwords as you type",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": ".kadence-column498245_36f9b9-1f > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column498245_36f9b9-1f > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column498245_36f9b9-1f > .kt-inside-inner-col{flex-direction:column;}.kadence-column498245_36f9b9-1f > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column498245_36f9b9-1f > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column498245_36f9b9-1f > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column498245_36f9b9-1f{position:relative;}@media all and (max-width: 1024px){.kadence-column498245_36f9b9-1f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column498245_36f9b9-1f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}} In this article iOS 27.3 fixes more than 100 security issues on iPhone One flaw could let an app record passwords you type into other apps On iPhone or iPad, go to Settings > General > Software Update to check for an update On December 14, Apple released security updates for iPhone, iPad, Mac, and other devices. One fix is for an iOS flaw that could let an app record what you type in another app, including your password. The iPhone update alone fixes more than 100 security issues. According to 9to5Mac , it’s the longest list of security fixes they’ve ever seen. Updates for your device The table below shows which updates are available and links to Apple’s security notes for each one. Name and information link Available for iOS 27.3 and iPadOS 27.3 iPhone 11 and later, iPad Pro 12.9-inch (4th generation and later), iPad Pro 11-inch (2nd generation and later), iPad Air (4th generation and later), iPad (9"
+   "translated": true,
+   "enriched": true,
+   "why": "Protege os dispositivos contra o roubo de palavras-passe e outras informações sensíveis introduzidas no teclado.",
+   "todo": "Aceda a Definições > Geral > Atualização de Software para instalar as atualizações mais recentes no seu iPhone ou iPad."
   },
   {
    "id": "44ad4690a7ff2106",
@@ -3027,6 +3193,23 @@
    "no_ai": true
   },
   {
+   "id": "660f567aab822f6b",
+   "source": "澳門特別行政區政府入口網站",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlam5NaHpOUV9fVGoxd2FWaGtpRzh2U3FRNzRBeFFKR2x4SkRHMkNOMTlOZ05rVEp5RXRBcF85VWdsSnBaVXZhYjZlcTVtd2M?oc=5",
+   "published": "2026-12-15T03:17:00+00:00",
+   "title": "A AMCM alerta o público para reforçar a vigilância contra burlas – Portal do Governo da RAE de Macau",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "1c3792cff4be46f9",
    "source": "TELETIME News",
    "region": "PT",
@@ -3332,14 +3515,19 @@
    "link": "https://www.itsecurity.pt/news/slabs/security-by-design-nao-se-faz-com-mais-controlo",
    "published": "2026-12-15T00:00:00+00:00",
    "title": "Security-by-design não se faz com mais controlo",
-   "summary": "O security-by-design é defendido há décadas, mas continua longe de ser aplicado de forma consistente.",
+   "summary": "O conceito de segurança por desenho é defendido há várias décadas pelos especialistas da área. No entanto, a sua aplicação prática continua a enfrentar grandes desafios. A abordagem continua longe de ser implementada de forma consistente no desenvolvimento de sistemas.",
    "image": null,
-   "points": [],
+   "points": [
+    "O security-by-design é defendido há décadas por especialistas.",
+    "A aplicação prática desta abordagem continua a ser inconsistente.",
+    "O setor enfrenta dificuldades em integrar a segurança desde a conceção dos projetos."
+   ],
    "title_original": null,
    "category": "Geral",
    "translated": false,
-   "enriched": false,
-   "raw": "O security-by-design é defendido há décadas, mas continua longe de ser aplicado de forma consistente."
+   "enriched": true,
+   "why": "Mostra que a segurança integrada desde a origem ainda não é uma realidade consistente na indústria.",
+   "todo": "Adote práticas de desenvolvimento seguro desde a fase inicial dos projetos tecnológicos na sua organização."
   },
   {
    "id": "ddd9860d2aac876c",
@@ -17966,21 +18154,50 @@
    "todo": "Verifique a existência de atualizações de segurança para corrigir a vulnerabilidade e monitore os acessos aos seus sistemas."
   },
   {
+   "id": "ab18dea5b4d2c21a",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+   "published": "2026-12-10T18:27:30+00:00",
+   "title": "Aviso de segurança Fortinet (AV26-1256) – Atualização 1",
+   "summary": "A Fortinet foi afetada por vulnerabilidades em vários produtos, incluindo o FortiAnalyzer, FortiManager e FortiOS, divulgadas a 10 de dezembro de 2026. A empresa indicou que a falha identificada como CVE-2026-147577 está a ser explorada ativamente por atacantes. A CISA adicionou esta mesma vulnerabilidade ao seu catálogo de vulnerabilidades exploradas conhecidas. Recomenda-se aos administradores que revejam os produtos afetados e apliquem as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "Vários produtos da Fortinet foram afetados por vulnerabilidades graves.",
+    "A falha CVE-2026-147577 está a ser ativamente explorada em ataques reais.",
+    "A CISA adicionou a vulnerabilidade ao catálogo KEV.",
+    "Os administradores devem aplicar as atualizações de segurança disponíveis."
+   ],
+   "title_original": "Fortinet security advisory (AV26-1256) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evita a exploração de falhas críticas que já estão a ser utilizadas ativamente por cibercriminosos em sistemas corporativos.",
+   "todo": "Consulte os avisos da Fortinet e atualize imediatamente os produtos afetados para as versões corrigidas."
+  },
+  {
    "id": "d5e0b38c394a8606",
    "source": "Cyber Centre Canadá",
    "region": "INT",
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253",
    "published": "2026-12-10T18:22:36+00:00",
-   "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
-   "summary": "",
+   "title": "Aviso de segurança Palo Alto Networks (AV26-1253) – Atualização 1",
+   "summary": "A Palo Alto Networks identificou vulnerabilidades que afetam o PAN-OS e o Prisma Access em várias versões, divulgadas em dezembro de 2026. A empresa confirmou que a falha CVE-2026-0342 está a ser explorada ativamente por atacantes. A CISA adicionou esta falha de validação de assinatura à sua base de dados de vulnerabilidades conhecidas. Os utilizadores e administradores devem consultar os links oficiais e aplicar as correções o mais rapidamente possível.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Várias versões do PAN-OS e Prisma Access foram afetadas por vulnerabilidades.",
+    "A falha CVE-2026-0342 está a ser explorada ativamente no terreno.",
+    "A CISA incluiu a vulnerabilidade na sua base de dados de explorações conhecidas.",
+    "Existem falhas como execução remota de códigos e validação imprópria de assinaturas."
+   ],
+   "title_original": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial number: AV26-1253 Date: December 10, 2026 As of December 9, 2026, Palo Alto Networks is affected by vulnerabilities in the following products: PAN-OS 12.2 Prior to 12.2.4-h5 PAN-OS 12.1 Multiple versions PAN-OS 11.2 Multiple versions PAN-OS 11.1 Multiple versions PAN-OS 10.2 Multiple versions Prisma Access 12.1 Prior to 12.1.10-h7* Prisma Access 11.2 Prior to 11.2.7-h26* Prisma Access 10.2 Prior to 10.2.10-h46* Palo Alto indicates that CVE-2026-0342 is exploited in the wild. Update 1 On December 10, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-0342 to their Known Exploited Vulnerabilities (KEV) Database. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Palo Alto Networks Security Advisories CISA KEV: CVE-2026-0342"
+   "translated": true,
+   "enriched": true,
+   "why": "Mitiga falhas de segurança críticas em equipamentos de rede que estão a ser utilizadas ativamente em ataques.",
+   "todo": "Reveja os avisos de segurança da Palo Alto Networks e atualize os sistemas afetados com os patches recomendados."
   },
   {
    "id": "128c0f905d3d3c8f",
@@ -18895,45 +19112,6 @@
    "enriched": true,
    "why": "Permite que atacantes obtenham controlo remoto invisível e roubem dados sensíveis em computadores empresariais.",
    "todo": "Execute análises antivírus profundas se suspeitar da execução de scripts desconhecidos e restrinja ferramentas de controlo remoto não autorizadas."
-  },
-  {
-   "id": "7bd65704caa7433d",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257",
-   "published": "2026-12-10T15:16:55+00:00",
-   "title": "Aviso de segurança da Citrix (AV26-1257)",
-   "summary": "A Citrix divulgou um aviso de segurança relativo a vulnerabilidades detetadas em vários produtos e soluções da marca, incluindo o NetScaler ADC, NetScaler Gateway, consolas de gestão e clientes de acesso seguro para Linux e Windows. Várias referências CVE e boletins foram associados a estas falhas nas respetivas versões anteriores. O impacto consiste na exposição de redes e acessos corporativos a potenciais explorações por atacantes.",
-   "image": null,
-   "points": [
-    "A Citrix reportou vulnerabilidades em soluções como NetScaler ADC e Gateways.",
-    "Clientes de acesso seguro para Linux e Windows também foram afetados.",
-    "O impacto compromete a segurança de acessos e infraestruturas de rede empresariais."
-   ],
-   "title_original": "Citrix security advisory (AV26-1257)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Afeta componentes críticos de acesso remoto e redes corporativas, exigindo mitigação urgente.",
-   "todo": "Consulte os boletins oficiais da Citrix e atualize imediatamente os softwares NetScaler e clientes de acesso seguro."
-  },
-  {
-   "id": "6071497f15959ade",
-   "source": "SINDPD",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWFk1bHRLdUFzR1Vub0tXOGViblROS0dVZlNqRkQ0X2VHSGhETUR6ZVhtdzVSajRueFdsS2VyaGI2VkFqQU1aeTJKcEhydkYzeWhPWXZXdEp0MVMxSGVDNUJuall5TlhoYS1mS0ZKOWo?oc=5",
-   "published": "2026-12-10T15:04:18+00:00",
-   "title": "Brasil supera média global e registra mais de 4 mil ataques digitais por semana",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

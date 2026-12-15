@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T21:23:56.042925+00:00",
+ "updated": "2026-12-15T21:44:08.748612+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -89,7 +89,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "ACSC Austrália",
@@ -309,7 +309,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISO Advisor",
@@ -339,12 +339,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -369,12 +369,34 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 7,
+  "done": 1,
   "pending": 135,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "ddd1c90d53036937",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "published": "2026-12-15T21:41:38.015228+00:00",
+   "title": "Novos detalhes sobre a campanha global ARTEX em curso do grupo VAPOR PANDA",
+   "summary": "Foram reveladas novas informações acerca da campanha global contínua conduzida pelo grupo VAPOR PANDA, conhecida como ARTEX. Esta atividade maliciosa tem visado alvos a nível mundial através de métodos sofisticados. O impacto reflete-se na persistência das ameaças e nos riscos contínuos para as organizações afetadas. Os investigadores continuam a monitorizar estas operações para mitigar futuros danos.",
+   "image": null,
+   "points": [
+    "O grupo VAPOR PANDA conduz a campanha global ARTEX.",
+    "As operações maliciosas afetam alvos a nível mundial.",
+    "Foram divulgados novos detalhes técnicos sobre os ataques."
+   ],
+   "title_original": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela a persistência e a evolução de ameaças globais dirigidas por grupos como o VAPOR PANDA.",
+   "todo": "Mantenha os sistemas atualizados e monitorize ativamente a rede para detetar comportamentos anómalos associados a campanhas conhecidas."
+  },
   {
    "id": "232e1b9423c2d1df",
    "source": "4gnews",
@@ -19737,51 +19759,6 @@
    "enriched": true,
    "why": "Permite perceber como desviar ameaças automatizadas pode dar tempo crítico de reação aos defensores.",
    "todo": "Explore métodos criativos de distração e engano para atrasar agentes automatizados em caso de incidente."
-  },
-  {
-   "id": "5e68968e1c4f5a10",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "published": "2026-12-10T21:38:10+00:00",
-   "title": "Novo malware ICS TurnTag alterou definições em ataques a serviços de água",
-   "summary": "Um novo software malicioso industrial denominado TurnTag foi utilizado em ataques direcionados ao setor da água nos Estados Unidos. A ameaça atuou através da alteração direta de valores em controladores Rockwell Automation CompactLogix e ControlLogix. Esta intrusão comprometeu o funcionamento normal dos sistemas de controlo afetados, elevando os riscos operacionais. O incidente demonstra a vulnerabilidade crescente das infraestruturas críticas face a ataques informáticos direcionados.",
-   "image": null,
-   "points": [
-    "Malware TurnTag detetado em ataques a infraestruturas de água.",
-    "Afetou controladores Rockwell Automation CompactLogix e ControlLogix.",
-    "Modificou parâmetros operacionais de sistemas de controlo industrial."
-   ],
-   "title_original": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os sistemas industriais essenciais estão a ser ativamente visados por ameaças digitais específicas.",
-   "todo": "Reforce a monitorização dos controladores industriais e restrinja o acesso remoto às redes operacionais."
-  },
-  {
-   "id": "ce448e3bc3e8bcdc",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
-   "published": "2026-12-10T21:30:07+00:00",
-   "title": "Nestlé confirma violação de dados após grupos de hackers reivindicarem roubo de quase um milhão de registos",
-   "summary": "A Nestlé confirmou que terceiros não autorizados acederam a dados corporativos, incluindo informações de colaboradores, consumidores e parceiros de negócio. A confirmação surge depois de os grupos de cibercrime Emperador e The CABAL terem afirmado separadamente que invadiram os sistemas da empresa e roubaram um grande volume de dados. Em resposta, a gigante alimentar acionou medidas de contenção e contratou especialistas externos de cibersegurança para investigar a ocorrência. A empresa garantiu que as operações de negócio e o atendimento aos clientes não foram afetados, estando a notificar as autoridades e as pessoas afetadas.",
-   "image": null,
-   "points": [
-    "A Nestlé confirmou acesso não autorizado aos seus sistemas que comprometeu dados de funcionários, consumidores e parceiros.",
-    "Os grupos de pirataria Emperador e The CABAL reivindicaram a autoria do roubo de dados.",
-    "A empresa recorreu a especialistas externos e notificou as autoridades competentes.",
-    "As operações comerciais da Nestlé mantêm-se a funcionar normalmente sem impacto no serviço aos clientes."
-   ],
-   "title_original": "Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela como grandes multinacionais continuam a ser alvo de ataques bem-sucedidos que expõem dados sensíveis de funcionários e clientes.",
-   "todo": "Monitore os sistemas regularmente para detetar acessos não autorizados e colabore com especialistas de cibersegurança na resposta a incidentes."
   }
  ]
 }

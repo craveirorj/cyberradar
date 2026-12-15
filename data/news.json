@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T17:05:29.410773+00:00",
+ "updated": "2026-12-15T17:25:37.263878+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -54,7 +54,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -109,7 +109,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -268,13 +268,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -369,15 +369,49 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 140,
-  "unenriched": 25,
+  "done": 12,
+  "pending": 132,
+  "unenriched": 16,
   "errors": [
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
    "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
   ]
  },
  "items": [
+  {
+   "id": "12a18066d299694e",
+   "source": "Monitor Mercantil",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSk9sZmJCeE9lcEZQOWF1QUM2U2VrOHFCajdKTVV1YXF3bnBUV0Q5OXNTcU9PcnJBN3dEa0hwSDJ2VDBVZ25YM0R0Qkx1SUpWeTJDMFl1c09nMElHazR6VjlGTU5RYmJBVF9qdVE2bHdmYzd4VDNJOU9JbGVkRWMtUGtVWHN6WDgzTTg5U2o5WkZLcm01Z1FGMTZON214c096cWNFNDFEeWoxLXplR19wY0o1dDM?oc=5",
+   "published": "2026-12-15T17:17:46+00:00",
+   "title": "Hong Kong registra um único ciberataque contra mais de 800 instituições de ensino",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "608c64b8e4ad2ce3",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSUp0RnV4ZGlxajc4M19fdDM0aG1ROFFWRWJDYkkyZDI1elV4SlFFQmE5NmlxUzZjZVVBdVBCbGJHMEl3bVQ4Q2pVY0pEWlpkaWlfb0tjYnQ3QXVYQ3h5QlplS1hpYk9WMDk2YjVDNkItYjVCOFl2b21vZ0ZlaG9iSDVhWFNGMzhrdjRNWUVHeVVqbGsyU3NqU1dPYWNPMlMzWm15UDhzOU5fUjI2QTl0NW91WnFyVGxKYkxOaEJzU0gtYWJEejAxY3Y1QVh6YnRDYVZuREFWazlsVlZIeWc?oc=5",
+   "published": "2026-12-15T17:08:42+00:00",
+   "title": "Bancos espanhóis bloqueiam milhares de cartões após ciberataque na Black Friday",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "1f4c210639605a8b",
    "source": "TecheNet",
@@ -425,14 +459,19 @@
    "link": "https://hackread.com/clickfix-builder-mac-windows-attacks-listed-130/",
    "published": "2026-12-15T16:32:40+00:00",
    "title": "ClickFix Builder for Mac and Windows Attacks Listed at $130 a Month",
-   "summary": "ClickFix Builder, a new tool starting at $130 a month, creates fake verification pages to trick Mac and Windows users into running malicious commands.",
+   "summary": "Foi lançado um novo serviço pago, denominado ClickFix Builder, com um custo mensal de 130 dólares. Esta ferramenta destina-se a criar páginas de verificação falsas para enganar utilizadores de sistemas Mac e Windows. O objetivo dos ataques é persuadir as vítimas a executarem comandos maliciosos nos seus computadores.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ferramenta maliciosa chamada ClickFix Builder comercializada por 130 dólares mensais.",
+    "Cria páginas de verificação falsas para enganar utilizadores de Mac e Windows.",
+    "Induz as vítimas a executarem comandos maliciosos nos seus dispositivos."
+   ],
+   "title_original": "ClickFix Builder for Mac and Windows Attacks Listed at $130 a Month",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "ClickFix Builder, a new tool starting at $130 a month, creates fake verification pages to trick Mac and Windows users into running malicious commands."
+   "translated": true,
+   "enriched": true,
+   "why": "Facilita a cibercriminosos a criação de páginas de engenharia social eficazes para infetar utilizadores de Mac e Windows.",
+   "todo": "Desconfie de avisos de atualização ou erros que exijam a execução manual de comandos no terminal ou PowerShell."
   },
   {
    "id": "1b709ab58ef62a2c",
@@ -450,6 +489,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "4c24da4374eb711d",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+   "published": "2026-12-15T16:31:06+00:00",
+   "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+   "summary": "Vários grupos de ransomware exploraram recentemente uma falha de segurança na infraestrutura da Microsoft conhecida como NemesIIS. Na sequência desta exploração bem-sucedida, os atacantes implementaram ameaças de cifração de ficheiros do tipo Weaxor e Sorry. O incidente demonstra a rápida adoção de novas vulnerabilidades da Microsoft por parte de cibercriminosos.",
+   "image": "https://imgproxy.divecdn.com/D9r_Ir3ZkhcK-dEud_Btwh0MVd2H6PoIMaHD0DblN9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODkwMjQzNTkwX2VYbG1BbkguanBn.webp",
+   "points": [
+    "Vulnerabilidade NemesIIS da Microsoft explorada por múltiplos grupos de ransomware.",
+    "Implementação ativa de ameaças como Weaxor e Sorry após a exploração.",
+    "Ataques evidenciam a rápida exploração de novas falhas em software da Microsoft."
+   ],
+   "title_original": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração de falhas críticas em produtos Microsoft por gangues de ransomware aumenta drasticamente o risco de interrupção operacional e roubo de dados.",
+   "todo": "Aplique urgentemente as correções de segurança disponibilizadas pela Microsoft para mitigar a vulnerabilidade NemesIIS."
   },
   {
    "id": "8f54ceab50e19639",
@@ -476,14 +537,19 @@
    "link": "https://www.estadao.com.br/tecmundo/produto-e-review/windows-11-pode-apresentar-lentidao-em-dispositivos-sem-tpm-20-apos-update/",
    "published": "2026-12-15T16:30:00+00:00",
    "title": "Windows 11 pode apresentar lentidão em dispositivos sem TPM 2.0 após update",
-   "summary": "Em dispositivos afetados, o problema pode causar lentidão generalizada e congelamentos em aplicativos.",
+   "summary": "A Microsoft alertou que a instalação do patch de segurança de novembro do Windows 11 pode provocar lentidão excessiva em computadores sem o módulo TPM 2.0. O problema afeta sobretudo ambientes de desktops virtuais, gerando um consumo elevado de CPU no processo svchost.exe e falhas na tarefa KeyPreGenTask. Como solução temporária, a empresa recomenda ativar o TPM 2.0 na BIOS ou reverter a atualização afetada.",
    "image": "https://www.estadao.com.br/resizer/v2/TK6TTI7TUZOP7FB5T7BNKNPEZI.jpg?quality=80&auth=585e1aab4b231b1b12f498d3a069563b53d8015464fc74f171834f41918b6cd7&width=710",
-   "points": [],
+   "points": [
+    "Atualização de novembro do Windows 11 causa lentidão em dispositivos sem TPM 2.0.",
+    "Afeta infraestruturas de desktops virtuais com alto consumo de CPU (svchost.exe).",
+    "Solução passa por ativar o módulo TPM 2.0 na BIOS ou reverter o patch."
+   ],
    "title_original": null,
    "category": "Vulnerabilidade",
    "translated": false,
-   "enriched": false,
-   "raw": "A Microsoft alertou que dispositivos sem o módulo TPM 2.0 podem apresentar lentidão excessiva após a instalação do patch de segurança de novembro do Windows 11. O problema foi identificado em ambientes de desktops virtuais e é investigado pela empresa. As informações vêm do site BleepingComputer . O problema pode acontecer em dispositivos sem o módulo TPM (Trusted Platform Module) ou com determinadas configurações de TPM virtual (vTPM) de terceiros, afirmou a Microsoft. Nos dispositivos afetados, o processo svchost.exe apresenta alto consumo de CPU, e o Visualizador de Eventos reporta falhas recorrentes na execução da tarefa KeyPreGenTask , com os códigos de erro 0x80090010 ou 0x80090030 . Segundo a Microsoft, o problema pode gerar lentidão no uso cotidiano, como na inicialização e no login . Além disso, aplicativos e periféricos podem parar de responder. O alerta da Microsoft menciona que o problema acontece em ambientes de infraestrutura de desktop virtuais (VDIs), geralmente utilizados em contextos corporativos. Não está claro se computadores pessoais também são afetados . O TPM 2.0 é um recurso de segurança presente na maioria dos computadores modernos, implementado por meio de um componente dedicado ou via firmware. A tecnologia é um requisito mínimo para rodar o Windows 11 — algo que gerou inúmeras polêmicas ao longo do tempo. Atualmente, formas de contornar a exigência são bastante difundidas pela internet, mas a Microsoft desencoraja essas alternativas . Solução envolve ativar o TPM 2.0 ou reverter mudança do update Uma das soluções temporárias sugeridas pela Microsoft é a ativação do TPM 2.0. Em computadores convencionais, o recurso pode ser habilitado nas configurações da BIOS/UEFI . A tecnologia está presente na maioria dos computadores recentes — às vezes, d"
+   "enriched": true,
+   "why": "Ajuda organizações e utilizadores a diagnosticarem e mitigarem falhas de desempenho e bloqueios de periféricos após atualizações.",
+   "todo": "Ative o suporte a TPM 2.0 nas definições da BIOS/UEFI do computador ou evite instalar patches problemáticos em ambientes virtuais afetados até nova correção."
   },
   {
    "id": "326b9cd40cd34129",
@@ -501,6 +567,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "9381a719dcc65228",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "published": "2026-12-15T16:22:43+00:00",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "summary": "Investigadores de cibersegurança detetaram um ataque à cadeia de abastecimento de software direcionado ao repositório 'bex-co/bex'. Os atacantes injetaram código malicioso em quatro scripts de integração contínua (CI) e modificaram o sistema de registos do repositório. Esta alteração permitiu recolher e expor credenciais e segredos de produção diretamente nos registos públicos das GitHub Actions.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg",
+   "points": [
+    "Ataque à cadeia de abastecimento visou o repositório GitHub 'bex-co/bex'.",
+    "Scripts de CI foram modificados para incluir mecanismos de roubo de credenciais.",
+    "Segredos de produção foram exfiltrados para os registos públicos das GitHub Actions."
+   ],
+   "title_original": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de segredos em plataformas públicas compromete de imediato a segurança de chaves de API, credenciais de acesso e infraestruturas associadas.",
+   "todo": "Audite regularmente os registos de compilação em ferramentas de CI/CD e garanta que dados sensíveis nunca são expostos em variáveis públicas."
   },
   {
    "id": "896552123e668020",
@@ -584,6 +672,28 @@
    "enriched": true,
    "why": "Demonstra a vulnerabilidade crítica do setor da saúde e de dados sensíveis de pacientes a ataques modernos.",
    "todo": "Reforçar a monitorização de redes de saúde e implementar controlos rígidos de acesso a dados médicos."
+  },
+  {
+   "id": "5276f906dc4f2ced",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "published": "2026-12-15T16:10:25+00:00",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "summary": "Um estudo recente revelou que assinaturas geradas por software de assinatura desconhecido continham um padrão oculto vulnerável. Esta falha permitiu a investigadores deduzirem 678 chaves privadas Bitcoin Taproot, que acumulavam cerca de 103 BTC em agosto. Os investigadores mantiveram a confidencialidade das chaves e não publicaram os endereços afetados para evitar roubos.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
+   "points": [
+    "Padrão oculto em software de assinatura permitiu recuperar 678 chaves privadas Bitcoin Taproot.",
+    "Chaves continham aproximadamente 102,83 BTC em agosto.",
+    "Investigadores mantiveram os dados em segredo para proteger os fundos."
+   ],
+   "title_original": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como falhas criptográficas em software de carteiras ou assinaturas podem expor ativos financeiros de valor elevado.",
+   "todo": "Utilize apenas carteiras de criptomoedas e software de assinatura amplamente auditados e reconhecidos pela comunidade."
   },
   {
    "id": "9d1df8dafcf11740",
@@ -791,6 +901,23 @@
    "no_ai": true
   },
   {
+   "id": "2d215cdbb0c704c4",
+   "source": "RNA - Unimos o País",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelV5MkZldmhacUp4azlheGd5ODN0ZGVVT1pZSzFxVU94QU5kdFhyVm9meXlncVZiOW9KM1NZWDZlU1BiQVV3MzdXcW1zaFF5WWVmMThfdk5wQVNzdFFYVlFtcjNNejZFX2hjd3pOX2dpc3p1SEdKNC1fMWtOX1N5NW11eEZkQXN3cDlHNFZ6b29xMjBBVkJDTFVoWVo?oc=5",
+   "published": "2026-12-15T15:38:32+00:00",
+   "title": "Angola terá primeiro Centro Nacional de Cibersegurança em 2027",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "cb5bc5f1bf6ca8dc",
    "source": "Security Affairs",
    "region": "EU",
@@ -820,14 +947,19 @@
    "link": "https://kb.cert.org/vuls/id/171529",
    "published": "2026-12-15T15:26:08+00:00",
    "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
-   "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap buffer. During processing of fragmented frames, the driver copies the initial fragment into this buffer without performing appropriate bounds checking. An oversized or malformed frag",
+   "summary": "Várias gerações de controladores de pontos de acesso Wi-Fi da MediaTek contêm uma vulnerabilidade de 'heap buffer overflow' na remontagem de fragmentos 802.11. A falha, identificada como CVE-2026-79062, pode ser explorada por um atacante dentro da área de cobertura sem fio sem necessidade de autenticação. O impacto pode resultar na execução remota de código com privilégios de kernel em routers e dispositivos afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Falha de 'heap buffer overflow' em controladores Wi-Fi AP da MediaTek (CVE-2026-79062).",
+    "Explorável sem autenticação por atacantes dentro do alcance da rede sem fios.",
+    "Permite potencial execução remota de código com privilégios de kernel."
+   ],
+   "title_original": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a statically sized heap buffer. During processing of fragmented frames, the driver copies the initial fragment into this buffer without performing appropriate bounds checking. An oversized or malformed fragment may overwrite adjacent heap memory. When the driver detects a fragment sequence mismatch, it resets internal reassembly state but does not clear or replace the associated buffer. As a result, corrupted buffer contents may persist and be used by subsequent frames, potentially leading to unintended pointer manipulation inside kernel networking structures. The vulnerability affects multiple MediaTek driver families, including MT7628 (v4.1.0.0), MT7613 (v6.0.2.0), and MT7915 (v7.4.0.0), covering 802.11n through 802.11ax chipsets. Several consumer WiFi routers using these drivers have been confirmed as vulnerable. This vulnerability is referenced in CVE-2026-79062 . Impact An attacker within WiFi radio range may be able to trigger memory corruption in the kernel network stack of affected devices. Successful exploitation can lead to remote code execution with root privileges. A compromised device may permit arbitrary command execution, credential access, persistent unauthorized modifications, or other full-system compromise scenarios. Solution Affected users and vendors are encouraged to follow these recommendations where appropriate: * Monitor vendor advisories for updates. The Dec"
+   "translated": true,
+   "enriched": true,
+   "why": "Risco crítico de comprometimento total de routers e pontos de acesso sem fios, permitindo acesso não autorizado a redes empresariais ou domésticas.",
+   "todo": "Monitore os avisos dos fabricantes de routers e instale atualizações de firmware logo que estejam disponíveis."
   },
   {
    "id": "5efa7f11f1c2f39e",
@@ -1031,14 +1163,19 @@
    "link": "https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/",
    "published": "2026-12-15T14:40:25+00:00",
    "title": "US lags behind G7 peers on cyber aid to smaller businesses",
-   "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small and medium-sized firms.",
+   "summary": "Os Estados Unidos destacam-se negativamente face aos restantes parceiros do G7 ao oferecerem um apoio mínimo em cibersegurança para pequenas e médias empresas. Enquanto outros países do grupo têm implementado medidas mais robustas, o governo norte-americano fica para trás na proteção deste setor empresarial. A lacuna deixa as PME locais mais vulneráveis a ameaças digitais em comparação com economias congéneres.",
    "image": "https://imgproxy.divecdn.com/MGh7VFF14P-PxoYFHlc15rfnMvwnnUGnmvAP9Ru6c0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgxNDQwODQzLmpwZw==.webp",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Estados Unidos oferecem o menor nível de apoio estatal em cibersegurança para PME no G7.",
+    "Outros países do G7 demonstram maior proatividade na proteção de pequenas empresas.",
+    "Deixa as empresas norte-americanas mais desprotegidas perante ciberataques."
+   ],
+   "title_original": "US lags behind G7 peers on cyber aid to smaller businesses",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small and medium-sized firms."
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a disparidade nas políticas governamentais de apoio à cibersegurança das PME entre potências económicas.",
+   "todo": "As pequenas empresas devem procurar recursos de cibersegurança independentes e parcerias com fornecedores para compensar a falta de apoios estatais."
   },
   {
    "id": "8c82fbc5f629a0aa",
@@ -2219,14 +2356,19 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens Polarion",
-   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttlin",
+   "summary": "O software Siemens Polarion em versões anteriores à V2512 é afetado por múltiplas vulnerabilidades críticas, incluindo falhas de SSRF e gestão deficiente de recursos. Estas falhas podem permitir a um atacante extrair dados sensíveis, provocar negação de serviço (DoS) ou executar código arbitrário. A Siemens já disponibilizou novas versões para corrigir estes problemas e recomenda a atualização urgente.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Múltiplas vulnerabilidades detetadas no Siemens Polarion anterior à V2512.",
+    "Inclui falhas como SSRF, negação de serviço e exposição de dados.",
+    "A Siemens lançou correções e recomenda a atualização imediata do software."
+   ],
+   "title_original": "Siemens Polarion",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor Equipment v3 8.8 Siemens Polarion V2506 4 Vulnerabilities Allocation of Resources Without Limits or Throttling, Server-Side Request Forgery (SSRF), Exposure of Sensitive Information Through Data Queries, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-33859 Affected application is vulnerable to denial of service attack. An unauthenticated attacker could cause the ZooKeeper coordination process to exceed it's maximum buffer limit, and consequently fail the application. Read More 1 Affected Product Polarion V2506 < V2506.2512 Product Status: known_affected Remediations Vendor fix Update to V2506.2512 or later version Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H View CVE Details CVE-2026-33860 Affected application is vulnerable to server side request forgery attack. This could allow an authenticated attacker to execute arbitrary code on the server. Read More 2 Affected Products Polarion V2506 < V2506.2512 Product Status:"
+   "translated": true,
+   "enriched": true,
+   "why": "Protege infraestruturas críticas e ambientes industriais contra o acesso não autorizado e execução de código remoto através de falhas em software de engenharia.",
+   "todo": "Atualize o Siemens Polarion para a versão V2506.2512 ou posterior para mitigar as falhas identificadas."
   },
   {
    "id": "9dae1759e84f6d45",
@@ -2236,14 +2378,19 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens COMOS",
-   "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/<10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow Bac",
+   "summary": "O Siemens COMOS em versões anteriores à 10.6.2 está vulnerável a múltiplos problemas de 'heap-based buffer overflow' no componente PDFium. Um atacante pode explorar estas falhas para executar código arbitrário se conseguir enganar um utilizador para abrir um ficheiro PDF malicioso. A Siemens aconselha a atualização para a versão mais recente e a verificação estrita da origem dos documentos importados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Versões do Siemens COMOS anteriores à 10.6.2 afetadas por falhas de 'buffer overflow' no PDFium.",
+    "Exploração requer que o utilizador abra um ficheiro PDF malicioso.",
+    "A Siemens disponibilizou uma atualização de segurança e recomenda mitigações de boas práticas."
+   ],
+   "title_original": "Siemens COMOS",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/<10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361) CVSS Vendor Equipment v3 8.8 Siemens COMOS 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-2648 Heap buffer overflow in PDFium in Google Chrome prior to 145.0.7632.109 allowed a remote attacker to perform an out of bounds memory write via a crafted PDF file. (Chromium security severity: High) Read More 1 Affected Product COMOS < V10.6.2 Product Status: known_affected Remediations Mitigation Ensure that all files, in particular PDF documents, imported into or opened with COMOS originate from trusted sources and are transmitted over secure channels Vendor fix Update to V10.6.2 or later version Additional Metrics Relevant CWE: CWE-122 Heap-based Buffer Overflow CVSS Version Base Score Base Severity Vector String 3.1 8.8 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H View CVE Details CVE-2026-4455 Heap buffer overflow in PDFium in Google Chrome prior to 146.0.7680.153 allowed a remote attacker to potentially exploit heap corruption via a crafted PDF file. (Chromium security severity: High) Read More 2 Affected Products COMOS < V10.6.2 Product Status: known_affected Remediations Mitigation Ensure th"
+   "translated": true,
+   "enriched": true,
+   "why": "Previne a execução de código malicioso através da abertura de ficheiros PDF aparentemente inofensivos em ambientes industriais.",
+   "todo": "Atualize o Siemens COMOS para a versão 10.6.2 ou posterior e garanta que apenas abre documentos PDF provenientes de fontes totalmente fidedignas."
   },
   {
    "id": "66f9073e55af8d21",
@@ -2253,14 +2400,19 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens WIBU CodeMeter Runtime",
-   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574",
+   "summary": "A WIBU Systems divulgou várias vulnerabilidades que afetam o CodeMeter Runtime, um componente integrado em múltiplos produtos industriais da Siemens. As falhas abrangem problemas de controlo de acessos, manipulação de parâmetros e gestão de ficheiros em soluções como SIMATIC PCS neo e WinCC OA. A Siemens já disponibilizou versões corrigidas para vários dos produtos afetados e recomenda atualizações imediatas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Vulnerabilidades detetadas no componente WIBU CodeMeter Runtime usado em produtos Siemens.",
+    "Afeta sistemas industriais como SIMATIC PCS neo e WinCC OA.",
+    "A Siemens lançou versões de correção para mitigar falhas de controlo e acesso."
+   ],
+   "title_original": "Siemens WIBU CodeMeter Runtime",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC PCS neo V7.0 vers:intdot/<7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.19 vers:intdot/<3.19.27 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.20 vers:intdot/<3.20.17.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMATIC WinCC OA V3.21 vers:intdot/<3.21.7 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT OTS V2510 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) SIMIT V11 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576) CVSS Vendor Equipment v3 8.6 Siemens SIMATIC PCS neo V5.0 5 Vulnerabilities Improper Link Resolution Before File Access ('Link Following'), Improper Access Control, Use of Externally-Controlled Format String, Improper Handling of Length Parameter Inconsistency, Authorization Bypass Through User-Controlled Key Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulner"
+   "translated": true,
+   "enriched": true,
+   "why": "Mitiga riscos graves em ambientes de automação industrial que dependem do ecossistema de licenciamento e proteção da WIBU.",
+   "todo": "Consulte os boletins de segurança da Siemens e atualize os produtos SIMATIC e SIMIT afetados para as versões recomendadas."
   },
   {
    "id": "6889123e11b67c72",
@@ -2270,14 +2422,19 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Schneider Electric PowerLogic Engineering Suite",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic",
+   "summary": "O software Schneider Electric PowerLogic Engineering Suite (PLES) em versões anteriores à 2.36.3 contém uma vulnerabilidade de credenciais insuficientemente protegidas (CVE-2026-132613). Um utilizador local com baixos privilégios pode explorar esta falha para recuperar credenciais de base de dados armazenadas sem a devida segurança. A Schneider Electric já disponibilizou a versão 2.36.3 para corrigir este problema.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Falha de credenciais insuficientemente protegidas no Schneider Electric PLES (CVE-2026-132613).",
+    "Permite a utilizadores locais com poucos privilégios recuperar credenciais da base de dados.",
+    "A Schneider Electric lançou a versão 2.36.3 para resolver o problema."
+   ],
+   "title_original": "Schneider Electric PowerLogic Engineering Suite",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. The following versions of Schneider Electric PowerLogic Engineering Suite are affected: PowerLogic Engineering Suite (PLES) vers:intdot/<2.36.3, 2.36.3 (CVE-2026-132613) CVSS Vendor Equipment v3 7.3 Schneider Electric PowerLogic Engineering Suite (PLES) 1 Vulnerability Insufficiently Protected Credentials Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-132613 A CWE-522: Insufficiently Protected Credentials vulnerability exists that could allow a local low-privileged user to recover sensitive database credentials due to insufficient protection of stored credential material. Read More 1 Affected Product PowerLogic Engineering Suite (PLES) Versions prior to 2.36.3 Product Status: fixed, known_affected Remediations Vendor fix Version 2.36.3 of PowerLogic Engineering Suite (PLES) includes a fix for this vulnerability and is available for download here: https://www.se.com/ww/en/download/document/PLES_CORE_01/ Reboot not required. Additional Metrics Relevant CWE: CWE-522 Insufficiently Protected Credentials CVSS Version Base Score Base Severity Vector String 3.1 7.3 HIGH CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L View CVE Details Acknowledgments Schneider Ele"
+   "translated": true,
+   "enriched": true,
+   "why": "Evita o roubo interno de credenciais de bases de dados em estações de engenharia e gestão de energia.",
+   "todo": "Atualize o PowerLogic Engineering Suite (PLES) para a versão 2.36.3 ou posterior."
   },
   {
    "id": "193061f2018e2962",
@@ -2287,14 +2444,19 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
    "published": "2026-12-15T12:00:00+00:00",
    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected: SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432) CVSS Vendor Equipment v3 9.8 Siemens S",
+   "summary": "O dispositivo Siemens SENTRON 7KT PAC1261 Data Manager é afetado pela vulnerabilidade CVE-2026-98432, relacionada com uma falha de 'use-after-free' no tratamento de ligações IPv4 TCP do kernel do Linux. Esta falha permite que um atacante remoto não autenticado provoque corrupção de memória, negação de serviço ou execução de código. A Siemens está a preparar correções e recomenda mitigações para os equipamentos afetados.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "SENTRON 7KT PAC1261 Data Manager afetado pela falha de kernel Linux CVE-2026-98432.",
+    "Vulnerabilidade do tipo 'use-after-free' na gestão de ligações IPv4 TCP.",
+    "Permite negação de serviço ou execução remota de código por atacantes não autenticados."
+   ],
+   "title_original": "Siemens SENTRON 7KT PAC1261 Data Manager",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected: SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432) CVSS Vendor Equipment v3 9.8 Siemens SENTRON 7KT PAC1261 Data Manager 1 Vulnerability Use After Free Background Critical Infrastructure Sectors: Energy, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities CVE-2026-98432 In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue: it holds a reference on its request socket, and inet_csk_reqsk_queue_drop() calls timer_delete_sync() before the child can be freed. Since commit 079096f103fa (\"tcp/dccp: install syn_recv requests into ehash table\"), request sockets are processed without holding the listener lock, so nothing prevents the child socket from being freed while the SYNACK is s"
+   "translated": true,
+   "enriched": true,
+   "why": "Protege equipamentos críticos de gestão de energia contra ataques remotos que possam comprometer a estabilidade do sistema.",
+   "todo": "Acompanhe os avisos de segurança da Siemens e aplique os patches ou mitigações recomendados assim que estejam disponíveis."
   },
   {
    "id": "04a7cf3ac94ce53e",
@@ -19417,128 +19579,6 @@
    "enriched": true,
    "why": "Permite detetar ameaças avançadas que passam despercebidas pelas defesas de segurança tradicionais e automáticas.",
    "todo": "Adote práticas de caça proativa de ameaças e monitorize de perto o uso de credenciais e ferramentas legítimas."
-  },
-  {
-   "id": "2ed658a90509069c",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "published": "2026-12-10T17:14:11+00:00",
-   "title": "Fortinet alerta para falha crítica no FortiManager explorada em ataques",
-   "summary": "A Fortinet emitiu um aviso aos clientes sobre uma vulnerabilidade crítica de desvio de autenticação que está a ser ativamente explorada por piratas informáticos. Esta falha afeta os produtos FortiManager e FortiAnalyzer. Os atacantes conseguem tirar partido do problema para comprometer os sistemas vulneráveis. A empresa apela a que se tome atenção à situação e se protejam os equipamentos afetados.",
-   "image": null,
-   "points": [
-    "Alvo: Utilizadores dos produtos FortiManager e FortiAnalyzer.",
-    "O quê: Vulnerabilidade crítica de desvio de autenticação sob exploração ativa.",
-    "Impacto: Acesso indevido aos sistemas através da falha identificada."
-   ],
-   "title_original": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falha de autenticação está a ser explorada ativamente por atacantes contra sistemas de gestão amplamente utilizados.",
-   "todo": "Consulte os avisos oficiais da Fortinet e aplique imediatamente as correções de segurança disponibilizadas."
-  },
-  {
-   "id": "2c30d28340cfb572",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-   "published": "2026-12-10T17:10:00+00:00",
-   "title": "Cisco Secure Email Gateway sob exploração ativa com falha de execução remota de código, diz a CISA",
-   "summary": "A Cisco avisou que uma vulnerabilidade na sua Secure Email Gateway está a ser ativamente explorada por atacantes. A falha, registada como CVE-2026-131530, reside no motor anti-spam do software AsyncOS e permite obter acesso de root sem autenticação. O problema resulta de insuficiências na validação de cabeçalhos de e-mail SMTP, afetando aparelhos físicos ou virtuais e servidores cloud. Com este acesso privilegiado, os atacantes podem executar comandos e ocultar vestígios da intrusão.",
-   "image": "https://image.theregister.com/?imageId=5315869&width=800",
-   "points": [
-    "Alvo: Dispositivos virtuais ou físicos e servidores cloud Cisco Secure Email Gateway.",
-    "O quê: Exploração ativa de uma falha de execução de código no motor anti-spam.",
-    "Impacto: Atacantes podem obter privilégios de root e ocultar vestígios do ataque."
-   ],
-   "title_original": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque permite a atacantes obter controlo total com privilégios de root sem necessidade de autenticação.",
-   "todo": "Atualize o motor anti-spam para uma versão posterior a 3.13.3-118 e verifique os registos do sistema em busca de indicadores de compromisso."
-  },
-  {
-   "id": "b602cb807d4eb619",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-   "published": "2026-12-10T17:09:00+00:00",
-   "title": "Raskin pede explicações ao diretor do FBI sobre ataques que comprometeram dados sensíveis",
-   "summary": "O representante Jamie Raskin, do Maryland, enviou uma carta a Patel a solicitar a sua comparência perante a comissão até ao final do ano. O pedido surge na sequência de ciberataques recentes que resultaram no compromisso de dados sensíveis. O objetivo é obter esclarecimentos diretos sobre estas ocorrências graves. A audição deverá esclarecer os contornos dos incidentes reportados.",
-   "image": "https://cms.therecord.media/uploads/Director_Kash_Patel_at_IPCC_c828213812.jpeg",
-   "points": [
-    "Quem: O representante Jamie Raskin e o diretor do FBI Patel.",
-    "O quê: Pedido de comparência perante a comissão devido a violações de dados.",
-    "Impacto: Necessidade de prestar contas sobre a segurança de informações sensíveis."
-   ],
-   "title_original": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque envolve a supervisão governamental de incidentes de segurança cibernética que afetaram dados sensíveis no FBI.",
-   "todo": ""
-  },
-  {
-   "id": "428c95f215a09feb",
-   "source": "Malwarebytes",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSmppQlJxc3ZFT2JiaTdiNzVueWRSNWdtbUVZSjZFRm4wNmtyMzJLY28tTzdtYWhzbWU1dkJyZUphdVRuSHBEcTN5YkY1SUZzcHNZcFJEZVd2TkZEUmpNSl9BRWdaWlVja1NwWWNnTG5MOVZmcG52V0xNNXVpeWRyaGhsZERoM1RSczJvS04zODdjNVo2NlJ0RXlpZk9Ea3prLWk2Y2JheXlPOGd2aXpValNkQUhaV2NLMTR1d0JtVGxONzl2S2IwME9HSUt0WXVPeE5xbjdKbzVWTm83MGc?oc=5",
-   "published": "2026-12-10T17:06:15+00:00",
-   "title": "Malwarebytes Recebeu o prémio Escolha dos Editores da PCMag, cinco prémios Escolha dos Leitores e uma pontuação perfeita no AV-TEST.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "72e53689ac895c80",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
-   "published": "2026-12-10T17:04:55+00:00",
-   "title": "Anthropic restringe o Claude enquanto a Microsoft insta o Congresso a travar cenário apocalíptico da IA",
-   "summary": "Duas gigantes tecnológicas adotaram medidas esta semana para prevenir riscos associados à inteligência artificial. A Anthropic atualizou as suas regras para proibir que o assistente Claude seja utilizado na criação de novos métodos para quebrar encriptação. Simultaneamente, a Microsoft apelou a que o governo implemente regulamentações e testes rigorosos para os modelos de IA mais avançados. Estas iniciativas pretendem mitigar potenciais cenários de uso malicioso destas tecnologias.",
-   "image": null,
-   "points": [
-    "Quem: Anthropic e Microsoft.",
-    "O quê: Restrições de uso no Claude e apelo a regulamentação governamental de IA.",
-    "Impacto: Tentativa de evitar cenários de risco extremo e uso malicioso da inteligência artificial."
-   ],
-   "title_original": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra a crescente preocupação da indústria com a utilização de modelos avançados de IA para fins destrutivos.",
-   "todo": "Reveja as políticas de utilização aceitável das ferramentas de inteligência artificial na sua organização."
-  },
-  {
-   "id": "806707be5515190f",
-   "source": "The Portugal News",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFdqcWdXTk40Y2FIaGVlR1Zpd0V0ekc2d3BzeHd6c0ZFSVZiOElDNG1xM2pfZ3Q2VmxLV09JNUJPcnUtbS1SekctQkx6bVptVjlyWk9xLU44UGl4UFVNczROOVRYZHFpSDlRZ2hLNTFwMEswRi1ibnZDMmRYQUpMUGR2WVkyNWJqOGw2a1JZNFNqQmIxT0d0NVlmYUtpdw?oc=5",
-   "published": "2026-12-10T17:03:36+00:00",
-   "title": "Cyberattack attempts surge 41% in Portugal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

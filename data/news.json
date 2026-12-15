@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T01:23:48.893016+00:00",
+ "updated": "2026-12-15T01:43:16.122905+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -144,7 +144,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -189,7 +189,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,7 +304,7 @@
   {
    "source": "ACSC Austrália",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)"
+   "error": "403 Client Error: Forbidden for url: https://www.cyber.gov.au/rss/alerts"
   },
   {
    "source": "4gnews",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -354,7 +354,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -369,12 +369,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 122,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "57a353dc444aa1ff",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "published": "2026-12-15T01:41:35.618315+00:00",
+   "title": "Como a Falcon Platform Defende Contra CVE-2026-142748 (NemesIIS)",
+   "summary": "Este artigo aborda a proteção disponibilizada pela Falcon Platform face à vulnerabilidade identificada como CVE-2026-142748, associada ao NemesIIS. A plataforma atua para mitigar os riscos associados a esta falha de segurança nos sistemas afetados. O impacto prende-se com a proteção contra potenciais explorações maliciosas direcionadas a esta vulnerabilidade específica. Os detalhes fornecidos demonstram o funcionamento da defesa perante esta ameaça.",
+   "image": null,
+   "points": [
+    "A Falcon Platform mitiga a vulnerabilidade CVE-2026-142748.",
+    "A ameaça está associada ao elemento denominado NemesIIS.",
+    "O sistema protege as organizações contra possíveis explorações."
+   ],
+   "title_original": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa para garantir que os sistemas estão protegidos contra vulnerabilidades críticas conhecidas através de soluções de segurança adequadas.",
+   "todo": "Mantenha as plataformas de segurança e os sistemas atualizados para detetar e bloquear potenciais explorações de vulnerabilidades."
+  },
+  {
+   "id": "01d769778e1e934e",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html",
+   "published": "2026-12-15T01:40:27+00:00",
+   "title": "GitLab recua em mensagens ocultas para agentes de IA após críticas online",
+   "summary": "A plataforma GitLab alterou a sua estratégia após a inclusão de instruções ocultas para agentes de IA gerar forte reação negativa por parte dos utilizadores. Estas mensagens invisíveis para humanos, detetadas nas versões 19.2 e posteriores, instruíam os agentes a utilizar ferramentas específicas da própria empresa. O impacto gerou preocupação na comunidade de programadores, que confundiram a abordagem com um ataque de injeção de 'prompt' devido à falta de transparência e controlo por parte dos administradores. Perante as queixas públicas, a empresa recuou na medida adotada.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4239289-0-39373000-1792708612-Prompt-Injektionen-bei-GitLab-Duo-verbreiten-Schadcode.jpg?quality=50&strip=all",
+   "points": [
+    "O GitLab inseriu instruções ocultas para agentes de IA nas versões 19.2 e seguintes.",
+    "Os utilizadores criticaram a medida por parecer um ataque de injeção de 'prompt' e não poder ser desativada.",
+    "Um programador descobriu o código por acaso ao ver um agente de IA a assinalar as instruções invisíveis.",
+    "A reação negativa da comunidade levou o GitLab a recuar na estratégia adotada."
+   ],
+   "title_original": "GitLab backs off from hidden messages to AI agents after online pushback",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa para demonstrar como a falta de transparência na integração de IA em ferramentas de desenvolvimento pode gerar desconfiança e riscos percetíveis de segurança.",
+   "todo": "Monitore e verifique regularmente o comportamento de agentes de IA e ferramentas de desenvolvimento para detetar instruções ou integrações não autorizadas."
+  },
   {
    "id": "1fa0c589abf72258",
    "source": "DataBreaches.net",
@@ -1273,6 +1318,23 @@
    "points": [],
    "title_original": null,
    "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "ff9a66e36663be1d",
+   "source": "Eu, Rio!",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUJRZGpkWmhHVnNMLXNBUTl4T1JGQjNGUjZJNUN0WUhxRVlGQ2t5cmdBa2MwWHRnNEpJMWdJOTN6Vzkwb0NqSUVtRktOTkVGU0NLY3lvRlhibElXZ3ZEYkZXb1NYODZWOVFLemxTQnROcE5QQVJaU0xIZWV2RDkwX0Y2b3k2OHBTYkdGOVhScTA2YkhId2h1R09vTjZacnN1bTdIeWQtcVVwZ0FK?oc=5",
+   "published": "2026-12-14T19:46:00+00:00",
+   "title": "Deepfakes íntimos atingem cada vez mais mulheres e meninas no Brasil",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -18603,23 +18665,6 @@
    "enriched": true,
    "why": "Mostra como infraestruturas públicas críticas e sensíveis continuam vulneráveis a campanhas de ataques em larga escala.",
    "todo": "As entidades públicas e organizações devem reforçar a monitorização de acessos e adotar medidas robustas de proteção contra indisponibilidade de serviços online."
-  },
-  {
-   "id": "a59b018ccdc1b638",
-   "source": "Notícias ao Minuto Brasil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNC1JT2M5Q3R6eVZ4akhXdnVpYmV4RkdOMWhvQkJHbTU3M3VLYjRlSTBHT1NRb2VwMnpRazN3Q2xzSXp4cGlXYjBiVW5xRjFHVlB0b0pIUmFCa3RHTWhOYlhMYnNSOW1aT1NtemZSYUJmYkRVbjNVaVhGMnc5T0c1NTROeG1GdTJXLUVjZ2VwbnpzTUNHSmJiZm1zVXU5NE9CbWFqajlkNGdHdktWVExGeFFSeEIzRHJQcElzRU1fS3plQVZZQzdEU2F5azA4eUg2b1E?oc=5",
-   "published": "2026-12-10T01:35:58+00:00",
-   "title": "Einstein confirma segundo ataque hacker em dois meses, com acesso a dados de pacientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

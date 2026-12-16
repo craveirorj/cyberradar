@@ -60,7 +60,7 @@ header{position:sticky;top:0;z-index:5;margin:0 -16px;padding:12px 16px 10px;bac
 @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
 .card{position:relative;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;overflow:hidden;opacity:0;transform:translateY(14px);animation:in .5s ease forwards;transition:transform .2s,border-color .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 30px rgba(34,211,238,.1)}
-.card.fresh::after{content:"NOVO";position:absolute;top:10px;right:10px;font-size:10px;font-weight:800;letter-spacing:1px;color:#04121a;background:var(--ok);padding:2px 7px;border-radius:6px;animation:glow 1.6s infinite alternate}
+.card.fresh::after{content:attr(data-new);position:absolute;top:10px;right:10px;font-size:10px;font-weight:800;letter-spacing:1px;color:#04121a;background:var(--ok);padding:2px 7px;border-radius:6px;animation:glow 1.6s infinite alternate}
 @keyframes glow{to{box-shadow:0 0 14px var(--ok)}}
 @keyframes in{to{opacity:1;transform:none}}
 .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
@@ -127,6 +127,15 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
 @media(max-width:760px){#socTop{display:none}#socStrip{display:flex}}
 .more{display:block;margin:22px auto 0;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
 .more:hover{border-color:var(--accent)}
+.lang{position:relative}
+.lmenu{display:none;position:absolute;right:0;top:calc(100% + 6px);z-index:30;min-width:150px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.lmenu.open{display:block}
+.lmenu button{display:flex;justify-content:space-between;gap:12px;width:100%;background:transparent;border:0;color:var(--text);font:inherit;font-size:14px;padding:9px 10px;border-radius:8px;cursor:pointer;text-align:left}
+.lmenu button:hover,.lmenu button:focus-visible{background:var(--panel2);outline:none}
+.lmenu button.on{color:var(--accent);font-weight:700}
+#langBtn{font-size:13px;font-weight:600;white-space:nowrap}
+@media(max-width:520px){.top{gap:6px}.logo{font-size:18px;gap:7px}.logo svg{width:24px;height:24px}.live{gap:5px}.live .iconbtn{padding:7px 8px}#upd{max-width:64px;font-size:11px;line-height:1.15}#langBtn{font-size:12px}}
+@media(max-width:380px){.logo{font-size:16px;gap:6px}.logo svg{width:20px;height:20px}#upd{max-width:56px;font-size:10.5px}.live .iconbtn{padding:7px 7px}}
 .foot{margin:40px 0 24px;padding-top:18px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--muted)}
 .foot a{color:var(--muted);text-decoration:none}.foot a:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -139,17 +148,18 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <div class="soc" id="socStrip"></div>
   <header>
     <div class="top">
-      <div class="logo" id="logo" role="button" tabindex="0" title="Atualizar a página" aria-label="CyberRadar, atualizar a página">
+      <div class="logo" id="logo" role="button" tabindex="0" data-i18n-title="logoTitle" data-i18n-aria="logoAria" title="Atualizar a página" aria-label="CyberRadar, atualizar a página">
         <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="13" stroke="#22d3ee" stroke-width="2" opacity=".5"/><circle cx="16" cy="16" r="7" stroke="#7c5cff" stroke-width="2" opacity=".8"/><path d="M16 16 L26 8" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" class="sweep"/><circle cx="16" cy="16" r="2" fill="#22d3ee"/></svg>
         <span>Cyber<b>Radar</b></span>
       </div>
       <div class="soc" id="socTop"></div>
       <div class="live"><span class="dot" id="dot"></span><span id="upd">a carregar…</span>
-        <button class="iconbtn" id="refresh" title="Atualizar agora">⟳</button>
-        <button class="iconbtn" id="gear" title="Fontes e definições">⚙</button>
+        <div class="lang"><button class="iconbtn" id="langBtn" data-i18n-title="langTitle" aria-haspopup="true" aria-expanded="false">🌐 PT</button><div class="lmenu" id="langMenu" role="menu"></div></div>
+        <button class="iconbtn" id="refresh" data-i18n-title="refreshTitle" title="Atualizar agora">⟳</button>
+        <button class="iconbtn" id="gear" data-i18n-title="settingsTitle" title="Fontes e definições">⚙</button>
       </div>
     </div>
-    <input class="search" id="q" type="search" placeholder="Pesquisar notícias (ex: ransomware, CNCS, phishing)…">
+    <input class="search" id="q" type="search" data-i18n-ph="searchPh" placeholder="Pesquisar notícias (ex: ransomware, CNCS, phishing)…">
     <div class="chips" id="regionChips"></div>
     <div class="chips" id="catChips"></div>
   </header>
@@ -157,17 +167,17 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <div id="banner"></div>
   <button class="newbar" id="newbar"></button>
   <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" style="display:none">Nada encontrado com estes filtros.</div>
+  <div class="empty" id="empty" style="display:none" data-i18n="empty">Nada encontrado com estes filtros.</div>
   <button class="more" id="more" style="display:none"></button>
   <footer class="foot">
     <div class="soc sm" id="socFoot" style="justify-content:center;margin-bottom:10px"></div>
-    <div><a href="mailto:geral@cyberatlas.pt">geral@cyberatlas.pt</a> · © CyberAtlas · <a href="privacidade.html">Política de Privacidade</a></div>
+    <div><a href="mailto:geral@cyberatlas.pt">geral@cyberatlas.pt</a> · © CyberAtlas · <a href="privacidade.html" data-i18n="privacy">Política de Privacidade</a></div>
   </footer>
 </div>
 
 <!-- post modal -->
 <div class="modal" id="modal"><div class="sheet" id="sheet">
-  <button class="x" id="mX" title="Fechar">✕</button>
+  <button class="x" id="mX" data-i18n-title="closeX" title="Fechar">✕</button>
   <div class="meta" id="mMeta" style="padding-right:38px"></div>
   <h2 id="mTitle"></h2>
   <div class="orig" id="mOrig"></div>
@@ -176,53 +186,54 @@ details input{width:100%;margin-top:6px;padding:9px;border-radius:8px;border:1px
   <p class="cap" id="mCap" style="display:none"></p>
   <p id="mSum" class="sum"></p>
   <ul class="pts" id="mPts" style="display:none"></ul>
-  <div id="mWhy" class="info" style="display:none"><b>Porque importa</b><span></span></div>
-  <div id="mTodo" class="info todo" style="display:none"><b>O que fazer</b><span></span></div>
+  <div id="mWhy" class="info" style="display:none"><b data-i18n="why">Porque importa</b><span></span></div>
+  <div id="mTodo" class="info todo" style="display:none"><b data-i18n="todo">O que fazer</b><span></span></div>
   <div class="row">
     <a class="btn primary" id="mLink" target="_blank" rel="noopener">Ler notícia completa na fonte ↗</a>
-    <button class="btn" id="mToCreate" style="display:none">✍️ Criar post</button>
-    <button class="btn" id="mClose">Fechar</button>
+    <button class="btn" id="mToCreate" style="display:none" data-i18n="createPost">✍️ Criar post</button>
+    <button class="btn" id="mClose" data-i18n="close">Fechar</button>
   </div>
   <p class="note" id="mNote"></p>
   </div>
   <div id="creator" style="display:none">
-  <div class="row" style="justify-content:space-between;align-items:center;margin:14px 0 0"><h3 class="ch" style="margin:0">✍️ Criar post</h3><button class="btn" id="mToRead">← Ver notícia</button></div>
-  <p class="note">Ao publicares com o link da fonte, o LinkedIn e o Facebook mostram sozinhos o cartão com a imagem. Não copies a imagem do site sem autorização.</p>
+  <div class="row" style="justify-content:space-between;align-items:center;margin:14px 0 0"><h3 class="ch" style="margin:0" data-i18n="createTitle">✍️ Criar post</h3><button class="btn" id="mToRead" data-i18n="backRead">← Ver notícia</button></div>
+  <p class="note"><span data-i18n="shareNote">Ao publicares com o link da fonte, o LinkedIn e o Facebook mostram sozinhos o cartão com a imagem. Não copies a imagem do site sem autorização.</span> <span data-i18n="postsPt">Os posts são gerados em português.</span></p>
   <div class="tabs" id="tabs">
     <div class="tab on" data-n="linkedin">LinkedIn</div>
     <div class="tab" data-n="instagram">Instagram</div>
     <div class="tab" data-n="facebook">Facebook</div>
   </div>
   <div class="opts">
-    <label><input type="checkbox" id="oEmoji" checked> Emojis</label>
-    <label><input type="checkbox" id="oTags" checked> Hashtags</label>
-    <label><input type="checkbox" id="oLink" checked> Link da fonte</label>
-    <label>Tom
+    <label><input type="checkbox" id="oEmoji" checked> <span data-i18n="optEmoji">Emojis</span></label>
+    <label><input type="checkbox" id="oTags" checked> <span data-i18n="optTags">Hashtags</span></label>
+    <label><input type="checkbox" id="oLink" checked> <span data-i18n="optLink">Link da fonte</span></label>
+    <label><span data-i18n="optTone">Tom</span>
       <select id="oTone" style="background:transparent;color:inherit;border:0">
-        <option value="mix">Misto</option><option value="tech">Técnico</option><option value="simple">Simples</option>
+        <option value="mix" data-i18n="toneMix">Misto</option><option value="tech" data-i18n="toneTech">Técnico</option><option value="simple" data-i18n="toneSimple">Simples</option>
       </select></label>
   </div>
   <textarea id="post"></textarea>
   <div class="row">
-    <button class="btn primary" id="copy">Copiar post</button>
-    <button class="btn" id="regen">↻ Outra versão</button>
-    <button class="btn" id="ai">✨ Melhorar com IA (grátis)</button>
+    <button class="btn primary" id="copy" data-i18n="copy">Copiar post</button>
+    <button class="btn" id="regen" data-i18n="regen">↻ Outra versão</button>
+    <button class="btn" id="ai" data-i18n="ai">✨ Melhorar com IA (grátis)</button>
   </div>
   <details>
-    <summary>Chave Gemini (opcional, gratuita)</summary>
-    <p>Cria uma chave grátis em aistudio.google.com e cola aqui. Fica guardada só neste dispositivo.</p>
-    <input id="gkey" type="password" placeholder="Chave API Gemini">
+    <summary data-i18n="gem">Chave Gemini (opcional, gratuita)</summary>
+    <p data-i18n="gemHelp">Cria uma chave grátis em aistudio.google.com e cola aqui. Fica guardada só neste dispositivo.</p>
+    <input id="gkey" type="password" data-i18n-ph="gemPh" placeholder="Chave API Gemini">
   </details>
   </div>
 </div></div>
 
 <!-- settings modal -->
 <div class="modal" id="setModal"><div class="sheet">
-  <h2>Fontes <small id="srcCount" style="font-size:12px;color:var(--muted);font-weight:400"></small></h2>
-  <p style="color:var(--muted);font-size:13px;margin:0">Toca para esconder/mostrar uma fonte neste dispositivo. Para acrescentar fontes novas, edita <code>feeds.json</code> no GitHub.</p>
+  <h2><span data-i18n="sources">Fontes</span> <small id="srcCount" style="font-size:12px;color:var(--muted);font-weight:400"></small></h2>
+  <p style="color:var(--muted);font-size:13px;margin:0" data-i18n="srcHelp">Toca para esconder/mostrar uma fonte neste dispositivo.</p>
+  <p class="note" data-i18n="contentNote"></p>
   <div class="srcs" id="srcs"></div>
-  <label class="opts" style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)"><input type="checkbox" id="oCreator"> Modo criador (mostra as ferramentas para criar posts)</label>
-  <div class="row"><button class="btn" id="setClose">Fechar</button></div>
+  <label class="opts" style="display:flex;gap:8px;align-items:center;margin-top:14px;font-size:13px;color:var(--muted)"><input type="checkbox" id="oCreator"> <span data-i18n="creatorMode">Modo criador (mostra as ferramentas para criar posts)</span></label>
+  <div class="row"><button class="btn" id="setClose" data-i18n="close">Fechar</button></div>
 </div></div>
 <div class="toast" id="toast"></div>
 
@@ -231,9 +242,157 @@ try{history.scrollRestoration='manual'}catch(e){}
 scrollTo(0,0);
 const $ = s => document.querySelector(s);
 const LS = {get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
-const state = {limit:60, items:[], sources:[], updated:null, region:'Todas', cat:'Todas', q:'', hidden:new Set(LS.get('hidden',[])), seen:new Set(LS.get('seen',[])), pending:null, cur:null, tab:'linkedin', variant:0};
+/* ---------- idiomas (interface) ---------- */
+const I18N={
+pt:{
+ loading:'a carregar…',updatedFmt:'atualizado {x}',offline:'sem ligação',agoNow:'agora',agoMin:'há {n} min',agoH:'há {n} h',agoD:'há {n} d',
+ refreshTitle:'Atualizar agora',settingsTitle:'Fontes e definições',langTitle:'Idioma',logoTitle:'Atualizar a página',logoAria:'CyberRadar, atualizar a página',
+ searchPh:'Pesquisar notícias (ex: ransomware, CNCS, phishing)…',empty:'Nada encontrado com estes filtros.',
+ more:'Mostrar mais notícias ({n} anteriores)',newOne:'↑ {n} nova notícia',newMany:'↑ {n} novas notícias',badgeNew:'NOVO',tagTr:'traduzido',
+ readSrc:'Ler na fonte ↗',createPost:'✍️ Criar post',
+ demo:'Estas são notícias de <b>exemplo</b>. As reais aparecem depois da primeira atualização automática (ver README).',
+ pendGemini:'{n} notícias ainda em inglês (etiqueta EN). Vão sendo traduzidas nas próximas atualizações.',
+ pendNoKey:'{n} notícias ainda em inglês (etiqueta EN). A tradução automática está bloqueada: falta configurar a chave Gemini (ver README).',
+ close:'Fechar',closeX:'Fechar',why:'Porque importa',todo:'O que fazer',readFull:'Ler notícia completa em {s} ↗',
+ prep:'Resumo ainda a ser preparado (a tradução automática corre de 20 em 20 minutos). Entretanto, abre a notícia completa na fonte.',
+ noExc:'Sem excerto disponível nesta fonte. Abre a notícia completa na fonte.',
+ noteAI:'Resumo escrito por IA com base na notícia de {s}. Os detalhes completos estão na fonte.',
+ noteEx:'Excerto da notícia de {s}. Os detalhes completos estão na fonte.',
+ imgCap:'Imagem: {s}',orig:'Original: ',sumPt:'Resumo gerado automaticamente em português.',
+ sources:'Fontes',srcCount:'· {ok} de {n} a funcionar',srcHelp:'Toca para esconder/mostrar uma fonte neste dispositivo.',
+ contentNote:'As notícias são recolhidas na língua original e traduzidas automaticamente para português. Se usares a app noutra língua, mostramos o título original (em inglês) sempre que existe.',
+ creatorMode:'Modo criador (mostra as ferramentas para criar posts)',
+ createTitle:'✍️ Criar post',backRead:'← Ver notícia',
+ shareNote:'Ao publicares com o link da fonte, o LinkedIn e o Facebook mostram sozinhos o cartão com a imagem. Não copies a imagem do site sem autorização.',
+ postsPt:'Os posts são gerados em português.',
+ optEmoji:'Emojis',optTags:'Hashtags',optLink:'Link da fonte',optTone:'Tom',toneMix:'Misto',toneTech:'Técnico',toneSimple:'Simples',
+ copy:'Copiar post',regen:'↻ Outra versão',ai:'✨ Melhorar com IA (grátis)',aiBusy:'A escrever…',
+ gem:'Chave Gemini (opcional, gratuita)',gemHelp:'Cria uma chave grátis em aistudio.google.com e cola aqui. Fica guardada só neste dispositivo.',gemPh:'Chave API Gemini',
+ copied:'Copiado ✓',needKey:'Cola primeiro a chave Gemini (grátis)',aiFail:'IA indisponível: usei o modelo base',privacy:'Política de Privacidade'
+},
+en:{
+ loading:'loading…',updatedFmt:'updated {x}',offline:'offline',agoNow:'just now',agoMin:'{n} min ago',agoH:'{n} h ago',agoD:'{n} d ago',
+ refreshTitle:'Refresh now',settingsTitle:'Sources and settings',langTitle:'Language',logoTitle:'Reload the page',logoAria:'CyberRadar, reload the page',
+ searchPh:'Search news (e.g. ransomware, CISA, phishing)…',empty:'Nothing found with these filters.',
+ more:'Show more news ({n} older)',newOne:'↑ {n} new story',newMany:'↑ {n} new stories',badgeNew:'NEW',tagTr:'translated',
+ readSrc:'Read at source ↗',createPost:'✍️ Create post',
+ close:'Close',closeX:'Close',why:'Why it matters',todo:'What to do',readFull:'Read the full story at {s} ↗',
+ prep:'Summary still being prepared (automatic translation runs every 20 minutes). Meanwhile, open the full story at the source.',
+ noExc:'No excerpt available from this source. Open the full story at the source.',
+ noteAI:'Summary written by AI based on the story from {s}. Full details are at the source.',
+ noteEx:'Excerpt from the story at {s}. Full details are at the source.',
+ imgCap:'Image: {s}',orig:'Original: ',sumPt:'Summary generated automatically in Portuguese.',
+ sources:'Sources',srcCount:'· {ok} of {n} working',srcHelp:'Tap to hide/show a source on this device.',
+ contentNote:'News is collected in its original language and automatically translated into Portuguese. When the app is set to another language, we show the original (English) headline whenever it is available.',
+ creatorMode:'Creator mode (shows the tools to create posts)',
+ createTitle:'✍️ Create post',backRead:'← Back to story',
+ shareNote:'When you post with the source link, LinkedIn and Facebook show the preview card with the image automatically. Do not copy the site’s image without permission.',
+ postsPt:'Posts are generated in Portuguese.',
+ optEmoji:'Emojis',optTags:'Hashtags',optLink:'Source link',optTone:'Tone',toneMix:'Mixed',toneTech:'Technical',toneSimple:'Simple',
+ copy:'Copy post',regen:'↻ Another version',ai:'✨ Improve with AI (free)',aiBusy:'Writing…',
+ gem:'Gemini key (optional, free)',gemHelp:'Create a free key at aistudio.google.com and paste it here. It is stored only on this device.',gemPh:'Gemini API key',
+ copied:'Copied ✓',needKey:'Paste your Gemini key first (free)',aiFail:'AI unavailable: used the basic template',privacy:'Privacy Policy'
+},
+es:{
+ loading:'cargando…',updatedFmt:'actualizado {x}',offline:'sin conexión',agoNow:'ahora',agoMin:'hace {n} min',agoH:'hace {n} h',agoD:'hace {n} d',
+ refreshTitle:'Actualizar ahora',settingsTitle:'Fuentes y ajustes',langTitle:'Idioma',logoTitle:'Recargar la página',logoAria:'CyberRadar, recargar la página',
+ searchPh:'Buscar noticias (p. ej. ransomware, INCIBE, phishing)…',empty:'No se ha encontrado nada con estos filtros.',
+ more:'Mostrar más noticias ({n} anteriores)',newOne:'↑ {n} noticia nueva',newMany:'↑ {n} noticias nuevas',badgeNew:'NUEVO',tagTr:'traducido',
+ readSrc:'Leer en la fuente ↗',createPost:'✍️ Crear publicación',
+ close:'Cerrar',closeX:'Cerrar',why:'Por qué importa',todo:'Qué hacer',readFull:'Leer la noticia completa en {s} ↗',
+ prep:'Resumen aún en preparación (la traducción automática se ejecuta cada 20 minutos). Mientras tanto, abre la noticia completa en la fuente.',
+ noExc:'No hay extracto disponible en esta fuente. Abre la noticia completa en la fuente.',
+ noteAI:'Resumen escrito por IA a partir de la noticia de {s}. Los detalles completos están en la fuente.',
+ noteEx:'Extracto de la noticia de {s}. Los detalles completos están en la fuente.',
+ imgCap:'Imagen: {s}',orig:'Original: ',sumPt:'Resumen generado automáticamente en portugués.',
+ sources:'Fuentes',srcCount:'· {ok} de {n} funcionan',srcHelp:'Toca para ocultar/mostrar una fuente en este dispositivo.',
+ contentNote:'Las noticias se recogen en su idioma original y se traducen automáticamente al portugués. Si usas la app en otro idioma, mostramos el titular original (en inglés) siempre que existe.',
+ creatorMode:'Modo creador (muestra las herramientas para crear publicaciones)',
+ createTitle:'✍️ Crear publicación',backRead:'← Ver noticia',
+ shareNote:'Al publicar con el enlace de la fuente, LinkedIn y Facebook muestran solos la tarjeta con la imagen. No copies la imagen del sitio sin autorización.',
+ postsPt:'Las publicaciones se generan en portugués.',
+ optEmoji:'Emojis',optTags:'Hashtags',optLink:'Enlace de la fuente',optTone:'Tono',toneMix:'Mixto',toneTech:'Técnico',toneSimple:'Sencillo',
+ copy:'Copiar publicación',regen:'↻ Otra versión',ai:'✨ Mejorar con IA (gratis)',aiBusy:'Escribiendo…',
+ gem:'Clave Gemini (opcional, gratuita)',gemHelp:'Crea una clave gratuita en aistudio.google.com y pégala aquí. Se guarda solo en este dispositivo.',gemPh:'Clave API de Gemini',
+ copied:'Copiado ✓',needKey:'Pega primero la clave Gemini (gratis)',aiFail:'IA no disponible: usé la plantilla base',privacy:'Política de privacidad'
+},
+fr:{
+ loading:'chargement…',updatedFmt:'mis à jour {x}',offline:'hors ligne',agoNow:'à l’instant',agoMin:'il y a {n} min',agoH:'il y a {n} h',agoD:'il y a {n} j',
+ refreshTitle:'Actualiser maintenant',settingsTitle:'Sources et réglages',langTitle:'Langue',logoTitle:'Recharger la page',logoAria:'CyberRadar, recharger la page',
+ searchPh:'Rechercher des actualités (ex. ransomware, ANSSI, phishing)…',empty:'Aucun résultat avec ces filtres.',
+ more:'Afficher plus d’actualités ({n} plus anciennes)',newOne:'↑ {n} nouvelle actualité',newMany:'↑ {n} nouvelles actualités',badgeNew:'NOUVEAU',tagTr:'traduit',
+ readSrc:'Lire à la source ↗',createPost:'✍️ Créer un post',
+ close:'Fermer',closeX:'Fermer',why:'Pourquoi c’est important',todo:'Que faire',readFull:'Lire l’article complet sur {s} ↗',
+ prep:'Résumé en cours de préparation (la traduction automatique tourne toutes les 20 minutes). En attendant, ouvrez l’article complet à la source.',
+ noExc:'Aucun extrait disponible pour cette source. Ouvrez l’article complet à la source.',
+ noteAI:'Résumé rédigé par IA à partir de l’article de {s}. Les détails complets sont à la source.',
+ noteEx:'Extrait de l’article de {s}. Les détails complets sont à la source.',
+ imgCap:'Image : {s}',orig:'Original : ',sumPt:'Résumé généré automatiquement en portugais.',
+ sources:'Sources',srcCount:'· {ok} sur {n} fonctionnent',srcHelp:'Touchez pour masquer/afficher une source sur cet appareil.',
+ contentNote:'Les actualités sont collectées dans leur langue d’origine et traduites automatiquement en portugais. Si vous utilisez l’app dans une autre langue, nous affichons le titre original (en anglais) lorsqu’il existe.',
+ creatorMode:'Mode créateur (affiche les outils pour créer des posts)',
+ createTitle:'✍️ Créer un post',backRead:'← Voir l’article',
+ shareNote:'Si vous publiez avec le lien de la source, LinkedIn et Facebook affichent automatiquement la carte avec l’image. Ne copiez pas l’image du site sans autorisation.',
+ postsPt:'Les posts sont générés en portugais.',
+ optEmoji:'Emojis',optTags:'Hashtags',optLink:'Lien de la source',optTone:'Ton',toneMix:'Mixte',toneTech:'Technique',toneSimple:'Simple',
+ copy:'Copier le post',regen:'↻ Autre version',ai:'✨ Améliorer avec l’IA (gratuit)',aiBusy:'Rédaction…',
+ gem:'Clé Gemini (facultative, gratuite)',gemHelp:'Créez une clé gratuite sur aistudio.google.com et collez-la ici. Elle reste uniquement sur cet appareil.',gemPh:'Clé API Gemini',
+ copied:'Copié ✓',needKey:'Collez d’abord la clé Gemini (gratuite)',aiFail:'IA indisponible : modèle de base utilisé',privacy:'Politique de confidentialité'
+},
+de:{
+ loading:'lädt…',updatedFmt:'aktualisiert {x}',offline:'offline',agoNow:'gerade eben',agoMin:'vor {n} Min.',agoH:'vor {n} Std.',agoD:'vor {n} T.',
+ refreshTitle:'Jetzt aktualisieren',settingsTitle:'Quellen und Einstellungen',langTitle:'Sprache',logoTitle:'Seite neu laden',logoAria:'CyberRadar, Seite neu laden',
+ searchPh:'Nachrichten suchen (z. B. Ransomware, BSI, Phishing)…',empty:'Mit diesen Filtern wurde nichts gefunden.',
+ more:'Mehr Meldungen anzeigen ({n} ältere)',newOne:'↑ {n} neue Meldung',newMany:'↑ {n} neue Meldungen',badgeNew:'NEU',tagTr:'übersetzt',
+ readSrc:'Zur Quelle ↗',createPost:'✍️ Beitrag erstellen',
+ close:'Schließen',closeX:'Schließen',why:'Warum es wichtig ist',todo:'Was zu tun ist',readFull:'Vollständigen Artikel bei {s} lesen ↗',
+ prep:'Die Zusammenfassung wird noch erstellt (die automatische Übersetzung läuft alle 20 Minuten). Öffne in der Zwischenzeit den vollständigen Artikel bei der Quelle.',
+ noExc:'Diese Quelle bietet keinen Auszug. Öffne den vollständigen Artikel bei der Quelle.',
+ noteAI:'Zusammenfassung von einer KI auf Grundlage des Artikels von {s}. Alle Details stehen bei der Quelle.',
+ noteEx:'Auszug aus dem Artikel von {s}. Alle Details stehen bei der Quelle.',
+ imgCap:'Bild: {s}',orig:'Original: ',sumPt:'Zusammenfassung automatisch auf Portugiesisch erstellt.',
+ sources:'Quellen',srcCount:'· {ok} von {n} aktiv',srcHelp:'Tippen, um eine Quelle auf diesem Gerät aus- oder einzublenden.',
+ contentNote:'Die Nachrichten werden in der Originalsprache gesammelt und automatisch ins Portugiesische übersetzt. Ist die App auf eine andere Sprache eingestellt, zeigen wir die Originalüberschrift (auf Englisch), sofern vorhanden.',
+ creatorMode:'Creator-Modus (zeigt die Werkzeuge zum Erstellen von Beiträgen)',
+ createTitle:'✍️ Beitrag erstellen',backRead:'← Zur Meldung',
+ shareNote:'Wenn du mit dem Quellenlink postest, zeigen LinkedIn und Facebook die Vorschaukarte mit Bild automatisch an. Kopiere das Bild der Seite nicht ohne Erlaubnis.',
+ postsPt:'Beiträge werden auf Portugiesisch erstellt.',
+ optEmoji:'Emojis',optTags:'Hashtags',optLink:'Quellenlink',optTone:'Ton',toneMix:'Gemischt',toneTech:'Technisch',toneSimple:'Einfach',
+ copy:'Beitrag kopieren',regen:'↻ Andere Version',ai:'✨ Mit KI verbessern (kostenlos)',aiBusy:'Schreibt…',
+ gem:'Gemini-Schlüssel (optional, kostenlos)',gemHelp:'Erstelle einen kostenlosen Schlüssel auf aistudio.google.com und füge ihn hier ein. Er wird nur auf diesem Gerät gespeichert.',gemPh:'Gemini-API-Schlüssel',
+ copied:'Kopiert ✓',needKey:'Füge zuerst den Gemini-Schlüssel ein (kostenlos)',aiFail:'KI nicht verfügbar: Standardvorlage verwendet',privacy:'Datenschutzerklärung'
+}};
+/* valores internos das categorias/regiões ficam em PT (são chaves dos dados); aqui só os nomes mostrados */
+const CATS={
+ pt:{},
+ en:{'Geral':'General','Ataque/APT':'Attack/APT','Vulnerabilidade':'Vulnerability','Fuga de dados':'Data breach','IA':'AI','Phishing/Fraude':'Phishing/Fraud','Regulação':'Regulation'},
+ es:{'Geral':'General','Ataque/APT':'Ataque/APT','Vulnerabilidade':'Vulnerabilidad','Fuga de dados':'Filtración de datos','IA':'IA','Phishing/Fraude':'Phishing/Fraude','Regulação':'Regulación'},
+ fr:{'Geral':'Général','Ataque/APT':'Attaque/APT','Vulnerabilidade':'Vulnérabilité','Fuga de dados':'Fuite de données','IA':'IA','Phishing/Fraude':'Phishing/Fraude','Regulação':'Réglementation'},
+ de:{'Geral':'Allgemein','Ataque/APT':'Angriff/APT','Vulnerabilidade':'Schwachstelle','Fuga de dados':'Datenleck','IA':'KI','Phishing/Fraude':'Phishing/Betrug','Regulação':'Regulierung'}
+};
+const REGN={
+ pt:{Todas:'Todas',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brasil',US:'🇺🇸 EUA',EU:'🇪🇺 Europa',INT:'🌍 Resto do mundo'},
+ en:{Todas:'All',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brazil',US:'🇺🇸 USA',EU:'🇪🇺 Europe',INT:'🌍 Rest of world'},
+ es:{Todas:'Todas',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brasil',US:'🇺🇸 EE. UU.',EU:'🇪🇺 Europa',INT:'🌍 Resto del mundo'},
+ fr:{Todas:'Toutes',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brésil',US:'🇺🇸 États-Unis',EU:'🇪🇺 Europe',INT:'🌍 Reste du monde'},
+ de:{Todas:'Alle',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brasilien',US:'🇺🇸 USA',EU:'🇪🇺 Europa',INT:'🌍 Rest der Welt'}
+};
+const LANGS=[['pt','Português','pt-PT'],['en','English','en'],['es','Español','es'],['fr','Français','fr'],['de','Deutsch','de']];
+function detectLang(){
+  const s=LS.get('lang',null);if(s&&I18N[s])return s;
+  for(const l of (navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en'])){const p=String(l).slice(0,2).toLowerCase();if(I18N[p])return p}
+  return 'en';
+}
+function t(k,v){let s=(I18N[state.lang]&&I18N[state.lang][k])??I18N.pt[k]??k;return v?s.replace(/\{(\w+)\}/g,(m,x)=>v[x]??m):s}
+const catName=c=>(CATS[state.lang]&&CATS[state.lang][c])||c;
+const regName=r=>(REGN[state.lang]||REGN.pt)[r]||r;
+const nonPt=()=>state.lang!=='pt';
+/* o resumo está em português (gerado por IA/tradução)? */
+const sumIsPt=i=>i.lang!=='pt'&&(i.translated||i.enriched);
+const dispTitle=i=>nonPt()&&i.title_original?i.title_original:i.title;
+
+const state = {lang:detectLang(), limit:60, items:[], sources:[], updated:null, region:'Todas', cat:'Todas', q:'', hidden:new Set(LS.get('hidden',[])), seen:new Set(LS.get('seen',[])), pending:null, cur:null, tab:'linkedin', variant:0};
 const REGIONS = ['Todas','PT','BR','US','EU','INT'];
-const REGION_NAMES = {Todas:'Todas',PT:'🇵🇹 Portugal',BR:'🇧🇷 Brasil',US:'🇺🇸 EUA',EU:'🇪🇺 Europa',INT:'🌍 Resto do mundo'};
 const creatorOn = () => !!LS.get('creator',false);
 
 /* ---------- fundo animado (rede de nós) ---------- */
@@ -251,7 +410,8 @@ const creatorOn = () => !!LS.get('creator',false);
 const sweep=document.querySelector('.sweep');if(sweep){sweep.style.transformOrigin='16px 16px';sweep.animate([{transform:'rotate(0)'},{transform:'rotate(360deg)'}],{duration:3500,iterations:Infinity})}
 
 /* ---------- utilitários ---------- */
-function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(s<60)return 'agora';if(s<3600)return `há ${Math.floor(s/60)} min`;if(s<86400)return `há ${Math.floor(s/3600)} h`;return `há ${Math.floor(s/86400)} d`}
+function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(s<60)return t('agoNow');if(s<3600)return t('agoMin',{n:Math.floor(s/60)});if(s<86400)return t('agoH',{n:Math.floor(s/3600)});return t('agoD',{n:Math.floor(s/86400)})}
+function paintUpd(){const u=$('#upd');u.textContent=state.offline?t('offline'):(state.updated?t('updatedFmt',{x:ago(state.updated)}):t('loading'))}
 function esc(t){return (t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600)}
 
@@ -269,13 +429,12 @@ async function load(manual){
     else if(fresh.length){state.pending=d.items;showNew(fresh.length)}
     state.sources=d.sources||[];state.updated=d.updated;state.translation=d.translation||null;
     if(first&&state.seen.size===0){d.items.forEach(i=>state.seen.add(i.id));LS.set('seen',[...state.seen])}
-    $('#dot').classList.remove('off');
-    $('#upd').textContent='atualizado '+ago(d.updated);
+    $('#dot').classList.remove('off');state.offline=false;paintUpd();
     render();
-  }catch(e){$('#dot').classList.add('off');$('#upd').textContent='sem ligação'}
+  }catch(e){$('#dot').classList.add('off');state.offline=true;paintUpd()}
   btn.classList.remove('spin');
 }
-function showNew(n){const b=$('#newbar');b.style.display='block';b.textContent=`↑ ${n} nova${n>1?'s':''} notícia${n>1?'s':''}`}
+function showNew(n){const b=$('#newbar');b.style.display='block';b.textContent=t(n>1?'newMany':'newOne',{n})}
 $('#newbar').onclick=()=>{if(state.pending){state.items=state.pending;state.pending=null}$('#newbar').style.display='none';scrollTo({top:0,behavior:'smooth'});render()};
 const logo=$('#logo');logo.onclick=()=>{try{sessionStorage.clear()}catch(e){}location.reload()};logo.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();location.reload()}};
 $('#refresh').onclick=()=>{$('#newbar').style.display='none';load(true)};
@@ -286,9 +445,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(false
 
 /* ---------- filtros ---------- */
 function chips(){
-  $('#regionChips').innerHTML=REGIONS.map(r=>`<div class="chip ${state.region===r?'on':''}" data-r="${r}">${REGION_NAMES[r]}</div>`).join('');
-  const cats=['Todas',...new Set(state.items.map(i=>i.category))].sort((a,b)=>a==='Todas'?-1:b==='Todas'?1:a.localeCompare(b));
-  $('#catChips').innerHTML=cats.map(c=>`<div class="chip ${state.cat===c?'on':''}" data-c="${esc(c)}">${esc(c)}</div>`).join('');
+  $('#regionChips').innerHTML=REGIONS.map(r=>`<div class="chip ${state.region===r?'on':''}" data-r="${r}">${esc(regName(r))}</div>`).join('');
+  const cats=['Todas',...new Set(state.items.map(i=>i.category))].sort((a,b)=>a==='Todas'?-1:b==='Todas'?1:catName(a).localeCompare(catName(b),state.lang));
+  $('#catChips').innerHTML=cats.map(c=>`<div class="chip ${state.cat===c?'on':''}" data-c="${esc(c)}">${esc(c==='Todas'?regName('Todas'):catName(c))}</div>`).join('');
 }
 document.addEventListener('click',e=>{
   const r=e.target.closest('[data-r]');if(r){state.region=r.dataset.r;state.limit=60;render()}
@@ -300,27 +459,27 @@ function visible(){
   return state.items.filter(i=>!state.hidden.has(i.source)
     &&(state.region==='Todas'||i.region===state.region)
     &&(state.cat==='Todas'||i.category===state.cat)
-    &&(!state.q||(i.title+' '+i.summary+' '+i.source).toLowerCase().includes(state.q)));
+    &&(!state.q||(i.title+' '+(i.title_original||'')+' '+i.summary+' '+i.source).toLowerCase().includes(state.q)));
 }
 function render(){
   chips();
   const v=visible();
   const demo=state.items.some(i=>i.demo);
   const tr=state.translation;
-  $('#banner').innerHTML=demo?'<div class="banner">Estas são notícias de <b>exemplo</b>. As reais aparecem depois da primeira atualização automática (ver README).</div>'
-    :(tr&&tr.pending>0?`<div class="banner">${tr.pending} notícias ainda em inglês (etiqueta EN). ${tr.provider==='gemini'?'Vão sendo traduzidas nas próximas atualizações.':'A tradução automática está bloqueada: falta configurar a chave Gemini (ver README).'}</div>`:'');
+  $('#banner').innerHTML=demo?`<div class="banner">${t('demo')}</div>`
+    :(state.lang==='pt'&&tr&&tr.pending>0?`<div class="banner">${t(tr.provider==='gemini'?'pendGemini':'pendNoKey',{n:tr.pending})}</div>`:'');
   $('#grid').innerHTML=v.slice(0,state.limit).map((i,n)=>`
-    <article class="card ${state.seen.has(i.id)?'':'fresh'}" data-id="${i.id}" style="animation-delay:${Math.min(n,12)*45}ms">
-      <div class="meta"><span>${esc(i.source)}</span><span>·</span><span>${ago(i.published)}</span><span class="tag ${esc(i.category)}">${esc(i.category)}</span>${i.translated?'<span class="tag">traduzido</span>':(i.lang!=='pt'?'<span class="tag">EN</span>':'')}</div>
+    <article class="card ${state.seen.has(i.id)?'':'fresh'}" data-id="${i.id}" data-new="${esc(t('badgeNew'))}" style="animation-delay:${Math.min(n,12)*45}ms">
+      <div class="meta"><span>${esc(i.source)}</span><span>·</span><span>${ago(i.published)}</span><span class="tag ${esc(i.category)}">${esc(catName(i.category))}</span>${nonPt()?`<span class="tag">${esc((i.lang||'').toUpperCase())}</span>`:(i.translated?`<span class="tag">${t('tagTr')}</span>`:(i.lang!=='pt'?'<span class="tag">EN</span>':''))}</div>
       ${i.image?`<img class="thumb" src="${esc(i.image)}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">`:''}
-      <h3>${esc(i.title)}</h3>
-      ${i.summary?`<p>${esc(i.summary)}</p>`:''}
-      <div class="cta"><a class="src" href="${esc(i.link)}" target="_blank" rel="noopener">Ler na fonte ↗</a>${creatorOn()?'<button class="btn mk">✍️ Criar post</button>':''}</div>
+      <h3>${esc(dispTitle(i))}</h3>
+      ${i.summary&&!(nonPt()&&sumIsPt(i))?`<p>${esc(i.summary)}</p>`:''}
+      <div class="cta"><a class="src" href="${esc(i.link)}" target="_blank" rel="noopener">${t('readSrc')}</a>${creatorOn()?`<button class="btn mk">${t('createPost')}</button>`:''}</div>
     </article>`).join('');
   $('#empty').style.display=v.length?'none':'block';
   const more=$('#more'),left=v.length-state.limit;
   more.style.display=left>0?'block':'none';
-  if(left>0)more.textContent=`Mostrar mais notícias (${left} anteriores)`;
+  if(left>0)more.textContent=t('more',{n:left});
 }
 $('#more').onclick=()=>{state.limit+=60;render()};
 $('#grid').onclick=e=>{
@@ -392,16 +551,16 @@ function openPost(id,mode){
   state.cur=i;state.variant=0;state.tab='linkedin';
   state.seen.add(id);LS.set('seen',[...state.seen]);
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.n==='linkedin'));
-  $('#mMeta').innerHTML=`<span>${esc(i.source)}</span><span>·</span><span>${ago(i.published)}</span><span class="tag ${esc(i.category)}">${esc(i.category)}</span>`;
-  $('#mTitle').textContent=i.title;
-  $('#mOrig').textContent=i.title_original?'Original: '+i.title_original:'';
-  $('#mSum').textContent=i.summary||(i.lang!=='pt'&&!i.translated?'Resumo ainda a ser preparado (a tradução automática corre de 20 em 20 minutos). Entretanto, abre a notícia completa na fonte.':'Sem excerto disponível nesta fonte. Abre a notícia completa na fonte.');
+  $('#mMeta').innerHTML=`<span>${esc(i.source)}</span><span>·</span><span>${ago(i.published)}</span><span class="tag ${esc(i.category)}">${esc(catName(i.category))}</span>`;
+  $('#mTitle').textContent=dispTitle(i);
+  $('#mOrig').textContent=(!nonPt()&&i.title_original)?t('orig')+i.title_original:'';
+  $('#mSum').textContent=i.summary||(i.lang!=='pt'&&!i.translated?t('prep'):t('noExc'));
   const im=$('#mImg');im.onerror=()=>{im.style.display='none';$('#mCap').style.display='none'};
-  if(i.image){im.src=i.image;im.style.display='block';$('#mCap').textContent='Imagem: '+i.source;$('#mCap').style.display='block'}
+  if(i.image){im.src=i.image;im.style.display='block';$('#mCap').textContent=t('imgCap',{s:i.source});$('#mCap').style.display='block'}
   else{im.removeAttribute('src');im.style.display='none';$('#mCap').style.display='none'}
   const pts=(i.points||[]);$('#mPts').innerHTML=pts.map(p=>`<li>${esc(p)}</li>`).join('');$('#mPts').style.display=pts.length?'block':'none';
-  $('#mNote').textContent=i.enriched?`Resumo escrito por IA com base na notícia de ${i.source}. Os detalhes completos estão na fonte.`:`Excerto da notícia de ${i.source}. Os detalhes completos estão na fonte.`;
-  $('#mLink').textContent=`Ler notícia completa em ${i.source} ↗`;
+  $('#mNote').textContent=(i.summary&&nonPt()&&sumIsPt(i)?t('sumPt')+' ':'')+t(i.enriched?'noteAI':'noteEx',{s:i.source});
+  $('#mLink').textContent=t('readFull',{s:i.source});
   $('#mWhy').style.display=i.why?'block':'none';$('#mWhy span').textContent=i.why||'';
   $('#mTodo').style.display=i.todo?'block':'none';$('#mTodo span').textContent=i.todo||'';
   $('#mLink').href=i.link;
@@ -422,15 +581,15 @@ $('#regen').onclick=()=>{state.variant++;refreshPost()};
 $('#copy').onclick=async()=>{
   const v=$('#post').value;
   try{await navigator.clipboard.writeText(v)}catch{$('#post').select();document.execCommand('copy')}
-  toast('Copiado ✓');
+  toast(t('copied'));
 };
 $('#gkey').onchange=e=>LS.set('gkey',e.target.value.trim());
 $('#ai').onclick=async()=>{
   const key=LS.get('gkey','');
-  if(!key){toast('Cola primeiro a chave Gemini (grátis)');$('#gkey').closest('details').open=true;return}
+  if(!key){toast(t('needKey'));$('#gkey').closest('details').open=true;return}
   const i=state.cur,net={linkedin:'LinkedIn',instagram:'Instagram',facebook:'Facebook'}[state.tab];
   const prompt=`Escreve um post de ${net} em português de Portugal sobre esta notícia de cibersegurança. Tom: mistura de técnico e simples, direto, sem exageros nem clichés. Abre com um gancho curto, explica o essencial em 2-3 frases, termina com uma ação prática e uma pergunta. ${$('#oEmoji').checked?'Usa poucos emojis.':'Sem emojis.'} ${$('#oTags').checked?'Acaba com 3-5 hashtags.':'Sem hashtags.'} ${$('#oLink').checked?'Inclui a fonte e o link no fim.':''} Não inventes factos que não estejam abaixo.\n\nTítulo: ${i.title}\nResumo: ${i.summary}\nFonte: ${i.source}\nLink: ${i.link}`;
-  const btn=$('#ai');btn.disabled=true;btn.textContent='A escrever…';
+  const btn=$('#ai');btn.disabled=true;btn.textContent=t('aiBusy');
   try{
     let t='',err='';
     for(const model of [LS.get('gmodel','gemini-2.5-flash-lite'),'gemini-3.5-flash-lite','gemini-3.1-flash-lite']){
@@ -443,15 +602,15 @@ $('#ai').onclick=async()=>{
     }
     if(!t)throw new Error(err||'sem resposta');
     $('#post').value=t.trim();
-  }catch(e){toast('IA indisponível: usei o modelo base');console.warn(e)}
-  btn.disabled=false;btn.textContent='✨ Melhorar com IA (grátis)';
+  }catch(e){toast(t('aiFail'));console.warn(e)}
+  btn.disabled=false;btn.textContent=t('ai');
 };
 
 /* ---------- definições ---------- */
 $('#gear').onclick=()=>{
   const names=[...new Set(state.items.map(i=>i.source).concat(state.sources.map(s=>s.source)))].sort();
   const okN=state.sources.filter(s=>s.ok).length;
-  $('#srcCount').textContent=state.sources.length?`· ${okN} de ${state.sources.length} a funcionar`:'';
+  $('#srcCount').textContent=state.sources.length?t('srcCount',{ok:okN,n:state.sources.length}):'';
   $('#srcs').innerHTML=names.map(n=>{const st=state.sources.find(s=>s.source===n);return `<div class="chip ${state.hidden.has(n)?'hidden':''}" data-src="${esc(n)}">${st&&!st.ok?'⚠ ':''}${esc(n)}</div>`}).join('');
   $('#oCreator').checked=!!LS.get('creator',false);
   $('#setModal').classList.add('open');
@@ -461,6 +620,27 @@ $('#srcs').onclick=e=>{const c=e.target.closest('[data-src]');if(!c)return;const
 $('#setClose').onclick=()=>$('#setModal').classList.remove('open');
 $('#setModal').onclick=e=>{if(e.target.id==='setModal')$('#setModal').classList.remove('open')};
 addEventListener('keydown',e=>{if(e.key==='Escape'){closePost();$('#setModal').classList.remove('open')}});
+
+/* ---------- idioma: aplicar e escolher ---------- */
+function applyLang(){
+  const L=state.lang,meta=LANGS.find(x=>x[0]===L);
+  document.documentElement.lang=meta?meta[2]:L;
+  document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n)});
+  document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh)});
+  document.querySelectorAll('[data-i18n-title]').forEach(e=>{e.title=t(e.dataset.i18nTitle)});
+  document.querySelectorAll('[data-i18n-aria]').forEach(e=>{e.setAttribute('aria-label',t(e.dataset.i18nAria))});
+  $('#langBtn').textContent='🌐 '+L.toUpperCase();
+  $('#langMenu').innerHTML=LANGS.map(([c,n])=>`<button role="menuitem" data-l="${c}" class="${c===L?'on':''}"><span>${n}</span><span>${c.toUpperCase()}</span></button>`).join('');
+  paintUpd();
+  if(state.items.length)render();
+}
+function setLang(l){state.lang=l;LS.set('lang',l);applyLang()}
+function langMenu(open){$('#langMenu').classList.toggle('open',open);$('#langBtn').setAttribute('aria-expanded',open)}
+$('#langBtn').onclick=e=>{e.stopPropagation();langMenu(!$('#langMenu').classList.contains('open'))};
+$('#langMenu').onclick=e=>{const b=e.target.closest('[data-l]');if(!b)return;langMenu(false);setLang(b.dataset.l)};
+document.addEventListener('click',()=>langMenu(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')langMenu(false)});
+applyLang();
 
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 load(true);

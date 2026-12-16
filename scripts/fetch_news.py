@@ -189,6 +189,54 @@ def fetch_ransomware_live(url: str, limit: int = 40):
 
 
 # ---------------------------------------------------------------- IA (Gemini)
+class GeminiParseError(Exception):
+    pass
+
+
+def parse_lenient(text):
+    """Lê a resposta JSON do Gemini mesmo com lixo à volta, vírgulas a mais ou corte no fim:
+    aproveita todos os objetos completos que consiga ler."""
+    t = (text or "").strip()
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
+    try:
+        return json.loads(t)
+    except ValueError:
+        pass
+    dec = json.JSONDecoder()
+    out, pos = [], 0
+    while True:
+        i = t.find("{", pos)
+        if i < 0:
+            break
+        try:
+            obj, end = dec.raw_decode(t, i)
+        except ValueError:
+            pos = i + 1  # objeto estragado: salta e tenta o seguinte
+            continue
+        if isinstance(obj, dict) and "i" in obj:
+            out.append(obj)
+        pos = end
+    return out or None
+
+
+def gemini_batch_split(batch, key, state, depth=0):
+    """Se a resposta vier ilegível, parte o lote ao meio e tenta de novo (aproveita o que der)."""
+    try:
+        return gemini_batch(batch, key, state)
+    except GeminiParseError as exc:
+        state["errors"].append(f"JSON ilegível (lote de {len(batch)}): {str(exc)[:120]}")
+        print(f"[IA] {state['errors'][-1]}")
+        if len(batch) <= 1 or depth >= 2:
+            return {}
+        mid = len(batch) // 2
+        time.sleep(GEMINI_PAUSE)
+        out = dict(gemini_batch_split(batch[:mid], key, state, depth + 1))
+        time.sleep(GEMINI_PAUSE)
+        for n, v in gemini_batch_split(batch[mid:], key, state, depth + 1).items():
+            out[n + mid] = v
+        return out
+
+
 def gemini_batch(batch, key, state):
     payload = [
         {"i": n, "idioma": it["lang"], "t": it["title"], "x": (it.get("raw") or it["summary"])[:2500]}
@@ -246,7 +294,9 @@ def gemini_batch(batch, key, state):
             print(f"[IA] {last}")
             state["errors"].append(last)
             return {}
-        data = json.loads(text)
+        data = parse_lenient(text)
+        if data is None:
+            raise GeminiParseError(text[:200].replace("\n", " "))
         if isinstance(data, dict):
             data = next((v for v in data.values() if isinstance(v, list)), [])
         out = {}
@@ -286,7 +336,7 @@ def enrich_gemini(pending, key, diag):
     for start in range(0, len(pending), GEMINI_BATCH):
         batch = pending[start:start + GEMINI_BATCH]
         try:
-            result = gemini_batch(batch, key, state)
+            result = gemini_batch_split(batch, key, state)
         except Exception as exc:
             print(f"[IA] Gemini falhou: {exc}")
             state["errors"].append(str(exc)[:300])

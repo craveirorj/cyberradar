@@ -426,7 +426,12 @@ async function load(manual){
     const known=new Set(state.items.map(i=>i.id));
     const fresh=d.items.filter(i=>!known.has(i.id));
     if(first||manual){state.items=d.items;state.pending=null}
-    else if(fresh.length){state.pending=d.items;showNew(fresh.length)}
+    else if(fresh.length){
+      /* se a pessoa está no topo e não está a ler nada, mostra logo; senão avisa com o botão */
+      const idle=scrollY<80&&!document.querySelector('.modal.open')&&!state.q&&document.activeElement!==$('#q');
+      if(idle){state.items=d.items;state.pending=null;$('#newbar').style.display='none'}
+      else{state.pending=d.items;showNew(fresh.length)}
+    }
     state.sources=d.sources||[];state.updated=d.updated;state.translation=d.translation||null;
     if(first&&state.seen.size===0){d.items.forEach(i=>state.seen.add(i.id));LS.set('seen',[...state.seen])}
     $('#dot').classList.remove('off');state.offline=false;paintUpd();

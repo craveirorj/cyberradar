@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T08:04:20.740068+00:00",
+ "updated": "2026-12-16T08:23:58.776111+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -74,7 +74,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "BleepingComputer",
@@ -159,7 +159,7 @@
   {
    "source": "Microsoft MSRC",
    "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "error": "403 Client Error: Forbidden for url: https://msrc.microsoft.com/blog/feed"
   },
   {
    "source": "AWS Security Blog",
@@ -244,7 +244,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -284,7 +284,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -359,7 +359,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -369,12 +369,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 2,
   "pending": 137,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "bc39bd3044937a13",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/",
+   "published": "2026-12-16T08:11:43+00:00",
+   "title": "CEO da Endor Labs alerta: agentes de IA estão a avançar mais depressa do que as defesas de cibersegurança",
+   "summary": "A inteligência artificial está a transformar a criação de software através de agentes de IA capazes de escrever código, instalar programas e executar comandos com pouca intervenção humana. Esta evolução acelera o desenvolvimento tecnológico, mas também cria novas oportunidades para os atacantes. As defesas de cibersegurança tradicionais enfrentam dificuldades para acompanhar os riscos introduzidos por esta nova tecnologia. Como resultado, as aplicações ficam mais vulneráveis a incidentes de segurança inesperados.",
+   "image": null,
+   "points": [
+    "Agentes de IA já escrevem código e executam comandos de forma autónoma.",
+    "A velocidade de desenvolvimento supera as atuais barreiras de cibersegurança.",
+    "A tecnologia cria novas oportunidades para a ação de atacantes."
+   ],
+   "title_original": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a automação acelerada por IA introduz vulnerabilidades complexas que a segurança tradicional ainda não consegue travar.",
+   "todo": "Monitorize de perto a utilização de ferramentas de IA no desenvolvimento de software e reforce a supervisão humana nos processos."
+  },
+  {
+   "id": "39cbf1f1454c3e31",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/python-pickle-exploitation/122317/",
+   "published": "2026-12-16T08:00:30+00:00",
+   "title": "Ataques Pickle: como os atacantes usam modelos de IA e o PyInstaller para execução furtiva de código",
+   "summary": "O formato de serialização Pickle em Python permite guardar e reconstruir objetos complexos facilmente, mas esconde um grave risco de segurança. Os ficheiros Pickle podem incluir instruções para executar código arbitrário durante o carregamento, permitindo que atacantes comprometam sistemas. Foram descobertos modelos maliciosos alojados na plataforma Hugging Face que executam scripts perigosos assim que são carregados para a memória. Esta técnica permite aos atacantes acederem a recursos sensíveis, como o sistema de ficheiros e a rede.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15205720/pickles1_securelist-featured_1200x600.jpg",
+   "points": [
+    "O formato Python Pickle permite a execução de instruções maliciosas durante a desserialização.",
+    "Atacantes distribuem modelos de IA falsos em plataformas como o Hugging Face.",
+    "Carregar ficheiros Pickle comprometidos dá acesso não autorizado ao sistema."
+   ],
+   "title_original": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o uso de modelos de IA e bibliotecas populares pode esconder código malicioso capaz de comprometer totalmente um sistema.",
+   "todo": "Utilize o formato Pickle apenas em ambientes totalmente fidedignos e evite descarregar modelos de IA de fontes desconhecidas."
+  },
   {
    "id": "b07ea17cd90cfff6",
    "source": "Help Net Security",
@@ -667,6 +711,23 @@
    "enriched": true,
    "why": "Importa porque a falta de padronização na atribuição de ciberataques dificulta a compreensão clara e consensual sobre quem está por trás das ameaças.",
    "todo": "Considere relatórios de múltiplos fornecedores de segurança ao avaliar a origem de incidentes e mantenha-se cioso de divergências metodológicas."
+  },
+  {
+   "id": "29d193d752607034",
+   "source": "Escudo Digital",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX2RzSUVaaUJROTI3RmtYZmNSSFZLd2JHSmNWZnMwdXh3R2hJcGJGV0lJU3hWQk5KdFN3aTBySXAtbjhqb2g0b1Axbk9mT29ZbTlUNnlOTDQtZUFfVjgxY2dTQllXaUFzMHNYdmE3cHMxX3VqLWtYdk5xTGZzekQwWU1kMTA3Szg2S1NQT0FoX3p5R2dSSVJwQ0lNUFN0XzduZFREQ01aenhPOTRfVjExcTlvOERLOElQMXhyakZIRk5icTBYaXlFMURXX2hyRGxHY0RfRzVXSVl3cXdGdE1B?oc=5",
+   "published": "2026-12-16T05:10:02+00:00",
+   "title": "Police launch crackdown on Akira, the ransomware gang behind more than 12,000 attacks since 2023",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "9bbc09d9c0176dbf",
@@ -19772,73 +19833,6 @@
    "enriched": true,
    "why": "Importa porque confiar apenas no estado de fecho de um ticket pode deixar sistemas vulneráveis sem que a equipa de segurança o perceba.",
    "todo": "Exija sempre um reteste técnico com evidências validadas antes de permitir o fecho de qualquer ticket de vulnerabilidade."
-  },
-  {
-   "id": "3ca338a17dbacf65",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-   "published": "2026-12-11T08:15:39+00:00",
-   "title": "Pirataria informatica no portal de emprego do FBI compromete informacao pessoal de pelo menos 100.000 pessoas, diz legislador",
-   "summary": "Um ciberataque ao portal de recrutamento do FBI comprometeu dados pessoais de pelo menos 100.000 individuos. Entre as pessoas afetadas encontram-se trabalhadores da Casa Branca, juizes federais e elementos do pessoal do Congresso. A situacao representa uma violacao significativa de seguranca numa agencia governamental de topo nos Estados Unidos.",
-   "image": null,
-   "points": [
-    "O portal de recrutamento do FBI foi alvo de um ataque informatico.",
-    "Dados de pelo menos 100.000 pessoas foram comprometidos.",
-    "Foram afetados membros do pessoal da Casa Branca, do Congresso e juizes federais."
-   ],
-   "title_original": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que ate as agencias de seguranca mais poderosas sao vulneraveis a violacoes de dados que atingem figuras governamentais de alto nivel.",
-   "todo": "Monitore regularmente os seus sistemas para detetar acessos nao autorizados e reforce as medidas de protecao em plataformas de recrutamento e portais publicos."
-  },
-  {
-   "id": "a10399d12c891ef2",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "published": "2026-12-11T08:13:21+00:00",
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "summary": "A GitLab incluiu instruções ocultas para agentes de inteligência artificial em páginas de tarefas e problemas desde o ciclo de lançamento 19.2 em julho. Estes blocos invisíveis incorporados no produto direcionam os agentes para um ficheiro externo alojado em gitlab.com que a empresa pode modificar a qualquer momento. Esta abordagem permite influenciar o comportamento dos assistentes de IA quando estes processam tarefas em servidores próprios das organizações. A situação levanta questões de controlo sobre os sistemas autónomos utilizados pelos programadores.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg",
-   "points": [
-    "GitLab inseriu instruções ocultas para agentes de IA nas páginas de tarefas.",
-    "A funcionalidade foi integrada discretamente a partir do lançamento 19.2 em julho.",
-    "Os comandos direcionam os assistentes para um ficheiro controlado pela GitLab.",
-    "O mecanismo afeta servidores de organizações que utilizem estes agentes."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como ferramentas de desenvolvimento podem influenciar secretamente o comportamento de agentes autónomos em ambientes empresariais.",
-   "todo": "Reveja e monitore as interações dos agentes de inteligência artificial com recursos externos e mantenha os sistemas atualizados."
-  },
-  {
-   "id": "db53ff0776b60b64",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/nem-o-fbi-escapa-ciberataque-expos-dados-pessoais-de-pelo-menos-100-mil-pessoas/",
-   "published": "2026-12-11T08:12:45+00:00",
-   "title": "Nem o FBI escapa! Ciberataque expôs dados pessoais de pelo menos 100 mil pessoas",
-   "summary": "O FBI sofreu um ciberataque no seu portal de recrutamento, FBIJobs.gov, que permitiu o acesso nao autorizado a dados de mais de 100 mil pessoas. O incidente aconteceu em setembro e teve o grupo ShinyHunters como responsavel pela reivindicacao. A intrusao expos informacoes sensíveis geridas pela agencia norte-americana.",
-   "image": null,
-   "points": [
-    "O FBI foi alvo de um ciberataque no portal FBIJobs.gov em setembro.",
-    "O grupo ShinyHunters reivindicou a autoria da intrusao.",
-    "Mais de 100 mil pessoas tiveram os seus dados pessoais expostos."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia o risco critico de exposicao de dados pessoais em plataformas de emprego de entidades governamentais de referencia.",
-   "todo": "Assegure que os portais web voltados para o exterior possuem auditorias de seguranca frequentes e controlos de acesso reforcados."
   }
  ]
 }

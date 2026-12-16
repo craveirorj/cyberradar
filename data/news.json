@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16T10:25:01.782283+00:00",
+ "updated": "2026-12-16T10:44:23.348377+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
@@ -34,7 +34,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -209,7 +209,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -239,7 +239,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -249,7 +249,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -268,8 +268,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -283,8 +283,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -369,10 +369,12 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 139,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 143,
+  "unenriched": 4,
+  "errors": [
+   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+  ]
  },
  "items": [
   {
@@ -414,12 +416,29 @@
     "O impacto foi considerado limitado, sem ameaçar o fornecimento de energia.",
     "O governo britânico aplicou sanções oficiais contra a unidade russa."
    ],
-   "title_original": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia a ameaça contínua de ataques estatais russos contra infraestruturas críticas de aliados ocidentais.",
    "todo": "Reforce a monitorização e a resiliência das infraestruturas críticas e redes energéticas contra ameaças estatais."
+  },
+  {
+   "id": "cc7fc0d17e3ea078",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution",
+   "published": "2026-12-16T10:10:14+00:00",
+   "title": "Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database",
+   "summary": "Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Security Patch Update . Key Takeaways Oracle assigned CVE-2026-127507 a CVSSv3.1 score of 9.8. The flaw is in Oracle XML DB (XDB), a component of Oracle Database Server, and an attacker needs no credentials to reach it. Xint traced the flaw to Oracle Database 9.2.0.1, released in 2002, about 24 years a",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/CVE-2026-127507-oracle24shell-remote-code-execution.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Security Patch Update . Key Takeaways Oracle assigned CVE-2026-127507 a CVSSv3.1 score of 9.8. The flaw is in Oracle XML DB (XDB), a component of Oracle Database Server, and an attacker needs no credentials to reach it. Xint traced the flaw to Oracle Database 9.2.0.1, released in 2002, about 24 years ago. A review limited to public web servers could miss affected databases. Database administrators should check which networks can reach XDB through the Oracle Net listener. Background Tenable’s Research Special Operations (RSO) team compiled this FAQ to answer questions about Oracle24Shell, the name Xint gave CVE-2026-127507. Current status Question Answer As of Has Oracle24Shell been exploited in the wild? Xint says it does not know whether the flaw has been used in real-world attacks. Its public demonstration used a test server. It is not in CISA’s Known Exploited Vulnerabilities catalog. December 16, 2026 Is exploit code available? A third-party GitHub repository that claims to provide exploit code appeared after Oracle released its patch. Tenable has not verified it. Xint has published a technical writeup and a demo, and says the addresses used in its demonstration are specific to the build it tested. December 16, 2026 Is a patch available? Yes. Oracle’s December Critical Security Patch Update addresses CVE-2026-127507. December 16, 2026 Which systems should I prioritize? Start with affected databases that untrusted clients can reach through the Oracle Net listener, including t"
   },
   {
    "id": "4fb9759e17787b33",
@@ -494,6 +513,23 @@
    "enriched": true,
    "why": "Importa porque demonstra que as impressoras são um vetor de ataque negligenciado que afeta a maioria das empresas.",
    "todo": "Implemente a monitorização regular de todas as impressoras e atualize o seu 'firmware' frequentemente."
+  },
+  {
+   "id": "11857f534e33a7fe",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
+   "published": "2026-12-16T09:56:01+00:00",
+   "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+   "summary": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers […]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers in recent weeks. “Amid an unprecedented cyber threat environment, MetLife, Inc. (the “Company”) identified a security event impacting its U.S. Group Benefits portals on November 18, 2026. This event did not interfere with the Company’s ability to meet its obligations to customers. Upon detection, the Company took certain systems down, which were offline for less than a day, and implemented additional security measures.” reads the FORM 8-K report filed with SEC. “The Company’s portals are operational and stable, and there have been no operational impacts to other systems as a result of this incident. Based on information currently available, MetLife does not believe the incident has had, or is reasonably likely to have, a material impact on its financial condition or results of operations.” MetLife said the incident did not affect its ability to meet its obligations to customers. The company also does not expect the incident to significantly affect its financial results. MetLife is a US-based global insurance and financial services company headquartered in New York. It provides life insurance, annuities, employee benefits and asset management services across more than 40 markets, serving over 100 million customers. In fiscal 2025, it reported $77.1 billion in revenue and employed approximately 46,000 people worldwide. MetLife also hired external cybersecurity experts, contacted law enforcement, and started an investigation that is still ongoing. The company c"
   },
   {
    "id": "abd4d13f3af65b87",
@@ -893,6 +929,23 @@
    "todo": "Utilize o formato Pickle apenas em ambientes totalmente fidedignos e evite descarregar modelos de IA de fontes desconhecidas."
   },
   {
+   "id": "4e16dccf9a2b634c",
+   "source": "NeoTeo",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSkl4M1BIYkFmVzk0RHFtU0xkMVJ0QVJZdTdhR3hoeXNrLXdUSXRWMkFQVF9yRGgwNVZOTFJRT1hRQVNlQmZac1dEb0Z6elFac3VTWVA5VENHV3JGMFduWFBSMXBHZHNtd0pia29JSEUtdDQ3S3JHdG5IMHNLWFdJRmpBdDJBdEtEdnpYT253?oc=5",
+   "published": "2026-12-16T07:37:34+00:00",
+   "title": "Como o Hostile Harbor usa phishing com MFA no Microsoft 365",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "b07ea17cd90cfff6",
    "source": "Help Net Security",
    "region": "EU",
@@ -1014,9 +1067,9 @@
     "Utilização de um novo malware destrutivo chamado RandReaper.",
     "Investigação conduzida pela empresa de cibersegurança ESET."
    ],
-   "title_original": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como novos malwares destrutivos continuam a ser usados contra organizações com ligações sensíveis.",
    "todo": "Mantenha cópias de segurança isoladas e atualize os sistemas de deteção para identificar rapidamente comportamentos de malware destrutivo."
@@ -1557,6 +1610,40 @@
    "enriched": true,
    "why": "Importa porque revela como a evolução das ameaças e a inteligência artificial estão a transformar os testes de segurança nas empresas.",
    "todo": "Adote modelos de testes de segurança contínuos e corrija rapidamente as vulnerabilidades básicas conhecidas."
+  },
+  {
+   "id": "9be795f74e4c920d",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/cncs-alerta-para-vulnerabilidades-criticas-em-seis-fabricantes",
+   "published": "2026-12-16T00:00:00+00:00",
+   "title": "CNCS alerta para vulnerabilidades críticas em seis fabricantes",
+   "summary": "O Centro Nacional de Cibersegurança emitiu seis alertas relativos a vulnerabilidades em soluções da Microsoft, F5, TeamViewer, Ivanti, Sungrow e CyberPower, algumas das quais já estão a ser exploradas",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "O Centro Nacional de Cibersegurança emitiu seis alertas relativos a vulnerabilidades em soluções da Microsoft, F5, TeamViewer, Ivanti, Sungrow e CyberPower, algumas das quais já estão a ser exploradas"
+  },
+  {
+   "id": "3749dfefdf536ce4",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/trend-micro-nemesiis-breach",
+   "published": "2026-12-16T00:00:00+00:00",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_16_at_10_28_18_1afdb91bc9.png",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday."
   },
   {
    "id": "8154cc9ad49d8e95",
@@ -19876,75 +19963,6 @@
    "enriched": true,
    "why": "Permite que atacantes explorem falhas de autenticação para derrubar firewalls e interromper redes empresariais.",
    "todo": "Aplique imediatamente as correções e atualizações de segurança disponibilizadas pelo fabricante para o PAN-OS."
-  },
-  {
-   "id": "1bd9c724c274bb7c",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html",
-   "published": "2026-12-11T10:39:54+00:00",
-   "title": "Falhas por corrigir no orjson expõem aplicações Python a execução de código e falsificação de tokens",
-   "summary": "Investigadores da Trail of Bits e da OpenAI revelaram vulnerabilidades graves por corrigir na biblioteca Python orjson, com milhões de descargas diárias. As falhas, que afetam a serialização e a desserialização de dados, podem causar corrupção de memória, negação de serviço ou execução remota de código. O criador da biblioteca não disponibilizou correções oficiais ao longo de mais de quatro meses de avisos. O impacto estende-se a milhares de pacotes de software que dependem direta ou indiretamente da biblioteca.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4259694-0-31467500-1796985593-original.jpg?quality=50&strip=all",
-   "points": [
-    "Afeta a biblioteca Python orjson em versões desde julho de 2024 até 3.13.0.",
-    "Descobertas falhas de corrupção de memória e falsificação de tokens por investigadores da Trail of Bits e OpenAI.",
-    "Permite a atacantes provocar negação de serviço ou potencial execução remota de código.",
-    "Não existem correções oficiais disponíveis por parte do programador."
-   ],
-   "title_original": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A forte dependência do ecosistema Python em relação ao orjson deixa milhares de aplicações expostas a riscos críticos sem alternativa de correção imediata.",
-   "todo": "Evite recorrer ao downgrade como solução temporária e monitore a eventual disponibilização de um lançamento corrigido pelo fabricante."
-  },
-  {
-   "id": "f142342981459695",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-   "published": "2026-12-11T10:30:49+00:00",
-   "title": "Microsoft lança correção de emergência para nova vulnerabilidade explorada no IIS (CVE-2026-105519)",
-   "summary": "A Microsoft emitiu um alerta urgente para a exploração ativa de uma nova falha de segurança nos servidores Internet Information Services (IIS). A vulnerabilidade, identificada como CVE-2026-105519, consiste num erro de equivalência de caminhos com uma pontuação CVSS de 8.1. Um atacante não autenticado pode contornar as restrições de acesso enviando um pedido manipulado. Esta atualização surge logo após outro pacote de correções lançado para o mesmo serviço.",
-   "image": null,
-   "points": [
-    "Nova falha CVE-2026-105519 afeta servidores Microsoft IIS com exploração ativa.",
-    "Trata-se de um erro de equivalência de caminhos com pontuação CVSS de 8.1.",
-    "Permite a atacantes sem autenticação contornar restrições de acesso às aplicações.",
-    "A Microsoft disponibilizou uma atualização de emergência fora do ciclo habitual."
-   ],
-   "title_original": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração ativa por parte de atacantes exige a instalação imediata da correção para evitar a exposição de dados sensíveis.",
-   "todo": "Aplique a correção de segurança disponibilizada pela Microsoft nos servidores IIS afetados com a máxima urgência."
-  },
-  {
-   "id": "5b00c3dfc8327ab1",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/portugal-desmantelado-esquema-que-permitia-carregar-carros-eletricos-sem-pagar/",
-   "published": "2026-12-11T10:30:00+00:00",
-   "title": "Portugal: desmantelado esquema que permitia carregar carros elétricos sem pagar",
-   "summary": "A Polícia Judiciária desmantelou uma rede criminosa responsável por um esquema de carregamentos gratuitos e fraudulentos de veículos elétricos através de perfis falsos de cliente. A operação policial culminou numa detenção e na constituição de 12 arguidos. A atividade ilícita causou prejuízos financeiros diretos a várias empresas comercializadoras de energia dedicadas à mobilidade elétrica.",
-   "image": null,
-   "points": [
-    "Operação da Polícia Judiciária desmantelou rede de carregamentos elétricos fraudulentos.",
-    "Esquema utilizava a criação de perfis de cliente falsos para evitar pagamentos.",
-    "Resultou numa detenção e 12 arguidos constituídos.",
-    "Lesou empresas comercializadoras de energia para a mobilidade elétrica."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Ilustra como fraudes direcionadas a serviços digitais e de utilidade podem causar danos financeiros significativos a empresas do setor energético.",
-   "todo": "As empresas devem reforçar os mecanismos de validação de identidade e auditoria no registo de novos perfis de utilizador."
   }
  ]
 }

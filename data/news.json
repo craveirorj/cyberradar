@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:24:00.801183+00:00",
+ "updated": "2026-12-16T16:42:44.979017+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,12 +9,12 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -104,7 +104,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,14 +344,52 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
+  "done": 2,
   "pending": 134,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "ed10bccfd40ee296",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+   "published": "2026-12-16T16:36:21+00:00",
+   "title": "Atacantes exploram falha no FortiWeb para roubar configurações e aceder a aplicações internas (CVE-2026-142383)",
+   "summary": "Cibercriminosos estão a explorar uma vulnerabilidade de contorno de autenticação recentemente corrigida no Fortinet FortiWeb para aceder a sistemas e tentar controlar servidores internos. A atividade maliciosa foi descoberta por uma empresa de cibersegurança através de um honeypot colocado online em dezembro. O problema afeta esta ferramenta de firewall de aplicações web, que protege serviços expostos à internet e APIs. Os intrusos aproveitam-se da falha para extrair dados de configuração e comprometer a rede interna das organizações.",
+   "image": null,
+   "points": [
+    "Exploração ativa da falha CVE-2026-142383 no FortiWeb.",
+    "Atacantes tentam assumir o controlo de servidores internos.",
+    "Ataques detetados por investigadores num honeypot em dezembro.",
+    "Vulnerabilidade afeta firewalls de aplicações web da Fortinet."
+   ],
+   "title_original": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que intrusos contornem defesas perimetrais para roubar dados sensíveis e invadir a rede interna das empresas.",
+   "todo": "Atualize imediatamente os sistemas FortiWeb afetados com as correções disponibilizadas pelo fabricante."
+  },
+  {
+   "id": "adb85047fcfb9d8f",
+   "source": "business-it.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURxXzQ0amhILThmZk5KTHh2c3FtTjB3ZnI1RjNMc3hUdmtxUFgyb3RJX19GT2JJeGVuZHRMYng0QmkybFlzdlVFXzdNNDlKejVpQ3NxSGkwQ3d6U2RHMlRSeWlMRzJPSnRVWVNheWp2UjVWUE1nV1k1WU5UTmMxczA3TklKMFAtdnFMU3JjR0p0NkE2cTJRdlRFbG8tbUdIMzhyUGpVSmlkenhQQ2R4WnVsVlJPV2JnT0ItcHdLazN6Qm5V?oc=5",
+   "published": "2026-12-16T16:32:32+00:00",
+   "title": "Kyndryl anuncia solução de cibersegurança com Claude Mythos para proteger sistemas críticos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "b718ccfc748d8f8e",
    "source": "TechCrunch Security",
@@ -548,6 +586,23 @@
    "todo": "Reveja os avisos da CISA e aplique imediatamente os patches de segurança fornecidos pelos fabricantes."
   },
   {
+   "id": "1b1c6b6a47374dbf",
+   "source": "Executive Digest",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeldxVXhNUGt0VGNHVDVHNVFGcXg5NjZQTDdxcGVNU0Y5NDJ1Y21fNVBZVU1VX2lrdVphTTV6dlNoMXBRXzRIREI4QWxUSm1tUzQyZVZXbERJa0pmbnlVQ3FudEJ5YUtNMW5GNDAwYnR6aEVnX3pUdEJYb2VyMGp2QXFzSDBSTUhrWElLdTNtX0NEY1k4bTVvZnNKU2NKaVRxYV80ZkJERmppRkpvdkhzOGNQQTF0NkdZUUh1WW53VkIzMzVHVGhjVzBsZXlxTUlya2RMNXNHd3dlVmRKeG1j?oc=5",
+   "published": "2026-12-16T15:24:00+00:00",
+   "title": "Cibersegurança deixa de ser tema técnico e passa a ser reputação: as sete tendências que vão marcar as PME em 2027",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "ccc2aaea09618814",
    "source": "Malwarebytes Labs",
    "region": "US",
@@ -569,6 +624,29 @@
    "enriched": true,
    "why": "Expõe dados pessoais armazenados noutras aplicações a potenciais espionagem por software malicioso.",
    "todo": "Tenha muita cautela sobre quais aplicações instala nos seus dispositivos enquanto aguarda uma atualização de segurança da Apple."
+  },
+  {
+   "id": "e6870311d610386d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "published": "2026-12-16T15:16:11+00:00",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "summary": "Investigadores de cibersegurança descobriram uma nova porta dos fundos desenvolvida em Rust, denominada Pendlock, projetada para evitar a deteção. Este malware apenas é executado em computadores previamente aprovados e autorizados pelo atacante através de um sistema de validação. A ameaça foi identificada em outubro e já foi associada a intrusões em duas organizações localizadas no Reino Unido e em Itália. O processo envolve a recolha de impressões digitais do anfitrião enquanto aguarda a aprovação do servidor.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg",
+   "points": [
+    "Nova porta dos fundos criada em linguagem Rust chamada Pendlock.",
+    "Malware só executa em máquinas aprovadas pelos operadores.",
+    "Detetado em intrusões em organizações no Reino Unido e Itália.",
+    "Usa validação remota para dificultar a deteção por investigadores."
+   ],
+   "title_original": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Dificulta a análise forense e a deteção por parte das equipas de segurança devido aos mecanismos de validação prévia do alvo.",
+   "todo": "Monitorize o comportamento invulgar nos terminais e reforce a deteção de ameaças baseadas em linguagens como Rust."
   },
   {
    "id": "9d36d4fed567e9f3",
@@ -947,6 +1025,23 @@
    "todo": "Implemente controlos rigorosos de acesso a contas e configure mecanismos para impedir o registo acidental de dados sensíveis em logs."
   },
   {
+   "id": "3a84146e1862f0cd",
+   "source": "SAPO",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM0JqTlJYLVQ0T0ZGMENJeS1FTjRIaHBZUVVMN3NfX3ZwRm1YSUxnQ2FQMTRnQ0c1Q2ZKR3lheXYxZHZKTzBwYmNGdG9BY2h4U2cxTHpTa2ZRVjNoTmNyaWVLSDIydTZMblRCb0pmTzNCSFZEUEwwQ0ctTEpBM0lsLU93RGNGYVkxZFExb1JqbFlQRm05SFlWMG1QU1kwYVV2RVdrUk1LbDVfcW9GZ2FZdThnSUpxa3k3MTRCYTctUmtzME1CV1hYMXJjbEYtRnRsNkVWVUNoTEltc1BwNkVsNGNtT1hCWkNOTi10Q0xTN2xSQQ?oc=5",
+   "published": "2026-12-16T15:00:00+00:00",
+   "title": "Mais de 20 mil euros desaparecem da conta de Junta de Freguesia no Alentejo. PJ investiga suspeita de ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "4372362a1659ce94",
    "source": "Cyber Centre Canadá",
    "region": "INT",
@@ -998,6 +1093,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXpVbEFVRy1OSS1fbC1TejJnMnFqWFhnYTVqa1JtYmpCaWFYZEViaXllTjctLXAwSWdpeTd4Unc3WGFWMkxOTmk2NGJZR005cWtDWEpQQnJqdVhadlpvYzF5LWRVM0ZzYTJHTHlDWG9TVTViUVFDbWgzWHRvMERsTnJJMmVmSGdnRHNyVVBrZDZpcTJlZG5CUkJaS2VFN0x0VldiWG1OMkUyZw?oc=5",
+   "published": "2026-12-16T14:54:00+00:00",
+   "title": "Ciberataque a agrupamento de Escolas das Olaias expõe dados de menores e famílias",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "1b888833c3c09641",
+   "source": "Correio da Manhã",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXpVbEFVRy1OSS1fbC1TejJnMnFqWFhnYTVqa1JtYmpCaWFYZEViaXllTjctLXAwSWdpeTd4Unc3WGFWMkxOTmk2NGJZR005cWtDWEpQQnJqdVhadlpvYzF5LWRVM0ZzYTJHTHlDWG9TVTViUVFDbWgzWHRvMERsTnJJMmVmSGdnRHNyVVBrZDZpcTJlZG5CUkJaS2VFN0x0VldiWG1OMkUyZ9IBpAFBVV95cUxPcXhlLXFvMU5jQkxBcnluRU9HVmQ3OVhnNGpsc2N6WVBUdDVZSWRtU3FEWVhEZ0xQdXFPSXk3LXV2a0o4UGt6UFd1R1k1MGZ1Ri03c3NyTkFHeDgxQUthSjRyemNMa3RBSk1oek0zTkxfbkFjTmJrWVIwVTJUM2pYTC0ySkRYdzFCVkhnR0l5NUhyMVhQWTlZNWdXVmlVR3laRnIyTw?oc=5",
    "published": "2026-12-16T14:54:00+00:00",
    "title": "Ciberataque a agrupamento de Escolas das Olaias expõe dados de menores e famílias",
    "summary": "",
@@ -1198,6 +1310,23 @@
    "enriched": true,
    "why": "Importa porque a exploração ativa de falhas em dispositivos de perímetro expõe toda a rede interna a acessos não autorizados.",
    "todo": "Aplique imediatamente as correções de segurança disponibilizadas pelo fabricante para o FortiWeb."
+  },
+  {
+   "id": "e1f06551dd8b12de",
+   "source": "FinanceFeeds",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWRZT2l1eUJsd0FpVEwyNktaZkZTdkhjYVYtMl9ialhJOVJQVDlRQVpSTWJ2RzU0TDhJNUwyMHJDZFJOUU94Q3RTNFBNeS1wdUVlczJFQnd4N2FhX2xyMWlySU4yTVAyUGNSdEJkRmZVdnNqaE91dng0MW9HY2JhSVE0cktqLUVpd09Ma1BfTXhldngyc3R3?oc=5",
+   "published": "2026-12-16T14:21:37+00:00",
+   "title": "Brunello Cucinelli: investigação sobre ciberataque da Emperador",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "d1ff064f84514f84",
@@ -20245,68 +20374,6 @@
    "enriched": true,
    "why": "Importa porque compromete ferramentas de desenvolvimento frontend populares para injetar malware diretamente nos servidores e estações de trabalho.",
    "todo": "Aplique as atualizações de segurança recomendadas para a ferramenta Vite e verifique a integridade dos ambientes de desenvolvimento."
-  },
-  {
-   "id": "e23f4393550cf3cc",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlFrd2VXUGcyek9qM09IVllNUWRxWHNncVFqTVpBbzBUdVBrbHhiZWdyYkN5eHVYZzdCakkyZmM2VnZpQUFjY3FyX3lxZ1BxSkdNVU42ajZSWmtuSUxOa0xCa0V1YXp3dWJuMlpoMENkbS1fczk4eGxsczhBMmJkTHlRSjZSNjJnUjE2RzJsbkFqMFE4Mm1NcVVCR3N5T3lpOFVNQzJiUFN4ZE03YWRQWk1xRUFTcjFJVzVQQzJ5RGJ1YmQ4VDJQVlVCZjNybnNz?oc=5",
-   "published": "2026-12-11T16:29:05+00:00",
-   "title": "Jogos Santa Casa alvo de ciberataque. Plataformas digitais estão temporariamente indisponíveis",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d2ceeede0576e6be",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-   "published": "2026-12-11T16:28:00+00:00",
-   "title": "Vulnerabilidades nos sistemas de imigração de seis países permitem acesso alargado a passaportes",
-   "summary": "O investigador Eaton Zveare conseguiu penetrar nos sistemas de passaportes de seis nações diferentes. Na sequência da intrusão, publicou detalhes sobre as falhas de segurança exploradas e imagens censuradas de passaportes pertencentes a figuras públicas, como celebridades e políticos. Esta falha expõe dados sensíveis de identidade geridos por entidades estatais.",
-   "image": "https://cms.therecord.media/uploads/passport_kit_formerly_convertkit_unsplash_5b58a920c0.jpg",
-   "points": [
-    "O investigador Eaton Zveare acedeu a sistemas de passaportes de seis países.",
-    "Foram divulgados detalhes das vulnerabilidades e imagens parciais de documentos de figuras públicas.",
-    "A exploração destas falhas comprometeu a segurança de dados de imigração."
-   ],
-   "title_original": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como falhas em sistemas governamentais de imigração podem expor dados altamente sensíveis de cidadãos e figuras públicas.",
-   "todo": "Os organismos estatais devem auditar rigorosamente os seus portais de imigração e reforçar os controlos de acesso a dados de identificação."
-  },
-  {
-   "id": "0a5814d1c91961a5",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
-   "published": "2026-12-11T16:27:18+00:00",
-   "title": "Deteções de WebShell Agnósticas a Exploits: Como a Rapid7 Detetou o NemesIIS (CVE-2026-142748) no Dia Zero",
-   "summary": "A Microsoft divulgou uma falha crítica de execução remota de código no ASP.NET, identificada como CVE-2026-142748, que foi alvo de exploração ativa logo em dezembro de 2026. A Rapid7 detetou esta ameaça, batizada de NemesIIS, logo no dia zero em vários clientes, sem precisar de regras específicas para a vulnerabilidade. As detetções basearam-se em comportamentos pós-exploração, como servidores web a lançar consolas de comandos e a realizar reconhecimento. Esta abordagem comportamental permite identificar novas ameaças maliciosas assim que ocorrem.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltcbf09ec3af35e28e/6b1c287c8f499e81fff76c23/Seth_Kraft.png",
-   "points": [
-    "Vulnerabilidade crítica CVE-2026-142748 afeta o ASP.NET no Microsoft .NET Framework.",
-    "Ataques detetados ativamente em ambiente real e registados no catálogo da CISA.",
-    "A Rapid7 usou regras comportamentais focadas em ações pós-exploração para apanhar o ataque no dia zero.",
-    "O método foca-se em detetar processos inesperados gerados pelo servidor web em vez de assinaturas fixas."
-   ],
-   "title_original": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que focar a segurança no comportamento pós-exploração permite bloquear vulnerabilidades desconhecidas logo no primeiro dia.",
-   "todo": "Atualize os sistemas afetados com as correções de segurança oficiais e monitorize o servidor web para detetar processos indevidos gerados por comandos."
   }
  ]
 }

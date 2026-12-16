@@ -19,6 +19,7 @@ O CyberRadar reúne num só sítio as notícias de cibersegurança que importam,
 O QUE FAZ
 • Notícias de dezenas de fontes de referência, num só ecrã
 • Tradução automática para português e resumo de cada notícia
+• Interface em português, inglês, espanhol, francês e alemão
 • Pontos-chave, "porque importa" e "o que fazer" em cada artigo
 • Filtros por região (Portugal, Brasil, EUA, Europa, Mundo) e por tema (ransomware, malware, phishing, fugas de dados, vulnerabilidades, IA e mais)
 • Pesquisa por palavra-chave (ex.: ransomware, CNCS, phishing)

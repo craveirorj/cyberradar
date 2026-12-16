@@ -278,8 +278,8 @@ def gemini_batch(batch, key, state):
                 time.sleep(5 * (attempt + 1))
                 continue
             break
-        if r.status_code in (400, 403, 404, 429):
-            # este modelo não serve (chave, nome ou quota): tenta o seguinte
+        if r.status_code in (400, 403, 404, 429, 500, 502, 503, 504):
+            # este modelo não serve (chave, nome, quota ou sobrecarga): tenta o seguinte
             last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
             print(f"[IA] {last}")
             state["errors"].append(last)

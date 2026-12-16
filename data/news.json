@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:03:13.912239+00:00",
+ "updated": "2026-12-16T21:23:22.283018+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -49,7 +49,7 @@
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CERT/CC (Carnegie Mellon)",
@@ -59,12 +59,12 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -84,12 +84,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,12 +344,98 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
-  "pending": 135,
-  "unenriched": 1,
-  "errors": []
+  "done": 6,
+  "pending": 134,
+  "unenriched": 0,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "bd28801264bf28cf",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/blind-spot-rapid-releases-leaves-apps-exposed/",
+   "published": "2026-12-16T21:10:00+00:00",
+   "title": "O ponto cego nos lançamentos rápidos que deixa as aplicações expostas",
+   "summary": "A agilidade no lançamento de software pode ocultar regressões de segurança em componentes que não foram alterados. É crucial testar fluxos críticos e partes partilhadas do código para evitar vulnerabilidades. Esta prática permite manter a velocidade de entrega sem comprometer a integridade da aplicação.",
+   "image": null,
+   "points": [
+    "Lançamentos rápidos podem ignorar falhas de segurança.",
+    "Necessidade de testar componentes partilhados e fluxos críticos.",
+    "Equilíbrio entre velocidade de entrega e segurança."
+   ],
+   "title_original": "The Blind Spot in Rapid Releases That Leaves Apps Exposed",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Acelerar o desenvolvimento sem testes adequados pode introduzir riscos de segurança em áreas do sistema que pareciam inalteradas.",
+   "todo": "Implemente testes automatizados de regressão que cubram fluxos críticos de utilizador em cada ciclo de lançamento."
+  },
+  {
+   "id": "4f3db81319a7bfac",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+   "published": "2026-12-16T21:09:31+00:00",
+   "title": "ESET identifica novo malware wiper que visa infraestruturas críticas em Israel",
+   "summary": "Investigadores da ESET detetaram um novo malware destrutivo, denominado RandReaper, utilizado num ataque contra uma empresa de construção e fabrico em Israel. O software malicioso ataca o firmware UEFI, permitindo contornar proteções ao nível do sistema operativo para inutilizar permanentemente os computadores. Suspeita-se que o ataque tenha sido perpetrado por grupos alinhados com o Irão, visando fornecedores indiretos do setor de defesa israelita.",
+   "image": null,
+   "points": [
+    "Malware RandReaper ataca o firmware UEFI.",
+    "Objetivo é inutilizar máquinas e apagar dados.",
+    "Ataque ligado a grupos alinhados com o Irão.",
+    "Alvo foi um fornecedor indireto do setor de defesa."
+   ],
+   "title_original": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Ataques ao nível do firmware são particularmente perigosos por contornarem as defesas tradicionais do sistema operativo.",
+   "todo": "Mantenha o firmware dos sistemas atualizado e implemente políticas de arranque seguro (Secure Boot) para proteger a integridade do sistema."
+  },
+  {
+   "id": "e1023d09d1fdff8d",
+   "source": "Quero Bolsa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54UU5qcGFFdms1QWVsV3lxblEzMjVZRWo0cFNXU0kzeE5tZ2dyYkpBU3FVemdjcWVTTU5UU2RHcVpSV0lVeDlFNUJ2R2l0Rlh0N283bXdkWEw4dXJjVnV0aDFFNUYwaU5RZ0RmZ0U0b0lHN21VZWNvUzhuVQ?oc=5",
+   "published": "2026-12-16T21:04:35+00:00",
+   "title": "Google Gemini Titanium: conheça a IA do Google voltada à cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "404e8f36cebfb045",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/warner-senate-intelligence-ai",
+   "published": "2026-12-16T21:00:00+00:00",
+   "title": "Warner planeia foco em IA como presidente do Comité de Inteligência do Senado",
+   "summary": "O futuro presidente do Comité de Inteligência do Senado dos EUA definiu uma agenda focada na inteligência artificial para o próximo ano. O plano inclui a revitalização da comunidade de espionagem e um novo posicionamento estratégico de segurança nacional. O objetivo é enfrentar ameaças provenientes de adversários como o Irão e a Rússia.",
+   "image": "https://cms.therecord.media/uploads/G_Npbefu_Wo_AAN_48_C_214f0dd26d.jpg",
+   "points": [
+    "Foco legislativo na inteligência artificial.",
+    "Revitalização da comunidade de espionagem dos EUA.",
+    "Reforço da postura contra Irão e Rússia."
+   ],
+   "title_original": "Warner plans AI focus as Senate Intel Committee chair",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "As prioridades do Comité de Inteligência do Senado moldam as políticas de cibersegurança e regulação tecnológica a nível global.",
+   "todo": ""
+  },
   {
    "id": "ab60c85c03ff18a4",
    "source": "The Record",
@@ -395,6 +481,29 @@
    "enriched": true,
    "why": "Importa porque demonstra como incidentes de segurança podem paralisar serviços digitais utilizados por empresas e clientes.",
    "todo": "Garanta a monitorização contínua dos sistemas e adote planos de resposta rápida para minimizar interrupções."
+  },
+  {
+   "id": "0e844c3e246bcfbc",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160",
+   "published": "2026-12-16T20:44:09+00:00",
+   "title": "Múltiplas vulnerabilidades em produtos Cisco podem permitir a execução arbitrária de código",
+   "summary": "Foram descobertas várias falhas de segurança nos softwares Cisco ASA e Cisco FTD, utilizados em firewalls. A vulnerabilidade mais grave permite que um atacante execute código arbitrário com privilégios de root ou provoque uma negação de serviço (DoS). Esta falha coloca em risco a integridade e a disponibilidade dos dispositivos afetados.",
+   "image": null,
+   "points": [
+    "Falhas afetam Cisco ASA e FTD Software.",
+    "Possibilidade de execução de código como root.",
+    "Risco de negação de serviço nos firewalls.",
+    "Compromisso total do dispositivo é possível."
+   ],
+   "title_original": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Firewalls são a primeira linha de defesa; a sua exploração compromete toda a segurança da rede empresarial.",
+   "todo": "Verifique as atualizações de segurança da Cisco e aplique os patches de correção nos dispositivos afetados o mais rapidamente possível."
   },
   {
    "id": "fb66cfc78d0ef5f4",
@@ -472,15 +581,20 @@
    "lang": "en",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
    "published": "2026-12-16T20:38:20+00:00",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "title": "Wiper UEFI RandReaper ataca ecossistema de segurança de Israel",
+   "summary": "O grupo Rusty Boots, alinhado com o Irão, utilizou um novo malware destrutivo para atacar infraestruturas em Israel. Embora o malware tenha capacidade de danificar o firmware, a execução do ataque revelou limitações técnicas por parte dos atacantes. O incidente destaca a persistência de ameaças contra o ecossistema de defesa israelita.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&quality=80&disable=upscale",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Grupo Rusty Boots utilizou o wiper RandReaper.",
+    "Ataque visou o ecossistema de segurança israelita.",
+    "Execução do malware revelou baixa sofisticação."
+   ],
+   "title_original": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
+   "translated": true,
+   "enriched": true,
+   "why": "Mesmo ataques com falhas técnicas podem causar danos significativos se atingirem componentes críticos como o firmware.",
+   "todo": "Monitorize logs de sistema em busca de comportamentos anómalos no arranque e restrinja o acesso físico e lógico aos níveis de firmware."
   },
   {
    "id": "3339060d1d7aaeee",
@@ -3214,6 +3328,28 @@
    "enriched": true,
    "why": "Importa porque a computação quântica futura poderá quebrar os algoritmos de encriptação atuais, exigindo preparação antecipada.",
    "todo": "Inventarie os ativos criptográficos da sua organização e planeie a transição para padrões resistentes a ameaças quânticas."
+  },
+  {
+   "id": "5699739de2726f27",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-16T12:00:00+00:00",
+   "title": "CISA adiciona 22 vulnerabilidades conhecidas ao seu catálogo",
+   "summary": "A CISA atualizou o seu catálogo de Vulnerabilidades Exploradas Conhecidas (KEV) com 22 novas entradas. Esta lista inclui falhas em produtos de diversos fabricantes, como Apple, Cisco, Adobe, SAP e Veeam, que já estão a ser exploradas ativamente. A inclusão obriga as agências federais dos EUA a corrigirem os sistemas dentro de prazos específicos.",
+   "image": null,
+   "points": [
+    "22 novas vulnerabilidades adicionadas ao catálogo KEV.",
+    "Falhas em produtos de múltiplos fornecedores globais.",
+    "Vulnerabilidades já estão a ser exploradas ativamente."
+   ],
+   "title_original": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "O catálogo KEV da CISA é uma referência essencial para priorizar a correção de falhas que representam um risco real e imediato.",
+   "todo": "Consulte o catálogo da CISA e priorize a atualização dos softwares listados que utiliza na sua infraestrutura."
   },
   {
    "id": "9e1d96fb13ee9f4b",
@@ -20627,86 +20763,6 @@
    "enriched": true,
    "why": "Mostra que falhas de supervisão em programas federais de cibersegurança podem deixar redes críticas vulneráveis.",
    "todo": "Garantir processos rigorosos de testes e validação para todas as ferramentas de segurança antes da sua implementação em larga escala."
-  },
-  {
-   "id": "cc911b581f27512f",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-   "published": "2026-12-11T21:14:28+00:00",
-   "title": "Especialistas em criptografia imploram à OpenAI e à Anthropic acesso a supermodelos de IA",
-   "summary": "Mais de cem investigadores de criptografia de renome mundial assinaram uma carta aberta dirigida à OpenAI e à Anthropic. O grupo contesta as novas restrições impostas por estas empresas no uso de modelos de inteligência artificial avançados, argumentando que prejudicam a investigação na área. Esta reação surge depois de a OpenAI e a Anthropic terem restringido o acesso aos seus modelos e apertado a segurança por terem detetado vulnerabilidades em sistemas criptográficos da internet. Como resultado, a Anthropic proibiu nos seus termos a utilização do Claude para criar métodos que quebrem a criptografia, gerando preocupação na comunidade científica.",
-   "image": "https://image.theregister.com/?imageId=5316242&width=800",
-   "points": [
-    "Mais de 100 investigadores assinaram uma carta aberta contra restrições da IA.",
-    "OpenAI e Anthropic restringiram modelos após detetarem falhas em criptografia da internet.",
-    "Anthropic proibiu usar o Claude para desenvolver ataques a sistemas criptográficos.",
-    "Criptógrafos receiam que as limitações dificultem a descoberta de vulnerabilidades."
-   ],
-   "title_original": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque as restrições à investigação em IA podem limitar a capacidade dos especialistas de detetar e corrigir falhas antes de serem exploradas.",
-   "todo": "As empresas devem acompanhar os avisos governamentais e acelerar a migração planeada para a criptografia pós-quântica."
-  },
-  {
-   "id": "7576f24162a61003",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "published": "2026-12-11T21:13:30+00:00",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "summary": "",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&quality=80&disable=upscale",
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": true,
-   "why": "",
-   "todo": ""
-  },
-  {
-   "id": "c44d4eef938629e6",
-   "source": "TugaTech",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWJLakFOREY5SUM0SF9sdVpDdDdzV1R3dFFaQlFXMkczemZTUFFGWkVYTFU2U1N5Nm9wM19pM3dDYUMzWjFycjRQcFJmWHZDaGtYX2VJYTdQc3VpVHhNODVZdjlqMVRmaFd6R3dWVzlmckN2UkhXUFBlTkNSYW9Qa3lMUUxhZk9tUUZCT0R1UGlwdFJkMHRpS2YtYS1ZT0Z6dmRlVmMzR0ZkYTJXYVpQdjVOMA?oc=5",
-   "published": "2026-12-11T21:12:31+00:00",
-   "title": "Alegada fuga de dados da GNR e mais quatro entidades portuguesas surge na dark web",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8df47c6e1f14b2ae",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "published": "2026-12-11T21:02:00+00:00",
-   "title": "Ciberataque à gigante de investimentos Principal impede milhões de acederem a contas de reforma",
-   "summary": "A empresa de investimentos Principal sofreu um ciberataque que a obrigou a desligar os seus sistemas direcionados aos clientes no dia 3 de dezembro. Desde então, a organização tem passado mais de uma semana a tentar repor a normalidade dos serviços. Esta situação deixou milhões de clientes sem conseguir aceder às suas contas de reforma.",
-   "image": "https://cms.therecord.media/uploads/principal_sign_57c9b2d9d1.jpg",
-   "points": [
-    "A Principal foi alvo de um ciberataque que afetou os sistemas para clientes.",
-    "A empresa desligou as plataformas a 3 de dezembro e tenta recuperá-las há mais de uma semana.",
-    "Milhões de pessoas ficaram sem acesso às respetivas contas de reforma."
-   ],
-   "title_original": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como um ciberataque a uma grande instituição financeira pode cortar o acesso de milhões de cidadãos aos seus fundos de reforma.",
-   "todo": "As organizações devem garantir planos robustos de resposta a incidentes e salvaguardar cópias de segurança isoladas para assegurar a continuidade operacional."
   }
  ]
 }

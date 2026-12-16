@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:05:25.579611+00:00",
+ "updated": "2026-12-16T14:24:42.353611+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -114,7 +114,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -194,7 +194,7 @@
   {
    "source": "SentinelLabs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Elastic Security Labs",
@@ -204,7 +204,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Tenable",
@@ -224,7 +224,7 @@
   {
    "source": "NCSC UK",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CERT-EU",
@@ -274,7 +274,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -354,7 +354,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -370,19 +370,121 @@
  "translation": {
   "provider": "gemini",
   "done": 0,
-  "pending": 141,
-  "unenriched": 2,
+  "pending": 142,
+  "unenriched": 7,
   "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
+   "Expecting property name enclosed in double quotes: line 32 column 5 (char 3474)"
   ]
  },
  "items": [
+  {
+   "id": "d1ff064f84514f84",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
+   "published": "2026-12-16T14:14:48+00:00",
+   "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
+   "summary": "An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyon",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4241496-0-27633600-1793156320-Prompt-Injektionen-bei-GitHub-Duo-verbreiten-Schadcode.jpg?quality=50&strip=all",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyond its user base. “On December 15, 2026, malicious commits were pushed directly to the main branch of bex-co/bex ; no package or dependency was involved,” StepSecurity researcher Rohan Prabhu wrote in a blog post , adding that the attack ran in three stages over about two and a half hours. Prabhu warned that some of the bad code introduced during the attack remains on the project’s main branch. Researchers at Socket independently confirmed that an attacker assuming the Bex maintainer’s Git identity had pushed seven commits directly to its main branch that planted credential-stealing hooks in four continuous integration (CI) scripts and built an exfiltration channel to let the stolen data through. Both research firms agreed that the maintainer’s account, which Prabhu identified as belonging to Tian Pan, was likely compromised. “The repository Activity feed records the authenticated account behind each push, which is a stronger signal than a commit’s author and committer fields, since any git client can set those,” Socket researchers explained . Exfiltrating secrets through GitHub Actions logs The attack was carried out in multiple stages. The initial attempt added malicious hooks to "
+  },
+  {
+   "id": "4dfec7e8254c227f",
+   "source": "Canaltech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDlCRGtSUmhtcV83Y1MtWWRZc2YwQ0ZUakVZZVVHLXNMSHRWenQ5WnI3WnpYZFNVVnNIVy15Q0Z6WjZoclF1cTZlRjl5WkxWb1hNMTZzOENPLV8xNUp0RVdBTmdyZVJ4aTNxbFhKRW9IVkt2d2dwakV6akRiQlBNMHNhenZzcG1MQ3p3RWs1bm9nX2x4QkpVRENyaHJ2ZXVJWmdEejZ5YVdmUlU?oc=5",
+   "published": "2026-12-16T14:14:00+00:00",
+   "title": "Depois da NVIDIA, gangue hacker coloca Intel na mira e ameaça vazar dados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "a25f91a00bfe9f93",
+   "source": "24Horas.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLUphLUhOV0JPWFh2SUZldGhhcDcyd0VpRFdxX05RMm5ZN19KUjZfOHhua0xtamJ3Y1AxUU9VSFhweWdPMXN6azF3OS1kdS10bHpwS04xZnRMSWdYd0JLN0QzbkF5RTZKZmRza1ZPOElJdWRaRzlGcHpGZDZEY0Njb3JHTFk3OFk?oc=5",
+   "published": "2026-12-16T14:13:27+00:00",
+   "title": "'TUDO A NU': UNIVERSIDADE DA MADEIRA ALVO DE CIBERATAQUE",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "b67983285fe73cc2",
    "source": "Tenable",
    "region": "US",
    "lang": "en",
    "link": "https://www.tenable.com/blog/tenable-one-achieves-fedramp-high-in-process-designation-with-final-authorization-expected-in",
+   "published": "2026-12-16T14:00:00+00:00",
+   "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+   "summary": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/Tenable%20One%20achieves%20FedRAMP%20High%20%E2%80%9CIn%20Process%E2%80%9D%20designation%2C%20with%20final%20authorization%20expected%20in%202027%E2%80%99s%20first%20half.png",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization, and our public sector team can help you map next steps. If you run cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5). Federal agencies expect their security teams to detect more security issues, fix them faster, and demonstrate that progress to oversight bodies. However, doing so is increasingly difficult as agency attack surfaces expand across cloud workloads, on-prem infrastructure, and operational technology (OT) systems. Today, agencies’ visibility into their environments is often fragmented across disconnected, siloed security tools, many of which store their data in cloud services that lack the FedRAMP authorization levels that agencies require. To close those gaps, agencies should adopt a unified exposure management platform that gives them a unified view of all of their assets and their security flaws, and helps them quickly prioritize and take remediation action. That’s why I’m pleased to share that the Tenable One Exposure Management Platform is officially “In Process” for FedRAMP High authorization. Reaching this milestone brings us a major step closer to giving federal agencies the option of using our platform t"
+  },
+  {
+   "id": "a3e0bbdd0ad48e91",
+   "source": "SentinelLabs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
+   "published": "2026-12-16T14:00:00+00:00",
+   "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
+   "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.",
+   "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltb1ff10d879df1453/6b2199e7f489131d739731c0/martin_lc26_ftr.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "raw": "In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models. A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done. Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side. Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise. The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform. This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights at"
+  },
+  {
+   "id": "926f5fd338399bba",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
+   "published": "2026-12-16T14:00:00+00:00",
+   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
+   "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and e",
+   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt3cc8c945f314ec1f/68b9a045a7d14357b3ba893b/blog-hero-texture-lines.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit. What Metasploit brings to NVIDIA garak It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole. It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it. It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit"
+  },
+  {
+   "id": "b57441e6eff49468",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
    "published": "2026-12-16T14:00:00+00:00",
    "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
    "summary": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization",
@@ -452,6 +554,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "46d24c837d0ce1ec",
+   "source": "Data Portuaria",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRnlhSFgzNWN4VGFmeklsbUlSdFo5VVk5N29QUDlWYnpaZVBfcWR0c29VemUzMHA4QXdPNjFELU5OeTR5NmF1ZzJ5Vk1BdG4wWjg5dU5qLS1LZ0VfM19tY3hRSnVUQWJZYzV3WXprejJ1ZEQ2eU5PSUZ5M3lyMlJCSi10c0JjeUlfOTU5S21RLUtrOE16amtLc1BYRHlJRkF6S1gzWVU5SnZiTS1LZjAyTnREbHRGTGZyM3VNczlpalpRMlIyeW9OemRVVnY?oc=5",
+   "published": "2026-12-16T13:15:24+00:00",
+   "title": "Kongsberg Maritime e NORMA Cyber firmam parceria para reforçar a cibersegurança naval",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -543,6 +662,23 @@
    "enriched": true,
    "why": "Importa porque reflete o crescimento do investimento em soluções de segurança direcionadas para a inteligência artificial.",
    "todo": ""
+  },
+  {
+   "id": "d0b6930b6246aa5a",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published": "2026-12-16T12:54:08+00:00",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned"
   },
   {
    "id": "7b8657bdf7b204a5",
@@ -19816,158 +19952,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "db7f211fd94f6e19",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE83blp4MnZOOTZUUmhJTVh4UXA2UmdKWWhlNWVCZHNvVlNLcnpUYWlZZUExREVtV3pNUjNrbC15azBoMlU1WVhDd2tyNWlxUmpPYXdqUE9NX2FzNkZVTWxoc1ExWTFGV3VLd1FjRk5LZWZUZklFNDhKUllYY0NscDBtMHk2SVpSeGpJT2VZZ2ctUy04a0pTUjRHOFhJUEN2?oc=5",
-   "published": "2026-12-11T14:20:00+00:00",
-   "title": "Jogos Santa Casa \"alvo de ciberataque\". Apostas estão salvaguardadas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "07d3ba901d010d2e",
-   "source": "ECO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUE1nNEtjY1hFem96aUxhQlZSQWRGREEyZGc4SWlJVm80WmxtMlc3eWlVSFdsdW03RGhrUGZPcGk0M05OREotS3ktTEVFTWZLR0pDWDVQT2R0cjFpUVg0M3dZdnUyR3VXMkdpUDdBdzBVeFZPQVQtSlZzN2ZxdmtTa2pkTUZvZW1sNlNtb3VXLXppdlJUR0ZzUFg4a3h5YjEzRlFKSg?oc=5",
-   "published": "2026-12-11T14:19:42+00:00",
-   "title": "António Costa entre dirigentes internacionais vítimas de fuga de dados",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "dfbc1d7b22d9f368",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-   "published": "2026-12-11T14:15:49+00:00",
-   "title": "Sistemas governamentais de imigração em todo o mundo expuseram passaportes e dados de viagem de milhões de pessoas",
-   "summary": "O investigador de segurança Eaton Zveare descobriu falhas graves em portais governamentais de imigração ligados à internet em vários países. Estas vulnerabilidades permitiam que qualquer pessoa aprovasse ou rejeitasse vistos de viajantes e acedesse a sistemas de triagem. Como resultado, os dados de passaportes e viagens de milhões de indivíduos ficaram expostos durante o último ano.",
-   "image": null,
-   "points": [
-    "Investigador detetou falhas em portais de imigração.",
-    "Qualquer pessoa podia aprovar vistos e aceder a sistemas.",
-    "Dados de milhões de viajantes foram expostos globalmente."
-   ],
-   "title_original": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como falhas em portais estatais podem expor dados sensíveis de milhões de cidadãos a nível global.",
-   "todo": "Os governos devem auditar regularmente a segurança dos seus portais públicos e reforçar os controlos de acesso."
-  },
-  {
-   "id": "1e4f01741d7fcdfd",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-   "published": "2026-12-11T14:15:00+00:00",
-   "title": "O seu conselho de administração conhece o orçamento de cibersegurança. Sabe o tempo de recuperação?",
-   "summary": "As administrações das empresas focam-se frequentemente na prevenção de ataques informáticos e nos respetivos orçamentos de segurança. No entanto, é fundamental que também compreendam o impacto de uma falha nas defesas e o tempo necessário para restaurar as operações. Garantir a continuidade do negócio enquanto os sistemas críticos estão a ser recuperados é uma prioridade essencial. A falta de planeamento nesta área pode deixar a organização vulnerável a paralisações prolongadas.",
-   "image": null,
-   "points": [
-    "Foco excessivo na prevenção e orçamentos em detrimento da recuperação.",
-    "Necessidade de avaliar o tempo necessário para restabelecer os sistemas críticos.",
-    "Manutenção da atividade comercial durante os processos de recuperação.",
-    "Desafios enfrentados pelas administrações empresariais na gestão de crises."
-   ],
-   "title_original": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a capacidade de manter o negócio a funcionar após uma falha de segurança é tão crucial quanto tentar evitá-la.",
-   "todo": "Defina e teste regularmente planos de recuperação e de continuidade de negócio para garantir que a empresa consegue operar durante uma interrupção."
-  },
-  {
-   "id": "e2ed7054b505b42b",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-   "published": "2026-12-11T14:11:00+00:00",
-   "title": "Saldos de cartões de oferta de consumidores desaparecem numa vaga de ciberataques",
-   "summary": "A fornecedora britânica de cartões de oferta Runa e vários dos seus clientes empresariais apresentaram relatórios de violação de segurança. Esta situação surgiu no âmbito de uma vaga de ciberataques que afetou os cartões. Perante este cenário, os consumidores encontram dificuldades em apurar quem lhes deve reembolsar o dinheiro perdido.",
-   "image": "https://cms.therecord.media/uploads/runa_45ec6d0053.jpg",
-   "points": [
-    "Runa e empresas parceiras relataram violações de dados.",
-    "Vaga de ciberataques fez desaparecer saldos de cartões.",
-    "Consumidores enfrentam dificuldades para obter reembolsos."
-   ],
-   "title_original": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o impacto financeiro direto dos ciberataques nos consumidores e a incerteza sobre a responsabilidade dos reembolsos.",
-   "todo": "As empresas devem proteger os dados dos clientes e monitorizar transações suspeitas, enquanto os utilizadores devem ativar alertas nas suas contas."
-  },
-  {
-   "id": "c7d7bc2f80790f10",
-   "source": "Santa Casa da Misericórdia de Lisboa",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXQlBWczl2RlJQdXA0ZE5Wem1WVVNmMnMwT21iQlVSM2xRenZnZkcyZExRYnBKNUFoc0xkZVVTVWZhbmp0c0tfMUJwdmhMcjQxTFdVSlFIQnpNQVNkWFV1ZXJ0WlF1THJ3c0pmdGN1eV9PeVRBM1lRM3VkYw?oc=5",
-   "published": "2026-12-11T14:08:06+00:00",
-   "title": "Aviso: incidente de cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "75e2c2fcdce756e4",
-   "source": "Leak.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObjdOMW1Wdm5ZS2FHTW15QmlpTFlnVFFfbG9lMGpNam8zZGhiLWZqS1AwS2d1N1pJMDRfdVp0RWlxenhOQlB0bGVZZ3B5MXFvcWpLcGhaRmJTVG1vUDEyVWxrM0UwcE5ZZ2s2VU9YMkpGMFFENWhrR2FqVXRNMnZ5WjNHNEYwYXE4YVhBa19Vcw?oc=5",
-   "published": "2026-12-11T14:05:00+00:00",
-   "title": "Jogos Santa Casa sofrem ciberataque que deixa site e app em baixo no dia do Euromilhões",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ca78093e455b1c63",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYzI3eHpTdmpSd3pld0x1c04zWVR0V19RRXBKZVNWbTh2akxtRUZ3T2NLM3lGcXowT1dLbmFTaHZBdnJnSjJhR0ZpUnhIeWJvZ1RmME16RWRwcDhGTmFnU3FCR2xpMmJ1V1BqQVJEZ2h4VWxhOWNMUkM1bnRpTnF3bFBNRXFuSDl1R3VNUWlpUGI2Nk40ZmJYRWh3UGJSYWxGUUU5enZESUNBT0FKekJ3aklsNXQzVDl4cmhKaGJaa2x3OXc3a1h3?oc=5",
-   "published": "2026-12-11T14:03:00+00:00",
-   "title": "Eurodeputados exigem proteção de dados médicos na Polónia",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

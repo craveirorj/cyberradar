@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:44:20.935688+00:00",
+ "updated": "2026-12-16T16:04:07.234362+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -124,17 +124,17 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -179,7 +179,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Rapid7",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,15 +344,52 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 12,
-  "pending": 157,
-  "unenriched": 23,
-  "errors": [
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
-   "503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-  ]
+  "done": 25,
+  "pending": 135,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "5e030a040e301205",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+   "published": "2026-12-16T16:00:00+00:00",
+   "title": "Oracle corrige falha de base de dados que passou despercebida desde 2002",
+   "summary": "A Oracle corrigiu uma vulnerabilidade antiga na sua base de dados que permaneceu indetetada desde 2002. A falha permitia que um atacante sem qualquer conta na base de dados executasse comandos diretamente em servidores que não estivessem atualizados. A descoberta foi revelada pela Xint e realça o risco de vulnerabilidades históricas desconhecidas.",
+   "image": null,
+   "points": [
+    "A Oracle corrigiu uma falha de base de dados ativa desde 2002.",
+    "Atacantes sem contas podiam executar comandos em servidores vulneráveis.",
+    "A vulnerabilidade foi detetada pela Xint.",
+    "O impacto permitia o acesso não autorizado a servidores não corrigidos."
+   ],
+   "title_original": "Oracle Patches Database Bug That Went Unnoticed Since 2002",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que vulnerabilidades muito antigas e escondidas podem continuar a ser exploradas se os sistemas não forem atualizados.",
+   "todo": "Aplique imediatamente as atualizações e patches de segurança disponibilizados pela Oracle."
+  },
+  {
+   "id": "a19a9001c0eef7a3",
+   "source": "SempreUpdate",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yMlI3WFpNaVUzODhaVnNoYTBZbVVwNUxHb0xJQWJwX3c2aVdtbGxIM0lTZnVuVFdfemxwcDVaZjNFcmczN2hQcG9RTjlQb3BxS1RDbmFoaU5qaGFiTG0wd3pWZGp5bHJ2c3BRWVFmR0ZwRjJE?oc=5",
+   "published": "2026-12-16T16:00:00+00:00",
+   "title": "Falha no Microsoft 365 permitiu imitar 101 marcas por e-mail",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "e5dc704f4f3c51af",
    "source": "SANS ISC",
@@ -440,6 +477,29 @@
    "enriched": true,
    "why": "Envolve falhas críticas de execução de comandos que comprometem o acesso a plataformas empresariais.",
    "todo": "Reveja os avisos da CISA e aplique imediatamente os patches de segurança fornecidos pelos fabricantes."
+  },
+  {
+   "id": "ccc2aaea09618814",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
+   "published": "2026-12-16T15:20:08+00:00",
+   "title": "Falha por corrigir no iPhone «Hotd0g» permite que aplicações espiem outras aplicações",
+   "summary": "Um investigador de segurança descobriu uma cadeia de vulnerabilidades de dia zero, denominada Hotd0g, que afeta várias versões do iOS em iPhones e iPads. Esta falha permite que aplicações maliciosas instaladas ignorem o isolamento do sistema e acedam ou alterem dados privados de outras aplicações. Atualmente, a Apple ainda não confirmou o lançamento de uma correção, mas o código de exploração já é público.",
+   "image": null,
+   "points": [
+    "O investigador Simon Munch descobriu a cadeia de falhas Hotd0g no iOS.",
+    "Aplicações maliciosas conseguem contornar o isolamento e ler dados de outras apps.",
+    "A Apple ainda não confirmou uma correção para a vulnerabilidade.",
+    "O impacto afeta a privacidade e segurança de utilizadores de iPhone e iPad."
+   ],
+   "title_original": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe dados pessoais armazenados noutras aplicações a potenciais espionagem por software malicioso.",
+   "todo": "Tenha muita cautela sobre quais aplicações instala nos seus dispositivos enquanto aguarda uma atualização de segurança da Apple."
   },
   {
    "id": "9d36d4fed567e9f3",
@@ -624,15 +684,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
    "published": "2026-12-16T15:02:01+00:00",
-   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
-   "summary": "Dutch News reports: Names and email addresses of some 148,000 VodafoneZiggo customers and staff have been leaked after hackers attacked a company the telecoms firm uses to issue vouchers. The attack hit Frontwave, an external partner that handles VodafoneZiggo’s voucher scheme, broadcaster NOS reported. In some cases, mobile phone numbers, customer numbers and voucher details...",
+   "title": "Quase 150 mil afetados em nova fuga de dados através de fornecedor da VodafoneZiggo",
+   "summary": "Cerca de 148.000 clientes e funcionários da VodafoneZiggo foram afetados por uma fuga de dados após um ataque informático a um parceiro externo. Os hackers comprometeram a empresa Frontwave, responsável pela gestão do sistema de vales da operadora de telecomunicações. Entre os dados vazados encontram-se nomes, endereços de email, números de telemóvel e detalhes de vales.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Hackers atacaram a Frontwave, parceira da VodafoneZiggo.",
+    "Cerca de 148.000 clientes e funcionários foram afetados.",
+    "Foram expostos nomes, emails, números de telemóvel e dados de vales.",
+    "O incidente demonstra os riscos associados à cadeia de fornecedores externos."
+   ],
+   "title_original": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Dutch News reports: Names and email addresses of some 148,000 VodafoneZiggo customers and staff have been leaked after hackers attacked a company the telecoms firm uses to issue vouchers. The attack hit Frontwave, an external partner that handles VodafoneZiggo’s voucher scheme, broadcaster NOS reported. In some cases, mobile phone numbers, customer numbers and voucher details..."
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia como um ataque a um fornecedor terceirizado pode comprometer os dados de milhares de clientes de uma grande empresa.",
+   "todo": "Monitore contas e comunicações associadas para detetar possíveis tentativas de phishing ou fraudes baseadas nos dados vazados."
   },
   {
    "id": "49ccf9af1eb20189",
@@ -658,15 +724,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
    "published": "2026-12-16T15:01:43+00:00",
-   "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-   "summary": "Jiji Press reports that Koichi Nishikawa. the outgoing Park24 Co., has apologized Wednesday for a personal data breach affecting users of its Times Car car-sharing service. Speaking to reporters for the first time since the incident, Nishikawa said he “felt responsible” for the leakage of personal information due to unauthorized access. The company is making...",
+   "title": "Japão: Líder cessante da Park24 pede desculpa por violação de dados na Times Car",
+   "summary": "Koichi Nishikawa, responsável cessante da Park24 Co., pediu publicamente desculpa por uma violação de dados pessoais que afetou os utilizadores do serviço de car-sharing Times Car. Numa intervenção pública, assumiu a responsabilidade pela fuga de informações provocada por um acesso não autorizado aos sistemas. A empresa encontra-se a tomar medidas para lidar com a situação.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Koichi Nishikawa pediu desculpa pela violação de dados na Times Car.",
+    "O incidente decorreu de um acesso não autorizado aos sistemas da empresa.",
+    "Foram expostas informações pessoais de utilizadores do serviço de partilha de carros.",
+    "A administração assumiu publicamente a responsabilidade pelo sucedido."
+   ],
+   "title_original": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Jiji Press reports that Koichi Nishikawa. the outgoing Park24 Co., has apologized Wednesday for a personal data breach affecting users of its Times Car car-sharing service. Speaking to reporters for the first time since the incident, Nishikawa said he “felt responsible” for the leakage of personal information due to unauthorized access. The company is making..."
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra o impacto reputacional e operacional de um incidente de cibersegurança numa empresa de serviços.",
+   "todo": "Assegure a monitorização rigorosa de acessos e reforce as políticas de autenticação em serviços centrados no utilizador."
   },
   {
    "id": "db332bcafd730202",
@@ -675,15 +747,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/",
    "published": "2026-12-16T15:01:29+00:00",
-   "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
-   "summary": "Miranda Pell reports: Customers of The Range, Homebase and Wilko have been warned that some data has been breached in the latest of a spate of high street businesses to deal with a cyber incident. It comes just one day after supermarket giant Sainsbury’s announced that some customer data was breached after a cyber attack...",
+   "title": "Reino Unido: The Range, Homebase e Wilko alertam para dados de clientes comprometidos em ciberataque",
+   "summary": "Várias cadeias de retalho no Reino Unido, incluindo The Range, Homebase e Wilko, avisaram os seus clientes de que sofreram uma violação de dados na sequência de um ciberataque. Este incidente surge logo após um alerta semelhante emitido pelo gigante dos supermercados Sainsbury's. As empresas estão a lidar com as consequências desta vaga de ataques que tem visado o setor do retalho.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "As retalhistas The Range, Homebase e Wilko foram alvo de ciberataques.",
+    "Dados de clientes foram comprometidos nestes incidentes.",
+    "O caso ocorre logo após uma violação semelhante na Sainsbury's.",
+    "Várias empresas do grande comércio têm sido alvo de incidentes recentes."
+   ],
+   "title_original": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Miranda Pell reports: Customers of The Range, Homebase and Wilko have been warned that some data has been breached in the latest of a spate of high street businesses to deal with a cyber incident. It comes just one day after supermarket giant Sainsbury’s announced that some customer data was breached after a cyber attack..."
+   "translated": true,
+   "enriched": true,
+   "why": "Revela uma onda coordenada ou sistemática de ataques cibernéticos direcionados a grandes superfícies comerciais e ao setor do retalho.",
+   "todo": "Notifique rapidamente os clientes afetados e reforce a segurança dos sistemas centrais e plataformas de comércio eletrónico."
   },
   {
    "id": "8f3d19a648ae0176",
@@ -692,15 +770,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/",
    "published": "2026-12-16T15:01:12+00:00",
-   "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
-   "summary": "TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal...",
+   "title": "Hong Kong propõe obrigatoriedade de reporte de violações de dados em 48 horas e multas até 8 milhões de dólares",
+   "summary": "O governo de Hong Kong propôs alterações à ordenação de privacidade para exigir que as organizações reportem violações de dados num prazo máximo de 48 horas. A medida surge num contexto de aumento significativo de ataques diários a empresas locais e da atual ausência de prazos legais para notificação. Além disso, o regulamento prevê a aplicação de coimas avultadas aos infractores.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O governo de Hong Kong alterou a regulamentação de privacidade de dados.",
+    "Passará a ser obrigatório reportar fugas de dados em até 48 horas.",
+    "A medida responde ao aumento diário de ataques informáticos na região.",
+    "As empresas enfrentam agora multas severas de até oito milhões de dólares."
+   ],
+   "title_original": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal..."
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra a tendência global de endurecimento regulatório, impondo prazos apertados e sanções pesadas para incidentes de cibersegurança.",
+   "todo": "Implemente procedimentos internos de resposta a incidentes para garantir deteção precoce e capacidade de reporte urgente."
   },
   {
    "id": "a300356626c5aa32",
@@ -710,14 +794,20 @@
    "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpistas-usam-dados-de-passageiros-da-gol-para-cobrar-falsas-taxas-apos-vazamento-de-dados/",
    "published": "2026-12-16T15:01:00+00:00",
    "title": "Golpistas usam dados de passageiros da Gol para cobrar falsas taxas após vazamento de dados",
-   "summary": "A mensagem falsa contém informações sobre a próxima viagem do passageiro na Gol.",
+   "summary": "Crimiosos estão a utilizar dados de reservas e informações pessoais de passageiros da companhia aérea Gol para aplicar fraudes através do WhatsApp. As vítimas recebem mensagens com detalhes reais das suas viagens, sendo direcionadas para um site falso que imita a página oficial para pagar taxas de embarque fictícias via Pix. A Gol confirmou um acesso não autorizado recente aos seus sistemas que comprometeu dados cadastrais e de voos futuros.",
    "image": "https://www.estadao.com.br/resizer/v2/CIIYK5FJYVEXZOT3XP6OIKX37Q.jpeg?quality=80&auth=c2fcb76c878c3e91adecb043eadcd5ea9fac4554bc92b581b575356fd05fa31d&width=710",
-   "points": [],
+   "points": [
+    "Criminosos usam dados reais de passageiros da Gol para aplicar burlas no WhatsApp.",
+    "As vítimas são induzidas a pagar falsas taxas de embarque num site fraudulento.",
+    "A Gol confirmou um acesso não autorizado aos seus ambientes digitais.",
+    "Foram expostos dados como nomes, CPFs, telefones e localizadores de voo."
+   ],
    "title_original": null,
    "category": "Phishing/Fraude",
    "translated": false,
-   "enriched": false,
-   "raw": "Golpistas estão utilizando dados pessoais e informações de reservas de passageiros da Gol para aplicar um golpe de falsa cobrança de taxa de embarque. A abordagem é feita por aplicativos de mensagens, como o WhatsApp, e direciona as vítimas para um site que imita a página oficial da companhia aérea, onde o pagamento é solicitado via Pix. Em comunicado enviado ao TecMundo , a Gol confirmou ter identificado um acesso não autorizado a um de seus ambientes digitais na última quinta-feira (10). As vítimas ouvidas pelo TecMundo foram contactadas pelo WhatsApp . O remetente, que se identifica como um representante da companhia aérea, informa que identificou uma pendência referente a uma taxa de embarque do voo. A mensagem falsa contém informações sobre a próxima viagem do passageiro na Gol. Foto: Igor Almenara/TecMundo/Estadão A mensagem contém informações sobre a viagem e o passageiro, incluindo primeiro nome, trecho, data de embarque e localizador (código alfanumérico que identifica a reserva de passagem aérea) . Logo abaixo, há um link com o domínio falso voegol.site , acompanhado por um identificador idêntico ao localizador. Conforme o print de uma vítima obtido pelo TecMundo , o perfil fraudulento é identificado como uma conta comercial, mas não é verificado pelo WhatsApp. Em comunicado enviado à reportagem, a Gol confirmou que identificou um acesso não autorizado ao ambiente digital da companhia aérea na última quinta-feira (10/12) . “As apurações conduzidas por especialistas independentes indicam que o acesso indevido se restringiu a dados cadastrais e de reserva (nome, CPF, telefone, localizador, data da viagem, origem e destino) de passageiros com bilhetes ativos de voos futuros da Gol”, informou a empresa. Não está claro se o acesso indevido tem relação com a tentati"
+   "enriched": true,
+   "why": "Mostra como os dados vazados são imediatamente rentabilizados por burlões em ataques de engenharia social altamente personalizados.",
+   "todo": "Desconfie de contactos inesperados sobre taxas de viagem e verifique sempre a veracidade dos links e canais oficiais das empresas."
   },
   {
    "id": "75663d6e1e004d5b",
@@ -726,15 +816,21 @@
    "lang": "en",
    "link": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/",
    "published": "2026-12-16T15:00:15+00:00",
-   "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
-   "summary": "Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday. The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating...",
+   "title": "Gigante de cibersegurança japonesa Trend Micro comprometida através de vulnerabilidade no NemesIIS",
+   "summary": "Piratas informáticos exploraram uma vulnerabilidade crítica da Microsoft para roubar palavras-passe e dados pessoais do portal de parceiros da Trend Micro. A falha, conhecida como NemesIIS e registada como CVE-2026-142748, tem motivado uma vaga de ataques desde que a correção foi lançada pela Microsoft no início do mês. O incidente afetou uma das principais empresas globais de cibersegurança.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A Trend Micro foi alvo de uma violação no seu portal de parceiros.",
+    "Os atacantes exploraram a vulnerabilidade crítica NemesIIS (CVE-2026-142748).",
+    "Foram roubadas palavras-passe e informações pessoais.",
+    "A falha tem gerado um aumento de ataques globais após a correção da Microsoft."
+   ],
+   "title_original": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday. The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating..."
+   "translated": true,
+   "enriched": true,
+   "why": "Prova que até as maiores empresas de cibersegurança podem ser vítimas de explorações de vulnerabilidades conhecidas se o ritmo de patch for lento.",
+   "todo": "Aplique rapidamente as correções de segurança disponibilizadas pela Microsoft para mitigar vulnerabilidades em servidores web."
   },
   {
    "id": "d258602b7feeb718",
@@ -743,15 +839,21 @@
    "lang": "en",
    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
    "published": "2026-12-16T15:00:10+00:00",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "title": "O verdadeiro desafio não é o prazo; é conhecer a sua exposição",
+   "summary": "À medida que o catálogo de vulnerabilidades conhecidas e exploradas da CISA aumenta, as equipas de segurança enfrentam forte pressão para avaliar rapidamente a sua verdadeira exposição. Soluções de visibilidade em tempo de execução, inteligência contínua de vulnerabilidades e endurecimento de contentores são essenciais para ajudar as organizações a priorizar a remediação.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O crescimento do catálogo de vulnerabilidades da CISA aumenta a pressão sobre as empresas.",
+    "As equipas precisam de determinar rapidamente a sua exposição real aos riscos.",
+    "A visibilidade em tempo de execução ajuda a priorizar a correção de falhas.",
+    "A inteligência contínua e o endurecimento de sistemas são fundamentais."
+   ],
+   "title_original": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as empresas a focar os recursos limitados nas vulnerabilidades que representam um risco real para os seus sistemas.",
+   "todo": "Adote ferramentas de monitorização contínua para avaliar ativos e priorizar a correção de falhas ativamente exploradas."
   },
   {
    "id": "39af4bfcb87daacb",
@@ -760,15 +862,20 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/",
    "published": "2026-12-16T15:00:00+00:00",
-   "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
-   "summary": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs",
+   "title": "Atacante manipulou Bex Log Redactor para vazar segredos da cloud",
+   "summary": "Uma conta alegadamente comprometida permitiu que um atacante injetasse e imprimisse segredos de uma plataforma de implementação em registos públicos de logs. O incidente expôs credenciais sensíveis que estavam associadas à infraestrutura na cloud. A situação sublinha os perigos associados à segurança de contas privilegiadas e à gestão de logs.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Uma conta comprometida foi usada para manipular a ferramenta Bex Log Redactor.",
+    "Credenciais e segredos de plataformas cloud foram expostos em logs públicos.",
+    "O incidente resultou de uma falha de controlo de acessos ou roubo de credenciais."
+   ],
+   "title_original": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "A likely hijacked account let an attacker print a deployment platform's secrets into public logs"
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra como a exposição acidental de segredos em logs pode comprometer toda a segurança de uma infraestrutura em nuvem.",
+   "todo": "Implemente controlos rigorosos de acesso a contas e configure mecanismos para impedir o registo acidental de dados sensíveis em logs."
   },
   {
    "id": "4372362a1659ce94",
@@ -777,15 +884,21 @@
    "lang": "en",
    "link": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
    "published": "2026-12-16T14:55:15+00:00",
-   "title": "SolarWinds security advisory (AV26-1269)",
-   "summary": "",
+   "title": "Aviso de segurança SolarWinds (AV26-1269)",
+   "summary": "A SolarWinds emitiu um alerta de segurança relativo a uma vulnerabilidade de divulgação de informações que afeta o produto SolarWinds Observability nas versões iguais ou anteriores a 5.3.0. A falha, catalogada como CVE-2026-127241, afeta o componente Kubernetes Collector. As autoridades de cibersegurança recomendam aos administradores a consulta dos links indicados e a aplicação das atualizações necessárias.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A SolarWinds reportou uma vulnerabilidade no SolarWinds Observability.",
+    "O problema afeta versões iguais ou anteriores a 5.3.0.",
+    "A falha CVE-2026-127241 atinge o Kubernetes Collector e causa divulgação de dados.",
+    "Recomenda-se a revisão de avisos e a atualização imediata do software."
+   ],
+   "title_original": "SolarWinds security advisory (AV26-1269)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SolarWinds Observability Kubernetes Collector Information Disclosure Vulnerability (CVE-2026-127241) SolarWinds Security Vulnerabilities"
+   "translated": true,
+   "enriched": true,
+   "why": "Protege infraestruturas de monitorização contra fugas de informação que podem ser usadas em ataques mais avançados.",
+   "todo": "Consulte os advisories oficiais da SolarWinds e atualize o SolarWinds Observability para a versão corrigida."
   },
   {
    "id": "7de4a39140f26e27",
@@ -794,15 +907,21 @@
    "lang": "en",
    "link": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
    "published": "2026-12-16T14:54:12+00:00",
-   "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
-   "summary": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks […]",
+   "title": "Atacantes exploram falha de gravidade máxima no SAP NetWeaver para falsificar inícios de sessão de administrador",
+   "summary": "Cibercriminosos estão a explorar uma vulnerabilidade crítica de pontuação máxima (CVSS 10.0) no SAP NetWeaver AS ABAP e ABAP Platform, identificada como CVE-2026-120017. A falha decorre de uma verificação inadequada de assinaturas SAML 2.0, permitindo que atacantes não autenticados falsifiquem acessos e personifiquem utilizadores privilegiados. Embora a SAP tenha lançado a correção no mês anterior, a Onapsis detetou campanhas ativas de exploração no terreno.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Atacantes exploram uma falha de severidade máxima (CVSS 10.0) no SAP NetWeaver.",
+    "A vulnerabilidade CVE-2026-120017 permite falsificar logins SAML e assumir privilégios.",
+    "A SAP corrigiu o problema, mas a exploração ativa começou semanas depois.",
+    "O impacto pode levar ao compromisso total do sistema e redes conectadas."
+   ],
+   "title_original": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks later. Onapsis, a company that specializes in SAP security, saw the first exploitation in the second week of December. “On the November 2026 SAP Patch Day, SAP released SAP Security Note #3849308 , tagged with a CVSS score of 10.0. It patches CVE-2026-120017 , an improper signature verification vulnerability in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform. According to SAP, under certain configurations the system does not sufficiently verify incoming authentication assertions. An unauthenticated attacker can therefore impersonate arbitrary users including privileged accounts.” reads the advisory published by Onapsis. “One month after the patch, the vulnerability is already being targeted. In December 2026, the Onapsis Global Threat Intelligence Network detected exploitation activity against the affected SAML endpoints.” The CVE.org description says the platform doesn’t check incoming authentication assertions well enough under certain configurations. “An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system.” the description states .”This results in a high impact on confidentiality, integrity, and availability of the application."
+   "translated": true,
+   "enriched": true,
+   "why": "Ameaça diretamente sistemas empresariais críticos através do roubo de identidade de administradores.",
+   "todo": "Aplique urgentemente a nota de segurança da SAP correspondente para fechar o ponto de entrada SAML vulnerável."
   },
   {
    "id": "44dc23eea2ba7760",
@@ -828,15 +947,20 @@
    "lang": "en",
    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
    "published": "2026-12-16T14:46:24+00:00",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "title": "A Privacidade é Difícil. O NIST Atualiza o Framework para a Tornar Mais Fácil",
+   "summary": "A adoção acelerada da inteligência artificial trouxe novos riscos de privacidade de dados para os quais muitas organizações continuam despreparadas. Perante este cenário, o NIST atualizou o seu framework de modo a simplificar a gestão destas ameaças e ajudar as empresas a protegerem melhor a informação sensível. O impacto traduz-se numa maior exposição corporativa caso as diretrizes não sejam adotadas atempadamente.",
    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdcc1be18531482a3/64f0a38a3f0a224d5f9e1257/private-1647769_1920.jpg?width=720&quality=80&disable=upscale",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Adoção rápida de inteligência artificial gerou novos riscos de privacidade.",
+    "O NIST atualizou o framework para simplificar a proteção de dados.",
+    "Muitas organizações continuam despreparadas para estes novos desafios."
+   ],
+   "title_original": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a IA cria lacunas de privacidade que exigem orientações atualizadas para evitar fugas de dados.",
+   "todo": "Reveja os processos internos de IA e adote as novas diretrizes do NIST para proteger os dados corporativos."
   },
   {
    "id": "0607bcb7be184356",
@@ -862,15 +986,20 @@
    "lang": "en",
    "link": "https://therecord.media/czech-republic-cyberattack-babis",
    "published": "2026-12-16T14:45:00+00:00",
-   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-   "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+   "title": "PM Checo culpa anos de falhas de segurança por ciberataque ao Ministério da Administração Interna",
+   "summary": "O primeiro-ministro checo, Andrej Babiš, classificou o ciberataque recente ao Ministério da Administração Interna como uma falha sistémica com potencial para causar danos graves. O incidente ocorreu na sequência de anos de vulnerabilidades por resolver na infraestrutura governamental. O impacto afetou diretamente um organismo central do Estado, evidenciando fragilidades críticas na segurança pública.",
    "image": "https://cms.therecord.media/uploads/Andrej_Babis_396a7ed121.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O Ministério da Administração Interna da Chéquia foi alvo de um ciberataque.",
+    "O primeiro-ministro Andrej Babiš apontou falhas sistémicas prolongadas.",
+    "O incidente poderia ter causado danos de grande escala."
+   ],
+   "title_original": "Czech PM blames years of security failures for Interior Ministry cyberattack",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a acumulação de falhas de segurança em infraestruturas estatais pode comprometer serviços públicos críticos.",
+   "todo": "Realize auditorias regulares de infraestruturas e elimine falhas estruturais antes que sejam exploradas."
   },
   {
    "id": "ee4e67672032da90",
@@ -930,15 +1059,20 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
    "published": "2026-12-16T14:33:20+00:00",
-   "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
-   "summary": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More →",
+   "title": "Broadcom expande os TrueSource Data Services com gestão de vulnerabilidades baseada em risco",
+   "summary": "A Broadcom anunciou novas capacidades de segurança contínua para os TrueSource Data Services, focadas na proteção do ecossistema de código aberto. A ferramenta apoia distribuições empresariais de tecnologias como Postgres, MySQL e Redis, contando com suporte técnico especializado. O objetivo é ajudar as equipas de TI a blindarem aplicações críticas construídas sobre componentes abertos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Broadcom atualizou os TrueSource Data Services com foco em segurança contínua.",
+    "A solução protege software open source usado em aplicações empresariais.",
+    "Equipas de TI ganham apoio técnico e melhor gestão de vulnerabilidades."
+   ],
+   "title_original": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda as empresas a mitigar os riscos de segurança inerentes à utilização de componentes de código aberto.",
+   "todo": "Monitore continuamente as dependências de código aberto utilizadas nas aplicações da sua empresa."
   },
   {
    "id": "d0ca3e28965657ef",
@@ -964,15 +1098,20 @@
    "lang": "en",
    "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
    "published": "2026-12-16T14:22:28+00:00",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.",
+   "title": "Vulnerabilidade recentemente corrigida do FortiWeb sob ataque",
+   "summary": "Piratas informáticos estão a explorar ativamente a vulnerabilidade CVE-2026-142383 em sistemas FortiWeb para criar contas de administrador falsas. Através desta falha, os atacantes conseguem roubar chaves TLS e credenciais armazenadas, permitindo-lhes avançar lateralmente na rede. O impacto afeta a integridade dos sistemas afetados e compromete a confidencialidade das credenciais.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-142383 no FortiWeb está a ser explorada.",
+    "Atacantes criam contas de administrador e roubam chaves TLS e credenciais.",
+    "A exploração permite o movimento lateral dentro da rede."
+   ],
+   "title_original": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exploração ativa de falhas em dispositivos de perímetro expõe toda a rede interna a acessos não autorizados.",
+   "todo": "Aplique imediatamente as correções de segurança disponibilizadas pelo fabricante para o FortiWeb."
   },
   {
    "id": "d1ff064f84514f84",
@@ -981,15 +1120,20 @@
    "lang": "en",
    "link": "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
    "published": "2026-12-16T14:14:48+00:00",
-   "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
-   "summary": "An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyon",
+   "title": "Atacantes do Bex abusam de registos do GitHub Actions para roubar segredos na cloud",
+   "summary": "Um atacante comprometeu a conta de um mantenedor do projeto de código aberto Bex e injetou código malicioso em scripts de integração contínua. O intruso utilizou os fluxos do GitHub Actions e registos públicos para exfiltrar credenciais de produção e tokens de infraestrutura na cloud. O impacto incluiu a exposição de segredos críticos de infraestruturas Kubernetes e tokens de acesso.",
    "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4241496-0-27633600-1793156320-Prompt-Injektionen-bei-GitHub-Duo-verbreiten-Schadcode.jpg?quality=50&strip=all",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Conta de mantenedor do projeto Bex foi comprometida no GitHub.",
+    "Atacante inseriu código malicioso em scripts de CI e workflows do GitHub Actions.",
+    "Credenciais de nuvem e segredos de Kubernetes foram exfiltrados por registos públicos."
+   ],
+   "title_original": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly accessible build logs to leak sensitive information. Bex is an open-source, self-hosted deployment platform that describes itself as an AI-native alternative to Render. While the project’s GitHub repository has around 2,000 stars, the credentials exposed in the attack give the incident implications beyond its user base. “On December 15, 2026, malicious commits were pushed directly to the main branch of bex-co/bex ; no package or dependency was involved,” StepSecurity researcher Rohan Prabhu wrote in a blog post , adding that the attack ran in three stages over about two and a half hours. Prabhu warned that some of the bad code introduced during the attack remains on the project’s main branch. Researchers at Socket independently confirmed that an attacker assuming the Bex maintainer’s Git identity had pushed seven commits directly to its main branch that planted credential-stealing hooks in four continuous integration (CI) scripts and built an exfiltration channel to let the stolen data through. Both research firms agreed that the maintainer’s account, which Prabhu identified as belonging to Tian Pan, was likely compromised. “The repository Activity feed records the authenticated account behind each push, which is a stronger signal than a commit’s author and committer fields, since any git client can set those,” Socket researchers explained . Exfiltrating secrets through GitHub Actions logs The attack was carried out in multiple stages. The initial attempt added malicious hooks to "
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a cadeia de fornecimento de código aberto e os workflows de CI/CD podem ser weaponizados para roubar segredos.",
+   "todo": "Proteja contas com autenticação rigorosa e audite regularmente os registos e workflows de integração contínua."
   },
   {
    "id": "4dfec7e8254c227f",
@@ -1032,15 +1176,20 @@
    "lang": "en",
    "link": "https://www.tenable.com/blog/tenable-one-achieves-fedramp-high-in-process-designation-with-final-authorization-expected-in",
    "published": "2026-12-16T14:00:00+00:00",
-   "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-   "summary": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization",
+   "title": "Tenable One alcança designação “In Process” do FedRAMP High, com autorização final prevista para o primeiro semestre de 2027",
+   "summary": "A plataforma Tenable One atingiu o marco de “In Process” para a certificação FedRAMP High, essencial para proteger dados federais altamente sensíveis nos EUA. A falta de visibilidade unificada e a fragmentação de ferramentas de segurança dificultam a atuação das agências perante superfícies de ataque alargadas. Esta evolução aproxima a plataforma de uma adoção oficial em ambientes governamentais rigorosos.",
    "image": "https://www.tenable.com/sites/default/files/images/articles/Tenable%20One%20achieves%20FedRAMP%20High%20%E2%80%9CIn%20Process%E2%80%9D%20designation%2C%20with%20final%20authorization%20expected%20in%202027%E2%80%99s%20first%20half.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Tenable One atingiu o estatuto “In Process” para FedRAMP High.",
+    "A autorização final é esperada no primeiro semestre de 2027.",
+    "Organizações enfrentam superfícies de ataque fragmentadas que exigem plataformas unificadas."
+   ],
+   "title_original": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization, and our public sector team can help you map next steps. If you run cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5). Federal agencies expect their security teams to detect more security issues, fix them faster, and demonstrate that progress to oversight bodies. However, doing so is increasingly difficult as agency attack surfaces expand across cloud workloads, on-prem infrastructure, and operational technology (OT) systems. Today, agencies’ visibility into their environments is often fragmented across disconnected, siloed security tools, many of which store their data in cloud services that lack the FedRAMP authorization levels that agencies require. To close those gaps, agencies should adopt a unified exposure management platform that gives them a unified view of all of their assets and their security flaws, and helps them quickly prioritize and take remediation action. That’s why I’m pleased to share that the Tenable One Exposure Management Platform is officially “In Process” for FedRAMP High authorization. Reaching this milestone brings us a major step closer to giving federal agencies the option of using our platform t"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque valida a conformidade de segurança de soluções em nuvem para ambientes altamente regulados.",
+   "todo": "Adote plataformas centralizadas de gestão de exposição para unificar a visibilidade de ativos e vulnerabilidades."
   },
   {
    "id": "a3e0bbdd0ad48e91",
@@ -1049,15 +1198,20 @@
    "lang": "en",
    "link": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
    "published": "2026-12-16T14:00:00+00:00",
-   "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
-   "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.",
+   "title": "Resumo do LABScon26 | Modelos Cybermaxxing: Porque mostrar capacidades ofensivas ensina a defender na era da IA",
+   "summary": "Numa apresentação no LABScon 26, especialistas da Dreadnode discutiram o impacto real da inteligência artificial nas ameaças defensivas, focando-se em modelos de pesos abertos. Utilizando ferramentas como DeepSeek e Kimi em redes simuladas, demonstraram como atacantes autónomos exploram vulnerabilidades reais. O estudo gerou dados valiosos de treino para equipas de defesa simularem cenários de intrusão.",
    "image": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/bltb1ff10d879df1453/6b2199e7f489131d739731c0/martin_lc26_ftr.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Apresentação no LABScon 26 abordou o uso de modelos de IA por atacantes.",
+    "Investigadores simularam ataques automatizados em redes Windows com modelos abertos.",
+    "O projeto DreadGOAD foi criado para gerar dados de treino para equipas de defesa."
+   ],
+   "title_original": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models. A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done. Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side. Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise. The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform. This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights at"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda os defensores a compreenderem como os atacantes utilizam modelos de IA económicos para automatizar intrusões.",
+   "todo": "Integre simulações de ataques baseadas em IA nos testes de segurança defensiva da sua organização."
   },
   {
    "id": "926f5fd338399bba",
@@ -1066,15 +1220,20 @@
    "lang": "en",
    "link": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
    "published": "2026-12-16T14:00:00+00:00",
-   "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
-   "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and e",
+   "title": "Testar sistemas de IA a partir da msfconsole: Metasploit encontra-se com o garak da NVIDIA",
+   "summary": "O Metasploit integrou um novo plugin que se liga ao garak, permitindo aos profissionais de testes de intrusão avaliar serviços de IA diretamente a partir da consola. Esta integração junta mais de 190 testes de segurança — como jailbreaks, injeção de prompts e fuga de dados — ao ecossistema de testes tradicional. O impacto permite avaliar infraestruturas e modelos de IA na mesma operação e centralizar os resultados.",
    "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt3cc8c945f314ec1f/68b9a045a7d14357b3ba893b/blog-hero-texture-lines.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Metasploit adicionou integração com o scanner de vulnerabilidades de LLM garak da NVIDIA.",
+    "Permite executar mais de 190 testes diretamente a partir da consola de comandos.",
+    "Combina testes de infraestrutura e de modelos de IA numa única ferramenta."
+   ],
+   "title_original": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit. What Metasploit brings to NVIDIA garak It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole. It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it. It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque facilita a identificação de falhas de segurança em aplicações e serviços baseados em inteligência artificial.",
+   "todo": "Teste regularmente os serviços de IA integrados na sua organização contra vulnerabilidades como injeção de prompts e fugas de dados."
   },
   {
    "id": "b57441e6eff49468",
@@ -1083,15 +1242,20 @@
    "lang": "en",
    "link": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
    "published": "2026-12-16T14:00:00+00:00",
-   "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-   "summary": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization",
+   "title": "Tenable One atinge o estatuto “In Process” do FedRAMP High, com autorização final esperada no primeiro semestre de 2027",
+   "summary": "O caminho da Tenable One rumo à certificação FedRAMP High atingiu o marco de “In Process”, reforçando a confiança na aprovação até meados de 2027. O padrão FedRAMP High é exigido para proteger dados federais confidenciais contra superfícies de ataque em expansão. A adoção de plataformas unificadas de gestão de exposição ajuda a colmatar lacunas geradas por ferramentas de segurança isoladas.",
    "image": "https://www.tenable.com/sites/default/files/images/articles/Tenable%20One%20achieves%20FedRAMP%20High%20%E2%80%9CIn%20Process%E2%80%9D%20designation%2C%20with%20final%20authorization%20expected%20in%202027%E2%80%99s%20first%20half.png",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Tenable One avança para a fase “In Process” do FedRAMP High.",
+    "A certificação aplica-se a serviços em nuvem com dados federais altamente sensíveis.",
+    "Plataformas unificadas ajudam a colmatar falhas de visibilidade em ambientes complexos."
+   ],
+   "title_original": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly. Key takeaways Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027. FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data. You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization, and our public sector team can help you map next steps. If you run cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5). Federal agencies expect their security teams to detect more security issues, fix them faster, and demonstrate that progress to oversight bodies. However, doing so is increasingly difficult as agency attack surfaces expand across cloud workloads, on-prem infrastructure, and operational technology (OT) systems. Today, agencies’ visibility into their environments is often fragmented across disconnected, siloed security tools, many of which store their data in cloud services that lack the FedRAMP authorization levels that agencies require. To close those gaps, agencies should adopt a unified exposure management platform that gives them a unified view of all of their assets and their security flaws, and helps them quickly prioritize and take remediation action. That’s why I’m pleased to share that the Tenable One Exposure Management Platform is officially “In Process” for FedRAMP High authorization. Reaching this milestone brings us a major step closer to giving federal agencies the option of using our platform t"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque destaca a necessidade de conformidade rigorosa e visibilidade centralizada na proteção de ambientes cloud.",
+   "todo": "Implemente ferramentas de gestão de exposição para centralizar a monitorização de ativos na cloud e infraestruturas locais."
   },
   {
    "id": "317c4a888e5933d4",
@@ -1301,15 +1465,20 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
    "published": "2026-12-16T12:54:08+00:00",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+   "title": "Contas do GitHub de dois engenheiros da Redis alvo de sequestro num ataque focado em chave de assinatura de pacotes Linux",
+   "summary": "Um atacante utilizou as contas de GitHub de dois engenheiros da Redis para injetar workflows maliciosos em nove repositórios da empresa. Dois destes fluxos acederam a componentes do sistema de compilação responsáveis pela chave de assinatura de pacotes Linux. Embora não haja confirmação de roubo de segredos ou de afetação de versões oficiais, o incidente colocou em risco a integridade do software.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Contas do GitHub de dois engenheiros da Redis foram comprometidas.",
+    "Atacantes injetaram workflows maliciosos em vários repositórios de código.",
+    "O ataque visou partes críticas associadas à assinatura de pacotes de software."
+   ],
+   "title_original": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra os riscos críticos de comprometimento de contas em plataformas de desenvolvimento de software de código aberto.",
+   "todo": "Reforce a segurança das contas de programadores com autenticação multifator rigorosa e controlo estrito de acessos aos repositórios."
   },
   {
    "id": "7b8657bdf7b204a5",
@@ -1513,15 +1682,20 @@
    "lang": "en",
    "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
    "published": "2026-12-16T12:00:00+00:00",
-   "title": "Supporting the UK through the migration to post-quantum cryptography",
-   "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+   "title": "Apoio ao Reino Unido na transição para a criptografia pós-quântica",
+   "summary": "O Centro NCSC britânico detalhou estratégias para ajudar as organizações locais a concentrarem esforços na transição para a criptografia pós-quântica (PQC). Esta migração preventiva visa proteger sistemas contra futuras ameaças informáticas associadas ao desenvolvimento de computadores quânticos. O impacto foca-se na salvaguarda a longo prazo da confidencialidade de dados críticos do Estado e da economia.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "O NCSC apoia organizações britânicas na migração para criptografia pós-quântica.",
+    "O objetivo é preparar infraestruturas contra futuras ameaças quânticas.",
+    "A iniciativa foca-se na renovação de estratégias de segurança a longo prazo."
+   ],
+   "title_original": "Supporting the UK through the migration to post-quantum cryptography",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "How the NCSC will help organisations renew focus on PQC migration."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a computação quântica futura poderá quebrar os algoritmos de encriptação atuais, exigindo preparação antecipada.",
+   "todo": "Inventarie os ativos criptográficos da sua organização e planeie a transição para padrões resistentes a ameaças quânticas."
   },
   {
    "id": "9e1d96fb13ee9f4b",
@@ -3137,15 +3311,20 @@
    "lang": "en",
    "link": "https://risky.biz/risky-bulletin-eu-and-uk-issue-fresh-cyber-sanctions/",
    "published": "2026-12-16T05:27:24+00:00",
-   "title": "Risky Bulletin: EU and UK issue fresh cyber sanctions",
-   "summary": "The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16 , a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked \" a target in Britain's energy sector \" in June. Officials said the attack was carried out by the same unit that attacked power plants in Poland at the end of last year.",
+   "title": "Boletim de Riscos: União Europeia e Reino Unido emitem novas sanções cibernéticas",
+   "summary": "A União Europeia e o Reino Unido impuseram sanções coordenadas contra operadores maliciosos iranianos e russos na sequência de ciberataques graves ocorridos este ano. Entre os alvos britânicos esteve o FSB Center 16, associado a operações contra o setor energético britânico e centrais elétricas na Polónia. O impacto consiste em penalizações diplomáticas e económicas contra unidades estatais responsáveis por sabotagem digital.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "UE e Reino Unido aplicaram sanções a hackers russos e iranianos.",
+    "O FSB Center 16 russo foi penalizado por ataques a infraestruturas energéticas.",
+    "As ações visam responsabilizar unidades estatais por ciberataques graves."
+   ],
+   "title_original": "Risky Bulletin: EU and UK issue fresh cyber sanctions",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16 , a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked \" a target in Britain's energy sector \" in June. Officials said the attack was carried out by the same unit that attacked power plants in Poland at the end of last year."
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia a resposta internacional e diplomática face a campanhas de ciberespionagem e sabotagem patrocinadas por Estados.",
+   "todo": "Reforce a monitorização de segurança em infraestruturas críticas e serviços essenciais contra ataques patrocinados por Estados."
   },
   {
    "id": "29d193d752607034",
@@ -15326,15 +15505,21 @@
    "lang": "en",
    "link": "https://risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/",
    "published": "2026-12-14T00:24:39+00:00",
-   "title": "Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack",
-   "summary": "Dutch ISP Vodafone Ziggo has replaced more than 11,000 modems this summer after a mysterious cyberattack bricked their firmware. The incident took place in late August and impacted the company's business customers, such as schools, municipalities, and private companies. The outage lasted for almost a week until all devices were replaced.",
+   "title": "ISP holandês substitui 11.000 modems após ataque informático",
+   "summary": "O fornecedor de serviços de internet Vodafone Ziggo substituiu mais de 11.000 modems durante o verão, na sequência de um ciberataque misterioso que inutilizou o firmware dos equipamentos. O incidente ocorreu no final de agosto e afetou clientes empresariais, incluindo escolas, municípios e empresas privadas. A falha de funcionamento prolongou-se por quase uma semana até que todos os dispositivos fossem totalmente substituídos.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "A operadora Vodafone Ziggo substituiu mais de 11.000 modems.",
+    "Um ciberataque misterioso danificou o firmware dos equipamentos em finais de agosto.",
+    "A falha afetou clientes empresariais como escolas, municípios e empresas privadas.",
+    "A interrupção dos serviços durou quase uma semana até à substituição total."
+   ],
+   "title_original": "Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "Dutch ISP Vodafone Ziggo has replaced more than 11,000 modems this summer after a mysterious cyberattack bricked their firmware. The incident took place in late August and impacted the company's business customers, such as schools, municipalities, and private companies. The outage lasted for almost a week until all devices were replaced."
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como um ataque direcionado a infraestruturas de rede pode paralisar serviços essenciais de organizações durante dias.",
+   "todo": "Garanta planos de continuidade de negócio e mantenha contactos de emergência atualizados com os fornecedores de serviços de comunicações."
   },
   {
    "id": "36e86be73d881163",
@@ -20055,119 +20240,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "bf987dd99c3cf810",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/ibm-aws-team-quantum-risk-prep-agentic-ai/877081/",
-   "published": "2026-12-11T16:00:00+00:00",
-   "title": "IBM e AWS unem-se para oferecer preparação contra riscos quânticos e apoio de IA agêntica",
-   "summary": "A IBM e a AWS juntaram forças através do IBM AWS Transformation Group para criar equipas especializadas. Esta parceria destina-se a ajudar na implementação de inteligência artificial e na identificação de vulnerabilidades relacionadas com a era pós-quântica. A iniciativa surge no seguimento de várias ofertas orientadas para a transformação digital por parte de fornecedores do setor.",
-   "image": null,
-   "points": [
-    "A IBM e a AWS criaram o grupo de transformação conjunto.",
-    "O objetivo inclui ajudar na implementação de soluções de inteligência artificial.",
-    "A equipa foca-se também em detetar vulnerabilidades de segurança pós-quânticas."
-   ],
-   "title_original": "IBM, AWS team up to offer quantum risk prep, agentic AI support",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que as empresas se preparem antecipadamente para os futuros desafios da computação quântica e adotem IA com apoio especializado.",
-   "todo": "Avalie os riscos futuros associados à computação quântica na sua organização e explore parcerias tecnológicas para integrar ferramentas de IA com segurança."
-  },
-  {
-   "id": "b08a84cecee24bdb",
-   "source": "Diário de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXBDZDBuWlZYcEFkbWJ6aDY1MzRnZlNLX0xqQTI1RE1tZ3FkX3lIUEtHTFo0b05ZRl9TdlZ5RW1Td3hTNTM1QXRKM2VuMVpiYlZ3aGgyNGpjV043bEZTaHRzNlZXWmVaMHFMWmtnbllSTVBidktYNWViSTgyem9NTUptUFBHQjZ2V0ZQbEZqQ1VmNGtvZmctTE9GejZIWHJ6THZ4QmJMbWU4aVVqcTZYVlRkcGNxaTJiM2NEVTk0VGlyTHltR1d1Wg?oc=5",
-   "published": "2026-12-11T15:59:30+00:00",
-   "title": "Líderes mundiais, estrelas de Hollywood e membros da realeza entre as personalidades com dados expostos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0138dd903cead70e",
-   "source": "Plataforma Media",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2FYMDFndXNlWFJBaGs2Z2x3dTVKeHRwcjh5cXFLS0Z5aEkzX2duM3UtdmgyelVhSkVhZzlHYWZ6elYxVHhqS3VZT2xfbE1Iam1qNENnVTg2SmN1OTRhcWxnV2NxSjEzWHJuWmtMdEJjeXZ1b2hiNlduNk1ydnA1c0pUOC04Qm83TFZDdDZLbXk0WUl4czlBNjlmQVkyVnhIdzgzeVA5SC03TVhqc0E?oc=5",
-   "published": "2026-12-11T15:58:14+00:00",
-   "title": "Ex-Portugal PM António Costa among international leaders victims of data leak",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "00d242ec0f5f859e",
-   "source": "Revista Apólice",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXBHcWNhbXlMbXFpR0RlckozdmhYNFdPVmhnSkQwcldRRzU3N3NJRTFqMnN2Z0liYTlBSm1ZVDNJaWtkcHBsVG9NSTVSZGpDZVZ3cnI4RU0zaHZYTWFjTndnWFNUSlo1TUkwUl9QVDhRS0NLeWU5cW1QSW82QWQ1ZDVlNmxjT2o3Z2JBVGpZSm93NDVuV1VfVHp3OUU1LUdWSDhIOFRwZklfSmRL?oc=5",
-   "published": "2026-12-11T15:52:04+00:00",
-   "title": "Seguro de riscos cibernéticos exige olhar além do limite de cobertura",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "db475f851375142c",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-   "published": "2026-12-11T15:48:14+00:00",
-   "title": "A invasão de dados do FBI por ShinyHunters afetou mais de 100.000 pessoas, revela congressista",
-   "summary": "O grupo cibercriminoso ShinyHunters realizou um ataque informático em setembro contra o portal de recrutamento do FBI, comprometendo os dados de pelo menos 100.000 indivíduos. A violação expôs registos de pessoal de agentes da autoridade atuais e antigos, bem como processos de investigação de segurança de juízes e funcionários da Casa Branca. Esta falha de segurança foi tornada pública através de uma carta enviada por um congressista, que alertou para os graves danos causados à segurança nacional e ao interesse de potenciais adversários estrangeiros.",
-   "image": "https://image.theregister.com/?imageId=5316165&width=800",
-   "points": [
-    "O grupo ShinyHunters invadiu o portal de recrutamento do FBI (FBIJobs.gov) em setembro.",
-    "Mais de 100.000 pessoas foram afetadas, incluindo agentes, juízes e funcionários.",
-    "Foram roubados ficheiros de investigação de segurança e registos de pessoal.",
-    "O ataque visou expor vulnerabilidades e servir como ação de relações públicas do grupo."
-   ],
-   "title_original": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a exposição de dados sensíveis de funcionários federais e juízes compromete gravemente a segurança nacional e expõe indivíduos a potenciais coações.",
-   "todo": "As organizações devem reforçar a segurança e a monitorização dos portais públicos de recrutamento e dos sistemas de gestão de recursos humanos."
-  },
-  {
-   "id": "f9ba42b80e80e521",
-   "source": "RTP",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3d1NW56X1p2MFlHTEVhdWtpZUgyVU5CUHVLb083UzYxNXo1c0VEM3BlR1hmdHBHeWZocGhvT2hjdERZbUx0TVdlZnR5eFVxeEdIM0g3OWxnMG1PVThNWENsbmFfSFdoOWV6YmZRd3BpZGNFd0VmZlo1eXQzT3Z2ZE1GUkR0aG1oOGJhakNaY0Rrc2dzZF9XUkJiMmxuVnNLNnlhejFFLWE4R3V3N29vUm5MSGtzdUp4dHlfSzNWVQ?oc=5",
-   "published": "2026-12-11T15:48:05+00:00",
-   "title": "15h Ciberataque afeta Jogos Santa Casa mas apostas estão seguras",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

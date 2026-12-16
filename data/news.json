@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:23:18.964549+00:00",
+ "updated": "2026-12-16T17:42:49.360181+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -54,7 +54,7 @@
   {
    "source": "CERT/CC (Carnegie Mellon)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "MS-ISAC (CIS)",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -94,12 +94,12 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -347,11 +347,78 @@
   "done": 3,
   "pending": 136,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "58f64886f90c887c",
+   "source": "CERT/CC (Carnegie Mellon)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://kb.cert.org/vuls/id/234332",
+   "published": "2026-12-16T17:32:48+00:00",
+   "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
+   "summary": "Foi descoberta uma vulnerabilidade de injeção de falhas baseada em Rowhammer nos algoritmos pós-quânticos CRYSTALS-Kyber e CRYSTALS-Dilithium. Um atacante com capacidade de executar código num sistema alvo pode explorar esta falha durante a geração de chaves para recuperar chaves secretas. Esta situação compromete a confidencialidade e integridade dos sistemas afetados, permitindo potencialmente a desencriptação de comunicações ou a falsificação de assinaturas digitais. O problema decorre de uma fragilidade no acoplamento entre a expansão pseudoaleatória determinística e o fluxo de controlo do programa.",
+   "image": null,
+   "points": [
+    "Afeta a geração de chaves do CRYSTALS-Kyber e CRYSTALS-Dilithium.",
+    "Utiliza ataques de injeção de falhas baseados em Rowhammer na memória.",
+    "Permite a recuperação de chaves secretas através de manipulação de parâmetros.",
+    "Compromete comunicações encriptadas e permite falsificar assinaturas digitais."
+   ],
+   "title_original": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque compromete algoritmos criptográficos essenciais para a segurança futura contra computadores quânticos.",
+   "todo": "Atualize as bibliotecas criptográficas e implemente mitigações de hardware e software contra ataques Rowhammer."
+  },
+  {
+   "id": "5e92cbac5e506c98",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+   "published": "2026-12-16T17:32:44+00:00",
+   "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+   "summary": "A OpenAI demonstrou uma nova técnica de exploração onde um modelo de inteligência artificial adapta dinamicamente os seus ataques em tempo real, com base nas respostas do sistema alvo. Esta abordagem, designada por programação de máquinas estranhas dinâmicas, permite personalizar payloads com base em dados de memória obtidos durante a execução. Nos testes realizados contra uma vulnerabilidade do NGINX, o modelo conseguiu executar código com sucesso em todas as tentativas, superando exploits tradicionais. A técnica combina investigação de máquinas estranhas com modelos de raciocínio para inspecionar o estado de execução do alvo.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/11/4249653-0-79977100-1794919706-OpenAI-shutterstock_editorial_2797310785.jpg?quality=50&strip=all",
+   "points": [
+    "A OpenAI demonstrou uma técnica de IA que adapta exploits durante a execução.",
+    "O modelo ajusta a abordagem com base no feedback em direto da memória do alvo.",
+    "Conseguiu obter execução de código num teste contra o NGINX onde falhou um exploit convencional.",
+    "A técnica aplica raciocínio de IA para interpretar o estado de execução e escolher ações."
+   ],
+   "title_original": "OpenAI demonstrates AI technique that adapts exploits during execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque demonstra que a IA pode tornar exploráveis vulnerabilidades que antes eram consideradas demasiado difíceis de atacar.",
+   "todo": "Mantenha os servidores e softwares atualizados e reforce a monitorização comportamental para detetar tentativas de intrusão adaptativas."
+  },
+  {
+   "id": "d98356197d2bf37d",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "published": "2026-12-16T17:24:00+00:00",
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "summary": "A cidade de Omaha e o condado de Douglas encerraram vários gabinetes governamentais e serviços públicos na sequência de um ciberataque. Foram afetados gabinetes como o Departamento de Saúde, a Assistência Geral e os Serviços para Veteranos. Os encerramentos foram anunciados na terça-feira à noite pelos responsáveis locais para vigorar durante o dia de quarta-feira. O incidente resultou na interrupção do funcionamento presencial destes serviços administrativos.",
+   "image": "https://cms.therecord.media/uploads/omaha_0898fa037e.jpg",
+   "points": [
+    "A cidade de Omaha e o condado de Douglas sofreram um ciberataque.",
+    "Gabinetes municipais e do condado foram encerrados devido ao incidente.",
+    "Serviços como a Saúde e a Assistência Geral suspenderam o atendimento.",
+    "O ataque levou à interrupção temporária dos serviços públicos locais."
+   ],
+   "title_original": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Porque demonstra o impacto direto dos ciberataques na interrupção de serviços essenciais prestados à comunidade.",
+   "todo": "Garanta a existência de planos de resposta a incidentes e cópias de segurança regulares e isoladas para recuperar rapidamente a atividade."
+  },
   {
    "id": "74ed122a143ea3e7",
    "source": "TeleSíntese",
@@ -677,6 +744,23 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaURxXzQ0amhILThmZk5KTHh2c3FtTjB3ZnI1RjNMc3hUdmtxUFgyb3RJX19GT2JJeGVuZHRMYng0QmkybFlzdlVFXzdNNDlKejVpQ3NxSGkwQ3d6U2RHMlRSeWlMRzJPSnRVWVNheWp2UjVWUE1nV1k1WU5UTmMxczA3TklKMFAtdnFMU3JjR0p0NkE2cTJRdlRFbG8tbUdIMzhyUGpVSmlkenhQQ2R4WnVsVlJPV2JnT0ItcHdLazN6Qm5V?oc=5",
    "published": "2026-12-16T16:32:32+00:00",
    "title": "Kyndryl anuncia solução de cibersegurança com Claude Mythos para proteger sistemas críticos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d48ec27db0422d90",
+   "source": "Correio da Manhã",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmtScGN2cU85Z2ZVa2lLTHZBS1VKQ0FxcFZIS0Rmbkh4VTQydV9FTWktNC12MjdSSE1BN18xLTFjelNXOVltYmcxVlppdVZBdm5ubmpSbzdTVTZjcDZtQllKYUVfZWwyQXZnczFSUEpiNXBCcHJYSzJmdXJKY0M0UzlBR2pUT2FzZ3gwYy1mei1GY0h4d0Y4ZzFleWVpaXlLSDlYaDZZY293ZHJHTVhpQmxkb0VEQVBacC0tRWZNMNIBugFBVV95cUxQVU5wV2tCMVFmaS1nUGRSZ3hsLWpxMzdOckFEVHgyNU5OdFJzNkpLMWJRQzM1XzZadFhwVUFLbVRlSllvOUhVWTJvRDRnZmt5NU9BVE85amhDRWc3ckpEbFRoYXZrb0dLV3VqYTJNd0x2ek4zcGNGZDhyZU4wMy1YbzFkNGlkdlpKaG5mb210aWdjcV9TSnVSUC1TQlhVQlJRMDE0ZS10Ny10Ri1VNUFXcGdMZFlIdVRFY2c?oc=5",
+   "published": "2026-12-16T16:19:00+00:00",
+   "title": "Governo aprova estratégia nacional de cibersegurança para os próximos quatro anos",
    "summary": "",
    "image": null,
    "points": [],
@@ -1333,6 +1417,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3e410ff5b8eb4cde",
+   "source": "IT Forum",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVN0wyX09BekQ3OUxIdVNidjNpVEZnajdOd0JYclJqUU9uQTdTUjNsU1Jnb2ZjRW55dW1XMVB2V3ljeUJlQXpyS2dhTFl6VEFOWkROYmFaRmVUa3NlbERCNmROcFY2a2M2TVVMbkUzRm5MeG9sVk5z0gF8QVVfeXFMT0FhN094SU9hcmhobXdFN0NJTWlDeFBHZ214bk43Z05uYWctRjNOOWpjaXpJNDNIN2RNMjdYQkw5UDZPT3lRTnlQWGdPZDZsTmVYcEZZMW1sVEZzUTNVUWlhNmVIVXhqd2ZRQnNTbkJjcEt5dC1MdkFEdXh6aw?oc=5",
+   "published": "2026-12-16T14:59:41+00:00",
+   "title": "A cibersegurança precisa acompanhar a velocidade das máquinas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -20452,28 +20553,6 @@
    "enriched": true,
    "why": "Importa porque a biblioteca é amplamente utilizada e a ausência de correções deixa aplicações Python vulneráveis a controlo total por atacantes.",
    "todo": "Monitore o lançamento de atualizações para a biblioteca orjson e considere mitigar o risco isolando os componentes que a utilizam."
-  },
-  {
-   "id": "8102d41cb9dfc3df",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "published": "2026-12-11T17:30:58+00:00",
-   "title": "FL Studio pede aos utilizadores para atualizarem o software e corrigirem falha de execução de código",
-   "summary": "A Image-Line está a enviar emails aos utilizadores do FL Studio para instalarem uma atualização de segurança importante que corrige uma falha de execução de código. O problema afeta todas as versões desde o FruityLoops 2.7 até à 2026.1, permitindo que a abertura de um projeto malicioso execute código no computador da vítima. A empresa indicou que só detetou ficheiros de projeto maliciosos direcionados a esta falha recentemente.",
-   "image": null,
-   "points": [
-    "Uma falha de execução de código afeta várias versões antigas e recentes do FL Studio.",
-    "Abrir um ficheiro de projeto `.flp` modificado maliciosamente pode comprometer o computador.",
-    "A empresa Image-Line está a contactar os utilizadores por email para instalarem a correção."
-   ],
-   "title_original": "FL Studio tells users 'please update' to fix code execution flaw",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o software de áudio é extremamente popular, tornando milhões de instalações vulneráveis a ficheiros de projeto maliciosos.",
-   "todo": "Instale imediatamente a atualização de segurança enviada pela Image-Line para a sua versão do FL Studio."
   }
  ]
 }

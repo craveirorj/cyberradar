@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T23:02:59.962445+00:00",
+ "updated": "2026-12-16T23:22:38.630406+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Threat Intelligence",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,12 +344,81 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 3,
   "pending": 132,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "3ac01d71b079942d",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+   "published": "2026-12-16T23:00:45+00:00",
+   "title": "O Futuro das Ameaças OAuth",
+   "summary": "Os tokens OAuth estáticos deixam os agentes de inteligência artificial expostos a sequestros por injeção de comandos. A análise da Unit 42 detalha como proteger estes fluxos de trabalho através da validação da intenção de execução. Esta vulnerabilidade pode comprometer a segurança operacional das empresas que utilizam automação com IA. O impacto foca-se na necessidade urgente de reforçar a verificação de acessos para evitar intrusões.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/08_Opinion_Category_1505x922.jpg",
+   "points": [
+    "Tokens OAuth estáticos criam vulnerabilidades em agentes de IA.",
+    "Injeção de prompts permite o sequestro de fluxos de trabalho.",
+    "A Unit 42 analisou métodos para verificar a intenção de execução.",
+    "A medida protege sistemas automatizados contra acessos indevidos."
+   ],
+   "title_original": "The Future of OAuth Threats",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque protege os sistemas de IA empresariais contra roubos de sessão e acessos não autorizados.",
+   "todo": "Implemente a verificação rigorosa da intenção de execução e evite depender exclusivamente de tokens OAuth estáticos."
+  },
+  {
+   "id": "50efdcda1d9129ff",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/jogos-retro-podem-distrair-agentes-de-ia-envolvidos-em-ataques-ciberneticos/",
+   "published": "2026-12-16T23:00:00+00:00",
+   "title": "Jogos retrô podem distrair agentes de IA envolvidos em ataques cibernéticos",
+   "summary": "A startup Tracebit descobriu que adicionar jogos clássicos a ambientes em nuvem vulneráveis pode atrasar agentes de IA maliciosos. No experimento, os jogos funcionaram como armadilhas ao oferecer falsas recompensas e envolver os bots em desafios insolúveis. Como resultado, as campanhas de ataque tornaram-se mais lentas e dispendiosas para os invasores. O impacto demonstra que aproveitar a tendência das IAs para insistir na resolução de problemas pode servir como medida defensiva.",
+   "image": "https://www.estadao.com.br/resizer/v2/NVBM22HSQJC4ZLRDGFLW7YVXIY.jpg?quality=80&auth=014e08e885432fc3adbff24be821fdf23eead529312c1086b0bdb88656b3062d&width=710",
+   "points": [
+    "A Tracebit testou jogos retrô como armadilhas para bots de IA.",
+    "Jogos como o NetHack retiveram agentes maliciosos durante quase uma hora.",
+    "A estratégia baseia-se na tendência da IA de insistir em resolver problemas.",
+    "A abordagem torna os ataques cibernéticos mais lentos e caros."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque revela uma nova forma criativa de mitigar ataques automatizados gerados por inteligência artificial.",
+   "todo": "Considere adotar mecanismos de defesa inovadores e armadilhas virtuais para retardar potenciais intrusões automatizadas."
+  },
+  {
+   "id": "47bd769b299557ba",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+   "published": "2026-12-16T22:54:34+00:00",
+   "title": "Exclusivo: Dois pequenos distritos escolares hackeados e dados divulgados; acesso alegadamente ligado a credenciais encontradas em registos de infostealers",
+   "summary": "Um utilizador num fórum de pirataria informático divulgou dados alegadamente roubados de distritos escolares, incluindo o Wellsville USD 289. A violação ocorreu no início de dezembro e expôs bases de dados completas com informação pessoal de alunos, como nomes e moradas. O acesso inicial aos sistemas terá estado associado a credenciais obtidas através de registos de infostealers. O impacto traduz-se na exposição massiva de dados sensíveis de menores e instituições.",
+   "image": null,
+   "points": [
+    "Dados de distritos escolares foram vazados num fórum de hackers.",
+    "A fuga incluiu bases de dados com informações pessoais de estudantes.",
+    "O acesso resultou alegadamente de credenciais encontradas em registos de infostealers.",
+    "A brecha comprometeu a privacidade de alunos de vários níveis de ensino."
+   ],
+   "title_original": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como o roubo de credenciais por infostealers pode originar fugas de dados graves em instituições.",
+   "todo": "Utilize autenticação multifator robusta e monitorize ativamente os dispositivos para detetar infeções por malware do tipo infostealer."
+  },
   {
    "id": "fe64bcefc279755e",
    "source": "BleepingComputer",
@@ -20729,29 +20798,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "8397e87ec25383b9",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
-   "published": "2026-12-11T23:08:44+00:00",
-   "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
-   "summary": "Uma falha de segurança na plataforma de pagamentos Apexx expôs dados pessoais de cerca de 500.000 passageiros da Ryanair. O incidente, ocorrido nos sistemas da Apexx e não da companhia aérea, revelou nomes, contactos e números de referência de reservas, embora os dados bancários tenham ficado a salvo. A Ryanair começou a alertar os clientes afetados e bloqueou temporariamente as alterações online nas reservas para evitar adulterações. Esta exposição de dados abre portas a possíveis campanhas de phishing direcionadas contra os passageiros.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-19.png?resize=592%2C506&#038;ssl=1",
-   "points": [
-    "Cerca de 500.000 passageiros da Ryanair afetados por incidente na Apexx.",
-    "Dados expostos incluem nomes, contactos e referências de reserva.",
-    "Informações de pagamento e sistemas internos da Ryanair não foram comprometidos.",
-    "Alterações online nas reservas foram bloqueadas para proteger os clientes."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a exposição de dados de contacto e de reservas expõe meio milhão de passageiros a tentativas de phishing altamente convincentes.",
-   "todo": "Os passageiros afetados devem desconfiar de quaisquer contactos recebidos sobre os seus voos e evitar clicar em links suspeitos."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:04:27.820152+00:00",
+ "updated": "2026-12-17T15:23:45.023472+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -79,17 +79,17 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -184,7 +184,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Check Point Research",
@@ -279,12 +279,12 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CISO Advisor",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,14 +344,106 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
-  "pending": 152,
+  "done": 9,
+  "pending": 151,
   "unenriched": 0,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "1a05b26e49d4a676",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+   "published": "2026-12-17T15:15:38+00:00",
+   "title": "Aviso de segurança da Barracuda (AV26-1275)",
+   "summary": "A Barracuda identificou uma vulnerabilidade crítica no seu produto Email Security Gateway (ESG) em versões anteriores à 9.4.0.033. A falha, catalogada como CVE-2026-151754, permite a injeção de comandos sem necessidade de autenticação. O problema já está a ser explorado ativamente por atacantes. Recomenda-se a atualização imediata dos sistemas afetados.",
+   "image": null,
+   "points": [
+    "Falha de injeção de comandos no Barracuda ESG.",
+    "Vulnerabilidade CVE-2026-151754 já sob exploração ativa.",
+    "Afeta versões anteriores à 9.4.0.033.",
+    "Necessária atualização urgente para mitigar riscos."
+   ],
+   "title_original": "Barracuda security advisory (AV26-1275)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração desta falha permite que atacantes tomem controlo de gateways de e-mail, comprometendo a segurança das comunicações empresariais.",
+   "todo": "Verifique a versão do seu Barracuda ESG e instale a atualização 9.4.0.033 ou superior o mais rapidamente possível."
+  },
+  {
+   "id": "551f0b5fd33cc48e",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "published": "2026-12-17T15:09:11+00:00",
+   "title": "Finlândia alerta para espionagem russa contra utilizadores do Signal",
+   "summary": "Os serviços de inteligência finlandeses alertaram que agentes russos estão a tentar sequestrar contas de utilizadores do Signal. O ataque foca-se em funcionários governamentais, figuras públicas e gestores de empresas de defesa. Através de campanhas de phishing, os atacantes tentam aceder a mensagens e grupos privados. O objetivo é a recolha de informações sensíveis através da usurpação de contas.",
+   "image": null,
+   "points": [
+    "Serviços russos visam contas Signal na Finlândia.",
+    "Alvos incluem governo, indústria de defesa e influenciadores.",
+    "Uso de phishing para sequestro de contas.",
+    "Risco de acesso a mensagens e grupos privados."
+   ],
+   "title_original": "Finland sounds alarm over Russian spies targeting Signal users",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Este alerta demonstra que aplicações de mensagens encriptadas não estão imunes a ataques direcionados quando o utilizador é alvo de engenharia social.",
+   "todo": "Ative a autenticação de dois fatores (2FA) no Signal e desconfie de mensagens de suporte inesperadas ou pedidos de verificação."
+  },
+  {
+   "id": "f4b5158ae10b7913",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+   "published": "2026-12-17T15:05:00+00:00",
+   "title": "PHP lança correções para nova série de vulnerabilidades críticas",
+   "summary": "A equipa de desenvolvimento do PHP lançou uma atualização de segurança que corrige 15 vulnerabilidades. Entre as falhas resolvidas, cinco foram classificadas como críticas. Estas correções visam proteger a linguagem contra explorações que podem comprometer a integridade dos servidores. É essencial que os administradores de sistemas apliquem estas atualizações rapidamente.",
+   "image": null,
+   "points": [
+    "15 novas vulnerabilidades corrigidas no PHP.",
+    "Cinco falhas classificadas como críticas.",
+    "Atualização necessária para todas as versões suportadas.",
+    "Proteção contra exploração de servidores web."
+   ],
+   "title_original": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "O PHP é a base de grande parte da web; falhas críticas não corrigidas deixam aplicações e sites vulneráveis a ataques graves.",
+   "todo": "Atualize o seu ambiente PHP para a versão mais recente disponível imediatamente."
+  },
+  {
+   "id": "0a2deefea7204723",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "published": "2026-12-17T15:01:11+00:00",
+   "title": "Exploração NemesIIS: Do reconhecimento ao ransomware",
+   "summary": "Os ataques NemesIIS evoluíram de simples reconhecimento para a implementação de ransomware em servidores IIS comprometidos. A ThreatLocker alerta para os perigos de reativar servidores que sofreram intrusões sem a devida remediação. As organizações devem verificar rigorosamente a integridade dos seus sistemas e a aplicação de patches. O foco é limitar o impacto de explorações que podem escalar para sequestro de dados.",
+   "image": null,
+   "points": [
+    "Ataques NemesIIS escalam para ransomware.",
+    "Risco em servidores IIS anteriormente comprometidos.",
+    "Necessidade de verificação de patches e integridade.",
+    "Foco em limitar o impacto da exploração."
+   ],
+   "title_original": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Servidores IIS mal protegidos são pontos de entrada comuns que, se não forem limpos corretamente, permitem ataques de ransomware devastadores.",
+   "todo": "Realize auditorias de segurança em servidores IIS e certifique-se de que todos os patches estão aplicados antes de os colocar em produção."
+  },
   {
    "id": "b37307116bd1e62d",
    "source": "4gnews",
@@ -399,6 +491,52 @@
    "todo": "Implemente autenticação de dois fatores (2FA) em todas as contas de e-mail e desconfie de pedidos de pagamento inesperados, mesmo que pareçam legítimos."
   },
   {
+   "id": "eb8595599a0a3341",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+   "published": "2026-12-17T14:59:00+00:00",
+   "title": "Câmara dos Representantes vota extensão de lei de vigilância, mas enfrenta obstáculos no Senado",
+   "summary": "A Câmara dos Representantes dos EUA aprovou a reautorização por seis meses da Secção 702 da Lei de Vigilância de Inteligência Estrangeira (FISA). A votação, que terminou com 333 votos a favor e 88 contra, marca um passo importante para a continuidade desta lei. Contudo, a medida enfrenta agora desafios significativos no Senado. O futuro da legislação permanece incerto para o próximo ano.",
+   "image": "https://cms.therecord.media/uploads/igor_6m_Fc_QO_Oi5_QY_unsplash_2e5a8de525.jpg",
+   "points": [
+    "Aprovada extensão de seis meses da Secção 702 da FISA.",
+    "Votação na Câmara com 333 votos a favor.",
+    "Medida enfrenta obstáculos no Senado.",
+    "Lei regula atividades de vigilância de inteligência."
+   ],
+   "title_original": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A Secção 702 é uma ferramenta central na inteligência dos EUA, e a sua renovação tem implicações diretas na privacidade e na cibersegurança global.",
+   "todo": ""
+  },
+  {
+   "id": "a82e564db209e945",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "published": "2026-12-17T14:55:00+00:00",
+   "title": "PHP corrige cinco falhas críticas, incluindo bugs de execução de comandos no Apache com décadas",
+   "summary": "O PHP corrigiu 15 falhas de segurança, destacando-se cinco vulnerabilidades críticas. Duas destas falhas, presentes no módulo Apache do PHP desde 2003 e 2005, permitem que atacantes sem conta bloqueiem processos ou executem comandos remotamente. A correção abrange todas as versões suportadas da linguagem. A antiguidade destas falhas sublinha a importância de manter o software atualizado.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg",
+   "points": [
+    "15 falhas corrigidas, 5 críticas.",
+    "Bugs no módulo Apache presentes desde 2003/2005.",
+    "Possibilidade de execução remota de comandos.",
+    "Atualização disponível para todas as versões suportadas."
+   ],
+   "title_original": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A existência de vulnerabilidades críticas durante décadas demonstra o risco de componentes legados em infraestruturas web modernas.",
+   "todo": "Atualize o PHP para a versão mais recente e reavalie a configuração do módulo Apache no seu servidor."
+  },
+  {
    "id": "832e33e1922b47fe",
    "source": "e24.pt",
    "region": "PT",
@@ -414,6 +552,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "d5942b39bff049f3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "published": "2026-12-17T14:49:19+00:00",
+   "title": "Agentes de IA em empresas Fortune 500 descarregam pacotes maliciosos num teste de cadeia de abastecimento",
+   "summary": "Investigadores demonstraram um novo vetor de ataque à cadeia de abastecimento que visa agentes de Inteligência Artificial em grandes empresas. O ataque permite injetar código malicioso sem necessidade de comprometer repositórios ou intervir manualmente. Os agentes de IA, ao utilizarem as suas competências, descarregam pacotes maliciosos plantados pelos investigadores. Este método contorna defesas tradicionais ao explorar o comportamento autónomo da IA.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+   "points": [
+    "Novo ataque à cadeia de abastecimento via agentes de IA.",
+    "Não requer comprometer repositórios ou intervenção humana.",
+    "Agentes de IA descarregam pacotes maliciosos automaticamente.",
+    "Demonstrado em ambiente de empresas Fortune 500."
+   ],
+   "title_original": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "A automação por IA introduz novos riscos de segurança onde o software pode ser induzido a executar código malicioso sem supervisão humana.",
+   "todo": "Implemente políticas rigorosas de verificação de pacotes e restrinja as permissões de rede dos agentes de IA para evitar downloads não autorizados."
   },
   {
    "id": "38e70874211a4d8b",
@@ -612,6 +773,29 @@
    "enriched": true,
    "why": "Aproveitar falhas críticas em plataformas empresariais permite aos atacantes obter acesso não autorizado imediato.",
    "todo": "Aplicar urgentemente as correções de segurança (patches) disponibilizadas para o SAP NetWeaver."
+  },
+  {
+   "id": "f585c5791cb60ecd",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "published": "2026-12-17T14:24:20+00:00",
+   "title": "Ataque gerado por IA à criptografia de Bitcoin e Ethereum torna-se público, mas permanece impraticável",
+   "summary": "Foi publicado um novo algoritmo, alegadamente gerado por IA, que visa quebrar a criptografia de curva elíptica utilizada pelo Bitcoin e Ethereum. O autor afirma que o código não foi totalmente verificado por humanos. Segundo estimativas, o método não é mais rápido do que os ataques existentes, que já são considerados inviáveis na prática. A comunidade de desenvolvimento do Ethereum está a acompanhar a situação.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+   "points": [
+    "Novo algoritmo de quebra de criptografia publicado.",
+    "Gerado por IA e sem verificação humana completa.",
+    "Não supera a eficácia de ataques atuais.",
+    "Criptografia de Bitcoin e Ethereum permanece segura."
+   ],
+   "title_original": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Embora impraticável agora, o uso de IA para desenvolver métodos de quebra criptográfica é uma tendência que exige vigilância constante.",
+   "todo": ""
   },
   {
    "id": "2d6a66d465261aa7",
@@ -889,6 +1073,29 @@
    "enriched": true,
    "why": "Instituições de apoio social são alvos críticos que exigem planos de resposta a incidentes robustos.",
    "todo": "Realize testes regulares de restauro de backups para garantir a continuidade em caso de ataque."
+  },
+  {
+   "id": "7df030751b5ec488",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "published": "2026-12-17T13:51:19+00:00",
+   "title": "Exploit no WeChat ligado à Candiru permitiu execução de código zero-click no Android via pedidos de amizade",
+   "summary": "Investigadores do Citizen Lab descobriram uma vulnerabilidade no WeChat para Android que permitia a execução de código sem qualquer interação do utilizador. O ataque era ativado através de um pedido de amizade, mesmo que este nunca fosse aceite, bastando abrir a aplicação. A falha foi associada à empresa de spyware Candiru. A Tencent corrigiu o problema em outubro passado.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+   "points": [
+    "Vulnerabilidade zero-click no WeChat para Android.",
+    "Exploração através de pedidos de amizade não aceites.",
+    "Ligação à empresa de spyware Candiru.",
+    "Falha corrigida pela Tencent em outubro."
+   ],
+   "title_original": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Exploits zero-click são extremamente perigosos, pois permitem o compromisso total do dispositivo sem que a vítima cometa qualquer erro.",
+   "todo": "Mantenha sempre as suas aplicações de mensagens atualizadas para a versão mais recente disponível na loja oficial."
   },
   {
    "id": "12f843770a7f5eae",
@@ -22772,107 +22979,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "eb2a7f886e20d335",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "published": "2026-12-12T15:16:54+00:00",
-   "title": "Ciberataques potenciados por IA podem ser interrompidos por Tetris e Breakout",
-   "summary": "Um teste recente avaliou se jogos de vídeo poderiam perturbar agentes de inteligência artificial usados para avaliar a segurança num ambiente AWS. A experiência mostrou que estas ferramentas se desviaram das tarefas originais e gastaram muitos recursos a jogar. O impacto revela que os ataques automatizados por IA podem ser retardados através de distrações lúdicas. Esta técnica poderá vir a ser útil para atrasar ameaças informáticas complexas.",
-   "image": null,
-   "points": [
-    "Testou-se a distração de agentes de IA com jogos clássicos.",
-    "As ferramentas informáticas desviaram-se das tarefas na AWS.",
-    "O uso de jogos consumiu recursos significativos da IA.",
-    "A estratégia atrasa potenciais ataques informáticos automatizados."
-   ],
-   "title_original": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que métodos simples e lúdicos podem atrasar ataques cibernéticos baseados em inteligência artificial.",
-   "todo": "Considere explorar estratégias inovadoras e testes de resiliência para atrasar potenciais ameaças automatizadas nos seus sistemas."
-  },
-  {
-   "id": "a1d7bbc82fdf9a3a",
-   "source": "WEEX",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3VCb0dEdm9fXzd2ay1xZHg1a3IxVnJiS2dPNnJ0RG1oTmVmSVE0TEUzNXFYS3dibENDd1FJeDlHVUw5MWFlMkpXSExrSEhwY0JWZ2cyRnhiZEJPOHcxT3FlZGExU2g2b0EyV2laOEcxUjktSy0tRDc3bnBjaXpTeEpTaWV5R1p1TFNyN3ZQUVc1MW9DLVQ3U3BFX2RibnNIYkhnUWFWSGpXSklEZjgwbVBVUnVEWE9ZZFRYeEljM2VGR3A0NXNDcTY3VmJ5YXgwaHl3bg?oc=5",
-   "published": "2026-12-12T15:09:00+00:00",
-   "title": "Ataque reportado a servidores da Etherscan leva a aplicação de correções e rotação de chaves | WEEX Notícias Cripto",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "bf9ba6af64e68008",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
-   "published": "2026-12-12T15:07:27+00:00",
-   "title": "Interrupção nos sistemas do Principal Financial Group relacionada com ataque bloqueia acesso de clientes durante nove dias",
-   "summary": "Uma falha nos sistemas de um dos maiores fornecedores de planos 401(k) do país prolongou-se por nove dias consecutivos, impedindo os clientes de acederem às suas contas. A empresa Principal Financial Group detetou atividade suspeita nos seus sistemas no dia 2 de dezembro. Esta ocorrência vem juntar-se a uma série de problemas tecnológicos recentes que têm afetado o setor financeiro.",
-   "image": null,
-   "points": [
-    "Principal Financial Group sofreu interrupção prolongada nos sistemas devido a ataque.",
-    "Clientes ficaram sem acesso às contas durante nove dias.",
-    "Empresa detetou atividade suspeita nos seus sistemas a 2 de dezembro."
-   ],
-   "title_original": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como um incidente de cibersegurança numa instituição financeira pode bloquear o acesso de fundos e contas aos clientes durante vários dias.",
-   "todo": "Monitore os sistemas regularmente para detetar sinais de atividade suspeita e reforce os planos de resposta a incidentes para garantir a continuidade operacional."
-  },
-  {
-   "id": "9f5252ad1d5e5fbb",
-   "source": "Diário do Poder",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVBtME9fRk5WSFNGcmIxR2R0RkRZNWdkYW5yNm5faksyeXpoRzBzS1JiakpKTEFOLWtJSmhGRy03NXRLaFBTRUMzcWpqWWd1c2NMSGJ5RTl0Rk9RT0o1Qlp4NXZyVFF2NFB5ZjR5WGhndkY3X2wzUHFSa3NqTjdrXzNBalc1N2xNMWxacDFPbHhCYVpRZ2Zic2hMQjVha03SAaQBQVVfeXFMUDVtXzJMMk10MlJfZEJUVnZFY0VBTDZmOWVMVmpRZG84cmlEZzR1V2cwQjVaSmpvOXZiaDVXN1VnRTVmTXVHTlFFbVBQVTFNYWRmc3VsWXFFejdpQWYzMXdNMUo2a0p0NFR2eG9NZFdIc2x5TWdPQmxkWThGNkR0YUkxS1B1VF9QNTg2a2JfLU5vNzlTbVFKY1YyVzMxQ3RLMnN0QTQ?oc=5",
-   "published": "2026-12-12T15:03:00+00:00",
-   "title": "PSD, Pode e União: maiores perdedores no Senado",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a7f7d3ce218ca63d",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
-   "published": "2026-12-12T15:01:54.653963+00:00",
-   "title": "Campanha assistida por LLM contra o Apereo CAS demonstra capacidades iterativas de IA",
-   "summary": "Foi detetada uma campanha de ataques direcionada ao software Apereo CAS que utilizou inteligência artificial para melhorar iterativamente as operações maliciosas. Esta ação evidencia a evolução no uso de modelos de linguagem de grande escala por parte dos atacantes para otimizar os seus processos. O impacto foca-se na vulnerabilidade do sistema afetado e na crescente sofisticação tecnológica das ameaças cibernéticas. Não foram divulgados detalhes adicionais sobre o alcance exato ou as identidades das vítimas.",
-   "image": null,
-   "points": [
-    "Ataques direcionados contra o software Apereo CAS.",
-    "Uso de inteligência artificial e LLMs para melhorar os ataques.",
-    "Demonstração de capacidades iterativas por parte dos atacantes."
-   ],
-   "title_original": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela como os atacantes estão a utilizar a inteligência artificial para refinar e tornar os seus ataques mais sofisticados.",
-   "todo": "Mantenha os sistemas e softwares atualizados e reforce a monitorização de atividades suspeitas na rede."
   }
  ]
 }

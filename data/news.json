@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:42:40.553835+00:00",
+ "updated": "2026-12-17T08:03:12.387855+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -224,12 +224,12 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -345,11 +345,28 @@
  "translation": {
   "provider": "gemini",
   "done": 1,
-  "pending": 145,
-  "unenriched": 1,
+  "pending": 144,
+  "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "ff8ef4a70ad1db3a",
+   "source": "techbit.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1SWZjZ0NKQ0NGaC1BZ3FKTENoY3JLRkxmQzREUEJvWWRXdEMwWlFPdVdoelZaZzhsNURiV0U3SXQ2c2NCZ0RRZ3lUM29hTTRBVlUtMUowN3V5RGZRXzkyOE9SeEdLbG5PcmRrbHF0Z2RfNWVoTXNWS0drOA?oc=5",
+   "published": "2026-12-17T07:33:00+00:00",
+   "title": "Compras de Natal: falsas entregas e lojas fraudulentas ameaçam quem compra online",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "facee0595ad55a61",
    "source": "Help Net Security",
@@ -357,15 +374,21 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
    "published": "2026-12-17T07:30:53+00:00",
-   "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
-   "summary": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, … More →",
+   "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what itleaves to you",
+   "summary": "Em março de 2025, as tags de lançamento de uma GitHub Action amplamente utilizada foram alteradas para apontar para um commit malicioso. Os pipelines que referenciavam essa ação executaram o código comprometido durante a compilação, resultando na leitura de segredos da memória do executor. O código malicioso imprimiu essas informações diretamente nos registos de compilação, afetando centenas de repositórios. Incidentes semelhantes voltaram a ocorrer em maio de 2026, comprometendo mais ações.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Tags de GitHub Actions foram redirecionadas para commits maliciosos em março de 2025.",
+    "O código comprometido leu segredos da memória do executor e expôs-os nos registos.",
+    "Pelo menos 218 repositórios sofreram fugas de segredos devido a esta vulnerabilidade.",
+    "Problemas semelhantes voltaram a afetar outras ações no mês de maio de 2026."
+   ],
+   "title_original": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, … More →"
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a dependência de código externo em pipelines de CI/CD pode expor credenciais críticas e segredos empresariais.",
+   "todo": "Utilize lockfiles para fixar versões imutáveis de ações de CI e restrinja o acesso a segredos nos ambientes de compilação."
   },
   {
    "id": "d8320cc8fccaf298",
@@ -1212,6 +1235,23 @@
    "enriched": true,
    "why": "Importa porque expõe dados pessoais sensíveis de clientes, aumentando o risco de fraudes e contactos maliciosos direcionados.",
    "todo": "Fique atento a contactos suspeitos em nome da Hostelworld e altere passwords caso utilize credenciais semelhantes noutros serviços."
+  },
+  {
+   "id": "0e018bbc532f643a",
+   "source": "www.itsecurity.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVN5UDJOaWJqWFRxY3RwWm5SenlMV1YwSHQ2NHBJYzBPc1VRQ1RSNjFpOVlVN0JCRGxwWEljTGpfTFdmTFY4X2ladkVEY1djSVh1VGpISlBkOC1OYTJyc1lKRXJkVHlFbGVaWHhTWkFlQ2UzcE4ta1h5YU1hZ3RLaEpuWlhNU0dvUEZUWHY4WDBwODlT?oc=5",
+   "published": "2026-12-16T21:32:59+00:00",
+   "title": "CISA alerta para exploração de falha no VMware Tools",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "5b86012bf5ec7064",
@@ -21278,40 +21318,6 @@
    "points": [],
    "title_original": null,
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "92b4f0e5e3eb17e2",
-   "source": "Pplware",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHdjTFhGSFh3RHhxVEdUZlVBd3N6d3IwSVlvT1NQMURNRzZCNGYtX0RVMVYtRmE2SWkzUkZWRTE4SnhKcExVNlJhNW9wbXZMcWtmakVNdlVJajFNMVc4Z2lZQ2hPQnpTblVPOUdtR2JpTEJrSWNXTHZfOG5LUWlPTnJBZnhLdDNSbGFqVWdTOG9pQmhzalHSAZsBQVVfeXFMUGpqMUcyYnhIbmRwYVpqOGdLeHo5MXVqaW1Zd2dCZEV2U1BHUW5FNzU5OVVrdE1aRVI2c3BsY05jcTh4OWUxcFRJX0JLRldqSXpLbmVvbUw5S3pmbmhHLU83ZHdLdERMRWtiMlk3eksxR2xSa0VkYjFMelFBTTlDdEdWVVBKdVFVM05CS3pfekQ1RlFDUlAxUkQzQnM?oc=5",
-   "published": "2026-12-12T08:00:00+00:00",
-   "title": "SAP investiga ciberataque após hackers acederem ao GitHub",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "acb8dd364f393e27",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON21lbXlBVjc4a0hUUEp5a1Q4dHVmZVBXUG80Q1dETnVXekZXdlo2Y1hYd0RjOWRGNVRod1FWbEJkLW96T3VVOXVZcldNREZLdVh4TDNMc2xaN09CdmFza1BoeTFpMTdyOHFaRVJsQVZzY1hXdVNMd0RCb053emZOdmFDOXhzWW5CTnNxQ19yNWluUk1PX3c?oc=5",
-   "published": "2026-12-12T07:49:02+00:00",
-   "title": "NASA é hackeada com IA junto com 80 órgãos do governo dos EUA",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

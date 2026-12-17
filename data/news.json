@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:03:00.887965+00:00",
+ "updated": "2026-12-17T22:22:39.668289+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -139,7 +139,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "AWS Security Blog",
@@ -219,12 +219,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "Exceeded 30 redirects."
   },
   {
    "source": "Security Affairs",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,12 +344,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 164,
+  "done": 2,
+  "pending": 165,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "70b76dc05735757c",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+   "published": "2026-12-17T22:02:00+00:00",
+   "title": "Criador de spyware utilizou inteligência artificial para desenvolver exploit zero-click no WeChat",
+   "summary": "Investigadores do Citizen Lab descobriram que a empresa de spyware Candiru recorreu a ferramentas de inteligência artificial para criar uma exploração sem cliques direcionada à aplicação de mensagens WeChat para Android. A falha, batizada de BadFriend, permitia visar utilizadores em vários países através de um painel de controlo online. A Tencent, criadora do WeChat, foi alertada e implementou mitigações e correções para resolver as vulnerabilidades detetadas. Embora o impacto tenha sido limitado, a investigação demonstra a utilização crescente de modelos comerciais de IA por fornecedores de spyware.",
+   "image": "https://image.theregister.com/?imageId=249321&width=800",
+   "points": [
+    "A empresa Candiru desenvolveu uma exploração zero-click para o WeChat utilizando ferramentas de inteligência artificial.",
+    "A vulnerabilidade, denominada BadFriend, foi descoberta pelo Citizen Lab através de infraestrutura associada à empresa.",
+    "A Tencent corrigiu as falhas após a notificação e aplicou mitigações para bloquear os ataques.",
+    "Foram detetados registos de ataques direcionados a utilizadores na China, Israel, Finlândia e Iémen."
+   ],
+   "title_original": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os criadores comerciais de spyware estão a utilizar ferramentas de inteligência artificial para automatizar e criar ataques avançados contra aplicações amplamente utilizadas.",
+   "todo": "Mantenha a aplicação WeChat e o sistema operativo do seu dispositivo móvel sempre atualizados com as versões mais recentes disponibilizadas pelos fornecedores oficiais."
+  },
   {
    "id": "166f2de1005adfa4",
    "source": "Dark Reading",
@@ -366,9 +389,9 @@
     "A Microsoft lançou novos avisos sobre a segurança na inteligência artificial.",
     "Detetou-se código chinês na plataforma Platform One da Força Aérea norte-americana."
    ],
-   "title_original": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque revela falhas de segurança e alertas críticos em infraestruturas militares e empresas tecnológicas que passaram despercebidos.",
    "todo": "Monitorize regularmente os fornecedores de software e reforce a auditoria de código e componentes externos nos sistemas da sua organização."
@@ -389,6 +412,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "0c6ccb3ec7624d7b",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "published": "2026-12-17T21:07:16+00:00",
+   "title": "Como o Project Hyenas descobriu uma referência em falta no ksmbd",
+   "summary": "Um estudo recente detalhou a descoberta de uma vulnerabilidade do tipo use-after-free no ksmbd, o servidor SMB integrado no kernel do Linux. O problema ocorria devido a uma falha na gestão de referências e bloqueios durante a ligação a partilhas de ficheiros, permitindo que uma sessão fosse terminada e apagada enquanto ainda estava a ser acedida. A falha, registada como CVE-2026-89788, foi investigada utilizando o scanner de código Project Hyenas e um protótipo de investigação chamado MDASH. O caso ilustra como falhas subtis de concorrência podem surgir na gestão de tabelas e ponteiros no núcleo do sistema.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp",
+   "points": [
+    "Foi identificada uma vulnerabilidade de use-after-free no servidor SMB do kernel Linux (ksmbd).",
+    "O problema derivava de uma falha de sincronização e gestão de referências durante o fecho de sessões e partilhas.",
+    "A falha foi catalogada publicamente sob a referência CVE-2026-89788.",
+    "A análise foi conduzida com o auxílio do scanner de código Project Hyenas e da ferramenta MDASH."
+   ],
+   "title_original": "How Project Hyenas found a missing reference in ksmbd",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela falhas críticas de segurança ao nível do kernel do sistema operativo que podem comprometer a estabilidade e a integridade de servidores baseados em Linux.",
+   "todo": "Atualize regularmente o kernel do Linux e os pacotes do sistema para garantir que todas as correções de segurança em servidores SMB são aplicadas."
   },
   {
    "id": "cf5b9fac024d8cc8",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T21:22:42.804172+00:00",
+ "updated": "2026-12-17T21:43:18.959948+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -43,13 +43,13 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CERT/CC (Carnegie Mellon)",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -338,18 +338,35 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 1,
   "pending": 163,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "d58d44eddc7c48b0",
+   "source": "Canaltech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnR5djFHaHlqaGdKSFRWSHZab1hwck5SWUJjVmIzNUJtam9vZ1Q3TWFJaTFkMlR6YkgyNnBGS3h3TktfUlZHb1RTT2lzRndLb3dNTXk2aVJLZXJfUlZGbHhRM1JyNU5ERkJkMXo0MTVyZHNSSjgtVkVIRlh6T2RYY2FpNnA2bDJQOW03MXhEVkxmb2VDRjJQcWNTdUFDVnU4TXVRY2VIZHNhZks5Y2JNLTBiazdETkNmaHJKU1ZPN1p1c0VVa3A4aFR1Zw?oc=5",
+   "published": "2026-12-17T21:30:00+00:00",
+   "title": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "cf5b9fac024d8cc8",
    "source": "The Register Security",
@@ -372,6 +389,29 @@
    "enriched": true,
    "why": "Importa porque demonstra que modelos de IA avançados podem extrair códigos PIN de dispositivos móveis através de simples registos visuais.",
    "todo": "Utilize códigos PIN alfanuméricos complexos ou códigos numéricos com mais de quatro dígitos para dificultar a análise visual."
+  },
+  {
+   "id": "ce2e251b8e8b7aa9",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html",
+   "published": "2026-12-17T20:49:23+00:00",
+   "title": "UE aplica multa recorde de 1,91 mil milhões de euros ao TikTok devido a design viciante",
+   "summary": "A Comissão Europeia aplicou uma coima inédita de 1,91 mil milhões de euros ao TikTok por promover um design viciante que fomenta o uso excessivo, afetando particularmente menores e utilizadores vulneráveis. A sanção, a maior de sempre ao abrigo da Lei dos Serviços Digitais, surge após constatar-se que muitos jovens passam várias horas diárias na plataforma. Bruxelas ordenou alterações profundas na aplicação, incluindo a restrição do scroll infinito, a introdução de pausas obrigatórias e o bloqueio do acesso noturno a crianças. A empresa responsável, a ByteDance, discorda da decisão e anunciou que vai recorrer judicialmente, tendo até maio para apresentar um plano de ação.",
+   "image": null,
+   "points": [
+    "A Comissão Europeia aplicou uma multa recorde de 1,91 mil milhões de euros ao TikTok.",
+    "O motivo foi o design viciante da aplicação que estimula o uso excessivo por crianças e vulneráveis.",
+    "A UE ordenou o fim do scroll infinito, pausas no ecrã e a interdição do uso noturno por menores.",
+    "O TikTok discorda da sanção, acusa a UE de motivações políticas e vai contestar a decisão em tribunal."
+   ],
+   "title_original": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estabelece um precedente histórico na aplicação da Lei dos Serviços Digitais para proteger a saúde mental dos utilizadores mais jovens contra práticas de design manipuladoras.",
+   "todo": "Monitore e limite o tempo de ecrã diário dos menores nas redes sociais, ativando ferramentas de controlo parental para restringir o uso noturno."
   },
   {
    "id": "c785dd5826080282",
@@ -24385,40 +24425,6 @@
    "points": [],
    "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "db31fe36875f8635",
-   "source": "FiiBrasil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tTENmUXMtY2llTzE1M05MSHJYMGZfZzdNUzJlLVJfVWs5eTFBOWFWUmphVmlIYWwtRGQ1UFdrQlVZWUZTdXVqYnlNWHV0TFBxY3ItYWozemNRR3lKX3pGUXh2TDVOZkFHdUhtRWZXMGg?oc=5",
-   "published": "2026-12-12T21:21:59+00:00",
-   "title": "Como assistir ao UFC de graça ou pela internet: Mitos, realidades e alternativas oficiais",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3d5ededd295c1396",
-   "source": "Echo Boomer",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xQzZSWHExdFplZDhqYWkwVXM1MDNNM25uVlFDY2xKeWE4MHFsOGlJM2J3V1ZYbHNJWEJFd2N0cDBzbWFZOFQzWDVLVHZ1UE9jV2tiQXhtaS0xRHlNamxSQmppdTBkRmREMXJuZ0JjS1FWbURNRHQwcnBsRQ?oc=5",
-   "published": "2026-12-12T21:21:47+00:00",
-   "title": "Um hacker diz ter os dados de \"toda a população\". Será verdade?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

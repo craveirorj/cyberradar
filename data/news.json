@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:24:59.649829+00:00",
+ "updated": "2026-12-17T19:27:32.556161+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
@@ -293,13 +293,13 @@
   },
   {
    "source": "Google Notícias · ciberataque",
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ciberataque+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-150"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ciberseguran%C3%A7a+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -318,8 +318,8 @@
   },
   {
    "source": "Google Notícias · burlas digitais",
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22burla+digital%22+OR+phishing+OR+%22burlas+online%2"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,12 +344,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 3,
   "pending": 162,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "2dd4c3192c332eab",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "published": "2026-12-17T19:24:00+00:00",
+   "title": "Redis sofre violação de segurança que expõe cópias de segurança de bases de dados de clientes",
+   "summary": "A Redis revelou um incidente de segurança em que atacantes obtiveram acesso não autorizado à sua infraestrutura de desenvolvimento e de lançamento de software. Embora o texto original seja curto, o evento resultou na exposição de cópias de segurança com dados de clientes. Esta falha afeta diretamente a segurança e a privacidade dos utilizadores que dependem da infraestrutura da empresa. O impacto real foca-se na potencial divulgação de informação sensível guardada nesses backups.",
+   "image": null,
+   "points": [
+    "A Redis sofreu um incidente de segurança na sua infraestrutura.",
+    "Atacantes obtiveram acesso não autorizado a sistemas de desenvolvimento e lançamento.",
+    "O ataque resultou na exposição de cópias de segurança de bases de dados de clientes."
+   ],
+   "title_original": "Redis suffers security breach exposing customer database backups",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de backups de bases de dados pode comprometer a confidencialidade dos dados dos clientes.",
+   "todo": "Monitorize os alertas oficiais da Redis e reveja as permissões de acesso às suas próprias infraestruturas de dados."
+  },
+  {
+   "id": "b9b255375ec558bd",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+   "published": "2026-12-17T19:22:43+00:00",
+   "title": "Aviso de segurança da VMware (AV26-1279)",
+   "summary": "A VMware divulgou um aviso de segurança a 17 de dezembro de 2026, informando que vários dos seus produtos são afetados por múltiplas vulnerabilidades. Entre os sistemas atingidos encontram-se versões anteriores do VMware Cloud Foundation, vSphere Foundation, ESX, Workstation, Fusion e Remote Console. O Centro Cibernético aconselha os utilizadores e administradores a consultarem os links indicados e a aplicarem as atualizações necessárias. As falhas são corrigidas pelas atualizações listadas no VMSA-2026-0012.",
+   "image": null,
+   "points": [
+    "A VMware reportou múltiplas vulnerabilidades em vários produtos a 17 de dezembro de 2026.",
+    "Softwares como ESX, Workstation, Fusion e Cloud Foundation estão afetados.",
+    "O advisória VMSA-2026-0012 identifica dezenas de CVEs corrigidos.",
+    "O Centro Cibernético recomenda a aplicação urgente de atualizações."
+   ],
+   "title_original": "VMware security advisory (AV26-1279)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque as falhas não corrigidas em software de virtualização expõem os sistemas a explorações maliciosas.",
+   "todo": "Consulte os avisos de segurança oficiais da VMware e atualize os produtos afetados para as versões recomendadas."
+  },
   {
    "id": "f743e2a9e982c985",
    "source": "Cisco Talos",
@@ -380,21 +425,20 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "published": "2026-12-17T18:55:47+00:00",
-   "title": "ThreatsDay: Sequestro de conta em 18 segundos, ataques bancários com IA, mais de 100 falhas críticas e outras 17 notícias",
-   "summary": "As ciberameaças atuais exigem cada vez menos esforço por parte dos atacantes, permitindo assumir o controlo de contas em poucos segundos. A inteligência artificial está a ser utilizada para automatizar e facilitar as intrusões em sistemas informáticos. Paralelamente, muitas das invasões continuam a tirar partido de vulnerabilidades antigas que ainda não foram corrigidas. Esta combinação de métodos rápidos e falhas conhecidas coloca vários sistemas e utilizadores em risco elevado.",
+   "title": "ThreatsDay: Sequestro de conta em 18 segundos, ataques bancários potenciados por IA, mais de 100 falhas críticas e outras 18 histórias",
+   "summary": "Um relatório recente destaca a facilidade com que os piratas informáticos conseguem atualmente comprometer a segurança, exigindo pouco esforço para realizar ataques. O tom do texto indica que a tomada de controlo de uma conta pode demorar apenas alguns segundos e que a inteligência artificial está a automatizar o processo de intrusão. Além disso, observa-se que falhas antigas continuam a ser exploradas com sucesso pelos atacantes. O impacto reflete-se na rapidez e escala crescente das ameaças digitais.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
    "points": [
-    "Invasão de contas executada em escassos segundos.",
-    "Uso de inteligência artificial para automatizar ciberataques.",
-    "Exploração contínua de vulnerabilidades de segurança antigas.",
-    "Identificação em massa de servidores vulneráveis."
+    "Atacantes conseguem sequestrar contas em segundos com pouco esforço.",
+    "A inteligência artificial está a ser usada para facilitar o trabalho de invasão.",
+    "Vulnerabilidades antigas continuam a ser rentáveis e exploradas com frequência."
    ],
    "title_original": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
    "category": "Vulnerabilidade",
    "translated": true,
    "enriched": true,
-   "why": "Mostra como os atacantes conseguem comprometer sistemas rapidamente, combinando falhas antigas com novas tecnologias como a IA.",
-   "todo": "Mantenha todos os sistemas e software atualizados para corrigir falhas conhecidas e utilize autenticação forte para proteger o acesso a contas."
+   "why": "Importa porque demonstra que os atacantes estão a automatizar e a acelerar os ciberataques, mesmo explorando falhas antigas.",
+   "todo": "Utilize autenticação multifator em todas as contas e mantenha o software regularmente atualizado para mitigar bugs conhecidos."
   },
   {
    "id": "d259de5a3402e23c",
@@ -1120,6 +1164,23 @@
    "enriched": true,
    "why": "Evidencia o rigor crescente dos reguladores na proteção estrita de dados de menores face ao desenvolvimento de novas tecnologias e inteligência artificial.",
    "todo": "Garanta que as plataformas e ferramentas utilizadas pela sua empresa cumprem escrupulosamente as leis de proteção de dados e privacidade de menores."
+  },
+  {
+   "id": "1e7c791acee223fb",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzVhTUxVUC1ON3Q5dHl0UVhiUGNtTTA5a0hoa25MVHNUYUMzT2dtUnFSQTlvRVhQRWwxRW9xT19yWjdvcjhXQmNScEFEeXYwbVBaalBqb3Vxc1RVWlloWWZra0xjWDdSM2lkWnd0VnQ5aWw2WDJGeUJkdDJPMFIyeGFyUnNyUHc1RTlOejM5YThLU3JyNkZkY3U3M2N0QU5ReVBka1BPb3ZJclh6MkYxc0NRYXZPWTlERjB2MXU4M0NHdTZm?oc=5",
+   "published": "2026-12-17T15:22:00+00:00",
+   "title": "Doze detidos em operação contra phishing bancário com prejuízo superior a 2 milhões de euros",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "a1a8681a1a19c0a5",

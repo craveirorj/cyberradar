@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:44:57.637547+00:00",
+ "updated": "2026-12-17T16:03:53.081708+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,13 +43,13 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "CERT/CC (Carnegie Mellon)",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -184,7 +184,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Tenable",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,15 +344,60 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 151,
+  "done": 6,
+  "pending": 152,
   "unenriched": 0,
   "errors": [
-   "JSON ilegível (lote de 4): [   {     \"i\": 0,     \"t\": \"US Justice Department caught up in AI-powered NemesIIS hacking spree\",     \"s\":O Departament",
    "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "0e0046954ad7de79",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+   "published": "2026-12-17T15:38:39+00:00",
+   "title": "Aviso de segurança da SonicWall (AV26-1277)",
+   "summary": "A SonicWall identificou vulnerabilidades críticas que afetam o seu software Email Security. O problema abrange diversas versões de appliances e ambientes virtuais, incluindo VMWare e Hyper-V. A falha compromete a consola Capture ATP, exigindo atenção imediata dos administradores. Recomenda-se a consulta dos links oficiais para verificar a disponibilidade de atualizações e proceder à correção.",
+   "image": null,
+   "points": [
+    "SonicWall Email Security afetado por múltiplas falhas.",
+    "Vulnerabilidades na consola Capture ATP.",
+    "Aplicações em VMWare e Hyper-V em risco.",
+    "Necessária atualização urgente para versões posteriores a 10.0.37.8833."
+   ],
+   "title_original": "SonicWall security advisory (AV26-1277)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração destas falhas pode comprometer a segurança do correio eletrónico da organização.",
+   "todo": "Verifique a versão do seu software SonicWall Email Security e aplique as atualizações de segurança disponibilizadas pelo fabricante."
+  },
+  {
+   "id": "b73aa0bbd20fcc56",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
+   "published": "2026-12-17T15:38:00+00:00",
+   "title": "Estados dos EUA processam gigantes da IA para exigir medidas de segurança mais fortes",
+   "summary": "Quatro estados norte-americanos avançaram com uma ação judicial contra nove empresas de inteligência artificial, incluindo OpenAI, Google e Meta. O processo visa travar o desenvolvimento e lançamento de modelos de IA considerados de alto risco. Os estados exigem a implementação de verificações de segurança independentes e maior transparência sobre incidentes. A queixa alega que estas empresas estão numa corrida desenfreada para criar tecnologias cada vez mais poderosas sem salvaguardas adequadas.",
+   "image": null,
+   "points": [
+    "Quatro estados dos EUA processam nove empresas de IA.",
+    "Alvo inclui OpenAI, Google, Meta, Anthropic e SpaceX.",
+    "Exigência de auditorias independentes e maior transparência.",
+    "Preocupação com o desenvolvimento acelerado de modelos de alto risco."
+   ],
+   "title_original": "US states sue AI giants to force stronger safety measures",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Esta ação legal pode ditar novas regras globais para o desenvolvimento e regulação de sistemas de inteligência artificial.",
+   "todo": ""
+  },
   {
    "id": "df60d944f6c081d3",
    "source": "The Register Security",
@@ -391,9 +436,9 @@
     "As acusações envolvem violações da lei COPPA e do FTC Act.",
     "O caso está relacionado com a privacidade de crianças no uso do Gemini."
    ],
-   "title_original": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia o rigor crescente dos reguladores na proteção estrita de dados de menores face ao desenvolvimento de novas tecnologias e inteligência artificial.",
    "todo": "Garanta que as plataformas e ferramentas utilizadas pela sua empresa cumprem escrupulosamente as leis de proteção de dados e privacidade de menores."
@@ -420,6 +465,29 @@
    "enriched": true,
    "why": "A exploração ativa desta falha crítica coloca em risco a confidencialidade dos dados alojados em sites que utilizam Drupal.",
    "todo": "Atualize o núcleo do Drupal para as versões mais recentes disponibilizadas pelo fabricante."
+  },
+  {
+   "id": "80edc8fbab61f8b1",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+   "published": "2026-12-17T15:16:35+00:00",
+   "title": "Superar um surto de Zero-Day: Como o Red Teaming contínuo conteve a ameaça NemesIIS",
+   "summary": "A vulnerabilidade NemesIIS, revelada a 9 de dezembro, permitiu a execução remota de código em servidores Microsoft IIS através de pedidos maliciosos. A rápida exploração por agentes de ameaças, potenciada por IA, colocou equipas de segurança sob pressão extrema. A Rapid7 demonstrou que o uso de equipas de 'red teaming' contínuo permite identificar e mitigar riscos antes que os atacantes consigam tirar partido de falhas zero-day. Esta abordagem transforma a resposta a emergências num processo de defesa estruturado e mensurável.",
+   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltb655c1b69f13c73b/6846a711536b63f12ca5f649/incident-response-findings-2025.jpg",
+   "points": [
+    "Vulnerabilidade NemesIIS permite execução remota de código.",
+    "Atacantes usam IA para automatizar a exploração de falhas.",
+    "Red teaming contínuo facilita a resposta rápida a zero-days.",
+    "Necessidade de inventário constante da superfície de ataque externa."
+   ],
+   "title_original": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A velocidade com que novas vulnerabilidades são exploradas exige uma postura de segurança proativa e contínua.",
+   "todo": "Implemente monitorização contínua da sua superfície de ataque e mantenha um inventário atualizado dos seus ativos expostos à internet."
   },
   {
    "id": "1a05b26e49d4a676",
@@ -1126,6 +1194,23 @@
    "enriched": true,
    "why": "A iniciativa demonstra uma forma inovadora de as autoridades comunicarem com vítimas de malware em larga escala.",
    "todo": "Evite a compra de dispositivos de marcas desconhecidas ou de baixo custo que possam ter firmware comprometido de fábrica."
+  },
+  {
+   "id": "17ce01c95237b0d8",
+   "source": "Jornal TVS - Vale do Sousa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZl9SMEJiMHFQa18yVlcxMW5uYllHMjBGdHRRT0pRNkNlbkU2TFd1OFlsRlJ1bUotU1BtTmZVUTQyQlJUUk1nMEJydlJKQ21HT2JmdWtrV0h0VnlvdGtHcU1rdlB5RDhmd1B0WmVHVEw1QjhnV2UtcFpfZWRsYXFCZFNTeEpibUJwcTBSd0xSWG9ZMXViUUJmR3ZTeUNoMGdrNEhfZHYtVE1pbjJqNExacjQ1cWNPN21yYXgyTHgtOFB5cEYzcThVNDV0Y05wa1QzcEE?oc=5",
+   "published": "2026-12-17T14:00:00+00:00",
+   "title": "PJ detém 12 pessoas suspeitas de phishing bancário que causou prejuízos superiores a dois milhões de euros",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "ae144b69d3fd389d",
@@ -1842,6 +1927,23 @@
    "no_ai": true
   },
   {
+   "id": "32fc20f8a244b509",
+   "source": "Renascença",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHRFdS1VcHRnd0hmeDBfUEJzdlNSbG1qejVRb1d0NWstc3BpX210bUVrUWtCNzhnZkRuQy1lNW8waVRuWnVfd0oweTc0NmsyTTRHMDU4ZGVPcWFoakNBRFdQQVEwS1hBM1hhQ1ducEgzSG9SZDl5Zkx6dTFrdFhVSndUeGFJVlB2bzRaOFprLUtaaFluc01IaF9uNWc1YnlSNkZPM01fajBZZ0hIakxmM29mOExlWElG0gG-AUFVX3lxTFBXRzNCQXUxTFRzMzdZaF9QWVY5TTJjOWlMMjJhRER4MV9MdmZQb3ZINmk4SXpaVVUwNWZpcFBIVkQwQXphWlpNRXJwbFRYZVJqQ3RkdS0tUk1uZzFSbjdLa0ZrWEMxbHVXNWRwc2xZMmtyWDcweTZ3VXZ0aU9rNUFmaXRqZDlxUmM2UjR1OGRZZW1IcFdMYW9iZzg2TnBIZ1g2NVpVbnFRTFl2MVpvT2l0QlZmcHNJMXlYMVdtWmc?oc=5",
+   "published": "2026-12-17T12:23:00+00:00",
+   "title": "Doze detidos depois de 40 buscas devido a esquemas de phishing bancário",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "d38ef773975dc9b6",
    "source": "BleepingComputer",
    "region": "US",
@@ -2059,6 +2161,75 @@
    "enriched": true,
    "why": "Evidencia o uso emergente de inteligência artificial no desenvolvimento de spyware por empresas mercenárias.",
    "todo": "Mantenha todas as aplicações de mensagens e sistemas operativos atualizados com as correções mais recentes."
+  },
+  {
+   "id": "58e0f1a22027ed87",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "ERP da Crebri Technologies",
+   "summary": "Foi detetada uma vulnerabilidade crítica (CVE-2026-147536) no software ERP da Crebri Technologies que permite a tomada de controlo de contas de utilizador. Um atacante não autenticado pode aceder ao token de recuperação de palavra-passe, permitindo a reposição da mesma sem autorização. O fabricante não respondeu aos pedidos de mitigação, deixando os utilizadores expostos. A falha tem uma pontuação CVSS de 9.8, sendo considerada de severidade máxima.",
+   "image": null,
+   "points": [
+    "Falha crítica no mecanismo de recuperação de palavra-passe.",
+    "Atacantes não autenticados podem assumir contas de utilizador.",
+    "CVE-2026-147536 com pontuação CVSS 9.8.",
+    "Fabricante não planeia lançar correções para a vulnerabilidade."
+   ],
+   "title_original": "Crebri Technologies ERP",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A ausência de uma correção por parte do fornecedor deixa os sistemas ERP vulneráveis a acessos não autorizados.",
+   "todo": "Isole os sistemas ERP de redes públicas, colocando-os atrás de firewalls e restringindo o acesso remoto."
+  },
+  {
+   "id": "b361d2655869deac",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "OFFIS DCMTK",
+   "summary": "Foram descobertas vulnerabilidades no toolkit OFFIS DCMTK que podem levar a fugas de memória ou condições de negação de serviço. As falhas (CVE-2026-125131 e CVE-2026-44031) ocorrem devido a uma gestão inadequada de pedidos de associação e falta de limites na profundidade de aninhamento. O problema afeta versões anteriores à 3.6.9 e 3.7.1. O mantenedor do software já disponibilizou correções para mitigar estes riscos.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades permitem negação de serviço e fugas de memória.",
+    "Afeta versões do toolkit DCMTK anteriores a 3.6.9 e 3.7.1.",
+    "Falhas causadas por processamento incorreto de pedidos de associação.",
+    "Correções já disponíveis nos commits mais recentes do projeto."
+   ],
+   "title_original": "OFFIS DCMTK",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração destas falhas pode causar a indisponibilidade de sistemas críticos, especialmente no setor da saúde.",
+   "todo": "Atualize o toolkit OFFIS DCMTK para as versões 3.6.9 ou 3.7.1, conforme aplicável, para aplicar as correções do fabricante."
+  },
+  {
+   "id": "cbc26c00e41a1c54",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "Oxford Instruments Imaris Viewer",
+   "summary": "O software Imaris Viewer, da Oxford Instruments, apresenta vulnerabilidades graves que podem levar à divulgação de informações ou execução de código arbitrário. As falhas (CVE-2026-1234 e CVE-2026-12345) decorrem de ponteiros não inicializados e corrupção de memória. Um atacante pode explorar estes problemas convencendo um utilizador a abrir um ficheiro especialmente criado. O fabricante está atualmente a trabalhar numa solução para estas vulnerabilidades.",
+   "image": null,
+   "points": [
+    "Risco de execução de código e fuga de dados.",
+    "Afeta versões do Imaris Viewer até à 11.01.",
+    "Exploração requer que o utilizador abra um ficheiro malicioso.",
+    "Fabricante ainda está a desenvolver a correção oficial."
+   ],
+   "title_original": "Oxford Instruments Imaris Viewer",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A execução de código arbitrário permite que atacantes tomem controlo do sistema onde o software está instalado.",
+   "todo": "Evite abrir ficheiros de origem desconhecida ou não fidedigna no Imaris Viewer até que uma atualização de segurança seja lançada."
   },
   {
    "id": "77e2e871ca8d8c13",
@@ -23025,52 +23196,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "fccecf15f1e1324b",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/gnr-deixa-serio-aviso-aos-7-milhoes-de-portugueses-que-usam-mb-way/",
-   "published": "2026-12-12T16:00:01+00:00",
-   "title": "GNR deixa sério aviso aos 7 milhões de portugueses que usam MB WAY",
-   "summary": "A GNR emitiu um alerta sobre o perigo de ceder contas bancárias, cartões ou o serviço MB WAY a terceiros, uma prática associada ao fenómeno das mulas bancárias. Os criminosos utilizam promessas de dinheiro fácil e falsas ofertas de emprego nas redes sociais para recrutar cidadãos que servem de escudo para movimentar dinheiro ilícito. Quem empresta os seus dados arrisca-se a responder criminalmente por branqueamento de capitais e burla, enfrentando penas de prisão e problemas bancários graves. A desculpa de desconhecimento da ilegalidade não afasta a responsabilidade perante a justiça.",
-   "image": "https://cdn.4gnews.pt/imagens/gnr-deixa-serio-aviso-aos-7-milhoes-de-portugueses-que-usam-mb-way-og.jpg",
-   "points": [
-    "A GNR alerta para o perigo de ceder contas, cartões ou MB WAY a terceiros.",
-    "Redes criminosas recrutam cidadãos nas redes sociais com falsas promessas de trabalho e dinheiro fácil.",
-    "Os colaboradores tornam-se mulas bancárias, movimentando fundos ilícitos para apagar o rasto do dinheiro.",
-    "Ceder credenciais pode resultar em acusação por branqueamento de capitais, prisão e bloqueio de contas."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Porque ceder dados bancários a terceiros para obter dinheiro fácil faz de ti um criminoso perante a justiça, independentemente de alegado desconhecimento.",
-   "todo": "Desconfia de ganhos fáceis, nunca partilhes códigos ou cartões bancários e reporta suspeitas às autoridades."
-  },
-  {
-   "id": "bc579185bfc104d1",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
-   "published": "2026-12-12T15:49:06+00:00",
-   "title": "Tribunal de Recurso do Nono Circuito facilita requisitos de Artigo III para certos autores de violação de dados, mas defesas mantêm-se",
-   "summary": "Um artigo jurídico recente analisa uma decisão do Tribunal de Recurso para o Nono Circuito que alterou os obstáculos legais para certos demandantes em processos por violação de dados. O texto faz parte de uma série que examina o impacto de compromissos repetidos de dados pessoais e de provas da dark web em litígios. Esta análise debate questões como legitimidade processual, rastreabilidade, indemnizações e certificação de ações coletivas. Contudo, os autores sublinham que os meios de defesa continuam a existir para as entidades visadas.",
-   "image": null,
-   "points": [
-    "O Tribunal de Recurso do Nono Circuito baixou barreiras para certos demandantes em casos de violação de dados.",
-    "A decisão integra uma análise sobre o impacto de fugas de informação e dados na dark web.",
-    "O artigo discute conceitos jurídicos como legitimidade, rastreabilidade, indemnizações e litígios coletivos.",
-    "As defesas legais para as organizações continuam disponíveis apesar da decisão."
-   ],
-   "title_original": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Porque demonstra como a jurisprudência sobre violações de dados está a evoluir nos tribunais, afetando litígios e responsabilidades.",
-   "todo": ""
   }
  ]
 }

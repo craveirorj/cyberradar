@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:42:28.980165+00:00",
+ "updated": "2026-12-17T04:03:20.827051+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,18 +338,41 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 138,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "09d7dbc549866d22",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+   "published": "2026-12-17T03:56:04+00:00",
+   "title": "Redis a recuperar após atacantes roubarem credenciais e acederem a backups",
+   "summary": "A empresa Redis foi alvo de um ataque cibernético que começou com a exploração de um serviço de gestão de testes de software e o roubo de credenciais armazenadas. Os atacantes utilizaram tokens do GitHub comprometidos para executar código não autorizado e inserir fluxos de trabalho maliciosos em repositórios públicos e internos. Como resultado, foram acedidos dados de cópias de segurança de 26 utilizadores e expostas várias chaves de acesso e segredos de CI/CD. A empresa reagiu revogando os acessos comprometidos, substituindo chaves de assinatura e reforçando a segurança dos sistemas afetados.",
+   "image": "https://image.theregister.com/?imageId=1624827&width=800",
+   "points": [
+    "Atacantes roubaram credenciais e acederam a repositórios da Redis através do GitHub.",
+    "Foram executados fluxos de trabalho maliciosos para expor segredos e chaves de acesso em registos.",
+    "Dados de backups pertencentes a 26 utilizadores de bases de dados foram obtidos pelos intrusos.",
+    "A Redis substituiu chaves de assinatura e revogou os tokens comprometidos após o incidente."
+   ],
+   "title_original": "Redis recovering after attackers creamed creds, boosted backups",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de chaves e segredos em repositórios e a intrusão em sistemas de desenvolvimento colocam em risco a integridade do software e os dados dos clientes.",
+   "todo": "Reveja e restrinja as permissões de tokens de acesso e segredos em ambientes de CI/CD, e audite regularmente os repositórios de código."
+  },
   {
    "id": "a4ba195124906db2",
    "source": "SANS ISC",
@@ -20905,29 +20928,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "04293a4a025819ab",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
-   "published": "2026-12-12T03:44:54+00:00",
-   "title": "“Kazu” detido em Marrocos por ciberataque ao ManageMyHealth",
-   "summary": "As autoridades marroquinas detiveram um indivíduo conhecido como “Kazu”, suspeito de liderar o grupo de ransomware responsável pelo ciberataque ao ManageMyHealth ocorrido em dezembro de 2025. Este incidente foi considerado o maior roubo de dados de saúde do país até à data. O ataque comprometeu informações pessoais sensíveis de cerca de 99.416 doentes atuais e antigos em todo o território nacional.",
-   "image": null,
-   "points": [
-    "Um suspeito apelidado de “Kazu” foi detido em Marrocos.",
-    "O detido é ligado ao grupo de ransomware do ataque ao ManageMyHealth.",
-    "O incidente de dezembro de 2025 afetou 99.416 pacientes.",
-    "O ataque resultou na alegada roubo de dados pessoais sensíveis de saúde."
-   ],
-   "title_original": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que a cooperação internacional e policial pode levar à responsabilização dos autores dos maiores ciberataques.",
-   "todo": "As organizações de saúde devem reforçar a segurança dos dados sensíveis e manter cópias de segurança atualizadas e isoladas."
   }
  ]
 }

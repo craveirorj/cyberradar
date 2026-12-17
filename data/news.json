@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T14:23:38.390804+00:00",
+ "updated": "2026-12-17T14:39:51.781564+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -184,7 +184,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -219,12 +219,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,14 +344,95 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 12,
+  "done": 3,
   "pending": 150,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "47e946e8474111da",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+   "published": "2026-12-17T14:28:47+00:00",
+   "title": "Cenário de ameaças para sistemas de automação industrial: 3.º trimestre de 2026",
+   "summary": "No terceiro trimestre de 2026, a percentagem de computadores industriais afetados por objetos maliciosos subiu ligeiramente para 19,17%. Os valores continuam abaixo dos registados nos últimos quatro anos, variando geograficamente entre 7,9% no Norte da Europa e 28,0% em África. O aumento mais notório verificou-se na Ásia Oriental, impulsionado pela propagação do backdoor XRed. A região da Austrália e Nova Zelândia também registou subidas expressivas em várias categorias de ameaças.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/17101704/industrial-threat-report_3_securelist-featured_1200x600_x2.jpg",
+   "points": [
+    "Bloqueio de objetos maliciosos em computadores industriais atingiu 19,17% no trimestre.",
+    "Ásia Oriental registou o maior aumento devido ao backdoor XRed.",
+    "Austrália e Nova Zelândia destacaram-se pelo crescimento generalizado de ameaças."
+   ],
+   "title_original": "Threat landscape for industrial automation systems. Q3 2026",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como o panorama de ataques a sistemas industriais varia por regiões e onde surgem novos focos de propagação de malware.",
+   "todo": "Atualizar regularmente os sistemas de automação industrial e monitorizar o tráfego de rede para detetar comportamentos anómalos."
+  },
+  {
+   "id": "20121af2d2fe63d0",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/belarus-silver-fox-china-malware",
+   "published": "2026-12-17T14:28:00+00:00",
+   "title": "Piratas informáticos suspeitos da China utilizam Telegram para visar organização na Bielorrússia",
+   "summary": "Investigadores detetaram que o grupo Silver Fox, associado à China e motivado por objetivos financeiros, parece ter alargado a sua atividade para fora da Ásia. Numa operação recente, o grupo utilizou a plataforma Telegram para atingir uma organização na Bielorrússia. Esta expansão demonstra que os alvos destes atacantes já não se limitam exclusivamente à Ásia.",
+   "image": "https://cms.therecord.media/uploads/belarus_minsk_evgeniy_bezkorovayniy_unsplash_472c4397f5.jpg",
+   "points": [
+    "Grupo Silver Fox associado a ataques fora da Ásia pela primeira vez.",
+    "Organização na Bielorrússia foi o alvo visado na campanha.",
+    "Atacantes utilizaram a aplicação Telegram durante a operação."
+   ],
+   "title_original": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Indica que grupos de cibercrime motivados financeiramente estão a alargar a sua área geográfica de atuação para novas regiões.",
+   "todo": "Vigiar o uso de aplicações de mensagens em contexto profissional e reforçar a deteção de intrusões em redes corporativas."
+  },
+  {
+   "id": "4c83a0ad4a3da12a",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "published": "2026-12-17T14:27:54+00:00",
+   "title": "Piratas informáticos exploram falha de gravidade máxima no SAP NetWeaver em ataques",
+   "summary": "Atacantes estão a explorar ativamente uma vulnerabilidade de gravidade máxima que afeta o SAP NetWeaver. Esta falha de segurança permite que os piratas informáticos contornem os mecanismos de autenticação e se façam passar por outros utilizadores. A exploração bem-sucedida coloca em risco a integridade dos sistemas afetados.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade de gravidade máxima afeta o SAP NetWeaver.",
+    "Falha permite contornar a autenticação nos sistemas.",
+    "Atacantes conseguem impersonar outros utilizadores nos ataques."
+   ],
+   "title_original": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Aproveitar falhas críticas em plataformas empresariais permite aos atacantes obter acesso não autorizado imediato.",
+   "todo": "Aplicar urgentemente as correções de segurança (patches) disponibilizadas para o SAP NetWeaver."
+  },
+  {
+   "id": "2d6a66d465261aa7",
+   "source": "24 Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1VrQnBVM2lVcEVLb2RUSk5mNGhDMFEyNTEtN3NnaE92c0xwWklaXzY5SnlNX3RwRHg0WEdTYW80TnBNcHUxbnpTYUVENDJrd3Y5dlBqeGkxdnpjRWtuS0VpOUxzNS1JRlNYd3MtU19uN01ESDFjWnpsbGNRdHBzQTdqMXkteFZOcm0tREJ6VTFjcFdtUUNQdnpCcmVKemZnNC1lXzRzU040UGpuSVNZM1RLWVdtNXV5d2dCNWE1WUFlQ29qUEN6dg?oc=5",
+   "published": "2026-12-17T14:22:21+00:00",
+   "title": "Portugal assinala 40 anos de adesão às Comunidades Europeias com moeda comemorativa",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "75a01ae3f44b1a68",
    "source": "CSO Online",
@@ -714,6 +795,23 @@
    "todo": "Desconfie de preços muito baixos e utilize extensões de segurança no browser para verificar a legitimidade das lojas."
   },
   {
+   "id": "60b0229dc42d697e",
+   "source": "Revista Healthcare Management",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82MlpqTndlM1Q5NkdvR19FY3N4eldKU0pTc28wT0pyeWNUc3hmUVJMdWtneG9XZ3ZGM09IeVcxUEVOODB3dmh4YTFZMkliMmlReURJekl0WE5tQnZOcnZKRnpCZ3F1U214eXJuRlBVX2c?oc=5",
+   "published": "2026-12-17T13:44:06+00:00",
+   "title": "Plataforma Healthcare Management. Ideias, Tendências, Líderes e Práticas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "401cedc0154496ff",
    "source": "HackRead",
    "region": "EU",
@@ -872,6 +970,23 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTEVNX0d5ZHQ2RFpfYnZmMW5YS0JQWFItWnpGR3NJRzF1TW1OY1BVUFRMc1RRLW05VVNLelA3d0FURW5RZENPa3dHTWRDYjRaN0VwY2YtQi1yYXE1djdESnVtTkYxSnhONWh0d20ybVBROUxfdGFNVzdMT2ttbHZGTFhmbnFCSi1pb0x6cXNHa21Dd203NkdaUmFNNnB1aDhSX2I4Mk9CM2xMUmZURENFTXc3TmJUeWxVSTB5TzJ4TUExaTU4MGNNWmpjT0M4eE9vczlwZ2Q2cXYxWFlUYUJReUJn?oc=5",
    "published": "2026-12-17T13:03:56+00:00",
    "title": "Operação “BicPhish” leva à detenção de 12 pessoas por burla bancária com prejuízos superiores a dois milhões",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "9da476ba3c92ab4b",
+   "source": "O Vilaverdense",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHkxbG1ic0ltTFlFQmROS1h3QUt0aTBadTdlay13NEJxNVhKaFJaN2VoaXE4RnFFek9ubFNhSlRLWTNQYzMtSmluSmpUbi1WZHRiNkItOUE1Mjk2VmlGSnFGMWhpUHRsUGltRUV3c0R3eC1qOHE5bFBjSmJJd1hBQzdUNFRNaWZ3MWI2bkhrYVhkcnFZcDB1U1ZRczhvRXdMT2VpWG5NWm55UDlwUHVSN3VuMEVYOE9fTkFIcFExbjQ0aWs3ZEJORXYtWnhRT1h1?oc=5",
+   "published": "2026-12-17T13:03:00+00:00",
+   "title": "Doze detidos em operação contra esquema de ‘phishing’ bancário com prejuízos superiores a dois milhões de euros",
    "summary": "",
    "image": null,
    "points": [],
@@ -22604,40 +22719,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPaEdiYVRFQWtyOHdLdEJaSF80Q2poV1FZcmhlcVhvUWcycjRRX0tGcncyQlVfNVFULUUzZ1ZPbElZLU1FbHhFYU54RHF2UEVMQVBpcDRpZjVnUmw4RWRILWVqNjlNQTcwQVZpTEtYNU9tSWRlb3VhMjVoNjVua0lKXzZ1VXR5eUNVOExpZmZiczJ5SEk0eFFTcUNsQVg3RTZzN1ZxUzZ4bm5PNGNZQjV0YVhOQTREc0Mya1JJdXRORDhvcXBodncyQnBTME0yaERvTHlMZ295TGpuWkRWam9DYTRvdVRMeGZZYTVac2pUQXVGWUVJTjZMX1VtZDNDbHlQX3ZnVkZmek1hRGhWbHVsMEZfRE1HQVItUDhhRGxhNkt2T1FGbGFicHdOeGNlLVRxajA4REl5X3Z6UQ?oc=5",
    "published": "2026-12-12T14:40:02+00:00",
    "title": "E-mails, senhas e até informações de pagamento: companhias aéreas dizem que dados de milhares de passageiros foram comprometidos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9de2ebc5867577ec",
-   "source": "G1",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXpZN2RtWjlIa0oxREhxT0oyYUhRUTJORV9Oc1VRSmdRcjZDdGdfeUZjaHBtV1FGM1g2c1RyLW9Kby1hZUd5YU8zZ2VOVHdYWXp4TWNEalBVa1NPMjJKamh2UXpoaWhqakpCcnNzOHhHVjRzS2FYdk9Kd2pTMW5INHZmVnp0U0xmTjVoX3owVzNDYll1akdXMGdCXzZFcWJwa2hFUDZiWFNyTVhpLUpISm9n0gHAAUFVX3lxTE4zSWFib3lwcnRfN2tKZ2VvVlRNTllsNTZrMWdkRUlweGFPZnBHQ01lUUtFc1FlRDV5Vmloc2V2TmpqM1Q1RU0tV01UTHk0eHVUQkFQbmpyNE9wVUVjY2FyMlpYNVFpX0Y2UmZ5cnBJa1JiNmlycHp0MmtFbjR0emQ4ek9RYldZMnFlQjNnSTRsWHVrZ0FVR1E1VnpQeEUwNDYySHpuRGRwalNrcXc5dWdTWS0xRnJzd0ZqTWhGNGM5MQ?oc=5",
-   "published": "2026-12-12T14:29:54+00:00",
-   "title": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9db2b3f4eff2e6fe",
-   "source": "Now Canal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWG10T1NtOU1yaEN5dFhnbjc2Y2JlT2lDTEVTSDhLMm1mai1uYnRUanQyTlRrdGJxZmE0ZFpVYmw0a25SWkxOamlibjVxVDhVa01zZXN2c0loeHZfOTd4Tjl5aXBMNkVuejVtZ2FhU2MwanIxRFB0a1RtYkpORWpSNVd6U0R3WnVnR1hfRVgxTUdJVFQ0YXFLaV9pd1lIbndPSmltMDctMERSUW1ra0l1bEZhdmVGdm5kSnJvUVhTVVM?oc=5",
-   "published": "2026-12-12T14:23:00+00:00",
-   "title": "Guerra híbrida: É urgente tornar mais forte «a defesa em todas as componentes» da NATO",
    "summary": "",
    "image": null,
    "points": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:03:38.500216+00:00",
+ "updated": "2026-12-17T14:23:38.390804+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Pplware Segurança",
@@ -44,7 +44,7 @@
   {
    "source": "Tecmundo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -104,7 +104,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ars Technica Security",
@@ -129,12 +129,12 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -184,12 +184,12 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -214,17 +214,17 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Security Affairs",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,7 +344,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
+  "done": 12,
   "pending": 150,
   "unenriched": 0,
   "errors": [
@@ -352,6 +352,141 @@
   ]
  },
  "items": [
+  {
+   "id": "75a01ae3f44b1a68",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html",
+   "published": "2026-12-17T14:20:17+00:00",
+   "title": "Falha no FortiWeb que permite acesso de administrador está a ser explorada",
+   "summary": "Firewalls de aplicações web (WAF) da Fortinet estão sob ataque ativo devido a uma vulnerabilidade crítica de path traversal, identificada como CVE-2026-142383. Os atacantes utilizam esta falha para contornar a autenticação, criar contas de administrador falsas e aceder a ficheiros de configuração sensíveis. Embora a Fortinet tenha lançado correções, a simples atualização do firmware não remove contas de administrador criadas pelos atacantes. É essencial que as organizações verifiquem a existência de utilizadores não autorizados nos seus sistemas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/07/4202566-0-13372400-1785288927-Fortinet-building.jpg?quality=50&strip=all",
+   "points": [
+    "CVE-2026-142383 permite acesso total sem credenciais",
+    "Atacantes criam contas de administrador falsas",
+    "Atualização de firmware não remove acessos já criados",
+    "Necessária auditoria manual a contas de administrador"
+   ],
+   "title_original": "FortiWeb bug that makes anyone a firewall admin is under attack",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falha permite que atacantes assumam controlo total da firewall, contornando todas as proteções de segurança.",
+   "todo": "Instale a correção da Fortinet e audite imediatamente a lista de administradores do sistema para remover contas desconhecidas."
+  },
+  {
+   "id": "b0e69f87d5662700",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+   "published": "2026-12-17T14:20:00+00:00",
+   "title": "Feliz Ano Novo! Exchange Online começará a bloquear SMTP Basic Auth em janeiro",
+   "summary": "A Microsoft anunciou que irá desativar a Autenticação Básica para SMTP AUTH no Exchange Online no final de janeiro de 2027. Esta medida visa substituir o uso de nomes de utilizador e palavras-passe por métodos de autenticação baseados em tokens, como o OAuth. A alteração poderá interromper o funcionamento de dispositivos e aplicações legadas que ainda dependem do método antigo. Estão disponíveis ferramentas de diagnóstico para solicitar exceções temporárias limitadas até março de 2027.",
+   "image": "https://image.theregister.com/?imageId=5317300&width=800",
+   "points": [
+    "Fim da Autenticação Básica no SMTP AUTH",
+    "Migração obrigatória para autenticação baseada em OAuth",
+    "Possível interrupção de dispositivos e aplicações legadas",
+    "Exceções temporárias limitadas até 31 de março de 2027"
+   ],
+   "title_original": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A Autenticação Básica é insegura por não encriptar credenciais, tornando-a um alvo fácil para ataques de roubo de dados.",
+   "todo": "Identifique aplicações e dispositivos que ainda usam SMTP Basic Auth e migre-os para OAuth o mais rapidamente possível."
+  },
+  {
+   "id": "84b206eccc6c6e06",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+   "published": "2026-12-17T14:15:37+00:00",
+   "title": "OffSec oferece laboratórios mensais gratuitos à medida que os prazos de exploração diminuem em 2027",
+   "summary": "A OffSec anunciou a disponibilização de laboratórios mensais gratuitos para a comunidade de cibersegurança. A iniciativa surge num contexto onde o tempo disponível para mitigar vulnerabilidades antes de serem exploradas está a diminuir. O objetivo é reforçar a preparação dos profissionais face aos desafios de segurança previstos para 2027.",
+   "image": null,
+   "points": [
+    "OffSec lança laboratórios mensais gratuitos",
+    "Foco na preparação contra exploração rápida de falhas",
+    "Resposta à redução dos prazos de mitigação"
+   ],
+   "title_original": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A formação contínua é vital para acompanhar a velocidade com que novas vulnerabilidades são exploradas por atacantes.",
+   "todo": "Aproveite recursos de formação prática para melhorar as competências da sua equipa de segurança."
+  },
+  {
+   "id": "83d6fe601a0834a0",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+   "published": "2026-12-17T14:15:00+00:00",
+   "title": "Casas de moda de luxo italianas investigam suspeitas de ataques ransomware",
+   "summary": "As marcas Brunello Cucinelli e Loro Piana estão a investigar possíveis incidentes de cibersegurança. Um grupo de ransomware reivindicou o roubo de dados de quatro grandes marcas de luxo e exige um resgate total de 1,55 milhões de dólares. As empresas estão a avaliar o impacto do incidente nos seus sistemas e dados.",
+   "image": "https://cms.therecord.media/uploads/Brunello_Cucinelli_91b181505a.jpg",
+   "points": [
+    "Brunello Cucinelli e Loro Piana sob investigação",
+    "Grupo de ransomware exige 1,55 milhões de dólares",
+    "Suspeita de exfiltração de dados de quatro marcas"
+   ],
+   "title_original": "Italian luxury fashion houses investigating suspected ransomware attacks",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "O setor do luxo é um alvo crescente para o cibercrime devido ao valor dos dados e à necessidade de continuidade operacional.",
+   "todo": "Mantenha backups offline atualizados e reforce a monitorização de acessos anómalos à rede."
+  },
+  {
+   "id": "f9d94973a51c8020",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+   "published": "2026-12-17T14:14:07+00:00",
+   "title": "Hackers alinhados com o Irão usam malware UEFI destrutivo contra empresa israelita",
+   "summary": "Um grupo de hackers, identificado como Rusty Boots e ligado ao Irão, tentou destruir computadores de uma empresa israelita utilizando um wiper UEFI baseado em Rust, chamado RandReaper. O malware ataca o firmware que inicia o computador, permitindo um controlo profundo sobre o sistema. Este grupo já tinha atacado a mesma organização anteriormente com ferramentas de bootkit.",
+   "image": null,
+   "points": [
+    "Malware RandReaper ataca o firmware UEFI",
+    "Grupo Rusty Boots ligado ao Irão",
+    "Objetivo de destruição total de sistemas",
+    "Ataque focado em empresa com ligações militares"
+   ],
+   "title_original": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Ataques ao firmware UEFI são extremamente perigosos por serem persistentes e difíceis de detetar ou remover.",
+   "todo": "Implemente políticas de Secure Boot e mantenha o firmware de todos os equipamentos atualizado."
+  },
+  {
+   "id": "dbbe16dcab14549a",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+   "published": "2026-12-17T14:00:05+00:00",
+   "title": "Rein Security associa-se à E2B para trazer proteção em tempo real a agentes de IA em sandbox",
+   "summary": "A Rein Security estabeleceu uma parceria com a E2B para oferecer proteção em tempo real a agentes de Inteligência Artificial que operam em ambientes isolados (sandboxes). Embora o isolamento seja uma prática comum para controlar agentes de IA, a monitorização do seu comportamento durante a execução continua a ser um desafio. Esta colaboração visa preencher essa lacuna de segurança, permitindo um controlo mais rigoroso sobre as ações dos agentes.",
+   "image": null,
+   "points": [
+    "Parceria Rein Security e E2B",
+    "Foco em proteção de agentes de IA em sandbox",
+    "Monitorização de comportamento em tempo real"
+   ],
+   "title_original": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Agentes de IA podem realizar ações maliciosas inesperadas, tornando a monitorização em tempo real essencial para a segurança.",
+   "todo": "Ao implementar agentes de IA, utilize ambientes isolados e ferramentas de monitorização comportamental."
+  },
   {
    "id": "1d26f74810fa79e3",
    "source": "Tenable",
@@ -397,6 +532,117 @@
    "enriched": true,
    "why": "Este incidente sublinha a importância de proteger os sistemas de CI/CD e as credenciais de acesso a ambientes de desenvolvimento.",
    "todo": "Revise regularmente as permissões de tokens de acesso e implemente autenticação robusta nos seus pipelines de compilação."
+  },
+  {
+   "id": "0c5d76e499044144",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/alemanha-envia-malware-para-alertar-usuarios-com-dispositivos-android-infectados/",
+   "published": "2026-12-17T14:00:00+00:00",
+   "title": "Alemanha envia malware para alertar usuários com dispositivos Android infectados",
+   "summary": "O BSI, a agência de cibersegurança alemã, está a utilizar um malware para enviar notificações a utilizadores de tablets Android infetados pelo Keenadu. O Keenadu é um software malicioso inserido no firmware de dispositivos de baixo custo, que permite o controlo remoto. O BSI desviou o tráfego dos criminosos para servidores governamentais, permitindo o envio de avisos diretamente aos aparelhos afetados. As notificações são apenas informativas e não solicitam dados pessoais ou cliques em links.",
+   "image": "https://www.estadao.com.br/resizer/v2/DECDMTLIRRAZNKEXMDM5RWWUBQ.jpg?quality=80&auth=f473b622a2017030d852d7b1ffff0ddcc44b35f390e2d48f71a5641a2b94d38b&width=710",
+   "points": [
+    "BSI usa malware para alertar vítimas",
+    "Keenadu infeta firmware de tablets Android",
+    "Notificações não pedem dados ou cliques",
+    "Ação visa combater backdoor no processo Zygote"
+   ],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": true,
+   "why": "A iniciativa demonstra uma forma inovadora de as autoridades comunicarem com vítimas de malware em larga escala.",
+   "todo": "Evite a compra de dispositivos de marcas desconhecidas ou de baixo custo que possam ter firmware comprometido de fábrica."
+  },
+  {
+   "id": "a7bd7ed212841900",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
+   "published": "2026-12-17T13:51:32+00:00",
+   "title": "Coreia do Sul: Centro de deficiência de Wonju atingido por ransomware",
+   "summary": "O Centro de Bem-Estar para Pessoas com Deficiência de Wonju está a recuperar os seus sistemas informáticos após um ataque de ransomware. A instituição está a avaliar os danos e, embora não haja confirmação de fuga de dados pessoais, informou os utilizadores por precaução. O processo de restauro dos serviços está em curso.",
+   "image": null,
+   "points": [
+    "Centro de Wonju vítima de ransomware",
+    "Sistemas em processo de recuperação",
+    "Sem confirmação de fuga de dados até ao momento"
+   ],
+   "title_original": "KR: Wonju disability center hit by ransomware",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Instituições de apoio social são alvos críticos que exigem planos de resposta a incidentes robustos.",
+   "todo": "Realize testes regulares de restauro de backups para garantir a continuidade em caso de ataque."
+  },
+  {
+   "id": "12f843770a7f5eae",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
+   "published": "2026-12-17T13:50:33+00:00",
+   "title": "Governo de Alberta atingido por ciberataque, dados pessoais acedidos: ministro",
+   "summary": "O governo de Alberta, no Canadá, está a investigar um ciberataque que comprometeu os seus sistemas de TI. O ministro da Tecnologia e Inovação confirmou que houve acesso a dados pessoais de cidadãos. As autoridades estão atualmente a avaliar o alcance total do impacto deste incidente.",
+   "image": null,
+   "points": [
+    "Governo de Alberta sob ataque informático",
+    "Confirmação de acesso a dados pessoais",
+    "Investigação em curso para avaliar danos"
+   ],
+   "title_original": "Alberta government hit by cyberattack, personal data accessed: minister",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados governamentais coloca em risco a privacidade de milhares de cidadãos.",
+   "todo": "Implemente autenticação multifator (MFA) em todos os acessos a sistemas que contenham dados sensíveis."
+  },
+  {
+   "id": "181cd30908f2e00f",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
+   "published": "2026-12-17T13:50:29+00:00",
+   "title": "Ohio: Cidade de Moraine investiga alegado ciberataque",
+   "summary": "A cidade de Moraine, no Ohio, está a investigar um incidente de cibersegurança detetado a 16 de dezembro. Como medida preventiva, a cidade desligou os sistemas afetados e contratou especialistas externos para auxiliar na análise. Ainda não foi determinado se houve acesso a informações sensíveis ou pessoais.",
+   "image": null,
+   "points": [
+    "Cidade de Moraine investiga incidente",
+    "Sistemas afetados foram desligados",
+    "Especialistas externos contratados para análise"
+   ],
+   "title_original": "OH: City of Moraine investigating claimed cyberattack",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "A resposta rápida e o isolamento de sistemas são cruciais para conter a propagação de ataques em redes municipais.",
+   "todo": "Tenha um plano de resposta a incidentes que inclua o isolamento imediato de sistemas suspeitos."
+  },
+  {
+   "id": "5fe838e8815ef328",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/",
+   "published": "2026-12-17T13:49:58+00:00",
+   "title": "Reino Unido: Declaração das clínicas Alconbury e Brampton após violação de dados",
+   "summary": "As clínicas Alconbury e Brampton, em Cambridgeshire, confirmaram uma violação de dados que expôs informações de milhares de pacientes. O incidente ocorreu devido ao envio incorreto de um anexo numa mensagem através de uma aplicação. A organização está a responder ao incidente e a contactar os afetados.",
+   "image": null,
+   "points": [
+    "Violação de dados em clínicas de Cambridgeshire",
+    "Milhares de pacientes expostos",
+    "Erro humano no envio de anexo"
+   ],
+   "title_original": "UK: Alconbury and Brampton Surgeries statement after data breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Erros simples, como anexos errados, podem ter consequências graves na proteção de dados de saúde.",
+   "todo": "Implemente processos de verificação dupla antes do envio de comunicações em massa com anexos."
   },
   {
    "id": "82254c98c348df29",
@@ -1633,6 +1879,29 @@
    "no_ai": true
   },
   {
+   "id": "f5f8d3a1e1e3f75b",
+   "source": "Rapid7",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+   "published": "2026-12-17T10:28:42+00:00",
+   "title": "Quatro caminhos para o Root: Escalação de privilégios local no Zimbra (Parte 4)",
+   "summary": "Uma análise de segurança ao Zimbra Collaboration Suite revelou quatro vulnerabilidades de escalação de privilégios local que permitem a um atacante obter acesso root. Ao combinar estas falhas com ataques de XSS ou execução remota de código, um atacante pode comprometer totalmente o servidor de correio. O relatório destaca como a separação de privilégios no Zimbra pode ser contornada através de serviços como Postfix e o wrapper de cache DNS. A exploração pode ser desencadeada por um simples e-mail malicioso aberto pelo utilizador.",
+   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/bltda39e73dc615339d/6b23df0d175ca4061c06ad05/Rapid7-Zimbra-Part-4-Social.jpg",
+   "points": [
+    "Quatro falhas de escalação de privilégios local",
+    "Possibilidade de execução de comandos como root",
+    "Exploração possível via e-mail malicioso",
+    "Riscos de XSS e RCE no Zimbra"
+   ],
+   "title_original": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A capacidade de obter privilégios de root permite que um atacante controle totalmente o servidor e aceda a todos os e-mails.",
+   "todo": "Mantenha o Zimbra atualizado e restrinja o acesso a serviços administrativos apenas a redes internas seguras."
+  },
+  {
    "id": "199da711c524e9e5",
    "source": "SAPO Tek",
    "region": "PT",
@@ -2063,6 +2332,23 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTS16MW55dlNiTnpEWlVtZmY3amd1T0ZsOTRPakRGLWI0VUtaLVZiUmhGR1U5WE1KdF9aSWxKc25YNXhySW1IcTN4UGJPY3VDZHV0TE40dHdrQmRyT3RYSEdTVXFpNEJxNmxsODhlSGpZMnh6dUhhR1ZfOVlUYXFaMGFfWWQ1Ry1yaEo0a3dXdURBOEttMGgzWmhIQXVOcVdvX3Z3RmVvcjZQN3RkLWdoc0lYNk5aQzNQZmdzV3BkR1V3cmM?oc=5",
    "published": "2026-12-17T08:17:39+00:00",
    "title": "Agente de IA explora falhas antigas e invade sistemas de quatro organismos públicos portugueses",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "924eedf2f60acb6d",
+   "source": "24 Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzA1eS1tUENsYzhsX3p2VkdVR2FDUFU2NXBPOHN4c0NITV9hakdlSWt2RWVQZ1c4MVhKRi0tRmZnM0txcEpEOTVMQ3NJLUVNcmRWVGo5Q2Z5a1lrZ2xndDlfMW9aSld0SndRNDdVeTlZNThSSlZUSHM4Rmc4b1lhLTM1ODdLRmlsZ0FWRlNGRTB0bHNsaFZ4Z2UxdG9BMGdlSEVwTTdkc3M2aU9tdFdlUnlYTXFJd0ZLUExjQndDOA?oc=5",
+   "published": "2026-12-17T08:15:37+00:00",
+   "title": "Novo exame ao sangue permite procurar dezenas de cancros numa única colheita",
    "summary": "",
    "image": null,
    "points": [],
@@ -22357,46 +22643,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "45b7d51f5c3cf2f8",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "published": "2026-12-12T14:10:19+00:00",
-   "title": "As aplicações móveis estão na linha da frente do cibercrime financeiro",
-   "summary": "Os cibercriminosos estão a utilizar inteligência artificial para realizar a engenharia inversa de aplicações móveis em grande escala. O objetivo passa por descobrir credenciais, pontos finais de APIs e oportunidades para cometer fraudes. A Digital.ai analisou esta ameaça crescente direcionada aos serviços financeiros. O estudo demonstra que a segurança não deve limitar-se à fase de desenvolvimento, exigindo proteção contínua nas aplicações já implementadas.",
-   "image": null,
-   "points": [
-    "Utilização de inteligência artificial por cibercriminosos.",
-    "Engenharia inversa de aplicações móveis em larga escala.",
-    "Roubo de credenciais e pontos de API para fraude.",
-    "Necessidade de proteção contínua em aplicações já ativas."
-   ],
-   "title_original": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que as aplicações móveis são vulneráveis a ataques automatizados por IA, exigindo segurança pós-implementação.",
-   "todo": "Garantir que as aplicações possuem mecanismos avançados de proteção contra engenharia inversa e monitorizar constantemente a segurança após o lançamento."
-  },
-  {
-   "id": "b59bc46cbef37452",
-   "source": "Diário do Distrito",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSm5kT1RTZzJCSXFLMWcwcklRem8tUDZ4b1IzU0pNRUxKS2k4Z2g3TDFrVm53cjdoUzhpYlhvdUVIX3hid29ablVzMEZPME5fMkd6d3prd21reXlaelhEVHBpSFRualB6WjNxU21vZXZxTXF2MC1sOWc5OVF6bVNKeXp6MUg5UnpGbi1xaFJCU0lBeDFNdVE2a1p1MFVpNW9PNnRQZUJkWUVGbDRIemUxNXVRdGlWS0wwSHZ6QkJ2ejZtcFNnbGc?oc=5",
-   "published": "2026-12-12T14:04:50+00:00",
-   "title": "Mudar já a palavra-passe e desconfiar de pedidos de IBAN: o aviso da Santa Casa após ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

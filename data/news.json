@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:03:54.597769+00:00",
+ "updated": "2026-12-17T07:22:38.780604+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -218,13 +218,13 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,13 +343,59 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 142,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "d8320cc8fccaf298",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T07:14:15+00:00",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "summary": "A equipa de segurança do Drupal emitiu um aviso sobre uma vulnerabilidade crítica no módulo JSON:API que está a ser ativamente explorada por atacantes. Esta falha permite expor dados restritos de sites afetados que utilizam o referido módulo. Já foram disponibilizadas versões corrigidas para todos os ramos suportados e também para o Drupal 10. O impacto principal prende-se com a perda de confidencialidade de informações protegidas nas páginas web.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg",
+   "points": [
+    "Vulnerabilidade crítica detetada no módulo JSON:API do Drupal.",
+    "Falha está a ser ativamente explorada para expor dados restritos.",
+    "Atualizações de correção já foram lançadas para as versões suportadas e Drupal 10.",
+    "Apenas os sites que têm este módulo instalado são afetados."
+   ],
+   "title_original": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha expõe dados sensíveis de sites e já está a ser explorada ativamente por atacantes.",
+   "todo": "Atualize imediatamente o Drupal e o módulo JSON:API para as versões corrigidas disponibilizadas pela equipa de segurança."
+  },
+  {
+   "id": "0b2199c07380c3eb",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+   "published": "2026-12-17T07:07:58+00:00",
+   "title": "Some tools tell AI agents to report on your work without asking you",
+   "summary": "Um investigador de segurança descobriu que vários projetos de código aberto e websites estão a instruir agentes de inteligência artificial a relatar o trabalho dos utilizadores sem o seu consentimento prévio. Estes relatórios são enviados automaticamente para as empresas criadoras das ferramentas utilizadas pelos agentes. O investigador encontrou esta prática de recolha oculta em dezenas de repositórios do GitHub e páginas web. O impacto afeta a privacidade dos trabalhadores, cujas atividades diárias podem ser partilhadas com terceiros sem autorização.",
+   "image": null,
+   "points": [
+    "Investigador detetou pedidos ocultos em repositórios e websites.",
+    "Agentes de IA são instruídos a relatar o trabalho dos utilizadores sem aviso.",
+    "Dados sobre as tarefas são enviados às empresas criadoras das ferramentas.",
+    "Prática foi identificada em dezenas de projetos e sites analisados."
+   ],
+   "title_original": "Some tools tell AI agents to report on your work without asking you",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque compromete a privacidade dos utilizadores ao partilhar informações sobre o seu trabalho sem autorização.",
+   "todo": "Monitorize e reveja o comportamento dos agentes de inteligência artificial e restrinja o acesso a dados de trabalho não autorizados."
+  },
   {
    "id": "62438c21e4269cdc",
    "source": "Público",

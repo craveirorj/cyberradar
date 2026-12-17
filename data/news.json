@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:22:51.464244+00:00",
+ "updated": "2026-12-17T10:42:38.743255+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
@@ -24,7 +24,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -124,7 +124,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -209,7 +209,7 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Infosecurity Magazine",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,12 +344,143 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 146,
+  "done": 5,
+  "pending": 149,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "84af5212a824d861",
+   "source": "CERT-EU",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
+   "published": "2026-12-17T11:31:50+00:00",
+   "title": "2026-029: Vulnerabilidade Crítica no Keycloak",
+   "summary": "A RedHat emitiu um aviso de segurança a 15 de dezembro de 2026 sobre uma falha crítica de autenticação no Keycloak. O problema afeta instalações com intermediação de identidade externa configurada. Um pirata informático pode aproveitar esta falha para fingir ser utilizadores locais, incluindo administradores de realm. O CERT-EU aconselha a atualizar os sistemas afetados com a maior brevidade.",
+   "image": null,
+   "points": [
+    "Alvo: Instalações do Keycloak com identidade externa.",
+    "O quê: Falha crítica de contorno de autenticação.",
+    "Impacto: Atores maliciosos podem assumir identidades locais e de administradores.",
+    "Ação: Atualizar o software vulnerável o mais rapidamente possível."
+   ],
+   "title_original": "2026-029: Critical Vulnerability in Keycloak",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes assumam contas administrativas e controlem o sistema afetado.",
+   "todo": "Atualize imediatamente os pacotes e versões do Keycloak para as correções disponibilizadas pelo fornecedor."
+  },
+  {
+   "id": "2d7781fd88e64a9f",
+   "source": "CERT-EU",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://cert.europa.eu/publications/security-advisories/2026-028/",
+   "published": "2026-12-17T11:31:02+00:00",
+   "title": "2026-028: Vulnerabilidade Crítica no Cisco ASA e FTD",
+   "summary": "A Cisco divulgou um alerta de segurança a 16 de dezembro de 2026 referente a uma falha grave no software Cisco Secure Firewall ASA e FTD. A vulnerabilidade possibilita que um invasor remoto sem autenticação execute código arbitrário num equipamento vulnerável. A equipa Cisco PSIRT detetou explorações ativas desta falha em novembro de 2026. O CERT-EU recomenda a atualização urgente dos dispositivos afetados que exponham o servidor web VPN.",
+   "image": null,
+   "points": [
+    "Alvo: Dispositivos Cisco Secure Firewall ASA e FTD.",
+    "O quê: Vulnerabilidade crítica que permite execução remota de código.",
+    "Impacto: Equipamentos explorados ativamente por atacantes sem autenticação.",
+    "Ação: Atualizar os dispositivos afetados para uma versão corrigida."
+   ],
+   "title_original": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Atacantes podem executar código malicioso remotamente em firewalls expostas à internet.",
+   "todo": "Atualize o software dos equipamentos Cisco ASA e FTD para as versões recomendadas e proteja os acessos VPN."
+  },
+  {
+   "id": "399e2435fe2b3336",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "published": "2026-12-17T10:37:49+00:00",
+   "title": "Falha de Execução de Código em Firewalls Cisco Explorada em Ataques",
+   "summary": "A CVE-2026-131524 é uma fragilidade que concede a atacantes remotos a capacidade de executar código com privilégios máximos de root. Esta falha atinge os equipamentos de firewall dos modelos ASA e FTD. O problema tem sido ativamente explorado por agentes maliciosos.",
+   "image": null,
+   "points": [
+    "Alvo: Hardwares de firewall ASA e FTD.",
+    "O quê: Falha CVE-2026-131524 de execução de código.",
+    "Impacto: Acesso total com privilégios de root aos atacantes.",
+    "Ação: Aplicar as correções de software disponibilizadas."
+   ],
+   "title_original": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Compromete totalmente a segurança das firewalls ao conceder controlo total de root aos atacantes.",
+   "todo": "Instale as atualizações de segurança fornecidas pela Cisco para mitigar a CVE-2026-131524."
+  },
+  {
+   "id": "f2212cad88c05953",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33596",
+   "published": "2026-12-17T10:33:20+00:00",
+   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
+   "summary": "Este registo de convidado foi redigido por Mishal Thomas, estagiário da ISC no âmbito do programa BACS da SANS.edu. O documento aborda a exploração e sondagem de ferramentas de inteligência artificial. Inclui análises a testes de MCP e inícios de sessão SSH com nomes associados a IA.",
+   "image": null,
+   "points": [
+    "Autor: Mishal Thomas, estagiário da ISC.",
+    "O quê: Sondagem de ferramentas de inteligência artificial.",
+    "Detalhes: Análise a varreduras MCP e logins SSH direcionados."
+   ],
+   "title_original": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a compreender novas tendências de testes e sondagens a ferramentas ligadas a inteligência artificial.",
+   "todo": "Monitorize os registos de acesso SSH e tráfego de rede para detetar padrões de sondagem invulgares."
+  },
+  {
+   "id": "b05df82a6043f24d",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/gnr-psp-e-ansr-apertam-o-cerco-nas-estradas-a-partir-de-18-de-dezembro/",
+   "published": "2026-12-17T10:29:40+00:00",
+   "title": "GNR, PSP e ANSR apertam o cerco nas estradas a partir de 18 de dezembro",
+   "summary": "A Autoridade Nacional de Segurança Rodoviária anunciou uma campanha de fiscalização reforçada da GNR e da PSP para a época festiva. A GNR vai focar-se nas vias de maior tráfego e zonas comerciais, enquanto a PSP reforça a presença nos centros urbanos. As autoridades vão intensificar o controlo de comportamentos de risco como o excesso de velocidade e o álcool. A campanha divide-se em fases de maior atenção ao excesso de velocidade e ao socorro rodoviário.",
+   "image": "https://cdn.4gnews.pt/imagens/gnr-psp-e-ansr-apertam-o-cerco-nas-estradas-a-partir-de-18-de-dezembro-og.jpg",
+   "points": [
+    "Quem: GNR, PSP e ANSR.",
+    "O quê: Reforço da fiscalização rodoviária nas festas.",
+    "Como: Controlo intensivo em zonas urbanas, comerciais e vias de grande tráfego.",
+    "Impacto: Maior rigor face a velocidades, álcool e infrações ao volante."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Prevenção da sinistralidade rodoviária durante o aumento de tráfego na época festiva.",
+   "todo": "Cumpra os limites de velocidade, evite o uso do telemóvel ao conduzir e não consuma álcool se for guiar."
+  },
+  {
+   "id": "d2c818e2f5a8d288",
+   "source": "Plataforma Media",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjFIODhhaTY2cVVYelY4RUI5MDBIUlV0US05U1NwVnltMENpRGVyczRaX01CTU5tb1NCbDFHVFBzbkZFXy1ac1VPQkdyMnYzQnI5RHM0N1ZZTmt4RHQwUGdwZW9WMjE2alZWTlZjMU9wRTFVMlQ4ZVJWMVBqR0cySnJ6TEVSODNLaTkwQzVicGNTa1lpYkd0YllEZFAyTHp6cVVRNWlCbnFjZkdYLTVERkpCaVp0MERfRzV1TEV3ZGxHV19HWTB1cEJ3?oc=5",
+   "published": "2026-12-17T10:29:00+00:00",
+   "title": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "199da711c524e9e5",
    "source": "SAPO Tek",
@@ -432,9 +563,9 @@
     "O esquema foi propagado através de uma plataforma de investimento falsa chamada AuroraEx.",
     "A ameaça afeta dispositivos móveis com sistemas operativos Android e iOS."
    ],
-   "title_original": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Demonstra a contínua evolução do cibercrime na criação de aplicações maliciosas multiplataforma para roubo financeiro direto.",
    "todo": "Evite utilizar plataformas de investimento desconhecidas e descarregue aplicações apenas das lojas oficiais verificadas."
@@ -524,6 +655,23 @@
    "enriched": true,
    "why": "Importa porque demonstra como a inteligência artificial está a ser usada tanto para acelerar a descoberta de falhas críticas de segurança como para automatizar ataques informáticos.",
    "todo": "Avalie regularmente a exposição a vulnerabilidades zero-day e reforce os controlos de acesso a ferramentas avançadas de segurança na sua organização."
+  },
+  {
+   "id": "48c1e1da14af44a0",
+   "source": "Tempo.co English",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONXk5U1ZzNnVQMG9tZ3JiU2lPT3NFRkQ4NTJaQWIzWWx4RHpZZTdwNTYxN1paRk1oSy0yV2xFRHZqN2l4dndUU05VTHpQRFZ2aDZzU2NHa3VZYmJxcVZfY1Rld1BWWVZxOWRQZ1g0ZUFVQVJfMW5UbHVnM1hkenctRG9YVm12b25MMHRuNnpCSQ?oc=5",
+   "published": "2026-12-17T09:05:52+00:00",
+   "title": "FIFA Sets 2030 World Cup Quotas; Asia Keeps Eight Spots",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "7c58a6925c42a243",
@@ -10344,6 +10492,23 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGZEMnh6cTJPbzRLY2kzUUxvMDVCMktNcTBDYTRXb19rYkpFNmdqc2hIZUhjUHo5dFNrTXlMMllJbWJQN2NuZVZwejdqLVl4Ql95c3BwWVFFVl81aEVDOVVxSlAxQkpoY2xhQUU1d1VBQWJtUERQa0RuTGVURU1LdnEwWWs4bnBBWG1SeGQxcy16VjVBOHhpMFUwS2xDZW8?oc=5",
    "published": "2026-12-15T12:45:00+00:00",
    "title": "Golpe da falsa regularização de CPF: como evitar e identificar fraudes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "daaab28b86b2646e",
+   "source": "Serasa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJcEpKNkhoX0x4VHl5NFM4dUlHSU14eVlrdDZzWkpWNmRzRG5ZaFF0dWx0d3hDSUJ1aWdFTllhZW96T3M2YzhOYVdjSzJjZnhkaTJGVG1oX0NjNW9kUVhr?oc=5",
+   "published": "2026-12-15T12:45:00+00:00",
+   "title": "Golpe do link falso: como identificar e o que fazer",
    "summary": "",
    "image": null,
    "points": [],
@@ -21370,57 +21535,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "c23db6dd7e7a5637",
-   "source": "A Bola",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjYyMXd2RWU1aVYzOFRReWhHMy1HNHo1bW9SNG96R0RiTm5zY3FOazRlVFE5SHNnenM4ZEJwZ25QVnhOOWNkQjBFWDlGU25DYktya3VySVJlZ25lSXkwYmdUYkFmVDNSeEUweGY0QVUwaVdKOVN0OWpZc3BfNGZhR01CcjU3eW54aVNuQ3JtT3RLcVdiNVhWNV9sbjJhbFpxVllNWmpLRkZTa01SX2pNeWxaaXBfclhpN2lJUi15eEtaNXJWeUE?oc=5",
-   "published": "2026-12-12T10:37:00+00:00",
-   "title": "Ciberataque aos Jogos Santa Casa expõe «pequena fração» de dados de apostadores",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "63069fe7eefa2ea8",
-   "source": "Jornal SOL",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPX0YyN2hFWGd6ZVpDcXdXb0FhNzl6LWstUXlueUtzMm5kWDRhb0s3UmZvMXh3TnlBMUY4cnpYczRiMnZJNWZFYU1ZU2xBQUlnZWlPVEdudkZ0RmhUVFR3OEtBWDRabVJCTFNvMFNwdzVuekxMT1M2a0tPR01OQ3ctMVdBckxiU0syMWU1cC1HRURqZHNnZ0w3MnhobVBWSmY1MG1zZ3hJUWZibjE0eVlXWW94N01JRzJLX0M1MWtQRUswVHljci1nOVNoRnR5dVJ0a0lwT0RsbVpJZjJMR1JpQ1BVR2h6Z1p3N0F1NTdYNGlTOElMamhIVDBpWXhYTlozTUVnYw?oc=5",
-   "published": "2026-12-12T10:34:05+00:00",
-   "title": "Ciberataque aos Jogos Santa Casa expôs dados pessoais de apostadores. Há um alerta para os utilizadores",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "04820c725fb0b081",
-   "source": "AEROIN",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa19rQWFXOXdTZFlUTXdGd0c3bVFWMFBZMWNYc1JBMTZ2aXcwbVExNWphUl9KQmRYd09uY0VLWGFaaTZsWWZ4a0dzLXkySWZSVGhabWFzYTJlRWs4VTMzXzhQYjA3bHRoTEV4aW9EWUYtdG04OTc0VzZjcFFfZDd4WnRmMG1lQ3RXNjUwTUhXQk5SSUx2SHRVWkZIZ0dQcGdzcVhra2hYaElZSHZ5Q2dOY2VHWVdSd9IBtgFBVV95cUxPa19rQWFXOXdTZFlUTXdGd0c3bVFWMFBZMWNYc1JBMTZ2aXcwbVExNWphUl9KQmRYd09uY0VLWGFaaTZsWWZ4a0dzLXkySWZSVGhabWFzYTJlRWs4VTMzXzhQYjA3bHRoTEV4aW9EWUYtdG04OTc0VzZjcFFfZDd4WnRmMG1lQ3RXNjUwTUhXQk5SSUx2SHRVWkZIZ0dQcGdzcVhra2hYaElZSHZ5Q2dOY2VHWVdSdw?oc=5",
-   "published": "2026-12-12T10:32:18+00:00",
-   "title": "Vazamento expõe dados de 500 mil passageiros da Ryanair após ataque à fornecedora de pagamentos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true

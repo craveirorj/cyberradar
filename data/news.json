@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:42:49.619854+00:00",
+ "updated": "2026-12-17T14:03:38.500216+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,12 +9,12 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -99,12 +99,12 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -189,7 +189,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -249,12 +249,12 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -347,9 +347,126 @@
   "done": 6,
   "pending": 150,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "1d26f74810fa79e3",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+   "published": "2026-12-17T14:00:00+00:00",
+   "title": "Os seus dados, os seus modelos, os seus termos: O compromisso da Tenable com a soberania da IA",
+   "summary": "A Tenable integrou o Mistral AI como uma opção adicional na sua plataforma Tenable Hexa AI. Esta mudança permite que as organizações escolham qual o modelo de IA que analisa os seus dados de exposição, garantindo maior controlo sobre a privacidade e os termos de serviço. A soberania da IA torna-se crucial à medida que os agentes autónomos passam a executar tarefas complexas em sistemas sensíveis. Com esta flexibilidade, a Tenable pretende facilitar a conformidade com as políticas internas de segurança dos seus clientes.",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/Tenable%20commitment%20to%20AI%20sovereignty.png",
+   "points": [
+    "Integração do Mistral AI no Tenable Hexa AI.",
+    "Clientes escolhem modelos para análise de dados.",
+    "Foco na soberania e controlo de dados sensíveis.",
+    "Adaptação a agentes de IA autónomos."
+   ],
+   "title_original": "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "A soberania da IA é essencial para garantir que as empresas mantêm o controlo e a responsabilidade sobre dados críticos processados por agentes autónomos.",
+   "todo": "Avalie as políticas de privacidade dos fornecedores de IA antes de integrar modelos nos seus fluxos de trabalho de segurança."
+  },
+  {
+   "id": "771b1127b839f670",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+   "published": "2026-12-17T14:00:00+00:00",
+   "title": "Redis altera chave de assinatura após ataque aos seus sistemas de compilação",
+   "summary": "A Redis foi alvo de um ataque cibernético que comprometeu os seus sistemas de compilação. Os atacantes utilizaram tokens do GitHub para executar código malicioso e aceder a cópias de segurança de clientes. Como medida de precaução, a empresa procedeu à alteração da sua chave de assinatura. O incidente expõe riscos na cadeia de fornecimento de software.",
+   "image": null,
+   "points": [
+    "Ataque aos sistemas de compilação da Redis.",
+    "Compromisso de tokens do GitHub.",
+    "Acesso indevido a backups de clientes.",
+    "Substituição da chave de assinatura realizada."
+   ],
+   "title_original": "Redis Swaps Signing Key After Attack on Its Build Systems",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Este incidente sublinha a importância de proteger os sistemas de CI/CD e as credenciais de acesso a ambientes de desenvolvimento.",
+   "todo": "Revise regularmente as permissões de tokens de acesso e implemente autenticação robusta nos seus pipelines de compilação."
+  },
+  {
+   "id": "82254c98c348df29",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
+   "published": "2026-12-17T13:49:19+00:00",
+   "title": "Google lança Gemini Titanium, aumentando a pressão sobre a correção de vulnerabilidades nas empresas",
+   "summary": "O Google apresentou o Gemini Titanium, um modelo de IA focado em cibersegurança capaz de identificar vulnerabilidades complexas e sugerir correções. O modelo foi testado com sucesso, descobrindo mais de 100 vulnerabilidades zero-day em 48 horas. O acesso está, por agora, limitado a parceiros estratégicos e entidades governamentais através do programa Fairwind Beacon. Especialistas alertam que a velocidade de descoberta por IA pode sobrecarregar a capacidade de resposta das equipas de TI.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/09/4224570-0-72607000-1790099801-shutterstock_2400903317.jpg?quality=50&strip=all",
+   "points": [
+    "Lançamento do modelo Gemini Titanium.",
+    "Identificação de 100 zero-days em 48h.",
+    "Capacidade de gerar patches automaticamente.",
+    "Risco de desfasamento entre descoberta e correção."
+   ],
+   "title_original": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A automação da descoberta de vulnerabilidades por IA pode criar um desequilíbrio crítico na capacidade de resposta das empresas.",
+   "todo": "Priorize a modernização da infraestrutura e dos processos de gestão de patches para acompanhar a velocidade da IA."
+  },
+  {
+   "id": "adc414a643e3d118",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+   "published": "2026-12-17T13:45:00+00:00",
+   "title": "Os líderes de cibersegurança não estão bem",
+   "summary": "Os responsáveis pela cibersegurança (CISOs) enfrentam um aumento significativo de ataques impulsionados por Inteligência Artificial. Este cenário tem gerado um estado de alerta e preocupação crescente sobre a eficácia das defesas atuais contra criminosos e atores estatais. Muitos líderes temem que a situação se agrave no futuro próximo. A pressão constante coloca em causa a capacidade de proteção das organizações.",
+   "image": null,
+   "points": [
+    "Aumento de ataques cibernéticos via IA.",
+    "CISOs preocupados com a eficácia defensiva.",
+    "Ameaças de criminosos e governos.",
+    "Receio de agravamento da situação."
+   ],
+   "title_original": "Cybersecurity leaders are not alright",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "O stress e a complexidade das novas ameaças de IA estão a colocar os líderes de segurança sob uma pressão sem precedentes.",
+   "todo": "Invista em formação contínua e em ferramentas de defesa adaptativas para mitigar o impacto de ataques automatizados."
+  },
+  {
+   "id": "4778ca22b3a94776",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
+   "published": "2026-12-17T13:45:00+00:00",
+   "title": "Compras de Natal? Não deixe que os burlões estraguem a diversão",
+   "summary": "A época de compras natalícias é um período de risco elevado para os consumidores devido à pressa e distração. Os burlões aproveitam-se destas situações para criar lojas falsas e anúncios enganosos nas redes sociais. Ferramentas como o Malwarebytes Browser Guard podem ajudar a identificar sites fraudulentos e proteger dados de cartões de crédito. É fundamental manter a vigilância ao encontrar ofertas demasiado boas para serem verdadeiras.",
+   "image": null,
+   "points": [
+    "Aumento de burlas durante as compras de Natal.",
+    "Uso de anúncios falsos em redes sociais.",
+    "Riscos de roubo de dados de cartões.",
+    "Ferramentas de proteção ajudam a filtrar ameaças."
+   ],
+   "title_original": "Holiday shopping? Don’t let scammers spoil the fun",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "A distração durante as compras online torna os utilizadores alvos fáceis para esquemas de fraude financeira.",
+   "todo": "Desconfie de preços muito baixos e utilize extensões de segurança no browser para verificar a legitimidade das lojas."
+  },
   {
    "id": "401cedc0154496ff",
    "source": "HackRead",
@@ -371,6 +488,23 @@
    "enriched": true,
    "why": "Mostra que grandes instituições financeiras continuam a ser alvo de incidentes de segurança nos seus portais online.",
    "todo": "Monitore regularmente os acessos aos sistemas e mantenha os portais digitais atualizados com patches de segurança."
+  },
+  {
+   "id": "e6e539cdffe67c37",
+   "source": "Portal Impala",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXA2ZjlET2FUeFNBeExVcWV6RlZ3Rm1HMDFUQkhEREgwVnlPeEFRWENtQU5uSjJxcVFqQkdnWTRRNWt4NWg0by1vdlEycDdvU3N5cWN0TDFJLXB2d2haTXc4XzROclJVV3JkektXcnNYUkVrbDBTVXI2c2tjY1Y4eXE0OE94eldJZ28xeFpLMU1BX0ZoZUkzRUxFSEVUWl96Sk1oX0lJeWxVMG42emVOZk1oNTd5TV90RHc?oc=5",
+   "published": "2026-12-17T13:39:13+00:00",
+   "title": "Doze detidos em operação contra ‘phishing’ bancário com prejuízo superior a 2ME",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "86b9cf9786d9c07c",
@@ -2848,6 +2982,29 @@
    "todo": "Reveja os requisitos legais aplicáveis à sua empresa para garantir a conformidade com as novas obrigações."
   },
   {
+   "id": "bf84c110f5eb7c0d",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/vulnerabilidade-iis2bleed-sob-exploracao-ativa",
+   "published": "2026-12-17T00:00:00+00:00",
+   "title": "Vulnerabilidade IIS2Bleed sob exploração ativa",
+   "summary": "A Microsoft e a CISA confirmaram que a vulnerabilidade IIS2Bleed, localizada no controlador HTTP.sys do Windows, está a ser explorada ativamente. Esta falha permite o acesso a informações sensíveis e, se combinada com outras técnicas, pode levar à execução remota de código. A situação exige atenção imediata por parte dos administradores de sistemas. Recomenda-se a aplicação urgente de medidas de mitigação.",
+   "image": null,
+   "points": [
+    "Exploração ativa da vulnerabilidade IIS2Bleed.",
+    "Falha no controlador HTTP.sys do Windows.",
+    "Risco de acesso a dados e execução de código.",
+    "Confirmação oficial pela Microsoft e CISA."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "A exploração ativa desta vulnerabilidade representa um risco crítico para a integridade e confidencialidade dos sistemas Windows.",
+   "todo": "Aplique as atualizações de segurança da Microsoft assim que disponíveis e restrinja o acesso a serviços expostos."
+  },
+  {
    "id": "834c2e5a802d582a",
    "source": "TV Europa",
    "region": "PT",
@@ -2932,6 +3089,23 @@
    "enriched": true,
    "why": "Importa porque demonstra como o roubo de credenciais por infostealers pode originar fugas de dados graves em instituições.",
    "todo": "Utilize autenticação multifator robusta e monitorize ativamente os dispositivos para detetar infeções por malware do tipo infostealer."
+  },
+  {
+   "id": "6d6050b9a2bdb548",
+   "source": "24 Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWF96MFZhTmVnSWtRU2paampqWVdsSi1aVmNpSW1fLVRkc082ZHp2WUpWajZ5UmV3bkhITXhXUzc4TGtUZ2ZaNnM0SHhDaDI2ZERFanVObE1WWWVTb3JJemVDeTF2TlZLeVpLRElMbzdtU1ZSR2tESDJBWWZQMmN4ekx0WkdqUkxORmtMNG5pYUdUR0wwekloRWJwZ2N2OG5YUm9vV3lYOFJjTzA3bmpr?oc=5",
+   "published": "2026-12-16T22:40:42+00:00",
+   "title": "Ministra tem \"toda a confiança\" no diretor dos Serviços Prisionais",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "46af3534f226d1bb",
@@ -22218,40 +22392,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSm5kT1RTZzJCSXFLMWcwcklRem8tUDZ4b1IzU0pNRUxKS2k4Z2g3TDFrVm53cjdoUzhpYlhvdUVIX3hid29ablVzMEZPME5fMkd6d3prd21reXlaelhEVHBpSFRualB6WjNxU21vZXZxTXF2MC1sOWc5OVF6bVNKeXp6MUg5UnpGbi1xaFJCU0lBeDFNdVE2a1p1MFVpNW9PNnRQZUJkWUVGbDRIemUxNXVRdGlWS0wwSHZ6QkJ2ejZtcFNnbGc?oc=5",
    "published": "2026-12-12T14:04:50+00:00",
    "title": "Mudar já a palavra-passe e desconfiar de pedidos de IBAN: o aviso da Santa Casa após ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9d5bcfd832596240",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSEE4ZlpldU92blhOaHZZcVBXVzU3V1FmQVFnLTdzdmI1RFdHRUV3N3o1LVl1bkhOcFNRS2ZYdGE3V0FfaFdKZTJYMDdxT1A1eEpxSFozNWY3aVBDYUVVUmFmTjdIRThOb0xqR2dTUER1VmNHYTg2ZFBDWF9LU0NNSG80LWk3dEVDTXN0emFOdVZNNVJvakpBNG8yUEt2S0xOX1pnVEhOQVlaREppOWxuWmd0UHZLUQ?oc=5",
-   "published": "2026-12-12T13:51:43+00:00",
-   "title": "Ações das empresas de cibersegurança disparam com receio dos riscos da IA",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "6c099ead05304557",
-   "source": "SIC Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR2FDZVNGTmcwOTNLY0IybFlLMGljcnRubklydEN2bERTWHhidEg1N0VBd2x2S1BORFhJcHplMXpxS2I5NzAxSDhNTkJWY2IzM3VtaGJTOFMwUHF3UENFUEROMU1JMF9lTV96Z19vNHpzQkszNVVfSVdER3Z5Z1ZwLWpSc1FRQWF5c3pCUEhFNlhocWlCakZsMnl2amYyc25MYWw1MzVNeklrR3p3VnNXbW5OT0dyMUVkRXVfVnROZXkzV0JpWWZGUXViUWg?oc=5",
-   "published": "2026-12-12T13:41:01+00:00",
-   "title": "Faz apostas no portal da Santa Casa? Saiba o que tem de fazer após ciberataque",
    "summary": "",
    "image": null,
    "points": [],

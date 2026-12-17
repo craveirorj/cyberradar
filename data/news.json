@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:23:45.023472+00:00",
+ "updated": "2026-12-17T15:44:57.637547+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -84,12 +84,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
@@ -214,12 +214,12 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -338,20 +338,89 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 9,
+  "done": 4,
   "pending": 151,
   "unenriched": 0,
   "errors": [
+   "JSON ilegível (lote de 4): [   {     \"i\": 0,     \"t\": \"US Justice Department caught up in AI-powered NemesIIS hacking spree\",     \"s\":O Departament",
    "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "df60d944f6c081d3",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "published": "2026-12-17T15:34:00+00:00",
+   "title": "Departamento de Justiça dos EUA afetado por campanha de pirataria NemesIIS impulsionada por IA",
+   "summary": "O Departamento de Justiça dos EUA confirmou que está a investigar um ciberataque a um sistema de emergência legado. A intrusão ocorreu através da exploração da vulnerabilidade NemesIIS (CVE-2026-142748) em aplicações ASP.NET. Investigadores descobriram registos de ataques expostos que revelaram o uso de IA para analisar vulnerabilidades e roubar dados. O incidente resultou na exfiltração de ficheiros com dados de colaboradores, incluindo números de telefone e comunicações.",
+   "image": "https://image.theregister.com/?imageId=5317293&width=800",
+   "points": [
+    "Hactivistas utilizaram IA através do framework Artex para explorar vulnerabilidades.",
+    "O ataque afetou o sistema de emergência do Departamento de Justiça dos EUA.",
+    "A exploração baseou-se na vulnerabilidade NemesIIS (CVE-2026-142748).",
+    "Foram exfiltrados dados e comunicações de funcionários governamentais."
+   ],
+   "title_original": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes já utilizam inteligência artificial para automatizar a exploração de vulnerabilidades críticas em infraestruturas governamentais.",
+   "todo": "Atualize e corrija imediatamente aplicações ASP.NET afetadas pela vulnerabilidade NemesIIS e desative sistemas legados que já não estejam em uso ativo."
+  },
+  {
+   "id": "9620e9e43540e5d5",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "published": "2026-12-17T15:29:51+00:00",
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "summary": "A Federal Trade Commission (FTC) está a negociar um acordo financeiro no valor de mil milhões de dólares com a Google. O processo surge na sequência de acusações de que a empresa violou a lei de proteção de privacidade online infantil (COPPA) e o ato da FTC. As infrações estão ligadas à recolha e tratamento de dados de menores associados à ferramenta Gemini.",
+   "image": null,
+   "points": [
+    "A FTC exige mil milhões de dólares num acordo com a Google.",
+    "As acusações envolvem violações da lei COPPA e do FTC Act.",
+    "O caso está relacionado com a privacidade de crianças no uso do Gemini."
+   ],
+   "title_original": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o rigor crescente dos reguladores na proteção estrita de dados de menores face ao desenvolvimento de novas tecnologias e inteligência artificial.",
+   "todo": "Garanta que as plataformas e ferramentas utilizadas pela sua empresa cumprem escrupulosamente as leis de proteção de dados e privacidade de menores."
+  },
+  {
+   "id": "a1a8681a1a19c0a5",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+   "published": "2026-12-17T15:21:25+00:00",
+   "title": "Aviso de segurança do Drupal (AV26-1276)",
+   "summary": "O núcleo do Drupal apresenta uma vulnerabilidade crítica, identificada como CVE-2026-154269, que permite a exposição de informações sensíveis. Esta falha já está a ser explorada ativamente por atacantes em cenários reais. O problema afeta diversas versões anteriores à 10.6.24, 11.4.15, 11.5.1 e 12.0.1. É essencial que os administradores de sistemas verifiquem as suas instalações e procedam à atualização imediata.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade crítica no núcleo do Drupal",
+    "Exploração ativa da CVE-2026-154269",
+    "Risco de exposição de dados confidenciais",
+    "Necessária atualização para versões corrigidas"
+   ],
+   "title_original": "Drupal security advisory (AV26-1276)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração ativa desta falha crítica coloca em risco a confidencialidade dos dados alojados em sites que utilizam Drupal.",
+   "todo": "Atualize o núcleo do Drupal para as versões mais recentes disponibilizadas pelo fabricante."
+  },
   {
    "id": "1a05b26e49d4a676",
    "source": "Cyber Centre Canadá",
@@ -420,6 +489,29 @@
    "enriched": true,
    "why": "O PHP é a base de grande parte da web; falhas críticas não corrigidas deixam aplicações e sites vulneráveis a ataques graves.",
    "todo": "Atualize o seu ambiente PHP para a versão mais recente disponível imediatamente."
+  },
+  {
+   "id": "1ed2567a2790f0b7",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+   "published": "2026-12-17T15:01:28+00:00",
+   "title": "Setor energético da Polónia enfrenta novo ciberataque",
+   "summary": "O grupo energético polaco Orlen foi alvo de um ciberataque que obrigou a refinaria de Płock a desligar-se dos sistemas de TI e suspendeu a negociação de gás. O incidente causou perturbações nos pagamentos em algumas estações de serviço e afetou temporariamente as encomendas de combustível na unidade checa. A empresa opera agora em modo isolado, mantendo a produção normal, enquanto as autoridades polacas investigam a origem do ataque, apontando para o Leste. Este é um setor estratégico para a Polónia, que tem sido alvo frequente de campanhas de sabotagem e ciberataques.",
+   "image": null,
+   "points": [
+    "Grupo Orlen alvo de ciberataque",
+    "Sistemas de TI desligados e negociação de gás suspensa",
+    "Perturbações em pagamentos e logística de combustível",
+    "Suspeitas de origem externa ligadas a tensões geopolíticas"
+   ],
+   "title_original": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "O ataque demonstra a vulnerabilidade de infraestruturas críticas nacionais a ciberataques com impacto direto na economia e no abastecimento público.",
+   "todo": "Implemente estratégias de segmentação de rede para isolar sistemas críticos e garanta a existência de planos de continuidade de negócio para pagamentos offline."
   },
   {
    "id": "0a2deefea7204723",
@@ -16958,6 +17050,23 @@
    "no_ai": true
   },
   {
+   "id": "664d1a3f11359f5f",
+   "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXlaXzdHbklfdTM1alFaemJ4QzliRFFtRW5YOGlhU0MyVU53Y0RORUZrX01RbjM2VV95WmlUa3ljZ2VicVhteUt3dVltZkNIRzdJQnhnbHNRMlF2Y2Q3VzhTZGVSN1ZaNFJKekpkalJyU0l2QTVOS2JhSy1Bdm5VRnZXV01SWkM0V3BJTW41LUFLeGZlQmx2ZGdCQUxUYnBtbVZBZ2NGVVZiVkwzZGRjeVFWUmdGdw?oc=5",
+   "published": "2026-12-14T16:55:00+00:00",
+   "title": "Operação multinacional desmantela grupo de ransomware Akira Por Reuters",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "1f785d3760824dba",
    "source": "The Hacker News",
    "region": "INT",
@@ -22962,23 +23071,6 @@
    "enriched": true,
    "why": "Porque demonstra como a jurisprudência sobre violações de dados está a evoluir nos tribunais, afetando litígios e responsabilidades.",
    "todo": ""
-  },
-  {
-   "id": "c2a85272ac29e01e",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQQUhmdVBWOE9Wa1hJS3l3XzZyVFdMNTBEa056RzExZ3V2akxSeS1PLWRyanpQOTFxd0QyMEItb21LVjRlMjU5OWNkeWE3OXRLWUd5Y19weHpsRHNLQjNMdmVRRVllVm5lRTM2YjBRSy1SSUlFODZOZTlxLWtfVXBoUFM0OUhtUkxfSnRfUzc0NW9ZSndIT2tpekMzelJ5YVdnYUxuMlF5R1RSRjVDNllBRndlb1dGcWJvWmxXQ21lMEIteFltcnhVRFc2RWJLWUVlMU1ySHlHeDloN3YtOF9UeWVBZ3UzUjJGekJ1U0UxR2JMVUhFLUpIT1RkSjBYaUs4OFBsNy02eWp2QU5zbjhfQnJBalNoVGg3MzE2enRDS2Y4eUVPdjlkd0t4OUo?oc=5",
-   "published": "2026-12-12T15:21:00+00:00",
-   "title": "\"Não é catastrofismo, é simplesmente a realidade\": porque deve assumir que nada do que faz na Internet é privado",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

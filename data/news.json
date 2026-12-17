@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:03:11.830300+00:00",
+ "updated": "2026-12-17T20:22:48.230135+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -84,17 +84,17 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -144,7 +144,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -189,7 +189,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "4gnews",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,12 +344,122 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
+  "done": 6,
   "pending": 162,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "03ae1b5cd9473d93",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published": "2026-12-17T20:19:23+00:00",
+   "title": "Booking.com alerta para violação de dados de terceiro que expõe informação de verificação de identidade",
+   "summary": "A Booking.com emitiu um aviso sobre um incidente de segurança que ocorreu num fornecedor externo de serviços de verificação de identidade. Esta falha resultou na exposição de dados pessoais potencialmente sensíveis, incluindo informações de documentos de identificação de utilizadores. O impacto centra-se na confidencialidade dos dados dos clientes geridos por esse prestador de serviços. A empresa está a alertar os afetados para a situação.",
+   "image": null,
+   "points": [
+    "Incidente ocorreu num fornecedor externo de verificação de identidade.",
+    "Dados de documentos de identificação foram expostos indevidamente.",
+    "Informações pessoais sensíveis de utilizadores ficaram comprometidas."
+   ],
+   "title_original": "Booking.com warns of third-party breach exposing ID verification data",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de documentos de identificação de clientes aumenta significativamente o risco de fraudes de identidade.",
+   "todo": "Monitore os seus dados pessoais e mantenha-se atento a comunicações oficiais da Booking.com sobre o incidente."
+  },
+  {
+   "id": "6cfbbc7a0de63423",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+   "published": "2026-12-17T20:14:29+00:00",
+   "title": "Aviso de segurança Zimbra (AV26-1282)",
+   "summary": "Foi publicado um alerta de segurança relativo ao software Zimbra Collaboration Suite. A vulnerabilidade afeta versões iguais ou anteriores à 10.1.23 Daffodil. O Centro Cibernético recomenda que os administradores consultem os links disponíveis e apliquem as atualizações necessárias assim que estiverem acessíveis para mitigar os riscos.",
+   "image": null,
+   "points": [
+    "Afeta o Zimbra Collaboration Suite em versões 10.1.23 e anteriores.",
+    "Vulnerabilidades detetadas no produto foram reportadas num aviso oficial.",
+    "Administradores devem rever os links e aplicar atualizações."
+   ],
+   "title_original": "Zimbra security advisory (AV26-1282)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque falhas em plataformas de colaboração e email podem permitir acessos não autorizados aos sistemas empresariais.",
+   "todo": "Atualize o Zimbra Collaboration Suite para uma versão corrigida e reveja os avisos de segurança oficiais."
+  },
+  {
+   "id": "6297573b3465e5ac",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+   "published": "2026-12-17T20:09:01+00:00",
+   "title": "Aviso de segurança Acronis (AV26-1281)",
+   "summary": "O plugin Acronis Backup para cPanel & WHM em versões anteriores à 1.9.3.1039 foi alvo de um aviso de segurança. Foram descobertas e estão a ser ativamente exploradas vulnerabilidades que permitem escales de privilégios locais, identificadas como CVE-2026-152070 e CVE-2026-152079. Os problemas decorrem de autorização inadequada na recolha de registos do sistema e de injeção de comandos do SO. Os utilizadores e administradores devem aplicar as correções disponíveis.",
+   "image": null,
+   "points": [
+    "Plugin Acronis Backup para cPanel & WHM anterior a 1.9.3.1039 afetado.",
+    "CVE-2026-152070 e CVE-2026-152079 estão a ser exploradas ativamente.",
+    "Falhas permitem escales de privilégios locais através de injeção de comandos e má autorização."
+   ],
+   "title_original": "Acronis security advisory (AV26-1281)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas já estão a ser exploradas por atacantes para obter privilégios locais em sistemas vulneráveis.",
+   "todo": "Atualize o plugin Acronis Backup para cPanel & WHM para a versão 1.9.3.1039 ou superior."
+  },
+  {
+   "id": "d0de375ba256b39e",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-17T20:05:31+00:00",
+   "title": "Construir um assistente de IA compatível com a residência de dados com o Amazon Bedrock AgentCore",
+   "summary": "Foi publicado um guia prático sobre como criar um assistente de linguagem natural que responde a perguntas de uma base de dados mantendo todo o processamento numa única região da AWS. O artigo utiliza o exemplo de um programa de subsídios na Índia para demonstrar como garantir que prompts, saídas de modelos e resultados de consultas permanecem estritamente dentro da região mista de recolha por motivos regulamentares. O código-fonte e scripts de implementação foram disponibilizados no GitHub para adaptação a regulamentos como o RGPD na União Europeia.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/17/Figure-1-architecture.png",
+   "points": [
+    "Demonstra a criação de assistentes de IA mantendo o processamento numa única região AWS.",
+    "Garante a conformidade com leis locais de residência e proteção de dados.",
+    "Código e scripts de implementação foram disponibilizados no repositório GitHub."
+   ],
+   "title_original": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite às organizações cumprir regulamentos rigorosos de proteção de dados geográficos ao implementar ferramentas de IA.",
+   "todo": "Utilize invocação direta de modelos e restrinja a arquitetura a uma única região AWS se a sua política exigir residência de dados local."
+  },
+  {
+   "id": "2af7db19a0876c7c",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
+   "published": "2026-12-17T19:59:23+00:00",
+   "title": "CVE-2026-131524: Perguntas frequentes sobre a vulnerabilidade RCE no servidor web VPN do Cisco Secure Firewall ASA e FTD",
+   "summary": "Foi detalhada a vulnerabilidade CVE-2026-131524, uma falha crítica de estouro de buffer baseada em heap no servidor web VPN do software Cisco Secure Firewall ASA e FTD. Um atacante remoto não autenticado pode explorar esta falha para executar código arbitrário com privilégios de root, existindo registos de exploração ativa em ataques reais. A Cisco lançou correções e a CISA adicionou a falha ao catálogo de vulnerabilidades exploradas. Não existem soluções de contorno alternativas para mitigar o problema sem ser a atualização.",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/Cisco%20Secure%20Firewall%20VPN%20RCE.png",
+   "points": [
+    "CVE-2026-131524 é uma falha de severidade máxima CVSS 10.0 num servidor VPN Cisco.",
+    "Permite a execução remota de código como root por atacantes não autenticados.",
+    "A vulnerabilidade já está a ser explorada ativamente e foi incluída no catálogo KEV da CISA."
+   ],
+   "title_original": "CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque afeta firewalls perimetrais críticas, permitindo o compromisso total e não autorizado da rede empresarial.",
+   "todo": "Aplique imediatamente as atualizações oficiais disponibilizadas pela Cisco para mitigar a vulnerabilidade."
+  },
   {
    "id": "6ced31b4e431bab6",
    "source": "CyberScoop",
@@ -1282,6 +1392,28 @@
    "enriched": true,
    "why": "Esta ação legal pode ditar novas regras globais para o desenvolvimento e regulação de sistemas de inteligência artificial.",
    "todo": ""
+  },
+  {
+   "id": "d8342b3d9e055bcd",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
+   "published": "2026-12-17T15:35:06+00:00",
+   "title": "Cisco confirma que atacantes estão a explorar ativamente defeito de severidade máxima em firewalls",
+   "summary": "A Cisco confirmou que a grave vulnerabilidade detetada nos seus firewalls está a ser ativamente visada e explorada por atacantes. O defeito de segurança pode desencadear uma negação de serviço ou resultar no compromisso total e completo do dispositivo afetado. Esta situação afeta diretamente a integridade e disponibilidade das infraestruturas de rede das organizações.",
+   "image": "https://imgproxy.divecdn.com/fzVj4kdp52IOKIDpsqAEeCIdDfmPVnQSSAjo4aa07a8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTQ2NzE0Nzg4LmpwZw==.webp",
+   "points": [
+    "Atacantes estão a explorar ativamente uma falha de severidade máxima em firewalls Cisco.",
+    "O defeito provoca negação de serviço ou compromisso total do equipamento.",
+    "A integridade das redes empresariais fica em risco elevado."
+   ],
+   "title_original": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o compromisso de um firewall coloca toda a rede corporativa e os seus dados expostos a intrusos.",
+   "todo": "Instale urgentemente os patches de segurança recomendados pelo fabricante nos equipamentos de rede afetados."
   },
   {
    "id": "df60d944f6c081d3",
@@ -5558,6 +5690,23 @@
    "enriched": true,
    "why": "Importa porque expõe dados pessoais sensíveis de clientes, aumentando o risco de fraudes e contactos maliciosos direcionados.",
    "todo": "Fique atento a contactos suspeitos em nome da Hostelworld e altere passwords caso utilize credenciais semelhantes noutros serviços."
+  },
+  {
+   "id": "3fe8e0ec61909af2",
+   "source": "Terra",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2VaRTlXWmFSR2xoeE5PTVItbnozb1dnenpuMjFTczN5RnlGdEc5bUtveGNOdEJwUEd4aW04ZWx2Nzd1Q0tqeGIzWWtzYXhGazJseGdhM2hrUG1OSW9vanVURDFzQ3cwaE9salU0TlY3MnRxcjZLWmVjMDEta0hHQVBhc3hmaVo4YUJUZnFPSFM1Mmk2d1BrZlZRQ0o3Uk9IMmVUOTZkNzR5Q3FDa2ZZV01maksyUjQ2VDNoak9jUzRjRHJiUVBWUkxR?oc=5",
+   "published": "2026-12-16T21:33:00+00:00",
+   "title": "Check Point prevê fraudes com IA no Brasil em 2027",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0e018bbc532f643a",
@@ -24200,23 +24349,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "7ff311f10d6313f2",
-   "source": "RTP Madeira",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUN5SVktcElkQmVrOERJVnVGUWctY0lwOWZ1OFM2aEZ4eVMtazlPeU9oellsVEdnNkdfbmFaX2RDT1VyWjd1SF9Xbk1FS0JIeVg4YjdKR29wVk1YWlI1WmhtWnIwSmJmZm95VWlwR1gzOEpfaFRYYmlFbVRDTUVjdXE4VnYyc0hpS0wzbENFSEdud0xsYXc?oc=5",
-   "published": "2026-12-12T20:16:00+00:00",
-   "title": "Jogos Santa Casa retomam atividade após ciberataque (vídeo)",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

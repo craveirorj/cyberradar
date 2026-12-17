@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:03:24.180521+00:00",
+ "updated": "2026-12-17T21:22:42.804172+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,13 +43,13 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CERT/CC (Carnegie Mellon)",
@@ -114,7 +114,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Schneier on Security",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -350,6 +350,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "cf5b9fac024d8cc8",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+   "published": "2026-12-17T21:06:00+00:00",
+   "title": "GPT-6.3 Astra da OpenAI adivinha PINs de iPhone a partir de vídeos de movimentos do polegar",
+   "summary": "A plataforma Intelligence realizou um teste reduzido que demonstra que o modelo GPT-6.3 Astra da OpenAI consegue deduzir códigos de acesso de quatro dígitos em iPhones através da análise de vídeos de movimentos do polegar. Nos testes efetuados com cinco vídeos gravados por câmara web, o modelo identificou o código correto nas primeiras dez tentativas em quatro dos casos. Outros modelos avaliados, como o Gemini 4 Neon e o Claude Opus 5.5, obtiveram resultados significativamente inferiores ou recusaram a tarefa. Esta capacidade demonstra um risco potencial de recolha discreta de códigos em locais públicos ou videochamadas. A investigação focou-se apenas em códigos numéricos de quatro dígitos, ignorando opções mais complexas.",
+   "image": "https://image.theregister.com/?imageId=5220288&width=800",
+   "points": [
+    "O modelo GPT-6.3 Astra adivinhou códigos PIN de iPhone usando vídeos de movimentos dos dedos.",
+    "A plataforma Intelligence testou cinco vídeos e obteve sucesso em quatro deles.",
+    "Outros modelos de IA testados, como Gemini e Claude, falharam ou recusaram a tarefa.",
+    "A vulnerabilidade demonstra riscos em gravações feitas dissimuladamente em público ou videochamadas."
+   ],
+   "title_original": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que modelos de IA avançados podem extrair códigos PIN de dispositivos móveis através de simples registos visuais.",
+   "todo": "Utilize códigos PIN alfanuméricos complexos ou códigos numéricos com mais de quatro dígitos para dificultar a análise visual."
+  },
   {
    "id": "c785dd5826080282",
    "source": "WIRED Security",
@@ -3624,6 +3647,29 @@
    "enriched": true,
    "why": "Importa porque afeta sistemas industriais e químicos, permitindo a adulteração não autorizada de parâmetros operacionais críticos.",
    "todo": "Isole as redes de controlo industrial atrás de firewalls e evite a exposição direta de dispositivos à internet."
+  },
+  {
+   "id": "608a7b5f5d6998f3",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-17T12:00:00+00:00",
+   "title": "CISA adiciona três vulnerabilidades exploradas ao catálogo KEV",
+   "summary": "A agência CISA acrescentou três novas falhas de segurança ao seu catálogo de vulnerabilidades conhecidas e exploradas (KEV), fundamentando a decisão em provas de exploração ativa. As falhas afetam o Ping Identity PingAM (CVE-2026-133146), o Barracuda Email Security Gateway (CVE-2026-151754) e o Drupal Core (CVE-2026-154269). Estas lacunas constituem vetores de ataque recorrentes por parte de cibercriminosos, representando riscos severos para infraestruturas federais. As agências governamentais norte-americanas são obrigadas a priorizar a correção rápida destas falhas de acordo com diretivas operacionais. A CISA apela a todas as organizações que adotem uma gestão de vulnerabilidades baseada no risco.",
+   "image": null,
+   "points": [
+    "A CISA integrou três novas falhas de segurança ativamente exploradas no catálogo KEV.",
+    "As vulnerabilidades afetam o Ping Identity PingAM, o Barracuda Email Security Gateway e o Drupal Core.",
+    "As diretivas federais exigem correção imediata destas falhas em ativos expostos.",
+    "A CISA recomenda que todas as organizações priorizem a remediação destas vulnerabilidades."
+   ],
+   "title_original": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque identifica falhas críticas que estão a ser ativamente exploradas por atacantes contra sistemas empresariais e institucionais.",
+   "todo": "Consulte o catálogo KEV da CISA e aplique imediatamente as correções e atualizações de segurança para os produtos afetados."
   },
   {
    "id": "77e2e871ca8d8c13",
@@ -24368,57 +24414,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xQzZSWHExdFplZDhqYWkwVXM1MDNNM25uVlFDY2xKeWE4MHFsOGlJM2J3V1ZYbHNJWEJFd2N0cDBzbWFZOFQzWDVLVHZ1UE9jV2tiQXhtaS0xRHlNamxSQmppdTBkRmREMXJuZ0JjS1FWbURNRHQwcnBsRQ?oc=5",
    "published": "2026-12-12T21:21:47+00:00",
    "title": "Um hacker diz ter os dados de \"toda a população\". Será verdade?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e5004045c8792e46",
-   "source": "gamepad.com.br",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE93SXI5STg0WTJqeGhDekRVSm9DTW82XzI3UHVvc0gwaWs0TU5yT0RzV295ckdUbXNRTjVjTW5ZOXlSX2FFSlE?oc=5",
-   "published": "2026-12-12T21:10:14+00:00",
-   "title": "Aquele e-mail assustador que parece vir de você? Veja como funciona o spoofing e como se proteger",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9c0ead666d47a446",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4YnJmajZVNGxpVXdjZFh0bi10SHRuakt1N0R3S2UwbGU2SjJmRDJQZ2ZhWGdlTkZNdk5WV0lKR3pacEFEemgyZWIxSXd5SllybHZFanFLRXBibEg5Z1hrX1hqbmo5c2F1S2JrM1UyWQ?oc=5",
-   "published": "2026-12-12T21:03:43+00:00",
-   "title": "Operação Tornado",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "fb9eeb832ec717d7",
-   "source": "sentidohorario.com.br",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNREFIRnVtRlVGdTlkdks0djdvLTVmZ3NPckFqdGYyZi1pUTZrQkR3eFptTkREcDB4WUkzSlhlbUtsSndBXzM2T3pWZ2xiZkFiTURvNXZWMXRJMVNBTUFjRXdPWTlmei1femNKYUY2R2d2cGk3cDhhSW5yYVZfdTZWek5GX0JoQklUd184ZHJTMGVLT0RqbGxSZnlJZk11dGg2NWhUNC1HWHRxLVF1RExHOVBrQmdOLVNPTEM2X2hPajBjMkZVRXIyOQ?oc=5",
-   "published": "2026-12-12T21:01:30+00:00",
-   "title": "Ataque cibernético em novembro causa prejuízo estimado em mais de R$ 100 milhões no Porto de Santos",
    "summary": "",
    "image": null,
    "points": [],

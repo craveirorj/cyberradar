@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:42:43.593688+00:00",
+ "updated": "2026-12-17T21:03:24.180521+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -114,7 +114,7 @@
   {
    "source": "WIRED Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Schneier on Security",
@@ -179,7 +179,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Rapid7",
@@ -203,8 +203,8 @@
   },
   {
    "source": "NCSC UK",
-   "ok": false,
-   "error": "500 Server Error: Internal Server Error for url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CERT-EU",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -344,12 +344,35 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 162,
+  "done": 2,
+  "pending": 163,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "c785dd5826080282",
+   "source": "WIRED Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+   "published": "2026-12-17T20:47:10+00:00",
+   "title": "Um americano acusado de hackear a Motorola desapareceu num avião. Nós encontrámo-lo — e a ele",
+   "summary": "Andrew Mahn desapareceu no início da semana a bordo de um pequeno avião que descolou em New Hampshire. A publicação WIRED conseguiu rastrear a aeronave e falou diretamente com Mahn. O indivíduo, que enfrenta acusações de pirataria informática contra a Motorola, afirma agora estar na Rússia.",
+   "image": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/master/pass/20261217_133902.jpg",
+   "points": [
+    "Andrew Mahn desapareceu num pequeno avião em New Hampshire.",
+    "A WIRED conseguiu rastrear a aeronave e contactar Mahn.",
+    "O suspeito é acusado de hackear a Motorola.",
+    "Mahn afirmou estar atualmente na Rússia."
+   ],
+   "title_original": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela o paradeiro de um fugitivo procurado por ciberespionagem e pirataria informática a uma grande empresa.",
+   "todo": ""
+  },
   {
    "id": "5647344ed0c6eaa7",
    "source": "The Register Security",
@@ -389,9 +412,9 @@
     "Foi disponibilizado um patch de segurança autónomo identificado como SC-202612.1.",
     "Os administradores devem consultar os avisos e aplicar as atualizações necessárias."
    ],
-   "title_original": "Tenable security advisory (AV26-1283)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque estas falhas em software de segurança podem permitir a exploração de vulnerabilidades nos sistemas afetados.",
    "todo": "Consulte os avisos de segurança oficiais da Tenable e aplique o patch SC-202612.1 o mais rapidamente possível."
@@ -505,6 +528,29 @@
    "enriched": true,
    "why": "Importa porque afeta firewalls perimetrais críticas, permitindo o compromisso total e não autorizado da rede empresarial.",
    "todo": "Aplique imediatamente as atualizações oficiais disponibilizadas pela Cisco para mitigar a vulnerabilidade."
+  },
+  {
+   "id": "abc6c2fe5d52cfc4",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published": "2026-12-17T19:48:21+00:00",
+   "title": "Falha crítica 'Node.js 26 JSON.parse' pode permitir execução remota de código sem autenticação",
+   "summary": "Foi descoberta uma vulnerabilidade crítica na função JSON.parse() integrada no Node.js 26, permitindo que atacantes remotos enviem dados JSON maliciosos para derrubar aplicações sem necessidade de autenticação. A equipa de segurança do projeto confirmou que um exploit explorou esta falha para executar código diretamente no servidor afetado. A falha foi divulgada publicamente e a recomendação é atualizar imediatamente para a versão 26.15.1 e reiniciar o sistema.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+   "points": [
+    "Vulnerabilidade crítica detetada na função JSON.parse() do Node.js 26.",
+    "Permite a atacantes remotos sem autenticação causar falhas ou executar código.",
+    "A equipa do projeto validou um exploit que executa código no servidor.",
+    "A mitigação exige atualizar para a versão 26.15.1 e reiniciar."
+   ],
+   "title_original": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque esta falha coloca em risco servidores que utilizam o Node.js 26, permitindo o controlo remoto por atacantes.",
+   "todo": "Atualize o Node.js para a versão 26.15.1 o mais rapidamente possível e reinicie os servidores afetados."
   },
   {
    "id": "6ced31b4e431bab6",
@@ -24378,46 +24424,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "33390cf57175d99c",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/centro-nacional-de-ciberseguranca-faz-importante-aviso-sobre-dados-de-11-milhoes-de-portugueses/",
-   "published": "2026-12-12T21:00:02+00:00",
-   "title": "Centro Nacional de Cibersegurança faz importante aviso sobre dados de 11 milhões de portugueses",
-   "summary": "Recentemente ocorreram vários ciberataques em Portugal, destacando-se as invasões aos sistemas do Ministério da Justiça e do grupo Águas de Portugal através da EPAL. Num fórum online, um hacker anónimo sob o nome GOD alegou ter roubado e colocado à venda registos de mais de 11 milhões de cidadãos portugueses. O Centro Nacional de Cibersegurança indicou que ainda não foram encontrados indícios desta exfitração nos incidentes notificados, alertando que muitas vezes se tratam de dados falsos ou já anteriormente expostos. Caso a fuga seja confirmada, o principal risco imediato consiste na utilização dessas informações em campanhas de engenharia social, como chamadas e mensagens fraudulentas.",
-   "image": "https://cdn.4gnews.pt/imagens/centro-nacional-de-ciberseguranca-faz-importante-aviso-sobre-dados-de-11-milhoes-de-portugueses-og.jpg",
-   "points": [
-    "Hacker anónimo anunciou a venda de dados de 11 milhões de portugueses.",
-    "Incidentes recentes afetaram o Ministério da Justiça e a EPAL.",
-    "CNCS ainda não encontrou indícios que confirmem a veracidade da exfitração.",
-    "Dados alegadamente roubados incluem contactos, NIF, moradas e números de identificação."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque, se confirmada, a fuga massiva de dados pessoais expõe toda a população a riscos graves de engenharia social e fraudes.",
-   "todo": "Desconfie de chamadas e mensagens inesperadas nos próximos dias e evite partilhar dados pessoais por vias não verificadas."
-  },
-  {
-   "id": "96cb1a6690b95df0",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWFTMlpEWHJEaVNQYUlRYjI5clozd3VLY3kzbEN2aWZuNllEaUdPVnhvekpGQ2h0b0JNZlNvaWk5eFBDWklQaHQ2dUc2ejFseEx1NGlKMF9FRTl1RDNNa3A1OWI3bEtVTE5acnBjdnZzX3pyZER2a3l5aUVxUVlrWUV1djlnYlZpRkRDdkNLWl9uX3JEU3dxNVYwNWc1ZTI0R2N5clBLRV9tSXRkRTUwbUdoUF8?oc=5",
-   "published": "2026-12-12T21:00:02+00:00",
-   "title": "Centro Nacional de Cibersegurança faz importante aviso sobre dados de 11 milhões de portugueses",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

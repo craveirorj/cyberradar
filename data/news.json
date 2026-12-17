@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:22:48.230135+00:00",
+ "updated": "2026-12-17T20:42:43.593688+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -94,7 +94,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
@@ -144,7 +144,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cisco Talos",
@@ -179,7 +179,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -189,7 +189,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Zero Day Initiative",
@@ -203,8 +203,8 @@
   },
   {
    "source": "NCSC UK",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
   },
   {
    "source": "CERT-EU",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "4gnews",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -344,12 +344,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
+  "done": 3,
   "pending": 162,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "5647344ed0c6eaa7",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
+   "published": "2026-12-17T20:32:23+00:00",
+   "title": "Imagine uma rede social sem a vigilância",
+   "summary": "As redes sociais recolhem habitualmente a lista de contactos dos utilizadores para os ligar a conhecidos, enviando esses dados para servidores empresariais. Contudo, esta prática cria mapas de ligações valiosos para anunciantes e autoridades, sendo que métodos como o uso de hashes ou ambientes de execução fiáveis continuam a apresentar falhas de segurança. Para resolver este problema, Micha Anthenor Benoliel, CEO da Nodle, propôs o protocolo de código aberto Mutual Contact Discovery (MCD). O MCD permite encontrar contactos numa rede sem revelar a caderneta de endereços pessoal aos operadores da rede.",
+   "image": "https://image.theregister.com/?imageId=5317498&width=800",
+   "points": [
+    "O CEO da Nodle propôs um protocolo para descobrir contactos sem vigilância.",
+    "As apps enviam cadernetas de endereços inteiras para servidores centrais.",
+    "O protocolo MCD permite ligar utilizadores sem expor dados pessoais aos operadores.",
+    "A abordagem protege a privacidade dos contactos contra exploração comercial e estatal."
+   ],
+   "title_original": "Imagine a social network without the surveillance",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a recolha massiva de cadernetas de endereços expõe redes de contactos a riscos de privacidade e vigilância indesejada.",
+   "todo": "Avalie criticamente as permissões concedidas a aplicações móveis e prefira ferramentas que utilizem arquiteturas descentralizadas ou focadas na privacidade."
+  },
+  {
+   "id": "b532138c1312323f",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+   "published": "2026-12-17T20:24:07+00:00",
+   "title": "Tenable security advisory (AV26-1283)",
+   "summary": "A Tenale foi afetada por vulnerabilidades que afetam o produto Security Center em versões anteriores à 6.8.0, 6.9.1 e 6.10.0. O Centro Cibernético emitiu um aviso a encorajar os utilizadores e administradores a consultarem os links fornecidos e a aplicarem as atualizações necessárias. Para mitigar o problema, encontra-se disponível um patch de segurança autónomo com a referência SC-202612.1. O impacto prende-se com a exposição a falhas de segurança nestas versões do software.",
+   "image": null,
+   "points": [
+    "O produto Security Center da Tenable foi afetado por vulnerabilidades de segurança.",
+    "As versões anteriores a 6.8.0, 6.9.1 e 6.10.0 encontram-se vulneráveis.",
+    "Foi disponibilizado um patch de segurança autónomo identificado como SC-202612.1.",
+    "Os administradores devem consultar os avisos e aplicar as atualizações necessárias."
+   ],
+   "title_original": "Tenable security advisory (AV26-1283)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas em software de segurança podem permitir a exploração de vulnerabilidades nos sistemas afetados.",
+   "todo": "Consulte os avisos de segurança oficiais da Tenable e aplique o patch SC-202612.1 o mais rapidamente possível."
+  },
   {
    "id": "03ae1b5cd9473d93",
    "source": "BleepingComputer",
@@ -1176,6 +1222,29 @@
    "enriched": true,
    "why": "Mostra que infraestruturas críticas e sistemas legados continuam a ser alvo de explorações sofisticadas.",
    "todo": "Desative ou substitua sistemas legados desatualizados e reforce a monitorização de acessos críticos."
+  },
+  {
+   "id": "e1f36b6bb6504fd7",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+   "published": "2026-12-17T16:39:46+00:00",
+   "title": "A telemetria de agentes está a evoluir; as suas detecções de segurança estão a acompanhar?",
+   "summary": "As regras de segurança baseadas em inteligência artificial dependem diretamente da qualidade e presença da telemetria subjacente. Os fornecedores continuam a introduzir novos campos de dados relacionados com identidade de agentes, ferramentas do Model Context Protocol e registos de prompts, mas muitas equipas nunca reparam nestas adições. Como resultado, regras aparentemente ativas podem falhar eventos se os fluxos de dados estiverem incompletos ou se o registo opcional nunca tiver sido ativado. Para evitar surpresas com fluxos cegos, recomenda-se organizar os novos campos por capacidade e realizar inventários semanais.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9463712f188a2c54/6b241068536267ca4fb7c313/image2.png",
+   "points": [
+    "As detecções de segurança de IA só funcionam com fluxos de telemetria adequados.",
+    "Os fornecedores lançam novos campos de dados que muitas equipas ignoram.",
+    "A falta de configuração em registos de prompts pode fazer falhar alertas importantes.",
+    "Recomenda-se realizar inventários semanais para detetar fluxos de dados em falta."
+   ],
+   "title_original": "Agentic telemetry is evolving; are your security detections keeping up?",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque as equipas de segurança podem falhar ameaças críticas em ambientes de IA se a telemetria não estiver corretamente mapeada e ativa.",
+   "todo": "Reveja regularmente os seus fluxos de registos e agende inventários semanais para garantir que a recolha de telemetria de IA está operacional."
   },
   {
    "id": "4c405e0a3b38b9bd",

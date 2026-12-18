@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:23:29.302789+00:00",
+ "updated": "2026-12-18T15:42:40.569872+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "CyberScoop",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Threat Intelligence",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -344,14 +344,56 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
+  "done": 2,
   "pending": 176,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "92642746f4c04ccb",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-18T15:22:00+00:00",
+   "title": "Agência fiscal britânica foi pirateada e nunca informou 8,5 milhões de pessoas de que os seus dados foram roubados",
+   "summary": "A autoridade de proteção de dados britânica repreendeu a agência fiscal HMRC por não ter corrigido uma falha de segurança conhecida desde 2017. Esta vulnerabilidade no servidor Oracle WebLogic era de exploração fácil pelos atacantes. Como consequência, os dados de milhões de cidadãos foram comprometidos sem que os mesmos fossem avisados do roubo.",
+   "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+   "points": [
+    "A agência fiscal britânica falhou na correção de uma vulnerabilidade antiga num servidor Oracle.",
+    "A falha de segurança permitiu o roubo de dados de 8,5 milhões de pessoas.",
+    "A instituição omitiu o roubo de dados e foi repreendida pelo regulador britânico."
+   ],
+   "title_original": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a falta de atualizações de segurança em sistemas críticos pode expor dados de milhões de cidadãos sem que estes saibam.",
+   "todo": "Aplique regularmente correções e atualizações de segurança para colmatar vulnerabilidades conhecidas nos servidores."
+  },
+  {
+   "id": "cd999295a3b50938",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "published": "2026-12-18T15:21:00+00:00",
+   "title": "Gigantes energéticos polacos reportam ciberataques e alertam para perturbações no serviço e possível roubo de dados",
+   "summary": "Empresas do setor energético na Polónia foram alvo de incidentes informáticos graves que afetaram a sua atividade. A Orlen enfrentou um ciberataque gerador de perturbações significativas na sua rede de postos de combustível. Em paralelo, a Tauron iniciou uma investigação após detetar indícios de uma violação de dados.",
+   "image": "https://cms.therecord.media/uploads/orlen_gas_station_pexels_merwak_raw_29e9335c01.jpg",
+   "points": [
+    "A empresa Orlen sofreu um ciberataque disruptivo que afetou a sua vasta rede de postos de combustível.",
+    "A fornecedora de energia Tauron investiga uma alegada violação de dados.",
+    "Os incidentes afetaram empresas críticas do setor energético polaco."
+   ],
+   "title_original": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a vulnerabilidade de setores essenciais como o energético a ciberataques disruptivos e roubo de informação.",
+   "todo": "Reforce a monitorização de redes críticas e garanta planos de contingência robustos para mitigar perturbações operacionais."
+  },
   {
    "id": "290503100389958e",
    "source": "CSO Online",
@@ -503,6 +545,23 @@
    "enriched": true,
    "why": "Importa porque a incapacidade de medir o tempo de atribuição de falhas atrasa a resposta a ameaças e aumenta o risco cibernético.",
    "todo": "Implemente o cálculo do tempo de atribuição de falhas nas suas rotinas de segurança e defina responsáveis claros para cada vulnerabilidade detetada."
+  },
+  {
+   "id": "74efd26b08a63bad",
+   "source": "TDM",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlyeEZld2praE1zZllMd0w5M1V4aEl3UVQ4MUVDMnEtRjZ3N0E3MG1tNjdFX2d6blBFbVB4UUVVTmpMS0FIc0dHWERseEFZOHRrZWxXaXIxQXpOakw0dmdfdDk5eWIzczdVaWxwODhGeXFQZjlrZlNVb2d0NlhtNEt2Sk5tMmJzUnN4LXZNbUpadUZPVk43WQ?oc=5",
+   "published": "2026-12-18T14:38:02+00:00",
+   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "890f0950b3438343",
@@ -27240,84 +27299,6 @@
    "enriched": true,
    "why": "Importa porque fomenta a investigação académica e industrial para criar defesas cibernéticas mais rápidas e automatizadas.",
    "todo": "Acompanhe os avanços tecnológicos decorrentes desta parceria para adotar futuras soluções de defesa autónoma."
-  },
-  {
-   "id": "f3ab4dcf20882074",
-   "source": "TugaTech",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzhlR2w0aXhLV2p6ejk5OEIzX1JrSVdIbnZGdnczdVNSRmpISGhEX3FkVWw0S1RaNWlCdy1jOUI5RnU3aDFSdk9KcnBDUS0xb09DWDdLMU5scG83bnVJZkZMZVFyd2tld3E3Ti1qVmNwVmZNRzRaMHJ3NUc5YzFUemJLNzdLTmwwVmJ5d01GYkM0NWVuRzJVOWt5MW1JdVdJcDNZcjBWMXVXS2N2TkJtSHJmZTFjdw?oc=5",
-   "published": "2026-12-13T15:37:40+00:00",
-   "title": "EVE Online sofre fuga de dados: invasor pode ligar personagens secretas a nomes reais",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "91489144d34d0ecb",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html",
-   "published": "2026-12-13T15:30:32+00:00",
-   "title": "Boletim Informativo de Malware do Security Affairs - Edição 126",
-   "summary": "A edição 126 da newsletter Security Affairs reuniu várias investigações e artigos internacionais sobre ameaças de malware recentes. Entre os destaques encontram-se campanhas de grupos de ransomware como o Emperador, o spyware LawfulRAT para macOS e o comprometimento da cadeia de abastecimento na ExtendThemes. A publicação também aborda o malware industrial TURNTAG e ataques direcionados a setores como energia e defesa.",
-   "image": null,
-   "points": [
-    "Publicada a edição 126 do boletim Security Affairs.",
-    "Destaca campanhas de ransomware, spyware e malware industrial.",
-    "Aborda ataques na cadeia de abastecimento e alvos estatais."
-   ],
-   "title_original": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque resume as principais ameaças de malware globais, ajudando os profissionais a antecipar riscos emergentes.",
-   "todo": "Consulte relatórios de ameaças fidedignas regularmente para ajustar as defesas da sua organização contra novas variantes de malware."
-  },
-  {
-   "id": "bb71924064ad80d8",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkRUV1VyN2M2WXN0cWo2dHhfYk13M1k2TTZ4WWRfT05RWEktcVhsMGNsSXpfby1pZXZ4ekFpWkJ4NW05MnBHNV9KVWx4MGZCNTNPT0VuMDhrdTJoc2NPUVFZZi1GdzhRblJzVGpzSTczYnBZcUJmRFJxUnRQYWdoNGg0SEdOdVR2YnhJVDMzcw?oc=5",
-   "published": "2026-12-13T15:26:54+00:00",
-   "title": "Como fazer um pentest em uma aplicação LLM ou agente de IA",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ee9febba20f1564c",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "published": "2026-12-13T15:26:13+00:00",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "summary": "A Cloudflare vai retirar o seu serviço público de resolução DNS 1.1.1.1 da Bélgica a 2 de janeiro de 2027. Esta decisão surge na sequência de uma ordem judicial que obriga a empresa a bloquear o acesso a sites que violam direitos de autor. O impacto desta medida afeta os utilizadores locais que utilizam este serviço de DNS no país. A empresa prefere suspender a atividade a cumprir a exigência de bloqueio.",
-   "image": null,
-   "points": [
-    "A Cloudflare vai encerrar o serviço DNS 1.1.1.1 na Bélgica.",
-    "A interrupção está marcada para 2 de janeiro de 2027.",
-    "A decisão resulta de uma ordem judicial sobre bloqueio de sites piratas."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como as decisões judiciais locais podem forçar fornecedores globais de infraestrutura a abandonar mercados específicos.",
-   "todo": "Utilize fornecedores de DNS alternativos caso resida na Bélgica e o serviço deixe de estar disponível."
   }
  ]
 }

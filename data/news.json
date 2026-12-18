@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:04:03.002578+00:00",
+ "updated": "2026-12-18T09:22:41.249764+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Pplware Segurança",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "CyberScoop",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,12 +344,78 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 8,
   "pending": 168,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "3a41d3cb0e15f7b3",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "published": "2026-12-18T09:16:32+00:00",
+   "title": "SonicWall avisa para falha crítica no SMA1000 visada em ataques",
+   "summary": "A SonicWall emitiu um alerta aos seus clientes informando que cibercriminosos estão a explorar ativamente uma falha crítica de bypass de autenticação nos dispositivos SMA1000. Esta vulnerabilidade grave tinha sido corrigida recentemente numa atualização disponibilizada pela empresa. A exploração bem-sucedida desta falha coloca em risco a segurança das redes empresariais afetadas. Recomenda-se a aplicação urgente das correções necessárias.",
+   "image": null,
+   "points": [
+    "A SonicWall alertou para ataques que exploram uma falha crítica nos SMA1000.",
+    "A vulnerabilidade permite o bypass de autenticação nos equipamentos.",
+    "O problema foi corrigido numa atualização recente lançada pela marca."
+   ],
+   "title_original": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha permite ataques ativos a redes empresariais que utilizam estes equipamentos.",
+   "todo": "Atualize os dispositivos SonicWall SMA1000 com a correção de segurança mais recente disponibilizada pelo fabricante."
+  },
+  {
+   "id": "ad4e33f9e9d76f03",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "published": "2026-12-18T09:12:30+00:00",
+   "title": "Barracuda alerta para terceira vulnerabilidade no ESG explorada desde novembro",
+   "summary": "",
+   "image": null,
+   "points": [
+    "Atacantes exploraram a vulnerabilidade CVE-2026-151754 em equipamentos Barracuda ESG.",
+    "A exploração garantiu acesso de root aos sistemas comprometidos.",
+    "Os atacantes apagaram registos e criaram ficheiros persistentes."
+   ],
+   "title_original": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha concede acesso total de root aos aparelhos, comprometendo a segurança dos servidores de email.",
+   "todo": "Verifique o estado dos dispositivos Barracuda ESG e aplique as correções e atualizações recomendadas pela marca."
+  },
+  {
+   "id": "8dd5a2defac949e1",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "published": "2026-12-18T09:06:31+00:00",
+   "title": "SonicWall corrige falha no SMA 1000 após suspeitas de ataques",
+   "summary": "",
+   "image": null,
+   "points": [
+    "Uma falha de bypass de autenticação afeta os equipamentos SMA 1000.",
+    "Atacantes sem autenticação conseguem ler configurações e assumir o sistema operativo.",
+    "A SonicWall corrigiu o problema após suspeitas de exploração."
+   ],
+   "title_original": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha pode conceder o controlo total do sistema operativo a atacantes externos.",
+   "todo": "Aplique imediatamente as correções oficiais da SonicWall nos dispositivos SMA 1000 afetados."
+  },
   {
    "id": "918feaaf55119ee3",
    "source": "CSO Online",
@@ -372,6 +438,45 @@
    "enriched": true,
    "why": "Importa porque a velocidade da IA vai tornar a aplicação de correções de segurança um momento crítico de exposição a ataques.",
    "todo": "Mantenha um inventário rigoroso de todo o software e dependências utilizadas, e prepare processos rápidos de resposta a vulnerabilidades."
+  },
+  {
+   "id": "73d77e45cf9bd7fb",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "published": "2026-12-18T08:56:08+00:00",
+   "title": "CISA sinaliza 21 falhas sob ataque ativo, incluindo PingAM, Barracuda ESG e Drupal",
+   "summary": "",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+   "points": [
+    "A CISA adicionou falhas do PingAM, Barracuda ESG e Drupal ao catálogo KEV.",
+    "Existe evidência de exploração ativa destas vulnerabilidades por parte de atacantes.",
+    "A falha CVE-2026-133146 possui uma pontuação de gravidade CVSS de 9.5."
+   ],
+   "title_original": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque confirma que múltiplos softwares populares estão a ser ativamente atacados no terreno.",
+   "todo": "Consulte o catálogo da CISA e atualize prioritariamente os produtos afetados pelas vulnerabilidades listadas."
+  },
+  {
+   "id": "413e0f118fab3f37",
+   "source": "澳門廣播電視股份有限公司",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0NxZ3Bna0s2eEtwZE5NcXJoTUh1RlRlNm1ZcjJMclhwZDhvQ24zMEx2ZHpUWnM0M2F0U1dSaW01bWtlak1aRnVhTC1SbW1mMDdfZXI0WnVuV1lSMlZkMzhiUEtEckxJZGUxUDJVZGJ5QzZPV2t4QzRyR3JQR3doUEN0OTZSQVU?oc=5",
+   "published": "2026-12-18T08:48:18+00:00",
+   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "482e79743e142c1d",
@@ -1102,6 +1207,50 @@
    "enriched": true,
    "why": "As infraestruturas de nuvem atuais exigem soluções de segurança adaptadas para evitar pontos cegos e proteger dados críticos.",
    "todo": "Avalie a implementação de firewalls de software de nova geração para garantir visibilidade e controlo consistentes em ambientes híbridos."
+  },
+  {
+   "id": "8f64ba1416ff1ce7",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "published": "2026-12-18T00:00:00+00:00",
+   "title": "Roubos de criptomoedas atingem recorde de 10 mil milhões de dólares em 2026, com Coreia do Norte na liderança das perdas",
+   "summary": "",
+   "image": "https://cms.therecord.media/uploads/1027143190_e8b07f0d7d_o_418d2c924a.jpg",
+   "points": [
+    "Os roubos de criptomoedas superaram os 10 mil milhões de dólares em 2026.",
+    "Grupos ligados à Coreia do Norte foram responsáveis pela maioria das perdas.",
+    "Os dados foram avançados num estudo da Chainalysis."
+   ],
+   "title_original": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o aumento sem precedentes do impacto financeiro do roubo de ativos digitais a nível global.",
+   "todo": "Reforce a segurança de carteiras de criptomoedas com autenticação forte e armazenamento offline (cold storage)."
+  },
+  {
+   "id": "bfad511bbafd7716",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "published": "2026-12-18T00:00:00+00:00",
+   "title": "Hacker russo condenado a prisão por ataques a infraestruturas energéticas nos EUA e na Europa",
+   "summary": "",
+   "image": "https://cms.therecord.media/uploads/pexels_kevin_ku_577585_4e8f7d9fdf.jpg",
+   "points": [
+    "Um cidadão russo foi condenado a 100 meses de prisão por ciberataques.",
+    "O indivíduo declarou-se culpado de atacar infraestruturas energéticas e hotéis.",
+    "Os ataques visaram entidades nos Estados Unidos e na Europa."
+   ],
+   "title_original": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra a responsabilização judicial internacional de agentes de ameaças contra infraestruturas críticas.",
+   "todo": ""
   },
   {
    "id": "e00e68b1e4ca3f71",
@@ -6783,6 +6932,50 @@
    "enriched": true,
    "why": "A exploração ativa desta vulnerabilidade representa um risco crítico para a integridade e confidencialidade dos sistemas Windows.",
    "todo": "Aplique as atualizações de segurança da Microsoft assim que disponíveis e restrinja o acesso a serviços expostos."
+  },
+  {
+   "id": "c9824b3a1c586eaf",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/analysis/forrester-identifica-cinco-prioridades-para-os-ciso-na-era-da-ia",
+   "published": "2026-12-17T00:00:00+00:00",
+   "title": "Forrester identifica cinco prioridades para os CISO na era da IA",
+   "summary": "",
+   "image": null,
+   "points": [
+    "A Forrester destacou o impacto de ataques baseados em frameworks de IA com agência.",
+    "A velocidade e escala destas ameaças afetam a gestão de vulnerabilidades e a resposta a incidentes.",
+    "Foram definidas cinco prioridades para os CISO adaptarem a segurança."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque a IA ofensiva está a ultrapassar os métodos tradicionais de defesa das empresas.",
+   "todo": "Reveja os processos de deteção de incidentes e gestão de vulnerabilidades para os alinhar com as novas ameaças potenciadas por IA."
+  },
+  {
+   "id": "73f2ff5413adcce9",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/vulnerabilidade-critica-no-sap-netweaver-sob-exploracao-ativa",
+   "published": "2026-12-17T00:00:00+00:00",
+   "title": "Vulnerabilidade crítica no SAP NetWeaver sob exploração ativa",
+   "summary": "",
+   "image": null,
+   "points": [
+    "Existe uma vulnerabilidade crítica no SAP NetWeaver sob exploração ativa.",
+    "A falha permite o bypass de autenticação e a roubo de privilégios elevados.",
+    "O impacto pode resultar no comprometimento total dos sistemas infetados."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque a falha permite o acesso total e privilegiado a sistemas empresariais críticos baseados em SAP.",
+   "todo": "Aplique imediatamente as correções de segurança disponibilizadas pela SAP para o NetWeaver."
   },
   {
    "id": "834c2e5a802d582a",
@@ -25414,23 +25607,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnJ2MUV1OGt3VlNXVGxKNnplRDhGRG5qcFRMZ0xqVG15TDBEemZubjNSQnhfazNLbFZFZ0Zkc1VSYkJLeE5SZU1HRjVyUVRmLTUteE5jeDh4ZzdRWkVyYXJpWjB2aEFjelRvODd3N19XbkJCck5Sa3gzdG5nUXV5Q3pIUHVROTNGTWFMTHZYcVItYzg3MnlpRWxIbkJPZWZSaDdyVmwzRQ?oc=5",
    "published": "2026-12-13T09:43:13+00:00",
    "title": "Direção-Geral do Tesouro francês sofre novo ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0947cbf659e6ee15",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTZwM0lZS3VlTFZvMXg3ai04YXZILThqazFFam1LYWtmdG96WEJmcFRIV0FkN0NxNWJkVG9WVDBjUnNkaUIzS0QwNlhGYWp5b1JfNXF6cFY3MzAycWFoeXNkc1dNUmx4ZGQyaHpfdnpjUGQ2X2VCaUpvemVuZEtyNkxwMXg3Wnc?oc=5",
-   "published": "2026-12-13T09:06:48+00:00",
-   "title": "Tesouro francês sofre novo ciberataque após roubos de dados no verão",
    "summary": "",
    "image": null,
    "points": [],

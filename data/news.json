@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:03:22.659474+00:00",
+ "updated": "2026-12-18T15:23:29.302789+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Threat Intelligence",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,12 +344,144 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 5,
   "pending": 176,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "290503100389958e",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html",
+   "published": "2026-12-18T15:17:50+00:00",
+   "title": "PHP corrige mais 15 falhas, mas nem todos os servidores estão em risco imediato",
+   "summary": "A equipa de desenvolvimento do PHP lançou atualizações de segurança para corrigir 15 vulnerabilidades, incluindo cinco falhas críticas que permitem a execução remota de código e injeções SQL. Ao contrário de incidentes anteriores, o projeto esclarece que estas vulnerabilidades exigem configurações específicas ou pouco comuns para serem exploradas. Embora o risco não seja generalizado para todos os servidores, especialistas recomendam cautela e a aplicação de patches, priorizando sistemas expostos à internet. A comunidade de segurança aconselha a não entrar em pânico, mas a manter a vigilância contra possíveis tentativas de exploração.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4263185-0-74850000-1797607068-shutterstock_2403416063_fcd3b1.jpg?quality=50&strip=all",
+   "points": [
+    "PHP corrigiu 15 vulnerabilidades em todas as versões suportadas.",
+    "Cinco falhas críticas exigem configurações específicas para exploração.",
+    "Risco de execução remota de código e injeções SQL.",
+    "Recomendada a atualização prioritária de sistemas expostos à internet."
+   ],
+   "title_original": "PHP patches 15 more flaws, but not every server is in the line of fire",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A aplicação atempada de patches é essencial para mitigar riscos de exploração, mesmo quando as vulnerabilidades exigem configurações específicas.",
+   "todo": "Atualize as versões do PHP nos seus servidores e priorize a correção dos sistemas que estão diretamente acessíveis através da internet."
+  },
+  {
+   "id": "4aaf5f1efc2a0c16",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/doj-cyberattack-legacy-system-nemesiis/",
+   "published": "2026-12-18T15:05:41+00:00",
+   "title": "Departamento de Justiça dos EUA confirma ciberataque a sistema legado; investigadores associam-no ao NemesIIS",
+   "summary": "O Departamento de Justiça dos Estados Unidos confirmou ter sido alvo de um ciberataque que comprometeu um sistema legado. A empresa Gambit Security associou o incidente ao grupo NemesIIS. O ataque resultou no acesso a relatórios de vulnerabilidades da AWS.",
+   "image": null,
+   "points": [
+    "Sistema legado do Departamento de Justiça dos EUA comprometido.",
+    "Investigadores ligam o ataque ao grupo NemesIIS.",
+    "Acesso indevido a relatórios de vulnerabilidades da AWS."
+   ],
+   "title_original": "DOJ Confirms Cyberattack on Legacy System; Researchers Link It to NemesIIS",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Incidentes em sistemas legados demonstram como infraestruturas antigas podem servir de porta de entrada para ataques a dados sensíveis.",
+   "todo": "Realize auditorias regulares a sistemas legados e implemente medidas de isolamento ou substituição para reduzir a superfície de ataque."
+  },
+  {
+   "id": "fd38e892b9e51bb8",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
+   "published": "2026-12-18T15:02:26+00:00",
+   "title": "Violação de dados na Booking.com coloca passaportes e identificações de clientes em risco",
+   "summary": "A Booking.com notificou os seus clientes sobre uma violação de dados ocorrida num fornecedor externo de verificação de identidade. Documentos e fotografias submetidos pelos utilizadores para comprovar a sua identidade podem ter sido acedidos por terceiros não autorizados. A empresa garante que as suas plataformas internas não foram afetadas e que o fornecedor já reforçou a segurança. Este incidente aumenta o risco de fraude de identidade e ataques de phishing direcionados aos utilizadores afetados.",
+   "image": null,
+   "points": [
+    "Violação de dados num fornecedor externo da Booking.com.",
+    "Exposição de documentos de identificação e passaportes de clientes.",
+    "Risco elevado de fraude de identidade e campanhas de phishing.",
+    "Sistemas internos da Booking.com permanecem seguros."
+   ],
+   "title_original": "Booking.com data breach puts customers’ passports and IDs at risk",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A dependência de fornecedores terceiros para o tratamento de dados sensíveis exige uma monitorização rigorosa da segurança desses parceiros.",
+   "todo": "Esteja atento a pedidos inesperados de verificação de identidade ou pagamentos e verifique sempre a autenticidade das comunicações recebidas."
+  },
+  {
+   "id": "a3c00a10924092d0",
+   "source": "Notícias ao Minuto",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1BVeU53NVY0ZVV2alhMRlVYdjRVcFJXeWxRWGMyU0tRUF9hOVJlb3dlSk1EcDVjWGIzcUY1Y2N1dFpyeklGVUdlMl91Qi1JU2Zmd1kteDczM0tLc2hObGU0NHIwakZQVjFJSmlFeDR4UkJ4Y1ZGRVUzb3dKd1RYdm95WHZTZENLV2NkZ3pGRTRCaXlBMDlhRmlRcDNLaGlVY2NzMDdsckhYdlNGYWtUbUdNZw?oc=5",
+   "published": "2026-12-18T15:01:00+00:00",
+   "title": "Booking comprometido. Hackers podem ter tido acesso a dados pessoais",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "c5f88e5ab233bb87",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+   "published": "2026-12-18T15:00:21+00:00",
+   "title": "Operações de extorsão centradas na identidade do grupo The Com utilizam movimento lateral na nuvem",
+   "summary": "O grupo de atacantes associado ao The Com tem vindo a comprometer identidades empresariais para realizar movimentos laterais em ambientes de nuvem. O objetivo destas operações é a extorsão, explorando a gestão de identidades para obter acesso privilegiado. O artigo destaca a importância de os defensores implementarem mecanismos de deteção eficazes contra estas táticas.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/12_Cloud_cybersecurity_research_Overview_1920x900-4.jpg",
+   "points": [
+    "Grupo The Com explora identidades empresariais para extorsão.",
+    "Utilização de movimento lateral em infraestruturas de nuvem.",
+    "Necessidade de deteção proativa contra sequestro de identidades."
+   ],
+   "title_original": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A segurança da identidade é o novo perímetro de defesa, sendo crucial para travar ataques que visam o movimento lateral em ambientes cloud.",
+   "todo": "Implemente autenticação multifator (MFA) robusta e aplique o princípio do privilégio mínimo para limitar o impacto de identidades comprometidas."
+  },
+  {
+   "id": "21ab7510fabbc415",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "published": "2026-12-18T15:00:10+00:00",
+   "title": "Os chatbots são a sua linha da frente e o seu maior risco",
+   "summary": "Os chatbots de Inteligência Artificial podem violar políticas corporativas e expor informações confidenciais, mesmo quando utilizados por colaboradores bem-intencionados. A Anaconda alerta que estas ferramentas criam riscos regulamentares significativos para as organizações. Para mitigar estas ameaças, é essencial implementar testes de segurança automatizados e diretrizes de controlo que sejam atualizadas continuamente.",
+   "image": null,
+   "points": [
+    "Chatbots de IA podem expor dados sensíveis da empresa.",
+    "Risco de violação de políticas internas e regulamentos.",
+    "Necessidade de testes de segurança automatizados e guardrails.",
+    "Governação contínua é essencial para o uso seguro de IA."
+   ],
+   "title_original": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "A adoção de IA sem a devida governação de segurança transforma uma ferramenta de produtividade num vetor de fuga de dados.",
+   "todo": "Estabeleça políticas claras de utilização de IA e implemente soluções de monitorização que controlem o comportamento e as respostas dos chatbots."
+  },
   {
    "id": "6538180a1b239eab",
    "source": "Dark Reading",
@@ -27186,29 +27318,6 @@
    "enriched": true,
    "why": "Importa porque demonstra como as decisões judiciais locais podem forçar fornecedores globais de infraestrutura a abandonar mercados específicos.",
    "todo": "Utilize fornecedores de DNS alternativos caso resida na Bélgica e o serviço deixe de estar disponível."
-  },
-  {
-   "id": "32293f17b78a9578",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33618",
-   "published": "2026-12-13T15:02:32+00:00",
-   "title": "ArtexPot: Defesa por Engodo",
-   "summary": "A ferramenta ARTEX demonstra o surgimento de atividades de intrusão geridas por inteligência artificial, onde a recolha de informações, exploração e decisões subsequentes são coordenadas com intervenção humana reduzida. A principal questão defensiva passa por descobrir como observar e interromper estas sequências adaptativas antes que cheguem aos sistemas de produção. Este cenário evidencia a evolução das ameaças automatizadas para ambientes corporativos.",
-   "image": null,
-   "points": [
-    "ARTEX mostra intrusões orquestradas por IA com pouca intervenção humana.",
-    "O processo inclui reconhecimento, exploração e tomada de decisões automatizada.",
-    "O desafio central é observar e parar estas sequências adaptativas.",
-    "A proteção deve atuar antes que os ataques cheguem aos sistemas de produção."
-   ],
-   "title_original": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a automação por IA acelera os ataques e exige novas defesas preventivas.",
-   "todo": "Monitorize os sistemas de produção e implemente mecanismos de engodo para detetar comportamentos automatizados precocemente."
   }
  ]
 }

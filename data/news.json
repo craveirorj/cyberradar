@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:04:00.436852+00:00",
+ "updated": "2026-12-18T11:23:16.700550+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -288,8 +288,8 @@
   },
   {
    "source": "CISO Advisor",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.cisoadvisor.com.br/feed/"
+   "ok": true,
+   "added": 10
   },
   {
    "source": "Google Notícias · ciberataque",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,14 +344,80 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 168,
+  "done": 13,
+  "pending": 167,
   "unenriched": 0,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "e1dc9bae8138cb85",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "published": "2026-12-18T11:13:35+00:00",
+   "title": "Apache Traffic Server corrige 39 vulnerabilidades, incluindo duas falhas CVSS 3.1 com pontuação 10.0",
+   "summary": "A Apache Software Foundation corrigiu 39 falhas de segurança no Apache Traffic Server, um proxy de cache open-source. Entre as vulnerabilidades, destacam-se duas que permitem a atacantes contornar restrições de pedidos e uma terceira que ignora regras de acesso baseadas em IP. As correções estão disponíveis nas versões 9.2.17 e 10.2.2.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
+   "points": [
+    "39 vulnerabilidades corrigidas no proxy Apache",
+    "Falhas permitem contornar segurança e acesso",
+    "Atualize para as versões 9.2.17 ou 10.2.2"
+   ],
+   "title_original": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Estas falhas permitem que atacantes manipulem o tráfego de rede e ignorem controlos de acesso críticos.",
+   "todo": "Atualize imediatamente o seu software Apache Traffic Server para as versões corrigidas."
+  },
+  {
+   "id": "22db0beff313f3a8",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+   "published": "2026-12-18T11:05:52+00:00",
+   "title": "Persona introduz autorização por voz para defesa contra phishing e ataques de injeção",
+   "summary": "A Persona lançou uma funcionalidade de atestação de voz que utiliza verificação de identidade e deteção de presença. Os utilizadores devem ler dígitos aleatórios e confirmar verbalmente a ação que pretendem realizar, como transferências ou abertura de contas. Esta medida visa garantir que o utilizador está presente e consciente, ajudando a identificar tentativas de fraude antes da conclusão do processo.",
+   "image": null,
+   "points": [
+    "Nova funcionalidade de atestação de voz",
+    "Confirmação verbal de ações do utilizador",
+    "Redução de riscos de phishing e fraude"
+   ],
+   "title_original": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Adiciona uma camada de verificação humana que dificulta ataques automatizados e esquemas de engenharia social.",
+   "todo": "Considere implementar sistemas de verificação de identidade que exijam confirmação ativa e consciente do utilizador."
+  },
+  {
+   "id": "c738d75e21f66357",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "published": "2026-12-18T11:04:15+00:00",
+   "title": "Segunda falha no Drupal descoberta pela Anthropic está a ser explorada",
+   "summary": "A vulnerabilidade CVE-2026-154269, descoberta pela Anthropic, está a ser utilizada ativamente por atacantes. Esta falha permite que utilizadores não autenticados acedam a dados restritos através do módulo JSON:API do Drupal. O problema representa um risco direto para a confidencialidade das informações armazenadas na plataforma.",
+   "image": null,
+   "points": [
+    "CVE-2026-154269 sob exploração ativa",
+    "Acesso não autorizado a dados restritos",
+    "Afeta o módulo JSON:API do Drupal"
+   ],
+   "title_original": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração ativa desta falha coloca em risco imediato a integridade e privacidade dos dados em sites Drupal.",
+   "todo": "Verifique se o seu site Drupal utiliza o módulo JSON:API e aplique as correções de segurança disponíveis."
+  },
   {
    "id": "42d1a1aee538116d",
    "source": "Notícias de Coimbra",
@@ -1438,6 +1504,28 @@
    "todo": "Atualize os controladores dos periféricos assim que o fabricante disponibilizar uma correção e evite aceder a sites suspeitos."
   },
   {
+   "id": "7309bb996997f5b5",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/agentes-de-ia-confiaveis-podem-falhar-em-conjunto/",
+   "published": "2026-12-18T03:07:53+00:00",
+   "title": "Agentes de IA confiáveis podem falhar em conjunto",
+   "summary": "A Check Point Research identificou dez modos de falha em sistemas que utilizam múltiplos agentes de inteligência artificial. Mesmo que cada agente siga individualmente o modelo Zero Trust, a interação entre eles pode gerar vulnerabilidades. Estes problemas ocorrem independentemente da ação de atacantes externos, sendo falhas inerentes à arquitetura dos sistemas.",
+   "image": null,
+   "points": [
+    "Identificados 10 modos de falha em IA",
+    "Problemas surgem na interação entre agentes",
+    "Falhas ocorrem mesmo com modelo Zero Trust"
+   ],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": true,
+   "why": "A complexidade da colaboração entre agentes de IA pode criar pontos cegos de segurança inesperados.",
+   "todo": "Realize auditorias de segurança específicas para a interação entre agentes de IA no seu ecossistema."
+  },
+  {
    "id": "acf205766f61cb3f",
    "source": "SANS ISC",
    "region": "US",
@@ -1458,6 +1546,28 @@
    "enriched": true,
    "why": "Permite aos profissionais estarem informados rapidamente sobre o estado atual das ameaças digitais.",
    "todo": "Subscrever e ouvir regularmente os boletins informativos do ISC para manter a equipa atualizada sobre novas ameaças."
+  },
+  {
+   "id": "4f395cc3415724e2",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/hackers-roubam-quase-us-9-bilhoes-em-criptomoedas-em-2026/",
+   "published": "2026-12-18T02:48:59+00:00",
+   "title": "Hackers roubam quase US$ 9 bilhões em criptomoedas em 2026",
+   "summary": "O ano de 2026 registou um recorde histórico de roubos de criptomoedas, totalizando quase 9 mil milhões de dólares, um aumento de 210% face a 2025. O número de incidentes quase triplicou, com o ataque à Binance em outubro a representar o maior furto de sempre, com 6,36 mil milhões de dólares. Os dados foram compilados pela TRM Labs.",
+   "image": null,
+   "points": [
+    "Recorde de 9 mil milhões em roubos",
+    "Aumento de 210% em relação a 2025",
+    "Incidência de ataques quase triplicou"
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "O crescimento exponencial dos roubos demonstra que as plataformas de criptoativos são alvos cada vez mais lucrativos e vulneráveis.",
+   "todo": "Reforce a segurança das carteiras digitais e utilize plataformas com protocolos de segurança robustos e auditados."
   },
   {
    "id": "56f00de651916cf7",
@@ -1896,6 +2006,28 @@
    "todo": "As organizações devem reforçar a segurança e a monitorização dos seus sistemas de controlo industrial e adotar práticas rigorosas de gestão de acessos."
   },
   {
+   "id": "c7f326d2a7c0e35c",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/php-corrige-duas-falhas-criticas-de-rce-no-apache-mod_php/",
+   "published": "2026-12-17T23:07:53+00:00",
+   "title": "PHP corrige duas falhas críticas de RCE no Apache mod_php",
+   "summary": "O PHP lançou atualizações para corrigir vulnerabilidades críticas que permitem a execução remota de código (RCE) em servidores web Apache. O problema afeta especificamente configurações que utilizam o PHP como módulo do Apache (mod_php). Servidores que utilizam outras arquiteturas, como o PHP-FPM, não estão expostos a estas falhas específicas.",
+   "image": null,
+   "points": [
+    "Correção de falhas críticas de RCE",
+    "Afeta apenas a configuração mod_php",
+    "Atacantes não autenticados podem executar código"
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "A execução remota de código é uma das vulnerabilidades mais graves, permitindo controlo total sobre o servidor.",
+   "todo": "Verifique se o seu servidor utiliza mod_php e atualize o PHP para a versão mais recente disponível."
+  },
+  {
    "id": "7a3207e799806a9a",
    "source": "DataBreaches.net",
    "region": "US",
@@ -1917,6 +2049,28 @@
    "enriched": true,
    "why": "Mostra o avanço e a eficácia da colaboração policial internacional na responsabilização criminal de operadores de ransomware.",
    "todo": "Manter cópias de segurança atualizadas, isoladas da rede, e implementar políticas rigorosas de gestão de acessos e autenticação."
+  },
+  {
+   "id": "1f47fd6b2137dabf",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/falha-critica-oracle-database-corrigida-24-anos/",
+   "published": "2026-12-17T22:58:45+00:00",
+   "title": "Falha crítica no Oracle Database é corrigida após 24 anos",
+   "summary": "A Oracle corrigiu a vulnerabilidade CVE-2026-127507, uma falha de execução remota de código que existia desde 2002. O problema permitia que atacantes não autenticados executassem comandos no servidor sem necessidade de credenciais. A falha foi descoberta pela Xint e a correção foi disponibilizada no dia 15.",
+   "image": null,
+   "points": [
+    "CVE-2026-127507 corrigida após 24 anos",
+    "Permite execução remota sem autenticação",
+    "Risco elevado para bases de dados Oracle"
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "A longevidade desta falha demonstra a importância de manter sistemas legados atualizados e monitorizados.",
+   "todo": "Aplique as atualizações de segurança da Oracle imediatamente para proteger a sua base de dados."
   },
   {
    "id": "94fa7f61e3a466a2",
@@ -2203,6 +2357,50 @@
    "enriched": true,
    "why": "Importa porque demonstra que modelos de IA avançados podem extrair códigos PIN de dispositivos móveis através de simples registos visuais.",
    "todo": "Utilize códigos PIN alfanuméricos complexos ou códigos numéricos com mais de quatro dígitos para dificultar a análise visual."
+  },
+  {
+   "id": "70785ac856f17803",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/cisa-adiciona-22-falhas-ao-kev-com-exploracao-ativa/",
+   "published": "2026-12-17T20:59:46+00:00",
+   "title": "CISA adiciona 22 falhas ao KEV, com exploração ativa",
+   "summary": "A CISA adicionou 22 vulnerabilidades ao seu catálogo de falhas exploradas conhecidas (KEV) a 16 de dezembro de 2026. Estas falhas foram confirmadas como sendo utilizadas em ataques reais contra diversos produtos, incluindo Cisco, Fortinet, Microsoft, Apple, Apache e Veeam. A medida visa alertar organizações para a necessidade urgente de correção.",
+   "image": null,
+   "points": [
+    "22 novas falhas adicionadas ao KEV",
+    "Exploração ativa confirmada em ataques",
+    "Afeta múltiplos fornecedores de tecnologia"
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "A inclusão no KEV indica que estas falhas estão a ser ativamente usadas por cibercriminosos.",
+   "todo": "Consulte o catálogo KEV da CISA e verifique se utiliza algum dos produtos listados para aplicar as correções."
+  },
+  {
+   "id": "844159bf4b11cdaf",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/hackers-exploram-falha-critica-do-sap-que-da-acesso-admin-sem-senha/",
+   "published": "2026-12-17T20:53:10+00:00",
+   "title": "Hackers exploram falha do SAP que dá acesso admin sem senha",
+   "summary": "Uma vulnerabilidade crítica no SAP NetWeaver (CVE-2026-120017) permite acesso administrativo sem palavra-passe através do componente SAML 2.0 SSO. A falha, classificada com a pontuação máxima de 10,0, já está a ser alvo de tentativas de exploração automatizadas. A SAP disponibilizou a correção em novembro de 2026.",
+   "image": null,
+   "points": [
+    "CVE-2026-120017 com pontuação 10,0",
+    "Acesso admin sem necessidade de senha",
+    "Exploração automatizada já detetada"
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "O acesso administrativo sem autenticação compromete totalmente a segurança do sistema SAP.",
+   "todo": "Verifique se o seu ambiente SAP NetWeaver está atualizado com o patch de novembro de 2026."
   },
   {
    "id": "ce2e251b8e8b7aa9",
@@ -2602,6 +2800,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "fbcfeb112f175030",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/palo-alto-networks-compra-clutch-security-identidades-ia/",
+   "published": "2026-12-17T19:08:59+00:00",
+   "title": "Palo Alto Networks anuncia compra da Clutch Security",
+   "summary": "A Palo Alto Networks anunciou a intenção de adquirir a Clutch Security, uma empresa focada na segurança de identidades não humanas. A tecnologia da Clutch permite mapear relações entre identidades humanas e agentes de IA em ambientes de nuvem, SaaS e endpoints. O objetivo é prevenir ameaças relacionadas com identidades em infraestruturas complexas.",
+   "image": null,
+   "points": [
+    "Aquisição da Clutch Security",
+    "Foco em segurança de identidades não humanas",
+    "Mapeamento de agentes de IA e nuvem"
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "A gestão de identidades não humanas é um desafio crescente na segurança de ambientes de nuvem e IA.",
+   "todo": ""
   },
   {
    "id": "f743e2a9e982c985",
@@ -4558,6 +4778,28 @@
    "enriched": true,
    "why": "Mostra que grandes instituições financeiras continuam a ser alvo de incidentes de segurança nos seus portais online.",
    "todo": "Monitore regularmente os acessos aos sistemas e mantenha os portais digitais atualizados com patches de segurança."
+  },
+  {
+   "id": "a7856c09f9fc3a78",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/google-lanca-gemini-titanium-defesa-cibernetica/",
+   "published": "2026-12-17T13:39:25+00:00",
+   "title": "Google lança modelo para defesa cibernética de ponta",
+   "summary": "O Google DeepMind apresentou o Gemini Titanium, um modelo de IA especializado em defesa cibernética. A ferramenta faz parte do programa Fairwind Beacon, destinado a parceiros de confiança do Google. O modelo visa melhorar a capacidade de resposta e proteção contra ameaças digitais avançadas.",
+   "image": null,
+   "points": [
+    "Lançamento do modelo Gemini Titanium",
+    "Foco em defesa cibernética avançada",
+    "Disponível para parceiros aprovados"
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "A utilização de IA de ponta é fundamental para acompanhar a sofisticação dos ataques cibernéticos atuais.",
+   "todo": ""
   },
   {
    "id": "e6e539cdffe67c37",
@@ -7277,6 +7519,28 @@
    "todo": "Ative o AWS Security Incident Response na sua conta e defina procedimentos claros de preparação para falhas."
   },
   {
+   "id": "29cb70a6e3b778c3",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/servico-aluga-celulares-android-fisicos-perfil-oculto/",
+   "published": "2026-12-17T02:08:00+00:00",
+   "title": "Ameaça a onboarding bancário, device farm chega ao Brasil",
+   "summary": "Cibercriminosos no Brasil estão a utilizar a técnica de 'device farm' para fraudar o onboarding bancário. O método consiste em criar perfis temporários em telemóveis alugados, que são apagados após cada operação, dificultando o rastreio. Esta tática, anteriormente observada na Ásia e Leste Europeu, representa um novo desafio para a segurança das instituições financeiras.",
+   "image": null,
+   "points": [
+    "Técnica de 'device farm' no Brasil",
+    "Perfis temporários para fraudar bancos",
+    "Dificulta a deteção e rastreio"
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Esta técnica contorna os mecanismos tradicionais de verificação de identidade e dispositivo dos bancos.",
+   "todo": "Implemente sistemas de análise comportamental e verificação de dispositivos mais robustos para detetar acessos anómalos."
+  },
+  {
    "id": "03fd0d11e96c10a3",
    "source": "Risky Bulletin",
    "region": "INT",
@@ -7777,6 +8041,29 @@
    "enriched": true,
    "why": "Importa porque introduz uma IA avançada capaz de acelerar drasticamente a deteção e correção de falhas críticas.",
    "todo": "Monitoriza regularmente as atualizações de segurança e aplica patches de correção assim que forem disponibilizados."
+  },
+  {
+   "id": "45b0248066017c77",
+   "source": "CISO Advisor",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.cisoadvisor.com.br/certik-recorde-perdas-mercado-cripto-2026/",
+   "published": "2026-12-16T21:56:44+00:00",
+   "title": "CertiK aponta US$ 9,62 bilhões de perdas em crypto",
+   "summary": "O relatório Hack3D 2026 da CertiK revelou que o ecossistema blockchain sofreu perdas recorde de 9,62 mil milhões de dólares entre janeiro e dezembro de 2026. Este valor supera o total acumulado dos três anos anteriores em apenas onze meses. A empresa de segurança identificou 850 incidentes distintos que contribuíram para este cenário preocupante. O impacto financeiro reflete uma escalada significativa na atividade maliciosa direcionada a ativos digitais.",
+   "image": null,
+   "points": [
+    "Perdas recorde de 9,62 mil milhões de dólares",
+    "850 incidentes de segurança registados",
+    "Valor superior aos três anos anteriores combinados",
+    "Dados compilados no relatório Hack3D 2026"
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "O aumento exponencial de ataques demonstra que o setor das criptomoedas continua a ser um alvo prioritário e altamente lucrativo para o cibercrime.",
+   "todo": "Adote medidas rigorosas de custódia de ativos e realize auditorias de segurança frequentes em contratos inteligentes e plataformas de investimento."
   },
   {
    "id": "0e570f4b2e8a199a",
@@ -26085,23 +26372,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "90ea788e606a8b28",
-   "source": "cwibc.co.id",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaalR1VDNkWGRMU1E3aHJobm5HWXVoNFExWUNFcXZDam55NGcwcEdqcm5TVDFaVUpqNEZKd0wxak80ZXlVcHREYWF5YmJSaEYyT2RqRmU2U0RPVXJ1SDFkU3FFTVE?oc=5",
-   "published": "2026-12-13T11:16:57+00:00",
-   "title": "Nigeria Fixes Immigration System After Passport Data Breach",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true

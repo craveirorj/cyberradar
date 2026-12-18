@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:42:31.283159+00:00",
+ "updated": "2026-12-18T20:03:12.598199+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -334,22 +334,91 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 174,
+  "provider": "gemini",
+  "done": 3,
+  "pending": 175,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "fd0bb1540685806f",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html",
+   "published": "2026-12-18T19:55:35+00:00",
+   "title": "Vulnerabilidades críticas na VMware permitem execução de código no hospedeiro",
+   "summary": "A Broadcom divulgou avisos de segurança sobre quatro falhas críticas que afetam produtos VMware e Kubernetes. As vulnerabilidades permitem que um atacante com privilégios administrativos execute código no sistema hospedeiro a partir de uma máquina virtual. Atualmente, ainda não existem registos de exploração ativa destas falhas no terreno. A empresa já disponibilizou atualizações para corrigir a maioria dos problemas identificados.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/02/4136954-0-05301200-1771981479-VMware-sign.jpg?quality=50&strip=all",
+   "points": [
+    "A Broadcom emitiu alertas sobre falhas críticas em produtos VMware e Kubernetes.",
+    "Atacantes com privilégios locais podem executar código no hospedeiro através de máquinas virtuais.",
+    "Ainda não há indícios de que estas vulnerabilidades estejam a ser exploradas ativamente.",
+    "Já foram lançadas correções para três dos quatro problemas mais graves."
+   ],
+   "title_original": "Critical VMware vulnerabilities allow code execution on the host",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes comprometam o sistema principal através de máquinas virtuais se os softwares não forem corrigidos.",
+   "todo": "Instale imediatamente os patches de segurança disponibilizados pela Broadcom e aplique as soluções temporárias disponíveis para os casos sem correção."
+  },
+  {
+   "id": "80944e86e4239b54",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "published": "2026-12-18T19:54:51+00:00",
+   "title": "Ataque de canal lateral pode vazar dados do cofre do 1Password para qualquer site",
+   "summary": "Foi descoberta uma vulnerabilidade na extensão de browser do 1Password que afeta a sua configuração predefinida. Esta falha tem a capacidade de expor dados sensíveis, como endereços de email, nomes de utilizador e informações de cartões de crédito. A fuga de informação ocorre para qualquer site visitado pelos utilizadores enquanto o cofre de palavras-passe estiver desbloqueado.",
+   "image": null,
+   "points": [
+    "Uma falha na extensão de browser do 1Password compromete dados sensíveis dos utilizadores.",
+    "A vulnerabilidade afeta o programa na sua configuração predefinida.",
+    "Informações como nomes, emails e cartões de crédito podem ser expostas a sites maliciosos.",
+    "O risco manifesta-se enquanto o cofre de passwords se encontra desbloqueado."
+   ],
+   "title_original": "Side-channel attack could leak 1Password vault data to any site",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Coloca em risco informações pessoais e financeiras confidenciais dos utilizadores sempre que navegam na web com o cofre aberto.",
+   "todo": "Mantenha a extensão atualizada e evite deixar o cofre de palavras-passe desbloqueado enquanto navega em sites desconhecidos ou não fidedignos."
+  },
+  {
+   "id": "b60cb5401ae8b92b",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/1password-fake-job-interview-november-data-breach/",
+   "published": "2026-12-18T19:51:54+00:00",
+   "title": "1Password diz que entrevista de emprego falsa levou a violação de dados em novembro",
+   "summary": "A empresa 1Password revelou que sofreu uma violação de dados em novembro devido a uma entrevista de emprego falsa. O cibercriminoso conseguiu roubar registos de contas de clientes na sequência deste esquema. Contudo, a organização confirmou que os cofres encriptados dos utilizadores não foram afetados pelo incidente.",
+   "image": null,
+   "points": [
+    "A 1Password foi alvo de uma violação de dados em novembro.",
+    "O incidente foi despoletado por um processo de entrevista de emprego falso.",
+    "O atacante teve acesso a registos de contas de clientes.",
+    "Os cofres encriptados permaneceram seguros e intocados pelos atacantes."
+   ],
+   "title_original": "1Password Says Fake Job Interview Led to November Data Breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes utilizam engenharia social direcionada a processos de recrutamento para infiltrar empresas.",
+   "todo": "Treine os colaboradores para identificarem processos de recrutamento fraudulentos e reforce os controlos de verificação de identidade em entrevistas remotas."
+  },
   {
    "id": "85fa73f286184cde",
    "source": "Jornal Económico",
@@ -756,6 +825,23 @@
    "enriched": true,
    "why": "Mostra como os atacantes usam engenharia social em ferramentas de trabalho diárias para contornar defesas e roubar dados sensíveis.",
    "todo": "Desconfie de pedidos de suporte técnico inesperados por chat ou chamadas e valide sempre a identidade dos contactos."
+  },
+  {
+   "id": "082c5a01747b0198",
+   "source": "10tv.com",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxObXlKQXcwQnFXMGZHMWZpR2VXQndtR2pJTjdGTzlRX3BqUzgycmR2ay0xVDhWQ1FXQkhaNHpsdzhBaUVuQWRucGpyWEN2ZEU3NHZIN0pqNnFSMUlENDlfc0k2UndKdHkwREx6VEpjNHFuWTB1bC1aZzUtNDREVm1TLUU1WU8teTItbTN3eXBvNjJtX2xIZDR4TW15eU5leDNjek10cTFUR1h1N08yMXhPaVRIaXBBZGtodTBiZGh0OXZCMEk2NnJYcTNUcnNvT0J1UTFtRTVmWHdkMGFEblUxQlBSV0d2YVdwZ0liRU5qWEswLXRFNURtbnVUbGd2Tmx0WlVUY3UtMFgtX1REWDFrQXdtRVNENjNJcXVYejFUVHRRcHlYSXc?oc=5",
+   "published": "2026-12-18T17:25:00+00:00",
+   "title": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "e54c613aa544f195",
@@ -28096,23 +28182,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0JTanhCT29SSlZ2VzdJb1FQYldSWkEzVXBCMVVuTnZLT2xZczVLTjVBZGV5UWt1RklTa2FVVGhmR29JOWZTUE81R0lhM2llNkJIcmhoT3U0TF9McmZ5R2Utc0ZEVkxDdFVfMllXRG41Qm1BeE5rT09Qc3dqcHU2UmplS1dvM09NWHpQOEdYbUF5V050S0J2V2w5RG5yZU1tUGJ4QjhKWUpsVDh0U0E3VGhmTnE2dlJ2bkdETmMzR19Uczlpcnc?oc=5",
    "published": "2026-12-13T20:01:35+00:00",
    "title": "Nova IA da OpenAI atinge nível crítico em cibersegurança e age sem autorização do usuário",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "071f7ccef41193e4",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUjN6UWY3Z2IxdFhhUFNWUnFGdEQ3cUZRY3d1SFVFY1FQSmt4eHVFMUtXOXlQT3U5eTM4aDdSS1dMeFJFaXVpa2lJZ2pHTmtqUlVMUmtVaFNuWHJhOE5KWnFmaG5hUXNOVHZvcng3OTA5dzlfcTN2em90TlcwN3hPT2lNVTVCQVFFcDRFMkF0U2VhbG5ILVBXM2g4MGlYWURoOUhIeWdKODBUVzVZMWZNM2pab2hLWUZlbHJpS2ZBc3dXNXd6TGQ0RUV5U0VkLWdYX3BrcTJWRHZDcFdqMGdYYUlfMXlZTmlPeHBtTTV3dUlYSzRhNU1SaG8wUTdiUXNvekNaeEdZNXpFMHZaeXBIQWp3SFg2QQ?oc=5",
-   "published": "2026-12-13T19:47:00+00:00",
-   "title": "CEO da Anthropic admite que empresas de tecnologia não sabem exatamente como funcionam os modelos de IA",
    "summary": "",
    "image": null,
    "points": [],

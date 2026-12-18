@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:03:31.048629+00:00",
+ "updated": "2026-12-18T04:23:45.747441+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -269,7 +269,7 @@
   {
    "source": "Risky Bulletin",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Troy Hunt",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,18 +338,41 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 167,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "b7645cc8b3a408d4",
+   "source": "Risky Bulletin",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/",
+   "published": "2026-12-18T04:11:47+00:00",
+   "title": "Boletim de Risco: O seu teclado sofisticado pode ser comprometido",
+   "summary": "Foi revelada uma grave vulnerabilidade num controlador de teclado partilhado, criado pela empresa chinesa de periféricos RongYuan e descoberta por Elvin Latifli. A falha permite que sites maliciosos explorem este componente para injetar comandos nocivos em computadores pessoais. O problema decorre do facto de o controlador abrir um servidor gRPC-web local, sem qualquer tipo de autenticação ou verificação, aceitando comandos diretamente. Esta situação coloca em risco os utilizadores de computadores que utilizam estes periféricos afetados.",
+   "image": null,
+   "points": [
+    "Vulnerabilidade descoberta num controlador de teclado da RongYuan.",
+    "Permite a injeção de comandos maliciosos por sites infetados.",
+    "Cria um servidor local sem autenticação na porta 3814.",
+    "Descberto pelo investigador Elvin Latifli."
+   ],
+   "title_original": "Risky Bulletin: Your fancy keyboard may get you pwned",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque deixa os computadores vulneráveis a ataques remotos através de websites maliciosos sem exigir autenticação.",
+   "todo": "Atualize os controladores dos periféricos assim que o fabricante disponibilizar uma correção e evite aceder a sites suspeitos."
+  },
   {
    "id": "acf205766f61cb3f",
    "source": "SANS ISC",
@@ -16438,6 +16461,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUpaQ0FKSHBZM2FXcldOYzFldWFEbHJGakhvbVhuaGl5Nm8wLXI3TndfcE9oRXlEcFBRNDRoTHI0M3FuX3FRTFl4Q1RLcUx6RkNIZGplZWxDRU1ObmxhOEpfZ1BncE41cndRd3UySTZXdVZDNlp5SXBTUDNBVXhJV1RjTmxBc24wTjdoWHJxd0Eyb3FycS1mQ2c4TjBsLVVsQUVMWnowNzhaSUw0QkZFeGhxMNIBtwFBVV95cUxPRExvQldtaFZYTlBHNzZlcVRSLTlRbkE1OW83UDQ5S3VCMXUzWW50NG15NW5SRzVoTkpJN01URDEwbHFwcm42XzM2Z2s5TmFhcG9uUGdxRkJUUUZFcGZVQy14VjF6TTZRQWhzbnNnWUk2dTdCZEVKblZOME94aGRLRm5VS0Q0VUN4a0ZDdDgzT0E0alV2VmtIQ0t6eTgtZTFnNUp1ZzlMaWJidVZWaWE4WDROY3Fsb3c?oc=5",
+   "published": "2026-12-15T10:47:49+00:00",
+   "title": "Ataque expõe dados de 14 milhões e esvazia lojas na Austrália",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "57b8ad201b880ded",
+   "source": "UOL Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcDZEdWI0TTlHdXJWWWxTZzRyaVItbmduZ1FmczBzcWo2c2FlZ3hhZkZmazJNWG1nSmJlcGhseU1UeTFmQ0VUalhFYUMwa1Zfd1JGVTlTb0F2eWpldTRnOW1Ob3NyclU3WFhTY2Z5Zy11MzBWeTQ2UHp5OWI4b2dVSXpqbVlFNHRScDJPbTNiT3ZtTGdNTDhzTnFyMzlEdUdxSzNYMlZZTmZ5SnRmYlNTVUZIZ0tucUkyakN1WnphVjczUW9QNTF2WUQ1QWR1aVFKaEE?oc=5",
    "published": "2026-12-15T10:47:49+00:00",
    "title": "Ataque expõe dados de 14 milhões e esvazia lojas na Austrália",
    "summary": "",

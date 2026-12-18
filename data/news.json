@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:23:16.700550+00:00",
+ "updated": "2026-12-18T11:43:01.884464+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -224,12 +224,12 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -284,12 +284,12 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
    "ok": true,
-   "added": 10
+   "added": 0
   },
   {
    "source": "Google Notícias · ciberataque",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,14 +344,77 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 13,
-  "pending": 167,
+  "done": 4,
+  "pending": 166,
   "unenriched": 0,
   "errors": [
    "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "7067c66632d78911",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/bimby-sofre-ataque-em-portugal-o-que-esta-em-risco/",
+   "published": "2026-12-18T11:35:01+00:00",
+   "title": "Bimby sofre ataque em Portugal: o que está em risco",
+   "summary": "A Vorwerk Portugal confirmou um incidente de segurança que resultou no acesso e publicação ilícita de dados pessoais de clientes e agentes. O ataque limitou-se a uma aplicação informática local, não afetando os equipamentos Bimby, a plataforma Cookidoo ou os dispositivos Kobold. Os dados expostos incluem informações de contacto como nomes, moradas, e-mails e números de telefone. A empresa já isolou a aplicação afetada e está a colaborar com as autoridades na investigação.",
+   "image": "https://cdn.4gnews.pt/imagens/bimby-sofre-ataque-em-portugal-o-que-esta-em-risco-og.jpg",
+   "points": [
+    "Vorwerk Portugal sofreu acesso ilícito a dados de clientes.",
+    "Ataque restrito a uma aplicação local, sem afetar equipamentos.",
+    "Dados expostos incluem nomes, moradas, e-mails e contactos.",
+    "Empresa isolou o sistema e iniciou investigação criminal."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "O incidente expõe dados pessoais sensíveis, aumentando o risco de tentativas de phishing e fraude para os utilizadores afetados.",
+   "todo": "Esteja atento a comunicações suspeitas por e-mail ou telefone e reforce a segurança das suas contas com palavras-passe únicas e autenticação de dois fatores."
+  },
+  {
+   "id": "6536eaddc32dd109",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-18T11:24:48+00:00",
+   "title": "Nova vulnerabilidade no Barracuda ESG explorada em ataques zero-day",
+   "summary": "A Barracuda Networks lançou correções de segurança para resolver uma vulnerabilidade no seu Email Security Gateway (ESG). Esta falha estava a ser explorada ativamente por atacantes através de injeção de comandos. A empresa agiu para mitigar o risco de exploração desta vulnerabilidade zero-day. Recomenda-se a atualização imediata dos sistemas para evitar acessos não autorizados.",
+   "image": null,
+   "points": [
+    "Falha de injeção de comandos no Barracuda ESG.",
+    "Vulnerabilidade explorada ativamente em ataques zero-day.",
+    "Barracuda lançou patches de segurança urgentes.",
+    "Risco de execução remota de comandos nos sistemas."
+   ],
+   "title_original": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração desta falha permite que atacantes comprometam gateways de e-mail, facilitando o acesso a comunicações corporativas sensíveis.",
+   "todo": "Aplique as atualizações de segurança disponibilizadas pela Barracuda Networks o mais rapidamente possível."
+  },
+  {
+   "id": "ad6cfaca9372ca77",
+   "source": "Jornal de Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkRzV0JTU05JMnlfYmt5a3ktNXZCYjRJOWlmWHBTdG4zVmxTU2JKVkx4azNfVDFvUTA3VGhYUW8tZlpWSUtVbnhoQWtpOFluR0R1SlVrNDlwRDVscDQ1VlQzajlfSDRRN3BBUmJFcEh1aEoxYUl3U0NUdXBYWWZNMldqUTBtMlQ5S0tjbEFtOEYtaGVaWUxZVlZYRmZ4b1dIX0l5WFdqbXRhTjU5MTQyOXlvWXPSAaYBQVVfeXFMT0Nzd2FDQmJwLUdZOHlFZlB4SmR0ckNpNDA2eC1FYUMyY051ZFZFV25IS3R5VXRCYXFQN1Y2cm1PVU1kRndfb01kcHdRMHZlTWtMVHZWT3EwZkp0Z1VJcmdkVVUwREwtWjFGdXZJbWZXTXlHQ2FzUXdoeFp2cW1YMUdrMmNSems1eHUyamwwSzU2amE1bmVyMDhaU1JlMVNNLWk1NThCUQ?oc=5",
+   "published": "2026-12-18T11:21:00+00:00",
+   "title": "Abusa de menina de nove anos e partilha pornografia infantil na \"dark web\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "e1dc9bae8138cb85",
    "source": "The Hacker News",
@@ -500,6 +563,29 @@
    "enriched": true,
    "why": "A rápida adoção de agentes de IA nas empresas cria novas vulnerabilidades que exigem proteção especializada.",
    "todo": "Implemente camadas de segurança específicas para os seus modelos de IA e APIs, indo além das defesas tradicionais."
+  },
+  {
+   "id": "71917b9bea2f1528",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/205863/security/php-fixes-15-security-flaws-including-bugs-dating-back-more-than-20-years.html",
+   "published": "2026-12-18T10:43:50+00:00",
+   "title": "PHP corrige 15 falhas de segurança, incluindo bugs com mais de 20 anos",
+   "summary": "A equipa de desenvolvimento do PHP corrigiu 15 vulnerabilidades, cinco das quais classificadas como críticas. Algumas destas falhas, que afetam instalações que correm como módulo Apache (mod_php), remontam a 2003 e 2005. Os bugs podem permitir que atacantes não autenticados causem a interrupção de serviços ou executem código arbitrário. A correção abrange todas as versões do PHP atualmente suportadas.",
+   "image": null,
+   "points": [
+    "PHP corrigiu 15 vulnerabilidades, incluindo cinco críticas.",
+    "Falhas antigas (mod_php) datam de 2003 e 2005.",
+    "Risco de negação de serviço e execução de código.",
+    "Atualização necessária para todas as versões suportadas."
+   ],
+   "title_original": "PHP Fixes 15 Security Flaws, Including Bugs Dating Back More Than 20 Years",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A persistência de vulnerabilidades em código antigo sublinha a importância de manter as infraestruturas de servidor devidamente atualizadas.",
+   "todo": "Atualize imediatamente as suas instalações PHP para as versões mais recentes disponibilizadas pela equipa de desenvolvimento."
   },
   {
    "id": "48dc054715387ee9",
@@ -798,6 +884,23 @@
    "no_ai": true
   },
   {
+   "id": "e1760483bbc0cef5",
+   "source": "EGW.News",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2pvbjVtdXNZME1icWR6Uk1nM0NnakNjVVMzT3ZFRXRNa2ozbVFIMnZwODk4Q1JUSk85Tk1tMG5ieXhjRG1NRnBkZlR3UGZKM0pGZ05UdFNEWU1sNXg2OEVIcXEwNlRGYlF4Q2ljSU4yd05hNGwxODNCTnA4dGdJc1h2Vi16anFzbWwydEJ5NWo4SjJqWGJ3dDlLanFjeEk?oc=5",
+   "published": "2026-12-18T09:42:46+00:00",
+   "title": "A Konami sofre uma grave violação de dados – Informações de 2,24 milhões de clientes em risco",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "9b5773106d9816ec",
    "source": "澳門廣播電視股份有限公司",
    "region": "PT",
@@ -1063,6 +1166,23 @@
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0NxZ3Bna0s2eEtwZE5NcXJoTUh1RlRlNm1ZcjJMclhwZDhvQ24zMEx2ZHpUWnM0M2F0U1dSaW01bWtlak1aRnVhTC1SbW1mMDdfZXI0WnVuV1lSMlZkMzhiUEtEckxJZGUxUDJVZGJ5QzZPV2t4QzRyR3JQR3doUEN0OTZSQVU?oc=5",
    "published": "2026-12-18T08:48:18+00:00",
+   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "cabe41791434e8b5",
+   "source": "澳門廣播電視股份有限公司",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSjBidGowSVl0b0c4TkxFOWJfMkd5dTJGMjlwQ1ZkMndtRXBvTFVqRlFTUnFTd2FJN1ZwOHdQWV9wSDdPclZTcGx1c0xoeWl1aEdqNTVlX2VWYlJjYWpwemRzZFk1aXdJNVl0N0UyNUQxVXV3RVA1bTFXOUtoQlk5VUF1enNZUWhRVzhfMkxPdWxkdw?oc=5",
+   "published": "2026-12-18T08:48:11+00:00",
    "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
    "summary": "",
    "image": null,
@@ -1913,6 +2033,29 @@
    "enriched": true,
    "why": "O PHP é uma das linguagens mais utilizadas na web, tornando estas falhas alvos prioritários para exploração por atacantes.",
    "todo": "Atualize imediatamente todas as instalações de PHP para a versão mais recente disponibilizada pelo fornecedor."
+  },
+  {
+   "id": "da5dc26b98a40bde",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "published": "2026-12-18T00:00:00+00:00",
+   "title": "Onda de ciberataques no Reino Unido afeta mais de 20 marcas em 10 dias",
+   "summary": "Pelo menos 22 marcas a operar no Reino Unido reportaram incidentes de segurança nos últimos dez dias. Os ataques resultaram na exposição de dados pessoais, que variam desde moradas a prescrições médicas. Muitas destas violações ocorreram através de fornecedores de tecnologia partilhados, expondo a vulnerabilidade da cadeia de abastecimento. As empresas estão a notificar os clientes afetados sobre o incidente.",
+   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_18_at_11_22_20_9111280f93.png",
+   "points": [
+    "Mais de 20 marcas britânicas sofreram violações de dados.",
+    "Dados expostos incluem moradas e informações médicas sensíveis.",
+    "Ataques frequentemente originados em fornecedores de tecnologia partilhados.",
+    "Onda de incidentes ocorreu num curto período de dez dias."
+   ],
+   "title_original": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Este cenário demonstra como a dependência de fornecedores tecnológicos comuns pode criar um efeito dominó de vulnerabilidades em múltiplas empresas.",
+   "todo": "Avalie a segurança dos seus fornecedores externos e mantenha uma monitorização rigorosa sobre a proteção dos dados dos seus clientes."
   },
   {
    "id": "e00e68b1e4ca3f71",
@@ -26355,23 +26498,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "17397d401fdfe327",
-   "source": "CA Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95M1JrWEo3cW5CQ1dvb3pZY3JrSUhCWUhPWDY0VVBKUExOSXduaUdfZE1TZnp0a2RDOTlBekYyZFFFQjhjbTQzSHZnLXNoWFY0TGVMSEdSX3hIbWF5eGVHWF9VUktaNHd1UDVIdUxMTXI5cmxiYnVj?oc=5",
-   "published": "2026-12-13T11:30:00+00:00",
-   "title": "Burlas SMS encomendas natal: alerta CTT e MB WAY em Portugal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
    "translated": false,
    "enriched": false,
    "no_ai": true

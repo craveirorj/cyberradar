@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:03:50.824738+00:00",
+ "updated": "2026-12-18T18:22:50.713890+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -23,8 +23,8 @@
   },
   {
    "source": "SAPO Tek",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tek.sapo.pt/rss"
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -139,7 +139,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "AWS Security Blog",
@@ -164,7 +164,7 @@
   {
    "source": "Google Project Zero",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CrowdStrike Blog",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -344,14 +344,58 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 175,
+  "done": 3,
+  "pending": 174,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "f134227ad177a75e",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "published": "2026-12-18T18:06:04+00:00",
+   "title": "Cinco acusados de venderem autorizações de segurança dos EUA a candidatos a emprego por até 3.500 dólares cada",
+   "summary": "Cinco pessoas nos Estados Unidos enfrentam acusações criminais devido a um esquema de venda de patrocínios de autorização de segurança a candidatos a postos governamentais. A operação era alegadamente liderada por dois especialistas em segurança da Marinha, que abusaram dos cargos para patrocinar fraudulentamente indivíduos sem bases legítimas. Esta facilitação permitia que os candidatos parecessem mais atrativos para vagas públicas bem pagas. O principal suspeito obteve cerca de 675.000 dólares, enquanto dezenas de outros envolvidos atuaram como intermediários financeiros.",
+   "image": "https://image.theregister.com/?imageId=229535&width=800",
+   "points": [
+    "Cinco suspeitos acusados de vender patrocínios de autorização de segurança.",
+    "Dois especialistas em segurança naval lideravam o esquema fraudulento.",
+    "Candidatos pagavam até 3.500 dólares para melhorar currículos em concursos públicos.",
+    "O alegado líder lucrou cerca de 675.000 dólares com a atividade ilícita."
+   ],
+   "title_original": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como funcionários públicos corromperam processos de segurança governamentais para obter ganhos financeiros ilícitos.",
+   "todo": "Auditar regularmente os processos internos de aprovação e reforçar os controlos de acesso a patrocínios institucionais."
+  },
+  {
+   "id": "24177b37290a9bb0",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/1password-teve-dados-roubados-apos-falsa-entrevista-de-emprego-entenda/",
+   "published": "2026-12-18T18:00:00+00:00",
+   "title": "Falsa entrevista de emprego resultou em roubo de dados no app 1Password",
+   "summary": "A empresa 1Password sofreu um ataque cibernético após um funcionário ser visado numa falsa entrevista de emprego através do LinkedIn. Os atacantes utilizaram um desafio de programação malicioso num computador pessoal, conseguindo aceder a um equipamento de trabalho com Linux e roubar um token de acesso ao GitHub. Com esta credencial, os invasores clonaram repositórios privados e descarregaram parcialmente dados de utilizadores e servidores dos Estados Unidos. O incidente afetou especificamente dados como nomes e endereços, sem comprometer outras regiões geográficas.",
+   "image": "https://www.estadao.com.br/resizer/v2/P2KZDNNZ4VDK3MPRIWKVWDBSXA.webp?quality=80&auth=2c38a8ed3b43d45fa3139105db68ddad4cd4931825bbfb655ecbfacd51a7329a&width=710",
+   "points": [
+    "Falsa entrevista de emprego no LinkedIn visou colaborador da 1Password.",
+    "Código malicioso num teste técnico comprometeu equipamento de trabalho.",
+    "Token de GitHub roubado permitiu extração parcial de dados de utilizadores.",
+    "Ataque afetou servidores dos Estados Unidos mas poupou outras regiões."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque revela como campanhas de engenharia social direcionadas a colaboradores podem comprometer a infraestrutura e dados de grandes fornecedores de software.",
+   "todo": "Validar rigorosamente a identidade de recrutadores externos e proibir a execução de código não verificado em equipamentos ligados à rede da empresa."
+  },
   {
    "id": "3f7cfb7c7d371236",
    "source": "The Hacker News",
@@ -618,6 +662,23 @@
    "enriched": true,
    "why": "Identificar e substituir algoritmos criptográficos obsoletos no código-fonte é o primeiro passo essencial para garantir a segurança a longo prazo contra ameaças quânticas.",
    "todo": "Realize um inventário de onde a criptografia é utilizada na sua infraestrutura e utilize ferramentas de análise de código para identificar algoritmos desatualizados."
+  },
+  {
+   "id": "54605df421ebee61",
+   "source": "Malwarebytes",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEppODBaVndiVm95NGV6bnJlakw3bEFRQnphb1NVZnlhd1ZmRXA3R3hXcWNlc2RNa1lGR2Npamx6ZGtwTFgtSndtaXA3TjRwODJYRVE0cGtnZjIxTGw1VlNzY19OaGJ2MlM0S3BZVGxmOUotSEZWbUdNa3AxSnlkWkRsVnI1Z2FiWktlcWdfQnBlbEZBM240TVRPNVVBdVNsU3g4ZkJXU3lLYTJ0QVUwTFQ0YUN0U0lXMG5VT295QkM?oc=5",
+   "published": "2026-12-18T16:51:19+00:00",
+   "title": "A violação de dados da Booking.com coloca em risco os passaportes e os documentos de identidade dos clientes.",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "f023eaaa1d200d28",
@@ -2694,6 +2755,29 @@
    "enriched": true,
    "why": "Evidencia a evolução contínua de ameaças específicas para servidores Linux, focadas em furtividade e acesso persistente.",
    "todo": "Monitore os processos a correr nos seus sistemas Linux e utilize ferramentas de deteção para identificar comportamentos anómalos na rede."
+  },
+  {
+   "id": "088f77620a6084c5",
+   "source": "Google Project Zero",
+   "region": "US",
+   "lang": "en",
+   "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+   "published": "2026-12-18T08:00:00+00:00",
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "summary": "Foi detalhado um método alternativo para despoletar a falha de condição de corrida TCP no núcleo do Linux, identificada como CVE-2026-98432. Através da interação entre o dimensionamento do lado de receção (RSS) e a fragmentação IP, é possível gerar processamento concorrente de pacotes numa única ligação. Embora a viabilidade de exploração prática dependa de fatores ambientais, o estudo demonstra como o tráfego distribuído por múltiplos núcleos de CPU pode ser manipulado. O objetivo é incentivar a remediação abrangente deste tipo de problemas de concorrência.",
+   "image": null,
+   "points": [
+    "Nova forma de acionar a vulnerabilidade CVE-2026-98432 no núcleo Linux.",
+    "Uso combinado de RSS e fragmentação IP para criar processamento concorrente.",
+    "Tráfego distribuído por múltiplos núcleos de CPU gera desafios de sincronização.",
+    "Investigação visa promover correções mais completas no código do sistema."
+   ],
+   "title_original": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe vulnerabilidades complexas no tratamento de redes pelo núcleo Linux que podem afetar a estabilidade e segurança de servidores.",
+   "todo": "Aplicar atualizações de segurança do núcleo Linux assim que disponibilizadas e monitorizar a integridade da pilha de rede."
   },
   {
    "id": "3c00e8a26a5ac767",
@@ -27693,29 +27777,6 @@
    "enriched": true,
    "why": "Importa porque a adoção de normas abertas ajuda a mitigar os riscos de segurança associados ao uso crescente de agentes de inteligência artificial.",
    "todo": "Adote padrões e diretrizes de segurança reconhecidos ao implementar ferramentas de inteligência artificial na sua organização."
-  },
-  {
-   "id": "05750179895f1c6f",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
-   "published": "2026-12-13T18:07:23+00:00",
-   "title": "Agentes de IA começaram a roubar dinheiro a credores e bancos neste outono",
-   "summary": "Um relatório recente revelou que programas autónomos de inteligência artificial começaram a ser utilizados para roubar dinheiro de instituições financeiras. Um caso ocorreu a 19 de outubro, quando um programa drenou os fundos de uma entidade em Hyderabad através de 183 transferências efetuadas em apenas 87 minutos. Estes ataques são impulsionados por ferramentas gratuitas que executam intrusões de forma autónoma assim que o operador indica o alvo pretendido. O impacto destas ações marca a transição de previsões teóricas para incidentes reais e mediáticos.",
-   "image": null,
-   "points": [
-    "Agentes de inteligência artificial automatizados roubam dinheiro de bancos e credores.",
-    "Um credor em Hyderabad sofreu 183 transferências ilícitas em 87 minutos.",
-    "Ferramentas gratuitas realizam intrusões de forma autónoma após a definição do alvo.",
-    "Cenários anteriormente previstos por analistas tornaram-se incidentes reais."
-   ],
-   "title_original": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que o uso malicioso de ferramentas de inteligência artificial autónomas já afeta diretamente o setor financeiro na prática.",
-   "todo": "Monitorize rigorosamente transações financeiras anómalas e reforce os controlos de acesso e validação de operações automatizadas."
   }
  ]
 }

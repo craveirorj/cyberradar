@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:03:45.270519+00:00",
+ "updated": "2026-12-18T10:23:27.767460+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -9,7 +9,7 @@
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 4
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -338,13 +338,13 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 4,
   "pending": 168,
   "unenriched": 0,
   "errors": [
@@ -352,6 +352,75 @@
   ]
  },
  "items": [
+  {
+   "id": "e45d0a08b13aacb0",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+   "published": "2026-12-18T10:12:36+00:00",
+   "title": "Kit de phishing dissimulado para chamadas de vishing visa clientes de 40 bancos",
+   "summary": "Um novo kit de phishing, detetado pela equipa de investigação da urlscan, está a visar clientes de cerca de 40 bancos nos EUA e no Reino Unido. O sistema destaca-se por apenas exibir páginas fraudulentas após a aprovação manual de um operador humano, facilitando ataques de vishing em tempo real. Instituições como Chase, Barclays e Santander estão entre as visadas. Esta técnica aumenta a eficácia do golpe ao combinar a engenharia social telefónica com páginas de autenticação falsas.",
+   "image": null,
+   "points": [
+    "Kit de phishing requer aprovação humana para exibir páginas",
+    "Visa clientes de 40 bancos nos EUA e Reino Unido",
+    "Utilizado em ataques de vishing em tempo real",
+    "Imita instituições financeiras de renome"
+   ],
+   "title_original": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "A necessidade de aprovação humana torna este ataque mais difícil de detetar por defesas automatizadas e aumenta a credibilidade junto da vítima.",
+   "todo": "Desconfie de chamadas telefónicas inesperadas que solicitem a introdução de dados em sites e verifique sempre o endereço URL antes de inserir credenciais."
+  },
+  {
+   "id": "fa6c219e721ce656",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+   "published": "2026-12-18T10:01:21+00:00",
+   "title": "NIST quer que as conclusões forenses sobre deepfakes sejam válidas em tribunal",
+   "summary": "O Instituto Nacional de Padrões e Tecnologia (NIST) dos EUA lançou a iniciativa 'Guardians of Forensic Evidence' para melhorar a deteção de deepfakes. O objetivo é criar um quadro de avaliação e boas práticas para peritos forenses e autoridades. A medida responde à crescente preocupação com a autenticidade de provas digitais em processos judiciais. Pretende-se garantir que imagens, vídeos e áudios manipulados sejam identificados com maior fiabilidade.",
+   "image": null,
+   "points": [
+    "NIST cria iniciativa para validar provas forenses",
+    "Foco na deteção de imagens, áudio e vídeo manipulados",
+    "Objetivo é aumentar a fiabilidade em tribunal",
+    "Desenvolvimento de novas normas e boas práticas"
+   ],
+   "title_original": "NIST wants forensic labs’ deepfake findings to stand up in court",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "A proliferação de deepfakes ameaça a integridade das provas digitais, tornando essencial a criação de padrões científicos para a sua deteção.",
+   "todo": "As organizações devem estar cientes de que a verificação de conteúdos digitais requer ferramentas especializadas e procedimentos rigorosos de análise."
+  },
+  {
+   "id": "3a3a45b69e0d197f",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/cibercriminoso-vende-kit-de-golpes-para-pcs-a-partir-de-us-130-em-forum/",
+   "published": "2026-12-18T10:00:00+00:00",
+   "title": "Cibercriminoso vende kit de golpes para PCs a partir de US$ 130 em fórum",
+   "summary": "Um cibercriminoso identificado como 'uykucuDEV' está a vender o 'ClickFix Builder', um kit para criar páginas falsas de verificação, em fóruns especializados. O software, que funciona por subscrição, permite enganar utilizadores de Windows e Mac através de pop-ups que simulam serviços legítimos como o Windows Update ou a Cloudflare. O kit inclui dezenas de modelos e instruções para convencer as vítimas a executar comandos maliciosos. O pagamento é realizado através de criptomoedas ou sistemas internos do fórum.",
+   "image": "https://www.estadao.com.br/resizer/v2/OSONIP5R4JDPNKMZFQRMNDAJDQ.jpg?quality=80&auth=0304043ce98f8620183add949ae7906f5f3171f1e842241e1f1566bdd7bf6276&width=710",
+   "points": [
+    "Kit ClickFix Builder vendido por subscrição mensal",
+    "Simula serviços legítimos como Microsoft e DHL",
+    "Instrui vítimas a executar comandos maliciosos",
+    "Suporta 11 idiomas e múltiplos sistemas operativos"
+   ],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": true,
+   "why": "A facilidade de acesso a ferramentas de phishing prontas a usar reduz a barreira de entrada para criminosos menos experientes.",
+   "todo": "Nunca execute comandos ou scripts sugeridos por pop-ups em sites e mantenha o software de segurança atualizado para bloquear páginas maliciosas."
+  },
   {
    "id": "d5da60d94907f32a",
    "source": "Help Net Security",
@@ -414,6 +483,23 @@
    "enriched": true,
    "why": "Este incidente sublinha o risco crítico associado à partilha de dados sensíveis com fornecedores externos e a importância de auditar a segurança de terceiros.",
    "todo": "Esteja atento a comunicações oficiais da plataforma e reforce a vigilância contra tentativas de phishing que possam usar estes dados expostos."
+  },
+  {
+   "id": "ab29e83f819bc004",
+   "source": "OrcaRouter",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqOTJDbzdEN1hJdm1wandjU2twMFFfd2pRY3hoUnhEeGtNYmI1ZUQ0WXFoTXpKeWRSOUM3eVQ0Ymg3RjJaLTJ6Tm5JVXdKcHNvX3RuMmUwMEtfTHNrV0JqY1hqSlBqU0FvMEJHSA?oc=5",
+   "published": "2026-12-18T09:45:56+00:00",
+   "title": "Alternativas ao CyberStrikeAI: 6 consoles de agentes e CLIs",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "97f36e1c9b01a024",
@@ -1487,6 +1573,29 @@
    "enriched": true,
    "why": "Importa porque ilustra a responsabilização judicial internacional de agentes de ameaças contra infraestruturas críticas.",
    "todo": ""
+  },
+  {
+   "id": "3f7321836a6df982",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/threats/php-lanca-atualizacoes-para-corrigir-cinco-falhas-criticas",
+   "published": "2026-12-18T00:00:00+00:00",
+   "title": "PHP lança atualizações para corrigir cinco falhas críticas",
+   "summary": "A equipa do PHP disponibilizou atualizações de segurança para resolver cinco vulnerabilidades críticas. Estas falhas podem ser exploradas para permitir a execução arbitrária de código, manipulação de bases de dados ou ataques de negação de serviço (DoS). A correção é essencial para proteger servidores e aplicações web que utilizam esta linguagem. Recomenda-se a atualização imediata para as versões mais recentes.",
+   "image": null,
+   "points": [
+    "Cinco vulnerabilidades críticas corrigidas no PHP",
+    "Riscos incluem execução de código e DoS",
+    "Afeta a integridade de bases de dados",
+    "Atualização necessária para proteger servidores web"
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "O PHP é uma das linguagens mais utilizadas na web, tornando estas falhas alvos prioritários para exploração por atacantes.",
+   "todo": "Atualize imediatamente todas as instalações de PHP para a versão mais recente disponibilizada pelo fornecedor."
   },
   {
    "id": "e00e68b1e4ca3f71",
@@ -8161,6 +8270,23 @@
    "no_ai": true
   },
   {
+   "id": "0a258362976635fd",
+   "source": "bra1.com.br",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUFKelN4MVRFSXY3MlotS0pJLW44OS1xUDFIMkRjT3h1YzVqZFRxQjNoLWttam9pNlFOb0t6VEFfVlpoSU9nWlhmOE1kbGstWGEwOXhOdnV3ZXpFTHVWNHNWZ1VPVmVkSFRITlV1Vnc1UE0wUWpTU0VaU0pkS1dJQUNLOEU5bTZSRkJyakhZa2JYME9zZHZ0cFEyal9CS0w4V1RnV0dR?oc=5",
+   "published": "2026-12-16T18:57:57+00:00",
+   "title": "Cibersegurança não pode ficar só nas mãos da TI, diz artigo",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "c90160ac11839a8d",
    "source": "Xataka Brasil",
    "region": "PT",
@@ -10554,6 +10680,23 @@
    "enriched": true,
    "why": "Mostra a evolução das ferramentas de IA para mitigar riscos associados a fornecedores e parceiros externos.",
    "todo": "Avalie regularmente a postura de segurança e os riscos associados aos seus fornecedores e parceiros de negócio."
+  },
+  {
+   "id": "f428b562ae7140ea",
+   "source": "Portal UAI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcXFPQzJmYlJMZmRDRkNZSGc4b18xX1NXUmxlMXF5QVBCWG1ZUE5ZNVJRZC1YUU1nLWVlSzRabFpEYktQZzc2VmZ6ZjVNbXpDMXBza0d1QXlQc2RrMkJ5ek5sOXp1aEZxUlVNNmlsVEpzU1g0QnM3SFdndFBBV2xGUWh4NE4xVTJIMFYyQVhrdEFrSnlXVGRPLW1tcm1JWGw3eXdMZzQ2TVNlaXIwS0N0N3VxSGowSWFRem9BaGtsaVJ0WXhYcUFubVRtai1US1hDUkozZG1MYUZLcnpuVWVFM29PX2wtNzNJY0Uw?oc=5",
+   "published": "2026-12-16T12:32:00+00:00",
+   "title": "ScanSource incorpora Sangfor ao portfólio brasileiro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "24a5919027842596",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:03:17.330343+00:00",
+ "updated": "2026-12-18T13:23:16.443816+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -308,13 +308,13 @@
   },
   {
    "source": "Google Notícias · dados à venda",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22dados+%C3%A0+venda%22+%28hackers+OR+ciberataque+OR+%22d"
   },
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,12 +344,83 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 167,
+  "done": 3,
+  "pending": 168,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "3852da035c48d0c7",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+   "published": "2026-12-18T13:17:59+00:00",
+   "title": "Aviso de segurança da Progress (AV26-1284)",
+   "summary": "A Progress Software identificou vulnerabilidades críticas que afetam o produto Flowmon. As versões anteriores à 12.5.12, 13.0.17 e 13.1.6 estão expostas a riscos de segurança. O Centro de Cibersegurança recomenda que os administradores consultem os boletins oficiais e procedam à atualização imediata dos sistemas.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades no software Flowmon",
+    "Versões anteriores a 13.1.6 afetadas",
+    "Necessidade de atualização urgente",
+    "CVE-2026-142106 identificado"
+   ],
+   "title_original": "Progress security advisory (AV26-1284)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falha permite que atacantes explorem versões desatualizadas do Flowmon, comprometendo a segurança da rede.",
+   "todo": "Verifique a versão do seu software Flowmon e instale as atualizações disponibilizadas pela Progress o mais rapidamente possível."
+  },
+  {
+   "id": "776ffbdb8e0c07f6",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/",
+   "published": "2026-12-18T13:15:00+00:00",
+   "title": "Vulnerabilidade crítica da Cisco sob exploração ativa",
+   "summary": "Foi detetada uma falha de segurança de gravidade máxima em produtos da Cisco. Esta vulnerabilidade tem sido explorada ativamente por agentes maliciosos antes mesmo da disponibilização de correções oficiais. A situação exige atenção imediata por parte dos utilizadores destes equipamentos.",
+   "image": null,
+   "points": [
+    "Falha crítica em produtos Cisco",
+    "Exploração ativa em curso",
+    "Correções disponibilizadas após ataques",
+    "Risco elevado para infraestruturas"
+   ],
+   "title_original": "Critical Cisco Vulnerability Under Active Exploitation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração ativa de uma falha de gravidade máxima coloca em risco imediato a integridade dos sistemas Cisco afetados.",
+   "todo": "Verifique se existem patches de segurança disponíveis para os seus equipamentos Cisco e aplique-os imediatamente."
+  },
+  {
+   "id": "309bc5a2a14516ed",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+   "published": "2026-12-18T13:02:58+00:00",
+   "title": "Atacantes exploram falha no Barracuda ESG para obter acesso root e apagar registos (CVE-2026-151754)",
+   "summary": "A Barracuda confirmou a exploração ativa da vulnerabilidade CVE-2026-151754 no Email Security Gateway (ESG). Esta falha permite que atacantes não autenticados executem comandos remotos através dos ficheiros de registo, obtendo acesso de nível root. Embora o número de dispositivos afetados seja limitado, a gravidade da falha é elevada, com uma pontuação CVSS de 9.2.",
+   "image": null,
+   "points": [
+    "Exploração da vulnerabilidade CVE-2026-151754",
+    "Acesso root em dispositivos Barracuda ESG",
+    "Execução remota de comandos via logs",
+    "Correção já disponível para utilizadores"
+   ],
+   "title_original": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "O acesso root permite aos atacantes controlo total sobre o dispositivo, comprometendo a segurança do correio eletrónico.",
+   "todo": "Aplique a correção de segurança disponibilizada pela Barracuda e monitorize os registos do sistema em busca de atividades suspeitas."
+  },
   {
    "id": "f055506286166982",
    "source": "SecurityWeek",
@@ -365,9 +436,9 @@
     "Servidores do Azure Storage ficaram offline em várias regiões.",
     "A falha resultou de um problema técnico que estava inativo no sistema."
    ],
-   "title_original": "Microsoft Security Scan Triggered Major Azure Outage",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como operações internas de rotina podem causar falhas globais em serviços críticos na nuvem.",
    "todo": "As empresas devem diversificar os seus fornecedores de nuvem e implementar planos robustos de continuidade de negócio."
@@ -853,6 +924,23 @@
    "enriched": true,
    "why": "A rápida adoção de agentes de IA nas empresas cria novas vulnerabilidades que exigem proteção especializada.",
    "todo": "Implemente camadas de segurança específicas para os seus modelos de IA e APIs, indo além das defesas tradicionais."
+  },
+  {
+   "id": "a4b516856c6130af",
+   "source": "Executive Digest",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jVWlxZDhDbjZsOTZkOTc3WHZsY2ZjdjNoZ2sxR0l6TXh3TE9WcXc3OEx1d2JoakN6TlVBYXRHQ3Q3Y1ZrdEE1RVFETk1EV0hSbDcxX1dDRU90TGp2dTViaVg5cVNXbFVDcVpiYkVR?oc=5",
+   "published": "2026-12-18T10:46:00+00:00",
+   "title": "MEO: O desafio da resiliência",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "71917b9bea2f1528",
@@ -26785,23 +26873,6 @@
    "enriched": true,
    "why": "Importa porque a falha permite que atacantes externos executem código arbitrário e acedam a dados sensíveis em ambientes de desenvolvimento expostos.",
    "todo": "Garanta que os servidores de desenvolvimento Vite não estão diretamente expostos à internet pública e restrinja o acesso à rede."
-  },
-  {
-   "id": "14655f928a1c3972",
-   "source": "AEROIN",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTW05OFp1TmkwVm5NTjRKMVg5cWNqQVhUeXlteU9tT0FqUC03ZmFXWjVZNzFNNFA5MWM5d09OVms4dUdRMElPb2Z6b0UtbWhha0s4Ni1XTUhsVlJwcmpuLTV3YjlMV3RXX3kzRk0tR0E3V0FFN0h2LW03dW1MWTZTbHVkYzhVckpKSzRXcUdlSk9rQU5pWXFweDlMaVhNT3NROElaWnJ2WnlwWWNrVVVIdTNIajNQNWpLaVJIRHhkWTU4RTJCVnNoTC15a9IBywFBVV95cUxNTW05OFp1TmkwVm5NTjRKMVg5cWNqQVhUeXlteU9tT0FqUC03ZmFXWjVZNzFNNFA5MWM5d09OVms4dUdRMElPb2Z6b0UtbWhha0s4Ni1XTUhsVlJwcmpuLTV3YjlMV3RXX3kzRk0tR0E3V0FFN0h2LW03dW1MWTZTbHVkYzhVckpKSzRXcUdlSk9rQU5pWXFweDlMaVhNT3NROElaWnJ2WnlwWWNrVVVIdTNIajNQNWpLaVJIRHhkWTU4RTJCVnNoTC15aw?oc=5",
-   "published": "2026-12-13T13:19:38+00:00",
-   "title": "Aeroporto de Singapura confirma roubo de dados de passaportes de 1,7 milhão de passageiros em ataque cibernético",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

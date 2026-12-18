@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:42:52.749251+00:00",
+ "updated": "2026-12-18T18:03:50.824738+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -109,7 +109,7 @@
   {
    "source": "Ars Technica Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WIRED Security",
@@ -134,12 +134,12 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "AWS Security Blog",
@@ -249,12 +249,12 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -344,12 +344,60 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 4,
   "pending": 175,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "3f7cfb7c7d371236",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published": "2026-12-18T17:45:31+00:00",
+   "title": "Novo backdoor SUOMIRAT baseado em Rust com capacidades de propagação distribuído via ataques ClickFix",
+   "summary": "Uma nova ameaça denominada SUOMIRAT, um backdoor desenvolvido em Rust, está a ser distribuída através de táticas de engenharia social conhecidas como ClickFix. Estes ataques utilizam sites WordPress comprometidos e o sistema de distribuição de tráfego KongTuke para enganar os utilizadores. O malware funciona como um carregador que injeta um agente malicioso diretamente na memória do sistema. Esta técnica permite que o atacante mantenha acesso persistente e execute comandos remotamente nos dispositivos infetados.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+   "points": [
+    "SUOMIRAT é um novo backdoor em Rust.",
+    "Distribuição via ataques ClickFix em sites WordPress.",
+    "Utiliza o sistema KongTuke para redirecionar vítimas.",
+    "O malware opera diretamente na memória do sistema."
+   ],
+   "title_original": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "A utilização de técnicas de engenharia social ClickFix torna a infeção difícil de detetar, permitindo que atacantes controlem sistemas remotamente.",
+   "todo": "Mantenha os seus sistemas WordPress atualizados e alerte os utilizadores para não clicarem em janelas pop-up suspeitas que pedem a execução de comandos ou instalação de software."
+  },
+  {
+   "id": "76687b0fff96a887",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published": "2026-12-18T17:44:35+00:00",
+   "title": "Hackers exploram oito vulnerabilidades no Mitel MiCollab e MiVoice, incluindo falhas críticas de RCE",
+   "summary": "A Mitel confirmou que agentes maliciosos estão a explorar ativamente oito vulnerabilidades nos seus produtos MiCollab e MiVoice Business Solution Virtual Instance. Entre as falhas identificadas, destaca-se a CVE-2026-146888, uma vulnerabilidade crítica de injeção de comandos com uma pontuação CVSS de 9.0. A empresa já disponibilizou um script de reforço de segurança para ajudar os clientes a mitigar a exposição a estes ataques. É urgente que as organizações que utilizam estas soluções apliquem as correções necessárias para evitar acessos não autorizados.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+   "points": [
+    "Oito vulnerabilidades exploradas no Mitel MiCollab e MiVoice.",
+    "CVE-2026-146888 é uma falha crítica de injeção de comandos.",
+    "Atacantes estão a tirar partido destas falhas ativamente.",
+    "Mitel disponibilizou um script de mitigação para clientes."
+   ],
+   "title_original": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A exploração destas falhas críticas pode permitir que atacantes executem código remotamente, comprometendo a integridade de toda a infraestrutura de comunicações.",
+   "todo": "Aplique imediatamente o script de reforço de segurança fornecido pela Mitel e verifique se existem atualizações de software pendentes para os seus sistemas."
+  },
   {
    "id": "fe65a8be8d560f9c",
    "source": "HackRead",
@@ -524,6 +572,69 @@
    "enriched": true,
    "why": "Importa porque a evolução da inteligência artificial está a expor fragilidades nos sistemas de encriptação atuais, exigindo defesas mais robustas.",
    "todo": "Acompanhe a evolução dos padrões de criptografia e planeie a futura atualização dos sistemas de TI da sua organização."
+  },
+  {
+   "id": "715f3b40e6acdd1c",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "published": "2026-12-18T17:00:00+00:00",
+   "title": "Acelerar a transição para uma criptografia mais forte",
+   "summary": "O cenário de ameaças atual, potenciado pela Inteligência Artificial, está a acelerar a necessidade de atualizar os padrões de criptografia clássica. A Microsoft decidiu antecipar o seu objetivo de transição para a criptografia pós-quântica (PQC) de 2029 para o final de 2027. Esta medida visa proteger dados e infraestruturas contra futuras capacidades de computação quântica e novas técnicas de ataque baseadas em IA. A estratégia passa pela implementação de criptografia híbrida, combinando algoritmos clássicos e PQC para garantir maior resiliência.",
+   "image": null,
+   "points": [
+    "IA acelera riscos para a criptografia clássica.",
+    "Microsoft antecipa meta de transição para 2027.",
+    "Adoção de criptografia pós-quântica (PQC) é prioritária.",
+    "Uso de criptografia híbrida para maior segurança."
+   ],
+   "title_original": "Accelerating the transition to stronger cryptography",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A evolução da IA e da computação quântica ameaça tornar obsoletos os métodos de encriptação atuais, exigindo uma adaptação rápida para proteger dados sensíveis.",
+   "todo": "Comece a planear a migração dos seus sistemas para algoritmos resistentes a ataques quânticos e mantenha-se informado sobre os novos padrões de segurança."
+  },
+  {
+   "id": "479426669976b6dd",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "published": "2026-12-18T17:00:00+00:00",
+   "title": "MDASH ajuda equipas a reforçar a criptografia no código-fonte",
+   "summary": "A Microsoft atualizou as capacidades da ferramenta MDASH para ajudar as equipas de engenharia a identificar e corrigir dependências criptográficas fracas no seu código-fonte. Esta iniciativa responde ao apelo da NSA para acelerar a transição para a criptografia pós-quântica (PQC). A ferramenta deteta algoritmos que não cumprem os padrões CNSA 2.0 ou CNSA 1.0, fornecendo contexto e orientações de remediação. O foco principal é identificar áreas críticas como o estabelecimento de chaves e assinaturas digitais que utilizam métodos obsoletos.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.webp",
+   "points": [
+    "MDASH identifica criptografia fraca no código-fonte.",
+    "Foco no alinhamento com os padrões CNSA 2.0.",
+    "Deteta falhas em chaves e assinaturas digitais.",
+    "Ajuda equipas a priorizar a migração para PQC."
+   ],
+   "title_original": "MDASH helps teams strengthen cryptography in source code",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Identificar e substituir algoritmos criptográficos obsoletos no código-fonte é o primeiro passo essencial para garantir a segurança a longo prazo contra ameaças quânticas.",
+   "todo": "Realize um inventário de onde a criptografia é utilizada na sua infraestrutura e utilize ferramentas de análise de código para identificar algoritmos desatualizados."
+  },
+  {
+   "id": "f023eaaa1d200d28",
+   "source": "TI INSIDE Online",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSUlOek1jWUxFTHpBbFRfSmNYLVB6aURHQUFiaExXTnM5Vms4TjJYcHFJc293andOaW92b2d3aE52S0ctUEU2UWNONkthZ3A0WGVfTWw1akVHamo3QmowbXdxZDRCa1BVVTkwUnIydUR5TnRUaDhBZjViUWVqU3JmSS11elhkN1ctOWxfb1VlOWxMN3pIZ0JsUklRTEMzZkZ1dUNDcWM1UEhOb3dlX3VCTExrV2k3N0RXTkV2MjhneVhINmxXcXJjVXB3NkE5THc?oc=5",
+   "published": "2026-12-18T16:47:23+00:00",
+   "title": "O custo de ficar fora do ar: por que a resiliência cibernética se tornou essencial para os negócios",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0592971c095948da",
@@ -10005,6 +10116,23 @@
    "todo": "Monitorize logs de sistema em busca de comportamentos anómalos no arranque e restrinja o acesso físico e lógico aos níveis de firmware."
   },
   {
+   "id": "c51e70f15b21c54d",
+   "source": "Terra",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbEFJOTV1SXJ6OWYzX3NGOHVkLXZ5b2RYdzFuMGVxcllBcWZXa244aWpRQjdrZjllWlBqdnFaaUFNdzd1bk9fT0hkei1Zd2wySnlPOE83X2o5X0ZOQzc0Q3k5b0Nqb1doU0pNU3VVZG5DUDZJdnRZZkJpY2Q4T2hLeWQyTzhhM0dSSWRNcC1sRWtOSUx3SWYzcXM1dlU2NjNNZkMtOHhWME5yeFBGeWw4Q0ZsMk9HeXNGUGNKME1hQ0doT0F5NGFQZzdrZW4?oc=5",
+   "published": "2026-12-16T20:33:00+00:00",
+   "title": "ScanSource incorpora Sangfor ao portfólio brasileiro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "3339060d1d7aaeee",
    "source": "SempreUpdate",
    "region": "PT",
@@ -10953,6 +11081,23 @@
    "enriched": true,
    "why": "Demonstra uma abordagem inovadora e direta das autoridades para mitigar ameaças em dispositivos com falhas de segurança de fábrica.",
    "todo": "Evite a compra de dispositivos de marcas desconhecidas ou de baixo custo e verifique sempre a integridade do software antes de utilizar."
+  },
+  {
+   "id": "f956d16877f4dbef",
+   "source": "Inforchannel",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3NPR2V1QnM0WkNqSmhIcDBtZWNFR1Z2M08wejVUZ3o1clpBX0gwb1diQktiRnI1U2JmWkMyUWFNWDktWWR1RUlCSm44S2JWS3ZfeW4yS3dtWmduVm1UWEZuSGhXOW8tOTZweV9xYXFxcURzenlNV0ZIZE9NVzhpcjQ0aFJPcHloVmEtM0x1Wk05ZkJzYmx6WGFLdEJJb3htdFA0YzdVRTZhMElUcFZqNnNKR3p0Zw?oc=5",
+   "published": "2026-12-16T17:00:04+00:00",
+   "title": "Ataques de ransomware caem mais de 40% no Brasil em novembro, afirma Cohesity",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "117b56534accfc57",
@@ -27571,46 +27716,6 @@
    "enriched": true,
    "why": "Importa porque demonstra que o uso malicioso de ferramentas de inteligência artificial autónomas já afeta diretamente o setor financeiro na prática.",
    "todo": "Monitorize rigorosamente transações financeiras anómalas e reforce os controlos de acesso e validação de operações automatizadas."
-  },
-  {
-   "id": "29ba49650d0ba105",
-   "source": "Imprensa 24h",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGNkJNVzB4N2pkOElQR0F5VEk3NnhfZkdVRE5iekFoR1pfdHRQTHNKMkUwMS1PVU9zZkZUOENoUHFqZ1BMTFZTdk9uQy13X0lJSmNCUEMwZ3JON1ptWG5aVUdfemJzVU1mNmZLaGNaM25qX0dDTTNKSFVQcmFDZw?oc=5",
-   "published": "2026-12-13T18:00:39+00:00",
-   "title": "Golpe do QR Code falso: veja como conferir antes de pagar",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "cecd53a7a24fc557",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
-   "published": "2026-12-13T18:00:02+00:00",
-   "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12",
-   "summary": "A newsletter da Security Affairs reuniu os principais artigos e investigações sobre o impacto da inteligência artificial na cibersegurança a nível internacional. A publicação destaca como a tecnologia está a transformar tanto as estratégias ofensivas dos atacantes como os mecanismos de defesa disponíveis. Foram abordados diversos tópicos, incluindo alertas sobre ataques automatizados com recurso a super inteligência direcionados a entidades norte-americanas, avisos a organizações irlandesas face ao risco de incidentes impulsionados por IA, e novas políticas de segurança de empresas como a Anthropic e a OpenAI. O documento também refere preocupações de responsáveis da Microsoft e da NSA quanto ao controlo e à segurança futura destas tecnologias.",
-   "image": null,
-   "points": [
-    "A Security Affairs lançou uma ronda de notícias sobre a interseção entre inteligência artificial e cibersegurança.",
-    "Atacantes e defensores utilizam a inteligência artificial para automatizar operações e melhorar a deteção de ameaças.",
-    "Organizações na Irlanda e entidades governamentais e privadas nos Estados Unidos enfrentam riscos crescentes de ataques impulsionados por IA.",
-    "Líderes tecnológicos e agências governamentais alertam para a necessidade urgente de regulação e salvaguardas de segurança."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque revela como a evolução rápida da inteligência artificial está a alterar simultaneamente as ameaças enfrentadas pelas empresas e as capacidades de defesa.",
-   "todo": "Mantenha-se informado sobre as novas ameaças impulsionadas por inteligência artificial e reforce as defesas das suas aplicações e redes."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:42:38.213051+00:00",
+ "updated": "2026-12-18T14:49:22.700587+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,12 +14,12 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -329,12 +329,12 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,12 +344,37 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 173,
+  "done": 1,
+  "pending": 176,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "890f0950b3438343",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "published": "2026-12-18T14:36:17+00:00",
+   "title": "Outras Notícias: Violação na Deloitte afeta 390 mil, Gemini Titanium da Google e roubo recorde de criptomoedas",
+   "summary": "A Deloitte sofreu uma violação de dados que comprometeu informações de 390 mil pessoas. Paralelamente, a Google introduziu o Gemini Titanium e registou-se um roubo recorde no setor das criptomoedas. Outros incidentes relevantes incluem a propagação do worm NemesIIS e um incidente de cibersegurança na Barnes & Noble. Adicionalmente, foi descoberta uma vulnerabilidade crítica no VMware Kubernetes.",
+   "image": null,
+   "points": [
+    "Violação de dados na Deloitte impacta 390 mil indivíduos.",
+    "Worm NemesIIS e incidente na Barnes & Noble reportados.",
+    "Vulnerabilidade crítica detetada no VMware Kubernetes.",
+    "Roubo recorde de ativos em criptomoedas."
+   ],
+   "title_original": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Estes incidentes demonstram a diversidade de ameaças que afetam tanto grandes corporações como infraestruturas tecnológicas críticas.",
+   "todo": "Mantenha sistemas como o VMware atualizados com os patches mais recentes e reforce a monitorização de redes contra worms."
+  },
   {
    "id": "4c319c4a75e37a72",
    "source": "SecurityWeek",
@@ -365,9 +390,9 @@
     "Método: falsa entrevista de emprego e roubo de token.",
     "Ação: roubo de dados e injeção de código malicioso."
    ],
-   "title_original": "Fake Job Interview Led to 1Password Data Breach",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como engenharia social direcionada a colaboradores pode comprometer infraestruturas de segurança corporativas.",
    "todo": "Desconfie de processos de recrutamento com testes de código externos e proteja credenciais de acesso a repositórios."
@@ -388,9 +413,9 @@
     "Como: transição de um computador pessoal para um equipamento Linux corporativo sem ferramentas de segurança completas.",
     "Impacto: roubo de dados de clientes e exposição breve de código malicioso em produção."
    ],
-   "title_original": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia as graves falhas operacionais e de segurança que permitiram a um atacante chegar ao ambiente de produção a partir de um computador pessoal.",
    "todo": "Assegure que todos os dispositivos corporativos possuem o conjunto completo de ferramentas de segurança obrigatórias e reforce o controlo de processos de lançamento."
@@ -411,9 +436,9 @@
     "Como: entrevistas de emprego fraudulentas e testes de código para instalar malware.",
     "Impacto: infetar computadores de alvos visados em ataques à blockchain."
    ],
-   "title_original": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Alerta para campanhas estatais coordenadas que utilizam falsas oportunidades profissionais para infetar alvos estratégicos.",
    "todo": "Valide rigorosamente a identidade de entidades empregadoras e evite executar testes de código desconhecidos em equipamentos ligados a redes sensíveis."
@@ -1668,6 +1693,23 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "c22e32d92c97bb94",
+   "source": "Vinetur",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWc0aWROWWtTYmVXRWhaUnkxWHNRZzJDbjlWN1ZZTGp3YXpheFQwdUxWTnN0UW5uRlR4VWhXUVd0Tk51TVQ0R0hQUGtfQlFVZVRaNjIxajRrRXAtWFlMTzZfZFV1NXdmUDFWbXVaNlRIQm1NRm9USUowU3pkS0JUR0lQZ0tfNzFsRGEtc2dR0gGTAUFVX3lxTE9BZTZSazV1cUhoTWtwWmphUzEtZ09fTXZBM2QxRy1vSzVXM2d1dXgzQ2lLblNvUGNFdUFMbEl5RjAzQlhqLVAwVVBpS0wyNHRST0VRMnl3THFackd6Z3h1NF9HZFNoUlVDOWUyNUFhS3hORDhiSVhHVTQ2cEhrQ3Myc0NJZXl0TmppeWRRNjZ1MnBUdw?oc=5",
+   "published": "2026-12-18T09:39:13+00:00",
+   "title": "Como o ciberataque afetou a Suntory?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

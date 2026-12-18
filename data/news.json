@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:42:42.161125+00:00",
+ "updated": "2026-12-18T19:04:34.101169+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "SecurityWeek",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "4gnews",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -338,18 +338,89 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 4,
   "pending": 175,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "384c7a7ddba21182",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288",
+   "published": "2026-12-18T18:53:07+00:00",
+   "title": "Aviso de segurança da Spring (AV26-1288)",
+   "summary": "Foram identificadas várias vulnerabilidades que afetam diversos produtos do ecossistema Spring, incluindo Spring AI, Spring Data e Spring Cloud. Estas falhas exigem a atualização imediata dos componentes para versões mais recentes e seguras. A lista de produtos afetados é extensa, abrangendo múltiplas versões anteriores às especificadas no aviso. É fundamental que os administradores de sistemas verifiquem as versões em uso e apliquem as correções disponibilizadas.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades em múltiplos produtos Spring",
+    "Necessidade de atualização urgente de componentes",
+    "Afeta Spring AI, Data, Integration e Cloud",
+    "Administradores devem consultar os links oficiais"
+   ],
+   "title_original": "Spring security advisory (AV26-1288)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A falta de atualização destes componentes pode expor aplicações críticas a explorações de segurança.",
+   "todo": "Verifique as versões dos seus produtos Spring e aplique as atualizações de segurança recomendadas pelo fabricante."
+  },
+  {
+   "id": "59b4dba18a1f665e",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+   "published": "2026-12-18T18:43:28+00:00",
+   "title": "Aviso de segurança da Google (AV26-1287)",
+   "summary": "A Google lançou uma atualização de segurança para o navegador Chrome, corrigindo vulnerabilidades críticas na versão Stable Channel. Esta atualização é necessária para utilizadores de Windows, Mac e Linux. A versão corrigida é a 159.0.8154.112 ou superior, dependendo do sistema operativo. A instalação imediata é recomendada para evitar riscos de exploração.",
+   "image": null,
+   "points": [
+    "Falhas de segurança no Google Chrome",
+    "Atualização disponível para Windows, Mac e Linux",
+    "Versão corrigida 159.0.8154.112 ou superior",
+    "Recomendada a instalação imediata"
+   ],
+   "title_original": "Google security advisory (AV26-1287)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "O navegador é uma porta de entrada comum para ataques, tornando a sua atualização essencial para a segurança do utilizador.",
+   "todo": "Reinicie o seu navegador Google Chrome para garantir que a atualização é aplicada automaticamente."
+  },
+  {
+   "id": "60eaf6ccf8c83ea7",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "published": "2026-12-18T18:38:26+00:00",
+   "title": "Falhas críticas em dispositivos de rede da Cisco e Barracuda sob ataque",
+   "summary": "Dispositivos de rede da Cisco e da Barracuda estão a ser alvo de explorações ativas devido a vulnerabilidades de gravidade máxima. Estas falhas foram incluídas no catálogo de Vulnerabilidades Exploradas Conhecidas da CISA. As organizações são instadas a agir rapidamente para mitigar o risco. A recomendação principal é a aplicação urgente de patches ou a substituição dos equipamentos afetados.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Ataques ativos contra dispositivos Cisco e Barracuda",
+    "Vulnerabilidades de gravidade máxima identificadas",
+    "Incluídas no catálogo da CISA",
+    "Necessidade de patch ou substituição imediata"
+   ],
+   "title_original": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Estes dispositivos de rede são pontos críticos de acesso e a sua exploração pode comprometer toda a infraestrutura empresarial.",
+   "todo": "Verifique se utiliza equipamentos Cisco ou Barracuda e aplique as atualizações de firmware disponibilizadas pelos fabricantes."
+  },
   {
    "id": "842f889b3c367a9f",
    "source": "The Record",
@@ -434,6 +505,23 @@
    "enriched": true,
    "why": "Importa porque revela como campanhas de engenharia social direcionadas a colaboradores podem comprometer a infraestrutura e dados de grandes fornecedores de software.",
    "todo": "Validar rigorosamente a identidade de recrutadores externos e proibir a execução de código não verificado em equipamentos ligados à rede da empresa."
+  },
+  {
+   "id": "f23fe44d75eb7f23",
+   "source": "Vietnam.vn",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWRTdWVhVENrdUVROW55RnpDemhfS0tLcmo0WW1OOEF3LUYxc1VIWUZKem5GZXJOZjZ0UkVWZFNoc2F6NHVfSUExdkFob1JhTlZtZ0Y5bXJKSkZmdUY2WTNxVnJjalFZRU9VaUhPWDlfLURLRXFjNmRLV0U2TDE4UllXOA?oc=5",
+   "published": "2026-12-18T17:59:16+00:00",
+   "title": "A Malásia reforça suas capacidades de defesa em cibersegurança.",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "3f7cfb7c7d371236",
@@ -3909,6 +3997,29 @@
    "enriched": true,
    "why": "Mostra como ataques informáticos bem-sucedidos conseguem paralisar a produção física em setores industriais críticos.",
    "todo": "Reforçar a segurança nas redes industriais e monitorizar continuamente os acessos aos sistemas críticos."
+  },
+  {
+   "id": "3818f5121552a717",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "published": "2026-12-17T22:55:02+00:00",
+   "title": "Investigação à LG coloca sob escrutínio a ciberdefesa industrial na Coreia do Sul",
+   "summary": "Três ataques cibernéticos sucessivos contra empresas do grupo LG resultaram na paragem forçada de 15 fábricas de baterias. O incidente desencadeou uma investigação profunda por parte das autoridades governamentais e policiais sul-coreanas. O caso está a levar a uma revisão rigorosa dos sistemas de ciberdefesa industrial do país. O impacto operacional foi significativo, afetando a capacidade produtiva do setor.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Ataques cibernéticos contra subsidiárias da LG",
+    "Paragem de 15 fábricas de baterias",
+    "Investigação governamental em curso",
+    "Revisão da ciberdefesa industrial sul-coreana"
+   ],
+   "title_original": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Este incidente demonstra como ataques cibernéticos podem paralisar infraestruturas industriais críticas e cadeias de abastecimento.",
+   "todo": "Reforce a segmentação de redes industriais e garanta a monitorização contínua de sistemas críticos."
   },
   {
    "id": "45b9ec9960f02c63",
@@ -27793,29 +27904,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "78257cacf45b3184",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-   "published": "2026-12-13T18:41:16.484257+00:00",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "summary": "A CrowdStrike está a promover o desenvolvimento de normas abertas direcionadas para a segurança de agentes de inteligência artificial. Esta iniciativa visa estabelecer padrões que protejam a utilização destas ferramentas autónomas contra potenciais explorações. Com a crescente integração da inteligência artificial nos ambientes tecnológicos, a fiabilidade destas estruturas torna-se fundamental. O objetivo passa por garantir que a inovação tecnológica decorre num ecossistema devidamente salvaguardado.",
-   "image": null,
-   "points": [
-    "A CrowdStrike promove normas abertas para a segurança de agentes de inteligência artificial.",
-    "A iniciativa protege ferramentas autónomas contra riscos e explorações.",
-    "O projeto responde à crescente integração da inteligência artificial nos sistemas tecnológicos.",
-    "O foco é assegurar um ambiente tecnológico fiável e devidamente salvaguardado."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a adoção de normas abertas ajuda a mitigar os riscos de segurança associados ao uso crescente de agentes de inteligência artificial.",
-   "todo": "Adote padrões e diretrizes de segurança reconhecidos ao implementar ferramentas de inteligência artificial na sua organização."
   }
  ]
 }

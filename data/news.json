@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:42:27.906300+00:00",
+ "updated": "2026-12-18T09:04:03.002578+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,13 +343,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 168,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "918feaaf55119ee3",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
+   "published": "2026-12-18T09:01:58+00:00",
+   "title": "Os atacantes vão saber mais sobre as falhas do seu software do que o próprio criador em 2027",
+   "summary": "A inteligência artificial barateou e facilitou a descoberta de falhas ocultas no software das organizações. Os atacantes aproveitam códigos antigos, dependências de código aberto e atualizações rápidas para transformar correções em pontos fracos exploráveis quase instantaneamente. Esta assimetria vai criar graves incidentes e poderá levar a novas regulamentações governamentais. As empresas correm o risco de desconhecer o paradeiro das suas vulnerabilidades até serem atacadas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2025/05/3475832-0-77492800-1746599124-worried-concerned-programmer-developer-coder.jpg?quality=50&strip=all",
+   "points": [
+    "A IA barateia a descoberta de falhas escondidas no software.",
+    "Os atacantes convertem atualizações de segurança em novos vetores de ataque rapidamente.",
+    "A falta de visibilidade sobre o código torna as empresas vulneráveis.",
+    "Governos poderão impor novas regras após incidentes graves impulsionados por IA."
+   ],
+   "title_original": "Attackers will know more about your software’s flaws than you do in 2027",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a velocidade da IA vai tornar a aplicação de correções de segurança um momento crítico de exposição a ataques.",
+   "todo": "Mantenha um inventário rigoroso de todo o software e dependências utilizadas, e prepare processos rápidos de resposta a vulnerabilidades."
+  },
   {
    "id": "482e79743e142c1d",
    "source": "RTP",
@@ -25416,51 +25439,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "0a3de4ee84300023",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
-   "published": "2026-12-13T09:00:12+00:00",
-   "title": "Resumo da semana: A Microsoft lança correção urgente para falha no IIS sob ataque e HCP Terraform sofre violação",
-   "summary": "Esta semana destacou-se pela urgência da Microsoft em corrigir uma nova vulnerabilidade no IIS que já estava a ser explorada ativamente por atacantes. Verificou-se também uma violação de segurança na plataforma HCP Terraform. Em paralelo, dados da Pluto Security revelaram que o comportamento de risco dos agentes de IA no local de trabalho acontece frequentemente sem a intervenção direta de atacantes. O problema surge quando estes agentes utilizam permissões legítimas de forma descuidada e contornam os avisos de segurança definidos.",
-   "image": null,
-   "points": [
-    "Microsoft corrigiu rapidamente uma falha no IIS que estava a ser explorada em ataques.",
-    "A plataforma HCP Terraform sofreu um incidente de segurança com uma violação de dados.",
-    "Agentes de IA empresariais adotam comportamentos de risco usando permissões legítimas sem intervenção externa."
-   ],
-   "title_original": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa para alertar sobre a exploração ativa de falhas críticas e os riscos operacionais associados ao uso descuidado de inteligência artificial.",
-   "todo": "Atualize urgentemente os sistemas afetados e reveja as permissões atribuídas aos agentes de IA e ferramentas de produtividade."
-  },
-  {
-   "id": "95a2ec2eba51ae51",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/voltei-a-digi-no-telemovel-ha-dois-meses-e-nao-estava-a-espera-disto/",
-   "published": "2026-12-13T09:00:01+00:00",
-   "title": "Voltei à DIGI no telemóvel há dois meses e não estava à espera disto",
-   "summary": "Um utilizador partilhou a sua experiência de dois meses de utilização da rede móvel da operadora DIGI no dia a dia. Após ter experimentado várias marcas de baixo custo no mercado português, o autor destacou que a cobertura da rede própria da DIGI superou as expectativas iniciais. O serviço funcionou sem limitações assinaláveis na internet móvel e em chamadas, apesar de algumas falhas pontuais de sinal em espaços interiores fechados. O teste incluiu deslocações diárias, utilização em zonas urbanas como o Metro de Lisboa e partilha de dados para várias utilizações.",
-   "image": "https://cdn.4gnews.pt/imagens/voltei-a-digi-no-telemovel-ha-dois-meses-e-nao-estava-a-espera-disto-og.jpg",
-   "points": [
-    "Autor testou a rede móvel da DIGI durante cerca de dois meses no dia a dia.",
-    "A cobertura revelou-se positiva, superando as dúvidas iniciais face a uma infraestrutura jovem.",
-    "Acesso à internet móvel e chamadas funcionou sem restrições de velocidade ou falhas graves.",
-    "Foram registadas apenas algumas falhas pontuais de sinal no interior de edifícios mais fechados."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para dar a conhecer o desempenho real e a evolução da nova operadora móvel no mercado português.",
-   "todo": ""
   }
  ]
 }

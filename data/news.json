@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:49:22.700587+00:00",
+ "updated": "2026-12-18T15:03:22.659474+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -74,12 +74,12 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -347,11 +347,31 @@
   "done": 1,
   "pending": 176,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
+  {
+   "id": "6538180a1b239eab",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "published": "2026-12-18T15:00:00+00:00",
+   "title": "O Tempo até à Atribuição é o seu Maior Atraso Oculto na Redução de Riscos",
+   "summary": "Muitas organizações enfrentam dificuldades em medir o tempo que demora a atribuir a responsabilidade pelas falhas de segurança detetadas. Esta métrica em falta atrasa significativamente a capacidade de mitigar riscos de forma eficaz. As equipas de segurança devem começar a calcular este indicador para melhorar a resposta a incidentes. Sem este controlo, o processo de gestão de vulnerabilidades torna-se mais lento e ineficiente.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "A falta de registo do tempo de atribuição atrasa a redução de riscos.",
+    "As equipas precisam de criar e monitorizar esta métrica interna.",
+    "A ausência deste indicador prejudica a gestão de vulnerabilidades."
+   ],
+   "title_original": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a incapacidade de medir o tempo de atribuição de falhas atrasa a resposta a ameaças e aumenta o risco cibernético.",
+   "todo": "Implemente o cálculo do tempo de atribuição de falhas nas suas rotinas de segurança e defina responsáveis claros para cada vulnerabilidade detetada."
+  },
   {
    "id": "890f0950b3438343",
    "source": "SecurityWeek",
@@ -27189,69 +27209,6 @@
    "enriched": true,
    "why": "Importa porque a automação por IA acelera os ataques e exige novas defesas preventivas.",
    "todo": "Monitorize os sistemas de produção e implemente mecanismos de engodo para detetar comportamentos automatizados precocemente."
-  },
-  {
-   "id": "cbe46b60749eb7c4",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/google-confirma-fim-das-atualizacoes-para-dois-telemoveis-pixel-bem-populares-e-ha-um-aviso-importante/",
-   "published": "2026-12-13T15:00:01+00:00",
-   "title": "Google confirma fim das atualizações para dois telemóveis Pixel bem populares e há um aviso importante",
-   "summary": "A Google encerrou o ciclo de suporte oficial de software para os modelos Pixel 6 e Pixel 6 Pro, que foram lançados em outubro de 2021. Estes dispositivos deixam de receber novas versões do Android e correções de segurança essenciais. A ausência de atualizações deixa os equipamentos mais vulneráveis a potenciais ataques informáticos que explorem novas falhas. Como alternativa, os utilizadores podem ponderar a troca de modelo, recorrer a sistemas operativos de terceiros ou verificar o estado das atualizações nas definições do telefone.",
-   "image": null,
-   "points": [
-    "A Google terminou as atualizações para o Pixel 6 e Pixel 6 Pro.",
-    "Os equipamentos deixam de receber correções de segurança e novas versões do Android.",
-    "A falta de patches deixa os telemóveis mais expostos a ataques cibernéticos.",
-    "Os utilizadores podem trocar de dispositivo ou utilizar firmware alternativo compatível."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "A falta de correções de segurança deixa os telemóveis desatualizados vulneráveis a novas ameaças e explorações maliciosas.",
-   "todo": "Verifique a data da última atualização de segurança nas definições do seu telemóvel e considere a transição para um modelo mais recente com suporte ativo."
-  },
-  {
-   "id": "4d64bf9561c2cf8d",
-   "source": "TechCrunch Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "published": "2026-12-13T15:00:00+00:00",
-   "title": "Investigadores descobriram que videojogos como o Tetris podem dificultar ciberataques com IA",
-   "summary": "Um grupo de investigadores identificou um método pouco convencional que pode ajudar a combater a crescente ameaça de ataques informáticos potenciados por inteligência artificial. A descoberta sugere que jogos de vídeo como o Tetris desempenham um papel na mitigação deste tipo de perigos digitais. Com o avanço das capacidades ofensivas automatizadas, estes achados oferecem novas perspetivas na área da defesa. O impacto desta abordagem poderá inspirar novas estratégias de proteção contra agentes maliciosos autónomos.",
-   "image": null,
-   "points": [
-    "Investigadores encontraram uma ferramenta invulgar para combater ataques de IA.",
-    "Videojogos como o Tetris demonstraram capacidade para dificultar ameaças cibernéticas.",
-    "O estudo surge num contexto de crescimento de ataques impulsionados por inteligência artificial.",
-    "A descoberta abre portas a novas abordagens defensivas no setor tecnológico."
-   ],
-   "title_original": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que ferramentas e abordagens inesperadas podem ajudar a mitigar o avanço dos ciberataques baseados em inteligência artificial.",
-   "todo": ""
-  },
-  {
-   "id": "74f568e37e775eff",
-   "source": "Vietnam.vn",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmpsTWpGU2QtVGdrb21HcE1EcUszR1FhanJQOHd2TG1QbGkyN1pHVXhhVkM3SVFJMjAxOVBpb182S09rS0N4NVIxMnFGdWE3VjFKc21Kay1NRnRRdTFuLVdxWGFZTnZDU1N4S1Y2YVR5czhic2pzVzNkUW1pR0ZTTHlWQjJJX2IyTmh4VUpfZEVEeThSa3RBM3NmbWJ0OGlyaGNrZGNqeDIzd0lUNTkw?oc=5",
-   "published": "2026-12-13T14:50:01+00:00",
-   "title": "Ataques de ransomware interrompem as operações de diversas farmácias na Grécia.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:22:54.023391+00:00",
+ "updated": "2026-12-18T14:42:38.213051+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -184,7 +184,7 @@
   {
    "source": "Rapid7",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Tenable",
@@ -219,12 +219,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
-   "ok": false,
-   "error": "Exceeded 30 redirects."
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -329,12 +329,12 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,12 +344,80 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
-  "pending": 169,
+  "done": 4,
+  "pending": 173,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "4c319c4a75e37a72",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "published": "2026-12-18T14:31:09+00:00",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "summary": "Um cibercriminoso focou-se num programador da 1Password através de um falso processo de recrutamento. O atacante roubou o token OAuth da GitHub CLI da vítima. Utilizou essas credenciais para descarregar dados sensíveis e injetar código malicioso. O incidente afetou a segurança dos sistemas internos da empresa.",
+   "image": null,
+   "points": [
+    "Alvo: um programador da 1Password.",
+    "Método: falsa entrevista de emprego e roubo de token.",
+    "Ação: roubo de dados e injeção de código malicioso."
+   ],
+   "title_original": "Fake Job Interview Led to 1Password Data Breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como engenharia social direcionada a colaboradores pode comprometer infraestruturas de segurança corporativas.",
+   "todo": "Desconfie de processos de recrutamento com testes de código externos e proteja credenciais de acesso a repositórios."
+  },
+  {
+   "id": "73562f1d93a25fb8",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "published": "2026-12-18T14:27:00+00:00",
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "summary": "A 1Password vai retirar os computadores Linux da sua frota interna após um ataque originado numa falsa entrevista de emprego. Um programador foi contactado por um falso recrutador no LinkedIn, executando código malicioso num computador pessoal a 14 de novembro. O intruso acedeu ao equipamento corporativo Linux, roubou um token de autenticação do GitHub e descarregou código-fonte privado. O invasor conseguiu colocar código malicioso em produção durante 24 minutos, roubando nomes, emails, metadados e tokens de recuperação de clientes.",
+   "image": "https://image.theregister.com/?imageId=5265729&width=800",
+   "points": [
+    "Quem: um programador da 1Password e um atacante através de um falso recrutador.",
+    "O quê: roubo de dados de clientes e código-fonte após infeção por teste de código falso.",
+    "Como: transição de um computador pessoal para um equipamento Linux corporativo sem ferramentas de segurança completas.",
+    "Impacto: roubo de dados de clientes e exposição breve de código malicioso em produção."
+   ],
+   "title_original": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia as graves falhas operacionais e de segurança que permitiram a um atacante chegar ao ambiente de produção a partir de um computador pessoal.",
+   "todo": "Assegure que todos os dispositivos corporativos possuem o conjunto completo de ferramentas de segurança obrigatórias e reforce o controlo de processos de lançamento."
+  },
+  {
+   "id": "f0c924e34cbdbc7f",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "published": "2026-12-18T14:20:00+00:00",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "summary": "",
+   "image": "https://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg",
+   "points": [
+    "Quem: o grupo de pirataria norte-coreano TraderTraitor.",
+    "O quê: utilização da empresa de fachada CITA Lab.",
+    "Como: entrevistas de emprego fraudulentas e testes de código para instalar malware.",
+    "Impacto: infetar computadores de alvos visados em ataques à blockchain."
+   ],
+   "title_original": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para campanhas estatais coordenadas que utilizam falsas oportunidades profissionais para infetar alvos estratégicos.",
+   "todo": "Valide rigorosamente a identidade de entidades empregadoras e evite executar testes de código desconhecidos em equipamentos ligados a redes sensíveis."
+  },
   {
    "id": "99ee4d33b63849ea",
    "source": "DataBreaches.net",
@@ -409,9 +477,9 @@
     "Os incidentes põem em risco as cadeias de abastecimento e a economia global.",
     "O grupo defende que as PME necessitam de maior apoio governamental."
    ],
-   "title_original": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Destaca que a vulnerabilidade das pequenas empresas afeta diretamente a estabilidade económica global e das cadeias de fornecimento.",
    "todo": "Procure apoios e parcerias institucionais disponíveis para melhorar o nível de segurança cibernética na sua organização."
@@ -453,12 +521,35 @@
     "Inclusão de ferramentas como NemesIIS e PHP2Shell.",
     "Novo plugin para utilizar o scanner garak da NVIDIA."
    ],
-   "title_original": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Permite aos profissionais de segurança conhecer novas ferramentas integradas em plataformas de testes de intrusão.",
    "todo": "Mantenha as suas ferramentas de teste de segurança devidamente atualizadas para avaliar vulnerabilidades."
+  },
+  {
+   "id": "dc23f99d9eddd8c1",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/inteligencia-artificial/deco-alerta-para-riscos-do-muse-da-meta/",
+   "published": "2026-12-18T14:00:00+00:00",
+   "title": "DECO alerta para riscos do Muse da Meta. Veja o que (não) fazer!",
+   "summary": "A DECO analisou o agente de Inteligência Artificial da Meta, o Muse, detetando problemas relacionados com os termos de utilização, a salvaguarda de dados pessoais e a responsabilização por falhas. Devido a estas lacunas, a associação emitiu recomendações para os utilizadores do serviço. O objetivo é alertar os consumidores para os riscos associados à utilização desta ferramenta.",
+   "image": null,
+   "points": [
+    "Quem: DECO e utilizadores do agente Muse da Meta.",
+    "O quê: identificação de problemas de privacidade e termos de uso num assistente de IA.",
+    "Como: através da análise detalhada do serviço.",
+    "Impacto: potenciais riscos para a proteção de dados pessoais dos consumidores."
+   ],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": true,
+   "why": "Ajuda os consumidores a estarem cientes dos riscos de privacidade ao utilizarem novos assistentes de Inteligência Artificial.",
+   "todo": "Consulte os termos de utilização e evite partilhar dados pessoais sensíveis com agentes de Inteligência Artificial."
   },
   {
    "id": "bb93fc4ee0883d89",
@@ -475,9 +566,9 @@
     "A falha afeta versões anteriores à 26.15.1 e à 27.0.0-alpha.0.4.0.",
     "A atualização para a versão 26.15.1 resolve o problema de segurança."
    ],
-   "title_original": "Nodejs security advisory (AV26-1286)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Protege aplicações desenvolvidas em Node.js contra falhas críticas de processamento de dados que possam ser exploradas por atacantes.",
    "todo": "Atualize imediatamente o Node.js para as versões corrigidas recomendadas pelo fabricante."
@@ -965,6 +1056,23 @@
    "enriched": true,
    "why": "O incidente expõe dados pessoais sensíveis, aumentando o risco de tentativas de phishing e fraude para os utilizadores afetados.",
    "todo": "Esteja atento a comunicações suspeitas por e-mail ou telefone e reforce a segurança das suas contas com palavras-passe únicas e autenticação de dois fatores."
+  },
+  {
+   "id": "77da349a5bad7486",
+   "source": "SAPO",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVWpxczdiVFlmeTZhSU1Mc2MybXo2OTlUSGdMMTg0el9GckI3c2FrNTJMTFpYX0FrTnBXUnZ1X3ZGUnYtOWNUU005NVBWQVh3ZWl0MExoZW5uM1VtUGxwWW9sb0E4cUpxVmY2MmlTOExRLWxYNVhRalB1ejhVNzV4VTRZdEVBZFlTMHR1cXZfcWxqVVhxVGdvdFpTZGxjWFh4WmpWaENQNUY4dmhHMmFvTjJ0b3ZwSVlzV2hsdThJQW9oWV9YU2NQZ0NZR1NVbURCdjQxb09JbWx2dk5qVHZEUFo3LWQ?oc=5",
+   "published": "2026-12-18T11:30:00+00:00",
+   "title": "PJ detém homem de 49 anos por abuso sexual de criança de nove anos e partilha de conteúdos na dark web",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "8a086d7abc3495e4",
@@ -1977,6 +2085,23 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVERhTXB6dzE1ZDBvY1VVYVI3bXpXVkxtSVVFcS1OTmtaRVljcms0YkFkNWR3NEJRQnVzZEk2LWotVGtLRFBqVTlBVGs0Mld4Vk44Y3Z3Zjd3NkJOMVYyWW9yd0tadTZTT2NsYUZsc3A1bHA0ZjNCbG54OUc4ZmZpX3NwSGwzaTdzUVMxalFoUU8?oc=5",
    "published": "2026-12-18T06:46:58+00:00",
    "title": "O seu banco foi alvo de um ciberataque? Como se preparar",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "520b17e297873ae3",
+   "source": "GBHackers News",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HS1l0UEZnUEJjUnNWdDhHZTVoTXZ2LXc0Y2VibExQS01nYWpXYnZsb0o5OTZaY2tkdE5uMW9kak5lVnNlNTFtTTNhWWhJUVJjUi1HYk5UektmajjSAWBBVV95cUxNSlU3d2trQ0doT0xtYmY2blY4LXpPSXVZajQ0UkgzQlZoZXZFXzgwZmcxSUVZcXd2Wno3LXFaNHN5SDUxbFhYalU5Y2ZFbVdxTW1YeWlSX1RDTl9jNTBEcUw?oc=5",
+   "published": "2026-12-18T06:45:14+00:00",
+   "title": "Hackers Hijack WhatsApp Accounts Using Fake Ballet Voting Links to Steal Messages and Contacts",
    "summary": "",
    "image": null,
    "points": [],
@@ -27082,23 +27207,6 @@
    "points": [],
    "title_original": null,
    "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d4271482ae939c48",
-   "source": "24Horas.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU5HMzNTOXl6bFhvUGRFZGcwYWlBVUFqTW9TUmFpbjdGb1l6NzFKbDBpUEd0S21Lc3RmRTV5Qk5GTGthMEJCYjlzTEVhTGxITDM3VXJJdTB6SUtTNHhPd0VnYXAyMm9MRlBMemdDQVZ3WlVoMkJBTXZqZWhydWZvUk9nR1hSeFgxXzN3Yw?oc=5",
-   "published": "2026-12-13T14:30:00+00:00",
-   "title": "NOVO CIBERATAQUE ATINGE OS SERVIÇOS FINANCEIROS DE FRANÇA",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

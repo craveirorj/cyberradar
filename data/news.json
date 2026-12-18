@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T08:03:13.196412+00:00",
+ "updated": "2026-12-18T08:22:35.433812+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -343,13 +343,57 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 168,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "d188e5713effe4b4",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "published": "2026-12-18T08:13:51+00:00",
+   "title": "1Password atribui violação de segurança de novembro a falsa entrevista de emprego",
+   "summary": "A empresa 1Password revelou que a intrusão que resultou no roubo de dados de clientes em novembro teve origem num ataque direcionado a um programador. Os atacantes infetaram o computador pessoal do colaborador através de um processo de recrutamento simulado. Esta abordagem permitiu aos intrusos aceder aos sistemas e comprometer a informação de clientes.",
+   "image": null,
+   "points": [
+    "Atacantes usaram uma falsa entrevista de emprego para infetar o computador de um programador.",
+    "O dispositivo pessoal infetado serviu de porta de entrada para comprometer dados de clientes da 1Password.",
+    "A violação de segurança ocorreu em novembro, segundo a investigação da empresa."
+   ],
+   "title_original": "1password links November security breach to fake job interview",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como engenharia social avançada em processos de recrutamento pode comprometer a segurança de grandes fornecedores.",
+   "todo": "Verifique a identidade de recrutadores e evite abrir ficheiros ou executar testes de código desconhecidos em equipamentos profissionais ou pessoais."
+  },
+  {
+   "id": "1817df35820351f1",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+   "published": "2026-12-18T08:00:20+00:00",
+   "title": "Identificada nova variante do malware Rekoobe",
+   "summary": "Investigadores da Kaspersky detetaram uma nova variante do Rekoobe, um malware para sistemas Linux derivado do Tiny SHell. Esta ameaça permite aos atacantes controlar remotamente a máquina comprometida, transferir ficheiros e interagir através da linha de comandos. A nova versão inclui mecanismos para dificultar a deteção, como a ocultação de argumentos e a encriptação de configurações.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/18070803/rekoobe-featured-image.jpg",
+   "points": [
+    "Especialistas descobriram uma nova versão do Rekoobe direcionada a sistemas Linux.",
+    "O malware abre portas para acesso remoto não autorizado e transferência de ficheiros.",
+    "A nova variante utiliza encriptação XOR e truques de processos para escapar à deteção."
+   ],
+   "title_original": "A new Rekoobe variant seen in the wild",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a evolução contínua de ameaças específicas para servidores Linux, focadas em furtividade e acesso persistente.",
+   "todo": "Monitore os processos a correr nos seus sistemas Linux e utilize ferramentas de deteção para identificar comportamentos anómalos na rede."
+  },
   {
    "id": "3c00e8a26a5ac767",
    "source": "jtm.com.mo",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:03:23.048998+00:00",
+ "updated": "2026-12-18T06:23:00.261486+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -219,12 +219,12 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -350,6 +350,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "00d2cc132d7ec24f",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "published": "2026-12-18T06:11:16+00:00",
+   "title": "Três vulnerabilidades críticas da VMware permitem a execução de código no anfitrião",
+   "summary": "A VMware divulgou a existência de falhas graves de segurança nos seus principais produtos, afetando plataformas como o ESX hypervisor, Cloud Foundation, Workstation e Fusion. Entre os problemas destaca-se uma falha de fuga de máquina virtual que permite a execução de código malicioso no anfitrião se existirem privilégios administrativos locais. A empresa já disponibilizou atualizações para corrigir estas fragilidades reportadas. Caso a aplicação imediata dos patches não seja viável, são propostas soluções alternativas temporárias.",
+   "image": "https://image.theregister.com/?imageId=5305212&width=800",
+   "points": [
+    "A VMware corrigiu falhas críticas com pontuações elevadas de gravidade nos seus produtos.",
+    "A vulnerabilidade CVE-2026-149556 permite uma fuga de VM com execução de código no anfitrião.",
+    "Foram identificados problemas adicionais afetando o Workstation, Fusion e o vSphere Supervisor.",
+    "A exploração destas falhas requer privilégios administrativos locais na máquina virtual."
+   ],
+   "title_original": "Three critical VMware vulns allow attackers to execute code on the host",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas críticas permitem que atacantes ultrapassem o isolamento das máquinas virtuais para comprometer o sistema anfitrião.",
+   "todo": "Atualize de imediato o software da VMware afetado pelas vulnerabilidades e desative os gráficos 3D nas máquinas virtuais caso não consiga aplicar os patches."
+  },
   {
    "id": "fd0cb1ee457e8d59",
    "source": "Help Net Security",
@@ -25242,28 +25265,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "56a924eb7a65c88e",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "published": "2026-12-13T06:14:43+00:00",
-   "title": "Hackers ligados à China usam falsas inundações no Nepal e Tibete em campanha de phishing contra mais de 200 alvos",
-   "summary": "Um grupo de cibespionagem com ligações à China, monitorizado como StormBamboo, realizou campanhas de spear-phishing contra organizações tibetanas. Os ataques utilizaram pretextos relacionados com as inundações ocorridas no Nepal e Tibete em agosto de 2026. O objetivo principal da operação foi a propagação do implante malicioso Sliver junto de mais de duzentas entidades visadas.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
-   "points": [
-    "Grupo StormBamboo atacou organizações tibetanas com spear-phishing.",
-    "Utilização de temas sobre inundações no Nepal e Tibete como isco.",
-    "Propagação do implante malicioso Sliver em mais de 200 alvos."
-   ],
-   "title_original": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como atores estatais exploram tragédias naturais recentes para realizar espionagem digital e infetar redes com malware.",
-   "todo": "Desconfie de comunicações inesperadas sobre desastres naturais e evite abrir anexos ou clicar em links de remetentes desconhecidos."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T07:42:35.615305+00:00",
+ "updated": "2026-12-19T08:04:30.397493+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "Infosecurity Magazine",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -338,18 +338,41 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 181,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a325a7c33da245ba",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "published": "2026-12-19T07:23:54+00:00",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "summary": "Um investigador da Google Project Zero demonstrou, em laboratório, que uma vulnerabilidade crítica no código TCP do kernel do Linux pode ser explorada através de uma única ligação TCP normal. Esta descoberta prova que os servidores continuam em risco mesmo quando a funcionalidade Multipath TCP se encontra desativada. Embora já exista uma correção para o problema desde outubro, a demonstração revelou uma nova via de ataque. O impacto afeta os sistemas Linux que ainda não aplicaram a atualização de segurança disponível.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+   "points": [
+    "Investigador da Google testou falha crítica no kernel do Linux.",
+    "A vulnerabilidade foi acionada através de uma ligação TCP comum.",
+    "Ataque funciona sem o Multipath TCP estar ativado.",
+    "Correção para o problema está disponível desde outubro."
+   ],
+   "title_original": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os servidores Linux podem ser comprometidos por vias inesperadas, mesmo sem certas configurações ativas.",
+   "todo": "Atualize o kernel do Linux com a correção de segurança disponibilizada desde outubro."
+  },
   {
    "id": "2bccd793874989e3",
    "source": "The Hacker News",
@@ -13884,6 +13907,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTkx5SlpJcFlYR0ZKaFQ5OXJyQmpoOHkzeFJOa3BkZDB1R2p5Z2hzVF9kLVM1Y3Y4eUdCZDVYMWI4VHY3Z2JDUWlITVhOcEtiY0lsclAxTngyQ2hFX0JCMVl1TFAyZHUwOUNJeFFuYTNPNjZ3eFY0NDB6WDQtX2RiTzE5YWhWTHlXNjBmTk1ma2NuZExUNjY0dDhZSUsxbEpnRzhzcDlvZWp0MjNBYmp2UGFRdlMzM0thc1REdzdrT1dxendQRjlPT3NoWnNEQQ?oc=5",
+   "published": "2026-12-16T14:18:30+00:00",
+   "title": "Ataques de ransomware caem 40,6% no Brasil, na contramão de recorde global, mostra Cohesity",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4edae1f38893a39e",
+   "source": "Sala da Notícia",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa0R0UmFJR0dOU3pGY3liQUhvSmtpSmltdmdjdy1UZ3ZBRmc1YzNQUE1DRDRCbjI0T01CdUFLTG5nbDFoMHNSdWtNbmpUSHFZLVZNYlYtLW9pQnZUNXNQSFVsT0syYnA4LXJQLXZXQmRndDRUd0F6OUFkS0NmN2NBTDFfVGxyemNDMXM5ZUZ1TWhUdmF0OGIyYVB6TzZoSVJaczdCbldpQlE4WFB6X3pocFIzeGhBRVhjSjJCeVA5VDB0TVl4b3B4eTN0ZFlQUjJKSGZIUA?oc=5",
    "published": "2026-12-16T14:18:30+00:00",
    "title": "Ataques de ransomware caem 40,6% no Brasil, na contramão de recorde global, mostra Cohesity",
    "summary": "",
@@ -28032,149 +28072,6 @@
    "enriched": true,
    "why": "Importa porque demonstra o crescimento e o investimento em ferramentas que facilitam a integração de inteligência artificial nas empresas.",
    "todo": "Avalie se as ferramentas de inteligência artificial utilizadas na sua empresa possuem suporte adequado para gerir múltiplos modelos de forma segura."
-  },
-  {
-   "id": "94c8a04fa13a2a56",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2",
-   "published": "2026-12-14T08:01:00+00:00",
-   "title": "Uma semana em segurança (7 a 13 de dezembro)",
-   "summary": "Várias organizações e entidades enfrentaram incidentes de segurança e vulnerabilidades críticas ao longo da semana. Entre os acontecimentos destacam-se acessos não autorizados a dados na Nestlé e em redes do Pentágono, além de ataques a sistemas de desemprego nos Estados Unidos. Foram também descobertas falhas graves em softwares e extensões maliciosas capazes de redirecionar transferências bancárias. A lista de ameaças incluiu ainda roubo de dados de clientes na DoorDash e o envio acidental de informações pessoais por bancos.",
-   "image": null,
-   "points": [
-    "Incidentes de roubo de dados afetaram a Nestlé e a DoorDash.",
-    "Vulnerabilidades críticas descobertas no Google Chrome e TeamViewer.",
-    "Ataques direcionados a redes do Pentágono e sistemas de desemprego americanos.",
-    "Extensões maliciosas e malware detetados em computadores e navegadores."
-   ],
-   "title_original": "A week in security (December 7 – December 13)",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela a vasta gama de ciberameaças recentes, desde ataques a grandes empresas até falhas em software comum.",
-   "todo": "Mantenha o navegador Google Chrome e o TeamViewer atualizados com as correções de segurança mais recentes."
-  },
-  {
-   "id": "c877f48a27623530",
-   "source": "SOCRadar",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04ckI2c0lPUVZPTTNjdTRPVVZGeU1EbXh4TEJrUGU3cjRaRUVRcmo5eWNlY1JSMzg5UnN1ZFBrZGVDRWtKenVuU0FHS01NNG9GUjhNUHJINTl0Y0lrSnd0S1RXNW1CbnpITm9Da3cxVm43T0hvazBUXw?oc=5",
-   "published": "2026-12-14T08:00:00+00:00",
-   "title": "Rhysida Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0a21c24c0c8ac19f",
-   "source": "Cybernews",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTk55YWtCcm04aUNxdmVWWFRBNWNTSWRHUHRmakFVME5WclVMSlRNSy1GN00td2t5anhNcVItdkF1LXpqVHhmUUx2ZUVBS0llYVptdEY5NDNoQjJtMGowVDFjbGx3aU16TURHRktCRFEyUGpESlBYcjF3NmVmM296WQ?oc=5",
-   "published": "2026-12-14T08:00:00+00:00",
-   "title": "Portugal mega-leak claimed: entire population records offered for sale, including IDs and phone numbers",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3e56e12bb5cf3228",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "published": "2026-12-14T07:57:25+00:00",
-   "title": "Atacantes exploram falha crítica no Vite para colocar backdoor direcionado ao Claude Code e Codex",
-   "summary": "Piratas informáticos estão a explorar uma vulnerabilidade recentemente corrigida no Vite para injetar um implante malicioso. O objetivo é roubar credenciais e tokens de acesso associados a ferramentas de programação baseadas em inteligência artificial. A atividade explora a falha CVE-2026-140097, classificada como crítica com uma pontuação CVSS de 9.1. Esta exploração afeta diretamente utilitários de código de plataformas como Anthropic Claude e OpenAI Codex.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
-   "points": [
-    "Exploração da falha crítica CVE-2026-140097 no Vite.",
-    "Implante desenvolvido para roubar credenciais de ferramentas de IA.",
-    "Alvos incluem utilitários de código como Anthropic Claude e OpenAI Codex.",
-    "A vulnerabilidade possui uma pontuação CVSS de 9.1."
-   ],
-   "title_original": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como os atacantes visam ferramentas de desenvolvimento de IA para extrair credenciais sensíveis.",
-   "todo": "Aplique imediatamente as atualizações de segurança disponíveis para o software Vite."
-  },
-  {
-   "id": "2b97d2f78ef8983b",
-   "source": "SOC Prime",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVzNwZUFkQ0xjMU1LQ1J3eTB2ZFVqT0J1cURQWU1YX0xiSkNuTVBoRFQwVTNReWMtZ05FVHJtN0RPNW1hVzI3eEUxMGN4ZzY1SWkyaTBJR1BQR0trYXBRakNTSzdsd2tSV3dYZ3hqRTkyMWJIXzBfck1FeEkxUmsxZHZzY2xKZllUMWhXOWMxeXlLSUhmUEpmVDEyeXdoWnd2YVdSVVZ1emZIZmtWcEJxODJkQ21KM1N3RkFWTDBISUdYNkU?oc=5",
-   "published": "2026-12-14T07:56:25+00:00",
-   "title": "Campanha de Phishing com Falsa Atualização da Adobe Entrega RATs",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "fcb3a3aec3d8c484",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html",
-   "published": "2026-12-14T07:54:59+00:00",
-   "title": "Exploração do NemesIIS afeta 96 organizações, incluindo o governo dos EUA",
-   "summary": "Ataques informáticos baseados na falha NemesIIS comprometeram 96 organizações, incluindo entidades governamentais dos Estados Unidos. A vulnerabilidade, catalogada como CVE-2026-142748 com uma pontuação CVSS de 9.8, afeta o ASP.NET clássico em servidores IIS e permite execução remota de código sem autenticação. Uma prova de conceito pública foi divulgada no GitHub, levando à rápida criação de webshells por atacantes. Registos deixados pelos operadores mostram que dezenas de servidores mantiveram o acesso administrativo mesmo após a aplicação de correções.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-21.png?resize=1024%2C501&#038;ssl=1",
-   "points": [
-    "Ataques afetaram 96 organizações e o governo dos EUA.",
-    "Exploração da falha grave CVE-2026-142748 em servidores IIS.",
-    "Permite execução de código sem necessidade de início de sessão.",
-    "Webshells e ficheiros de registo persistiram em vários sistemas."
-   ],
-   "title_original": "NemesIIS Exploitation Hits 96 Organizations, Including US Government",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falha permite acesso total a servidores sem autenticação e as portas dos atacantes deixaram dados expostos.",
-   "todo": "Garanta a aplicação imediata da correção para a CVE-2026-142748 e verifique a presença de webshells não autorizados."
-  },
-  {
-   "id": "42c9ac6e168d1465",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "published": "2026-12-14T07:48:35+00:00",
-   "title": "Mitel emite versão revista de script de endurecimento para falhas ativamente exploradas antes de correções",
-   "summary": "A Mitel lançou uma versão atualizada do seu script de endurecimento para ajudar os clientes a mitigar riscos decorrentes de falhas de segurança. As vulnerabilidades afetam o MiCollab e o MiVoice Business Solution Virtual Instance e estão a ser ativamente exploradas por atacantes. A empresa recomenda a utilização do script especialmente em sistemas acessíveis a partir de redes não fidedignas. Esta medida serve para reduzir a exposição enquanto os remendos definitivos não são aplicados.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
-   "points": [
-    "Mitel atualiza script de endurecimento para MiCollab e MiVB SVI.",
-    "Falhas estão a ser alvo de exploração ativa por atacantes.",
-    "Recomendado para sistemas expostos a redes não fidedignas.",
-    "Medida temporária para reduzir riscos antes de atualizações."
-   ],
-   "title_original": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque mitiga riscos críticos em sistemas empresariais enquanto as correções oficiais não são instaladas.",
-   "todo": "Aplique o script de endurecimento fornecido pela Mitel se utilizar sistemas MiCollab ou MiVB SVI expostos."
   }
  ]
 }

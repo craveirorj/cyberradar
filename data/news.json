@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T21:23:45.227103+00:00",
+ "updated": "2026-12-20T22:03:11.681507+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,13 +343,76 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 126,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "0bbe5a7f6c920055",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "published": "2026-12-20T22:01:34.896203+00:00",
+   "title": "Capacidades da CrowdStrike Alinhadas com a Arquitetura de Referência de Registos da CISA",
+   "summary": "A CrowdStrike anunciou o alinhamento das suas capacidades tecnológicas com a arquitetura de referência de registos estabelecida pela CISA. Esta integração visa facilitar a recolha e gestão de dados de auditoria e segurança pelas organizações. O impacto traduz-se numa maior facilidade de monitorização e resposta a incidentes para os utilizadores destas ferramentas. A medida procura reforçar a postura de segurança global através de padrões oficiais.",
+   "image": null,
+   "points": [
+    "A CrowdStrike alinhou as suas capacidades com a CISA.",
+    "O foco é a arquitetura de referência de registos.",
+    "Facilita a gestão de dados de auditoria e segurança.",
+    "Melhora a resposta a incidentes nas organizações."
+   ],
+   "title_original": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ajuda as organizações a cumprirem padrões oficiais de registo e a melhorarem a visibilidade sobre ameaças.",
+   "todo": "Consulte a documentação oficial para alinhar a configuração dos seus registos com as recomendações da CISA."
+  },
+  {
+   "id": "3977a900a2d1b982",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/autenticacao-gov-sofre-falha-de-seguranca-e-centro-nacional-de-ciberseguranca-deixa-aviso-importante-aos-portugueses/",
+   "published": "2026-12-20T21:40:01+00:00",
+   "title": "Autenticação.gov sofre falha de segurança e Centro Nacional de Cibersegurança deixa sério aviso aos portugueses",
+   "summary": "A ARTE corrigiu uma falha de segurança no Autenticação.gov após o alerta de um utilizador sobre uma autenticação não autorizada. O incidente foi analisado em conjunto com o CNCS, levando ao encerramento preventivo de todas as sessões ativas durante a madrugada de sábado. A análise efetuada não encontrou provas de acesso indevido a dados pessoais dos cidadãos. Os utilizadores devem apenas realizar um novo login nos serviços públicos, mas mantendo-se atentos a pedidos de códigos não solicitados.",
+   "image": "https://cdn.4gnews.pt/imagens/autenticacao-gov-sofre-falha-de-seguranca-e-centro-nacional-de-ciberseguranca-deixa-aviso-importante-aos-portugueses-og.jpg",
+   "points": [
+    "Falha de segurança corrigida no Autenticação.gov após alerta de utilizador.",
+    "ARTE e CNCS atuaram em conjunto para resolver o problema.",
+    "Sessões ativas foram encerradas preventivamente para proteção.",
+    "Não há indícios de acesso a dados pessoais dos cidadãos."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque afetou uma plataforma nacional crítica de autenticação de cidadãos, exigindo atenção redobrada aos acessos.",
+   "todo": "Fique atento a pedidos de códigos por SMS ou na aplicação que não tenha solicitado e nunca aprove acessos suspeitos."
+  },
+  {
+   "id": "6b2249a9c0dcb661",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVjFGcVRFNW13bzNORlV1aHJIeUVfWTcwM25JWTA5YVA2Znd5WWE0b2lxdU5QTzVmZGFxbFEwTFB1dUcxLWtGXzJXT2xaV01zNllXLWtBSV9WZi1PemR3QUUtNTVXNk4yRy1Ebk1FOExxdXU0Sk5qRXl1NmpoX3VIZkFVWWhsR3JHQlFFekhNSU1kdkpuemVRV0NQTnkySTBYVVJRdjN2QzBzYUJ5dk1TckhlY01wakp0NnJVR0VnUXhHSmszN3h0ZEF5VGlNNTla?oc=5",
+   "published": "2026-12-20T21:40:01+00:00",
+   "title": "Autenticação.gov sofre falha de segurança e Centro Nacional de Cibersegurança deixa sério aviso aos portugueses",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "8a94c1f6092e9532",
    "source": "Cyber Security Brazil",
@@ -20858,74 +20921,6 @@
    "enriched": true,
    "why": "Ilustra o perigo de ataques automatizados rápidos que infetam a cadeia de abastecimento em larga escala.",
    "todo": "Monitorize rigorosamente a cadeia de abastecimento de software e adote defesas robustas contra ferramentas de ataque automatizadas."
-  },
-  {
-   "id": "a9145b123de6c730",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-   "published": "2026-12-15T21:58:23+00:00",
-   "title": "Investigador abdica de recompensa e publica vulnerabilidade zero-day de fuga à sandbox no iOS",
-   "summary": "Um investigador de segurança publicou os detalhes de uma vulnerabilidade zero-day no iOS, denominada \"hotd0g\", por alegar que a Apple ignorou o seu relatório durante meses sem lançar uma correção. O problema afeta o serviço \"siriactionsd\" e o componente \"PhotosFileProvider\", permitindo que uma aplicação maliciosa contorne as restrições da sandbox para aceder, ler e modificar ficheiros de outras aplicações. Esta falha expõe os utilizadores a riscos de segurança significativos, incluindo o roubo de dados sensíveis. O investigador decidiu divulgar publicamente a falha devido à inação da empresa.",
-   "image": "https://image.theregister.com/?imageId=233597&width=800",
-   "points": [
-    "Investigador publica zero-day no iOS após meses sem resposta da Apple.",
-    "Falha permite que aplicações maliciosas fujam da sandbox e acedam a outros ficheiros.",
-    "Problema envolve falhas de permissões no siriactionsd e no PhotosFileProvider.",
-    "Impacta a segurança dos utilizadores ao permitir o roubo de dados e modificação de ficheiros."
-   ],
-   "title_original": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a publicação de um zero-day sem correção expõe os utilizadores a ataques ativos antes de a empresa lançar uma solução.",
-   "todo": "Evite instalar aplicações de fontes desconhecidas e mantenha o sistema operativo e as aplicações atualizados regularmente."
-  },
-  {
-   "id": "dc2669484e6a6716",
-   "source": "Tenable",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
-   "published": "2026-12-15T21:48:28+00:00",
-   "title": "Atualização Crítica de Segurança da Oracle de dezembro de 2026 corrige 281 CVEs",
-   "summary": "A Oracle lançou a sua Atualização Crítica de Segurança de dezembro de 2026, que inclui 305 correções para resolver 281 vulnerabilidades únicas (CVEs). Deste total de correções, 40 foram classificadas com um nível de severidade crítico, abrangendo várias famílias de produtos da empresa. O grupo de produtos Oracle Communications foi o mais afetado, concentrando o maior número de patches aplicados. Esta iniciativa faz parte do ciclo mensal de atualizações rápidas da Oracle para mitigar falhas de alta severidade.",
-   "image": "https://www.tenable.com/sites/default/files/images/blog/e89ea940-c8ee-4a9e-be7d-542acb5a2514.png",
-   "points": [
-    "Oracle corrigiu 281 CVEs através de 305 patches de segurança em dezembro.",
-    "Cerca de 40 atualizações receberam uma classificação de severidade crítica.",
-    "A família Oracle Communications recebeu o maior número de correções, com 110 patches.",
-    "A atualização integra o ciclo mensal de segurança da Oracle para mitigar riscos rapidamente."
-   ],
-   "title_original": "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a existência de centenas de vulnerabilidades por corrigir pode ser explorada por atacantes para comprometer sistemas empresariais essenciais.",
-   "todo": "Consulte os boletins oficiais da Oracle e aplique as atualizações de segurança nos sistemas afetados com a máxima brevidade."
-  },
-  {
-   "id": "ddd1c90d53036937",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-   "published": "2026-12-15T21:41:38.015228+00:00",
-   "title": "Novos detalhes sobre a campanha global ARTEX em curso do grupo VAPOR PANDA",
-   "summary": "Foram reveladas novas informações acerca da campanha global contínua conduzida pelo grupo VAPOR PANDA, conhecida como ARTEX. Esta atividade maliciosa tem visado alvos a nível mundial através de métodos sofisticados. O impacto reflete-se na persistência das ameaças e nos riscos contínuos para as organizações afetadas. Os investigadores continuam a monitorizar estas operações para mitigar futuros danos.",
-   "image": null,
-   "points": [
-    "O grupo VAPOR PANDA conduz a campanha global ARTEX.",
-    "As operações maliciosas afetam alvos a nível mundial.",
-    "Foram divulgados novos detalhes técnicos sobre os ataques."
-   ],
-   "title_original": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela a persistência e a evolução de ameaças globais dirigidas por grupos como o VAPOR PANDA.",
-   "todo": "Mantenha os sistemas atualizados e monitorize ativamente a rede para detetar comportamentos anómalos associados a campanhas conhecidas."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T02:03:09.019710+00:00",
+ "updated": "2026-12-20T02:26:29.988893+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -293,48 +293,48 @@
   },
   {
    "source": "Google Notícias · ciberataque",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ciberataque+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-150"
   },
   {
    "source": "Google Notícias · cibersegurança",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ciberseguran%C3%A7a+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-"
   },
   {
    "source": "Google Notícias · fuga de dados",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22fuga+de+dados%22+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-"
   },
   {
    "source": "Google Notícias · dados à venda",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22dados+%C3%A0+venda%22+%28hackers+OR+ciberataque+OR+%2"
   },
   {
    "source": "Google Notícias · ransomware",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ransomware+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-150"
   },
   {
    "source": "Google Notícias · burlas digitais",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22burla+digital%22+OR+phishing+OR+%22burlas+online%2"
   },
   {
    "source": "Google Notícias · CNCS",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=CNCS+%22Centro+Nacional+de+Ciberseguran%C3%A7a%22+when%3"
   },
   {
    "source": "Google Notícias · dark web",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22dark+web%22+when%3A3d&hl=pt-PT&gl=PT&ceid=PT:pt-150"
   },
   {
    "source": "Portugal na imprensa internacional",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Portugal+%28cyberattack+OR+ransomware+OR+hackers+OR+%22d"
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -345,11 +345,33 @@
  "translation": {
   "provider": "gemini",
   "done": 1,
-  "pending": 160,
+  "pending": 159,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "57a353dc444aa1ff",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "published": "2026-12-20T02:22:14.566651+00:00",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "summary": "A plataforma Falcon foi detalhada quanto à sua capacidade de proteger os sistemas contra a vulnerabilidade identificada como CVE-2026-142748, associada ao NemesIIS. Esta falha representa um risco potencial para os ambientes tecnológicos afetados. A solução de segurança atua para detetar e bloquear a exploração desta vulnerabilidade específica. O objetivo é mitigar os impactos associados a este vetor de ataque nos sistemas informáticos.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-142748 está associada ao NemesIIS.",
+    "A plataforma Falcon foi testada para defender contra esta falha.",
+    "O sistema atua na deteção e mitigação do risco."
+   ],
+   "title_original": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite compreender como a plataforma Falcon protege os sistemas contra a ameaça ligada à CVE-2026-142748 e ao NemesIIS.",
+   "todo": "Garanta que a plataforma de segurança Falcon está devidamente atualizada e monitorizada para mitigar potenciais ameaças associadas a esta vulnerabilidade."
+  },
   {
    "id": "39d76c4d1a71d12b",
    "source": "DataBreaches.net",
@@ -24036,23 +24058,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "1c3792cff4be46f9",
-   "source": "TELETIME News",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM09NdVBRZE5vd1JBOHR6S1JTQkZzdzhUb2RFbkIzVlNocndKSUFIYm1Ca1RINVlqR0NCMzVqUVlGRHhQT19BSGFzUGo2T2ppN2ZiOHJXdnhxMmROak1uVWp1UGVadXoyc2stcFpPRC1uMW1xY0dPc0wybzFSQV9BTXdBbE81bHFteUxXZXdfY0J1WG9Zd1hWQkZJZWxVR1pTdVFJd3FKdFJ3ZEd1cG5pTW1PcXJlZlZkWW1aNg?oc=5",
-   "published": "2026-12-15T02:03:24+00:00",
-   "title": "Para CISO da Vivo Vita, crimes cibernéticos estão em alta e é preciso ações imediatas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

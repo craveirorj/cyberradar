@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T17:24:20.679246+00:00",
+ "updated": "2026-12-20T17:43:59.149510+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "gemini",
-  "done": 3,
+  "provider": "nenhum",
+  "done": 0,
   "pending": 129,
   "unenriched": 0,
   "errors": []
@@ -530,6 +530,23 @@
    "enriched": true,
    "why": "Importa porque demonstra a responsabilização judicial por ataques cibernéticos patrocinados por Estados contra infraestruturas críticas.",
    "todo": "As organizações devem reforçar a segurança em sistemas industriais e monitorizar acessos não autorizados a redes críticas."
+  },
+  {
+   "id": "aa96f38c9696dc2f",
+   "source": "RTP Açores",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMk1GUElocElyTlcxZklCZkhQa3FUV2lzQzJGem1oQUtxZmliRnk2bE9OOGtiWllNS1BIb0pHOWswRnZRck45ZTcxTjdrbFBKWGp0dVNnZGR3ZHBfejJTSG1QVW5oT3hVRk1aRFlrRVJ1ejdzem5sczNyY1JXUGN1VHhrck1yYmtycHFpM2tjaGMxTTBnbWtZdlNYTVNtNHMza0R1TGlR?oc=5",
+   "published": "2026-12-20T15:17:00+00:00",
+   "title": "Site do Serviço Regional de Proteção Civil e Bombeiros alvo de ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "2950a190e98943e8",
@@ -21394,72 +21411,6 @@
    "enriched": true,
    "why": "Alerta para a rápida proliferação de ameaças automatizadas que exploram falhas conhecidas em servidores.",
    "todo": "Atualize de imediato os sistemas afetados com os patches de segurança disponibilizados pela Microsoft."
-  },
-  {
-   "id": "1d17647e2bf465c7",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-   "published": "2026-12-15T17:33:00+00:00",
-   "title": "Mailbird aconselha utilizadores do Windows a reinstalar o SO após malware em downloads oficiais",
-   "summary": "A empresa responsável pelo cliente de correio eletrónico Mailbird detetou que hackers comprometeram os pacotes oficiais de instalação e atualização da versão 4.38.2 do Mailbird Next para Windows, inserindo malware. A empresa lançou uma nova versão para remover o código malicioso, mas aconselhou os utilizadores afetados a realizarem uma instalação limpa do sistema operativo. O objetivo do ataque parece ter sido a obtenção de acessos persistentes aos computadores infetados e não o roubo direto de emails. O impacto afeta utilizadores do Windows que descarregaram ou atualizaram a aplicação durante o período crítico.",
-   "image": "https://image.theregister.com/?imageId=5316712&width=800",
-   "points": [
-    "O que aconteceu: Injeção de malware nos instaladores oficiais da aplicação Mailbird para Windows.",
-    "Como funciona: Os ficheiros legítimos foram modificados com código malicioso na versão 4.38.2.",
-    "Impacto: Potencial acesso não autorizado aos computadores e necessidade de reinstalar o Windows."
-   ],
-   "title_original": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Alerta para os riscos de ataques à cadeia de fornecimento de software legítimo.",
-   "todo": "Instale as atualizações de segurança mais recentes fornecidas pelo fabricante e altere as palavras-passe de contas importantes a partir de um dispositivo seguro."
-  },
-  {
-   "id": "7a0e6cce6bf176a6",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "published": "2026-12-15T17:26:33+00:00",
-   "title": "Doppel atinge avaliação de 1.25 mil milhões de dólares com ronda de financiamento",
-   "summary": "A plataforma Doppel angariou 150 milhões de dólares numa ronda de financiamento de Série D, elevando a sua avaliação para 1.25 mil milhões de dólares. A empresa especializa-se na proteção de organizações e utilizadores contra ameaças associadas à inteligência artificial, como impersonação, fraudes e campanhas de phishing. O impacto reflete a crescente procura empresarial por soluções de cibersegurança adaptadas a novas formas de engano digital.",
-   "image": null,
-   "points": [
-    "Quem: A plataforma de segurança Doppel.",
-    "O quê: Angariação de 150 milhões de dólares numa ronda de financiamento.",
-    "Impacto: Reforço da capacidade de proteção contra fraudes e impersonação baseadas em IA."
-   ],
-   "title_original": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra o valor de mercado das ferramentas de defesa contra ameaças impulsionadas por inteligência artificial.",
-   "todo": ""
-  },
-  {
-   "id": "16d9258265fee6bd",
-   "source": "WIRED Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
-   "published": "2026-12-15T17:24:20+00:00",
-   "title": "Congresso vota renovação dos poderes de espionagem do FBI sem mandado",
-   "summary": "Os legisladores norte-americanos debatem a renovação das autoridades de espionagem do FBI sem necessidade de mandado, com a votação a depender de negociações entre republicanos e democratas. O debate surge num contexto de escrutínio sobre a liderança da agência e a utilização destas ferramentas de vigilância sobre comunicações de cidadãos. O impacto prende-se com o equilíbrio entre a segurança nacional e a privacidade individual.",
-   "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg",
-   "points": [
-    "O que aconteceu: Congresso norte-americano vota a extensão de poderes de escጨማሪção sem mandado do FBI.",
-    "Quem: Envolve legisladores republicanos e democratas.",
-    "Impacto: Determina a continuidade de programas de vigilância de comunicações."
-   ],
-   "title_original": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying Powers",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Destaca o debate político e legislativo em torno dos limites da vigilância estatal e da privacidade.",
-   "todo": ""
   }
  ]
 }

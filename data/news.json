@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:03:58.691286+00:00",
+ "updated": "2026-12-20T09:22:58.942837+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -23,8 +23,8 @@
   },
   {
    "source": "SAPO Tek",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://tek.sapo.pt/rss"
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -193,8 +193,8 @@
   },
   {
    "source": "Zero Day Initiative",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.zerodayinitiative.com', port=443): Max retries exceeded with url: /blog?format=rss (Caused by ConnectTimeoutEr"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The DFIR Report",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -338,18 +338,35 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
-  "provider": "gemini",
-  "done": 1,
-  "pending": 159,
+  "provider": "nenhum",
+  "done": 0,
+  "pending": 158,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a0c183465e3c24ee",
+   "source": "Notícias ao Minuto",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbzBnSFpmQkZweWdMVm1xbVpVS2ZaRjUzRmg0WWRlQW9SLVNPSEJlQzdyQ0ltZmd3d2NoMTAyOHNBdFp5YmxzVFRJeHNCbkVXdjdxNW5MN0RvT0NyZURiQ2hhdGxBR0RzOHIwcVpNdE4tMGV0THRMcEh1T0daMnAyUlo3b2FIdGRaNk9Vb0syRWJZS3ljc2UtRXFUSThFTzV4bUw4TDVHLXhIYThEeW13T2JScWlRQ3N5?oc=5",
+   "published": "2026-12-20T09:06:00+00:00",
+   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "6898a3568c20d7f9",
    "source": "Help Net Security",
@@ -366,9 +383,9 @@
     "Foram desenvolvidos quatro ataques funcionais distintos.",
     "A falha afeta sistemas como a Carteira de Identidade Digital da UE."
    ],
-   "title_original": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "title_original": null,
    "category": "Ransomware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque revela como credenciais de identidade digital oficiais podem ser exploradas para atividades ilícitas automatizadas.",
    "todo": "Monitorize a segurança dos sistemas de identidade digital e acompanhe as recomendações oficiais de correção."
@@ -23444,86 +23461,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "2407a2b8936fd954",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html",
-   "published": "2026-12-15T09:17:10+00:00",
-   "title": "New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation",
-   "summary": "As autoridades da Nova Zelândia, em cooperação com órgãos internacionais, detiveram um cidadão marroquino suspeito de liderar o grupo de ransomware KAZU. O grupo esteve por trás do ataque de dezembro de 2025 ao fornecedor de saúde ManageMyHealth, que comprometeu dados sensíveis de cerca de 100.000 pacientes e exigiu um resgate de 111.000 dólares neozelandeses. Durante a operação, a polícia também apreendeu servidores e provas digitais ligadas à rede criminosa. O impacto desarticula parte da infraestrutura de um grupo que já tinha visado mais de 40 vítimas a nível mundial.",
-   "image": null,
-   "points": [
-    "A polícia da Nova Zelândia deteve um suspeito de operar o grupo KAZU.",
-    "O ataque afetou a plataforma de saúde ManageMyHealth e cerca de 100.000 pacientes.",
-    "Foram apreendidos servidores e evidências digitais para identificar outros cúmplices.",
-    "O grupo já tinha feito pelo menos 42 vítimas em todo o mundo nos últimos doze meses."
-   ],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra o sucesso de operações internacionais conjuntas na desativação de grupos de ransomware e na detenção dos seus operadores.",
-   "todo": "Mantenha cópias de segurança (backups) offline e atualizadas para mitigar o impacto de potenciais ataques de ransomware."
-  },
-  {
-   "id": "5081282b218dcfc7",
-   "source": "Cyber Security Brazil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGJtRHVuMU5heGRxX0l3bHNUVG1uV0NjLUZPUzBmcEVlM1hzTURlT3JnSDhUNHVWZnpEQ1RHZDlseEhlNlVOUk9TTzlfWWJCWFAzVUlqazFVQVd2cTV4U25ac01HNjY2N0FxWVQ3cFpraXZaeW9oai16c2R6VGJtVlpQLWI?oc=5",
-   "published": "2026-12-15T09:03:16+00:00",
-   "title": "Ação internacional derruba infraestrutura do Akira",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "90b964ea6b5113e0",
-   "source": "Cyber Security Brazil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fV2dpSVA0ekxYQkhVR25TMEFmcjdmaUFtUmhHNno3YlJlOWlJOGs1ZUpVX1ljcnFaOVdKdW04R2M3dmNWUGdoMFZObll3LXo3MVU3bHBmSUxOUmcwM1hleV83Y0NVMFpLUkF5Yk9ESUtRb2M5WjVDa19R?oc=5",
-   "published": "2026-12-15T09:03:14+00:00",
-   "title": "Marrocos prende suspeito de operar o ransomware Kazu",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "111408ca81c119ad",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4260471/age-assurance-and-the-ny-safe-for-kids-act.html",
-   "published": "2026-12-15T09:02:16+00:00",
-   "title": "Age assurance and the NY SAFE for Kids Act",
-   "summary": "A partir de 25 de janeiro de 2027, entra em vigor em Nova Iorque a lei SAFE for Kids Act, impondo regras inéditas de verificação de idade para plataformas digitais. A legislação afeta serviços com feeds algorítmicos personalizados e com pelo menos cinco milhões de utilizadores ativos mensais ou um volume específico de menores. Nestas plataformas, os menores de 18 anos passam a receber um feed cronológico e ficam sem notificações noturnas, salvo autorização parental. Para cumprir a lei, as empresas devem utilizar métodos de verificação com precisão comprovada, testes anuais independentes e elevada capacidade de deteção de fraudes.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4260471-0-55675900-1797325335-aedrian-salazar-ECt01A5HZtw-unsplash.jpg?quality=50&strip=all",
-   "points": [
-    "Lei norte-americana obriga à verificação rigorosa de idade para menores.",
-    "Aplica-se a plataformas com feeds algorítmicos e grande volume de utilizadores.",
-    "Menores de idade passam a ter feeds cronológicos e restrições de notificações.",
-    "Exige testes anuais independentes e padrões rigorosos de precisão e privacidade."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque obriga as plataformas digitais a conciliarem a precisão da idade, a privacidade e a equidade sob apertadas exigências legais.",
-   "todo": "Implementar métodos certificados de verificação ou estimativa de idade que cumpram os requisitos legais de precisão e proteção de dados."
   }
  ]
 }

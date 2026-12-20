@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T08:42:54.949058+00:00",
+ "updated": "2026-12-20T09:03:58.691286+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -193,8 +193,8 @@
   },
   {
    "source": "Zero Day Initiative",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.zerodayinitiative.com', port=443): Max retries exceeded with url: /blog?format=rss (Caused by ConnectTimeoutEr"
   },
   {
    "source": "The DFIR Report",
@@ -218,13 +218,13 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&query=tag:security"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,13 +343,53 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 160,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 159,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "6898a3568c20d7f9",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "published": "2026-12-20T09:00:32+00:00",
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "summary": "Investigadores demonstraram que as credenciais assinadas de sistemas de identidade digital, como a Carteira de Identidade Digital da UE, podem ser utilizadas para criar provas para subornos automatizados. Para o provar, criaram quatro ataques funcionais que combinam registos assinados com contratos inteligentes ou hardware com fundos guardados. Esta situação demonstra potenciais vulnerabilidades em sistemas de identidade digital de larga escala. O impacto foca-se no risco de utilização indevida destas credenciais para fins ilícitos.",
+   "image": null,
+   "points": [
+    "Investigadores criaram ataques com credenciais de identidade digital.",
+    "O objetivo foi demonstrar subornos automatizados com dados assinados.",
+    "Foram desenvolvidos quatro ataques funcionais distintos.",
+    "A falha afeta sistemas como a Carteira de Identidade Digital da UE."
+   ],
+   "title_original": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "category": "Ransomware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela como credenciais de identidade digital oficiais podem ser exploradas para atividades ilícitas automatizadas.",
+   "todo": "Monitorize a segurança dos sistemas de identidade digital e acompanhe as recomendações oficiais de correção."
+  },
+  {
+   "id": "a6349be4c9430b31",
+   "source": "Pasquale Pillitteri",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNakRkOUVVTHg2UmxxUGRMcmpoTW9YMmVHc3FTc3U5cE9YZmtfckdkNXR0UFhCYnJMcTJ6QS1GQndqbUlDcF9ocHhEcEk5T0J4eWNBV1hhdHBFRlFiX0hmdTJLVXA4cUlKdGVPTzhqcGtNalhXYlpJMi1TUmFrd0pUUUxRVkNJUks2a0RQbVNqWGdMZzlC?oc=5",
+   "published": "2026-12-20T08:58:11+00:00",
+   "title": "Exploit kit para iPhone é encontrado em 32 sites da Lavazza",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "a57a16a6ce158ba0",
    "source": "4gnews",
@@ -23484,198 +23524,6 @@
    "enriched": true,
    "why": "Importa porque obriga as plataformas digitais a conciliarem a precisão da idade, a privacidade e a equidade sob apertadas exigências legais.",
    "todo": "Implementar métodos certificados de verificação ou estimativa de idade que cumpram os requisitos legais de precisão e proteção de dados."
-  },
-  {
-   "id": "db1ac7079e9eda2f",
-   "source": "FinanceFeeds",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PTGdTVEtlVmtXVVBJaURVdWtPNU5DNXkyNldiOWlmdXlqeHBkX3pYN2JtbVdET2FYQVBXQjhzR3dpTndyMGhaaGZuVTk2ODBTMHFaNjdpTnBsNjNueEJPRjViLTJreldEZEQzc00ybw?oc=5",
-   "published": "2026-12-15T09:00:09+00:00",
-   "title": "FBI Desmantela Grupo de Ransomware Akira e Apreende US$ 3 Milhões em",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ransomware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e8b8140353b309eb",
-   "source": "BNews SP",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTjh1QndzQlNCRC03YjBqWTA1andrVmVuZndNdndCM2tybnJaSm8xcGdrWHE0R3lhSFFhVUFoM01Ub1ZEWGF2WThtQ1pzOXBiZVRETnp6SW5US2UyaFJBSVp3ZUhueHpPbExsc3ZOeDNHTjNkcDZyeHpEOHQ3M0RSbTloRGw3UFBEN0tqTmtfeFJIbW5GSUV1UmpKU3VRME1lc0tla3F5SWdlTVc0bjFfUS01dnA2VVVfVTFtd3V1ZWtnMFFLeU5hYXpIUVR1V3dERmJzazY5ck50bnE1UV9wNEpLWV90RFJPY2fSAe8BQVVfeXFMT1NxR2RxbU5IdG1VbDdoa0hRLTAtM040VHB1RGZSOEhfM1U1V04zbVY5QXltV3lNQUduRXpnMkFQNTlqZU41YXM3VEEyRHNjOUlzZ0ZSZXd2UU9DM1RLNkNkSTZ2REVCVzFCMWJZNUxHQ1JvRkZfZ3dIMnQtbE8wZGl2azltTW5GbXNNMDhOTE80MUZubHR4SThONFhVWnM4dk5JUFRkVHRLa3FpZktEZU94ZUMzdVNxQXZNWVhVSGs0bU5ZTEJJTFpUR0JYTVJzOWhGV0FpbE1BRjlsWFlXN3RqV0ZIRGNQdTRySDFHbWs?oc=5",
-   "published": "2026-12-15T09:00:00+00:00",
-   "title": "Ataques hackers podem custar R$ 2,9 trilhões ao Brasil; especialista explica o que quebra uma empresa",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d44ee6dfcc5bfb64",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWZYaV95cEtMRE5XcUFfYXZ4MXE1a09ma25qeXBqTGNRcDZ6NHNFWlVDTGZKa0l3dnhVS01oUm04TkVRa3hFZHpodXlDOWNVX0ZtVS1fTHk5Szg1QkJPS2JvZlBJaHhHajItQ2hvWkpmMFBRa3pscVEwU0REWHVaR3ROa0NqOS0zUzFzSFZTaGxBQ1BtMXRSdDBR?oc=5",
-   "published": "2026-12-15T08:57:06+00:00",
-   "title": "Microsoft 365, a falha SoftSeal permitiu a falsificação de mais de 100 marcas em phishing",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "25c4a64832dec183",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "published": "2026-12-15T08:55:30+00:00",
-   "title": "Hackers automatizam a exploração de NemesIIS com malware de auto-propagação",
-   "summary": "Novos ataques cibernéticos estão a recorrer a malware de auto-propagação para detetar e explorar sistemas Microsoft IIS e ASP.NET. Esta campanha maliciosa visa a vulnerabilidade crítica CVE-2026-142748, conhecida como NemesIIS. O impacto resulta na possibilidade de os atacantes comprometerem os servidores afetados de forma automatizada.",
-   "image": null,
-   "points": [
-    "Malware de auto-propagação ataca sistemas Microsoft IIS e ASP.NET.",
-    "A campanha explora a vulnerabilidade crítica CVE-2026-142748 (NemesIIS).",
-    "O processo de exploração e varredura encontra-se totalmente automatizado."
-   ],
-   "title_original": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falha atinge servidores web amplamente utilizados, permitindo infeções em larga escala.",
-   "todo": "Atualize e corrija rapidamente os sistemas Microsoft IIS e ASP.NET afetados."
-  },
-  {
-   "id": "a4a71f2b7f2d7768",
-   "source": "Jornal de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEdGLUctOHNYRDVQU3JWdHdLX1ZmdHNaWDBlZXllUV9pal81MnNfMUdTbW5ocFRBNTJQcVlCTkJjNXNuTExSam5mNEVndU9EbWhXTHNubmVIY0tCdFh1NU9VT2NMdHdVVEc4RFNFaGlBdGJYVkktbFB3YXJEaXozc0RjWm9hSWZObVpiekdSWl9TOTJpQ1RDb0RTdW1tbmcwY2ZQN0pOaEZOU0YxZ1JvdjVvUWNTeUI5V3B0SDBMQXlCZTB3UW9CRTln0gG7AUFVX3lxTE5vbGFfbFRMaUU1MWpTbThueDhSSVFVemVuTlk3X1ItRllJZ0w0a3VZMU03NlBSWnFsQmlWeDdhOGlNNi1ORzRWbDBiNmJFX2xsUDl4QVpxV2Y4d1ZzaGhlZS1ycThWdmZtUmFCMHdmVHVkd3BuZlB3UElMZXNLcE9zWTVRYWl2UWtWM3UxMzlXbEFmZExocjlXMmNKT2dHZGdkYVFpNTQxY2lBcUE2MjZIUnBKdEJ6M01rQmc?oc=5",
-   "published": "2026-12-15T08:54:00+00:00",
-   "title": "Ataque informático terá desviado mais de 20 mil euros da Junta de Freguesia de Aljustrel",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "835b89040ce67cf5",
-   "source": "Securelist (Kaspersky)",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-   "published": "2026-12-15T08:48:06+00:00",
-   "title": "A rastrear Silver Fox na Bielorrússia: do phishing por mensagens ao ValleyRAT",
-   "summary": "O grupo de ameaças Silver Fox expandiu as suas operações para a Bielorrússia através de uma campanha de phishing no Telegram. Os alvos recebem um arquivo ZIP com um atalho malicioso que executa comandos PowerShell ofuscados para instalar o Cavalo de Troia de Acesso Remoto (RAT) ValleyRAT. Este método de infeção em várias fases já tinha sido utilizado noutros países, demonstrando a versatilidade do grupo.",
-   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15054631/silver-fox_securelist-featured_1200x600.jpg",
-   "points": [
-    "O grupo Silver Fox utilizou o Telegram para enviar mensagens de phishing na Bielorrússia.",
-    "A infeção começa com um ficheiro ZIP contendo um atalho (LNK) malicioso.",
-    "A execução descarrega várias cargas úteis até instalar o ValleyRAT.",
-    "Campanhas semelhantes também foram detetadas na China com vetores de acesso diferentes."
-   ],
-   "title_original": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que grupos de ameaças adaptam os seus métodos de distribuição através de aplicações de mensagens populares.",
-   "todo": "Evite abrir ficheiros compactados recebidos por canais de mensagens e desconfie de documentos inesperados."
-  },
-  {
-   "id": "b45df9eb988083a7",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "published": "2026-12-15T08:47:51+00:00",
-   "title": "Microsoft lança hotpatch de emergência para problemas de arranque do Windows",
-   "summary": "A Microsoft está a disponibilizar atualizações de hotpatch de emergência para resolver falhas críticas no arranque do Windows. O problema afeta dispositivos que instalaram as atualizações de dezembro de 2026 identificadas como KB5135659, KB5143587 ou KB5143900. O impacto traduz-se em falhas ao iniciar o sistema operativo.",
-   "image": null,
-   "points": [
-    "A Microsoft emitiu atualizações de hotpatch urgentes para o Windows.",
-    "O objetivo é corrigir falhas de arranque que afetam computadores com atualizações recentes instaladas.",
-    "As atualizações problemáticas incluem as versões KB5135659, KB5143587 e KB5143900 de dezembro de 2026."
-   ],
-   "title_original": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque impede que computadores afetados fiquem inoperacionais devido a falhas no arranque do sistema.",
-   "todo": "Aplique as atualizações de emergência disponibilizadas pela Microsoft para corrigir os problemas de arranque."
-  },
-  {
-   "id": "c3ab90fb3a92f57c",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "published": "2026-12-15T08:46:42+00:00",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "summary": "Foram detetadas 19 extensões maliciosas na loja oficial do navegador Mozilla Firefox concebidas para roubar credenciais bancárias de clientes empresariais do Banco do Brasil. Os suplementos mascaravam-se de ferramentas de diagnóstico para enganar os utilizadores no momento da instalação. Uma vez instalados no navegador, os extras recolhiam dados de acesso à internet banking. O impacto foca-se no rouzo de palavras-passe, cookies e códigos de autenticação temporários.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg",
-   "points": [
-    "Foram descobertas 19 extensões maliciosas na loja oficial do Firefox.",
-    "Os suplementos fingiam ser ferramentas de diagnóstico para enganar as vítimas.",
-    "O alvo principal eram as credenciais bancárias de clientes do Banco do Brasil.",
-    "O malware recolhia palavras-passe, cookies e códigos de uso único."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como atores maliciosos utilizam lojas oficiais de extensões para distribuir software de roubo de dados financeiros.",
-   "todo": "Reveja e remova extensões desconhecidas ou desnecessárias instaladas no seu navegador e instale apenas add-ons de criadores fidedignos."
-  },
-  {
-   "id": "a1b3194a071415ac",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVUNibjd6d3NMdFlESUphazFXa0FHOVRlMDkxd3hJV2VRQ0kwLXRDVkZiWGtvekR2VUNuUmtBWjhUR3lyOVVRSm9iaF9ZaUdTaXhGYjYydDNFTFVGMGFfbVBlLXlTTEVqNlFMT24tbzkxN1dGdUR4ZXNsY043RWt1ZnlmZ0xqR0RyTk9TZ3BSOHZWRVJnQ2Q1aWZxTURma2NpOHhrUGpOSnU0a0VHbFFqYXFLanRwTm82Q25ZWUtaNEktX0E5RE5UeXV0cEJwaWJPYUtlZnRHVlJoWGdfVEJ4ZUNOTmxucXNSYi1RWQ?oc=5",
-   "published": "2026-12-15T08:46:07+00:00",
-   "title": "Gigante energética australiana vítima de ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8425830a811232c2",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOE1EV05abTRfMGJ4NHRKMkVMOFhPTzRiaS16OTVHSkhSRmZoS0FIbzNPemxrYVBtVEduQ3VhNnFjOW4weEprQ3h6VUhDUXpYNEYyVmVrX3hzN0IzUEMyblRpMEZRb1pRbVVPdy1NWW44MC16NC1GM01LcUdjMDN6d0lsWQ?oc=5",
-   "published": "2026-12-15T08:46:00+00:00",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

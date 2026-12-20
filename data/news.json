@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T15:22:24.331729+00:00",
+ "updated": "2026-12-20T15:43:40.297970+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,13 +343,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 133,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "4c1e91f01a2ec832",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published": "2026-12-20T15:26:44+00:00",
+   "title": "Hacker condenado por ataques apoiados pela Rússia ao setor energético dos EUA",
+   "summary": "Um pirata informático foi condenado a 100 meses de prisão por colaborar com um grupo apoiado pelo Estado russo. O indivíduo infiltrou-se e perturbou sistemas em instalações de infraestruturas de petróleo e gás nos Estados Unidos. Esta decisão judicial resulta de um esforço para responsabilizar os autores de ataques cibernéticos críticos contra infraestruturas essenciais.",
+   "image": null,
+   "points": [
+    "Hacker condenado a 100 meses de prisão nos EUA.",
+    "Colaboração com grupo de ataques apoiado pela Rússia.",
+    "Alvos foram instalações de petróleo e gás norte-americanas.",
+    "Ataques visaram perturbar sistemas de infraestruturas energéticas."
+   ],
+   "title_original": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra a responsabilização judicial por ataques cibernéticos patrocinados por Estados contra infraestruturas críticas.",
+   "todo": "As organizações devem reforçar a segurança em sistemas industriais e monitorizar acessos não autorizados a redes críticas."
+  },
   {
    "id": "2950a190e98943e8",
    "source": "TecheNet",
@@ -383,6 +406,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "d5e179ad8745eb5d",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html",
+   "published": "2026-12-20T14:38:23+00:00",
+   "title": "Boletim Informativo de Malware do Security Affairs - Ronda 127",
+   "summary": "O boletim de malware reúne diversas investigações recentes sobre ameaças cibernéticas a nível internacional. Entre os incidentes destacados encontram-se campanhas de spear phishing, exploração de vulnerabilidades e múltiplos malwares direcionados a sistemas Windows e macOS. A publicação aborda ainda ataques de espionagem, extensões maliciosas e novas técnicas de ocultação de código.",
+   "image": null,
+   "points": [
+    "Resumo internacional de investigações e artigos sobre malware.",
+    "Inclui campanhas de spear phishing e exploração de vulnerabilidades.",
+    "Afeta utilizadores e sistemas Windows, macOS e dispositivos móveis.",
+    "Deteta ameaças como backdoors, infecções em extensões e agentes de espionagem."
+   ],
+   "title_original": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque compila ameaças e campanhas ativas recentes que podem comprometer a segurança de utilizadores e empresas em várias plataformas.",
+   "todo": "Mantenha o software atualizado, descarregue aplicações apenas de fontes oficiais e valide extensões e instaladores antes da utilização."
   },
   {
    "id": "d3c65dc578a666bc",
@@ -869,6 +915,23 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFpZUEk2U2wtNXllZTZGV1IyVFNyWFBoWU9JYU04RExUSklzNGx0RHFrMzhnLUtRMmpkVGY1Yklzcm9McXN5TG1uVkpkcmlqdnV4S0lrYVFqWEZ1OEwwVGczTkFtdTN4NXFHZk85RkhkMXJfQTl2RkI4eURDaU5LWnc0cDk3N2lZbTBHSGs0SmY4aHg5VEtpd2dvNnY1elROWU81ZVpiNDlzaG5PYXc?oc=5",
    "published": "2026-12-20T10:24:00+00:00",
    "title": "Austrália investiga ciberataque contra ministério do Interior",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3c72a36fb13ed893",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0RHQUF2aWN4M2o3M1NnRWlLaWlfZ211cHVEdDVsd1NULU5OS0dHZllXU1VzZUd1ZjZtV0NpcnpuRzA1RVppWnpJRkJDVFp3R1dldU1zYmxoMk5SbzRuTlRqSThOSFhISllmbEJaQ18yYko5NTQxWk8ybkVDSzd6S2xqSlk1X0Y2NlM1dzMwQkZYaGtNeUR2ejQyYWFUMmdlY0VSSjZzS0R4dGlEUjQ4bUllZk1CNUVrSm5CN3Y2bVp6RVY3dDcxaGYyMNIBxgFBVV95cUxQaGFqUDQ3QWlwRlFzQXZ4WWh2MTJFQllWUVdvQlhMaUh4VFNpMjFTUFo1U2YyTzdiYk9ubEJkQ3FKN2dhVF9TcTF2LWVOVkJ6WFkwak5WS09HYkhQVWJZLWw1bXlBakZQSURIbjV4UXNXUXR4MWkyZTZhbkpteFR5d0MzcElNeFN1UVRNSFp5Z1I2c045MzNUMDZobkRRaXk5bVdTcnRiRGlkLThwTEFuSmNjZDlWUnhtNGRYMEcyVnlVa0l2Z0E?oc=5",
+   "published": "2026-12-20T10:18:25+00:00",
+   "title": "\"Site\" do Serviço de Proteção Civil dos Açores restabelecido após ataque informático",
    "summary": "",
    "image": null,
    "points": [],
@@ -21794,67 +21857,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "2d215cdbb0c704c4",
-   "source": "RNA - Unimos o País",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelV5MkZldmhacUp4azlheGd5ODN0ZGVVT1pZSzFxVU94QU5kdFhyVm9meXlncVZiOW9KM1NZWDZlU1BiQVV3MzdXcW1zaFF5WWVmMThfdk5wQVNzdFFYVlFtcjNNejZFX2hjd3pOX2dpc3p1SEdKNC1fMWtOX1N5NW11eEZkQXN3cDlHNFZ6b29xMjBBVkJDTFVoWVo?oc=5",
-   "published": "2026-12-15T15:38:32+00:00",
-   "title": "Angola terá primeiro Centro Nacional de Cibersegurança em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "cb5bc5f1bf6ca8dc",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html",
-   "published": "2026-12-15T15:31:36+00:00",
-   "title": "UE Alveja Unidade Cibernética do IRGC por Ataques a Supermercados e Centrais Hidroelétricas",
-   "summary": "O Conselho da União Europeia adotou medidas restritivas contra três indivíduos iranianos e a unidade cibernética Shahid Kaveh, ligada ao Corpo da Guarda Revolucionária Islâmica (IRGC). Esta entidade é apontada como responsável por campanhas cibernéticas em grande escala contra sistemas de controlo industrial na Europa, incluindo supermercados e centrais hidroelétricas em França. O impacto destas sabotagens inclui danos materiais graves e perdas financeiras significativas em infraestruturas essenciais. As sanções impostas aplicam congelamento de ativos e proibições de viagem aos envolvidos.",
-   "image": null,
-   "points": [
-    "A UE sancionou três iranianos e a unidade cibernética Shahid Kaveh.",
-    "O grupo é acusado de sabotagem a sistemas industriais, como centrais e supermercados.",
-    "As sanções incluem congelamento de ativos e proibição de viagens para os elementos listados."
-   ],
-   "title_original": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra a resposta geopolítica e regulatória da União Europeia a ataques cibernéticos contra infraestruturas críticas.",
-   "todo": "Proteger sistemas de controlo industrial (ICS) com segmentação de rede rigorosa e auditorias de segurança regulares."
-  },
-  {
-   "id": "23c6f069acebd232",
-   "source": "CERT/CC (Carnegie Mellon)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://kb.cert.org/vuls/id/171529",
-   "published": "2026-12-15T15:26:08+00:00",
-   "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
-   "summary": "Várias gerações de controladores de pontos de acesso Wi-Fi da MediaTek contêm uma vulnerabilidade de 'heap buffer overflow' na remontagem de fragmentos 802.11. A falha, identificada como CVE-2026-79062, pode ser explorada por um atacante dentro da área de cobertura sem fio sem necessidade de autenticação. O impacto pode resultar na execução remota de código com privilégios de kernel em routers e dispositivos afetados.",
-   "image": null,
-   "points": [
-    "Falha de 'heap buffer overflow' em controladores Wi-Fi AP da MediaTek (CVE-2026-79062).",
-    "Explorável sem autenticação por atacantes dentro do alcance da rede sem fios.",
-    "Permite potencial execução remota de código com privilégios de kernel."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Risco crítico de comprometimento total de routers e pontos de acesso sem fios, permitindo acesso não autorizado a redes empresariais ou domésticas.",
-   "todo": "Monitore os avisos dos fabricantes de routers e instale atualizações de firmware logo que estejam disponíveis."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:05:20.972181+00:00",
+ "updated": "2026-12-21T00:22:23.195349+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
   },
   {
    "source": "Infosecurity Magazine",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 122,
   "unenriched": 0,
   "errors": []
@@ -358,20 +358,37 @@
    "link": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
    "published": "2026-12-20T23:12:25+00:00",
    "title": "Anthropic lança Rattle, uma linguagem semelhante ao Rust, para quando a IA escreve a maioria do código",
-   "summary": "A empresa Anthropic lançou o Rattle, uma nova linguagem de programação inspirada no Rust e destinada a comprovar a correção de programas até ao nível dos executáveis x86. Esta ferramenta foi disponibilizada no GitHub como uma pré-visualização de investigação, incluindo um assistente de provas e um modelo formal de processadores x86. No entanto, a organização alerta que o software não deve ser aplicado na implementação ou verificação de código malicioso ou não fidedigno.",
+   "summary": "A empresa Anthropic disponibilizou no GitHub a Rattle, uma nova linguagem de programação inspirada no Rust e acompanhada por um assistente de provas e um modelo formal de processadores x86. Esta ferramenta de investigação permite demonstrar a correção de um programa até ao nível dos bytes do executável compilado. Contudo, a criadora alerta que a tecnologia ainda não deve ser aplicada em ambiente de produção ou na verificação de código malicioso. O lançamento surge num contexto em que a inteligência artificial assume a escrita de volumes crescentes de código.",
    "image": null,
    "points": [
-    "A Anthropic desenvolveu e lançou a linguagem de programação Rattle no GitHub.",
-    "A ferramenta permite comprovar a exatidão do código até aos bytes compilados.",
-    "O sistema inclui um assistente de provas e um modelo de processadores x86.",
-    "A empresa avisa que o Rattle não serve para verificar código malicioso."
+    "A Anthropic lançou a linguagem de programação Rattle como antevisão de investigação no GitHub.",
+    "A ferramenta permite provar a correção de programas até ao nível dos bytes compilados em x86.",
+    "O projeto inclui um assistente de provas e um modelo formal de processadores.",
+    "A empresa desaconselha o uso da linguagem em produção ou para verificar código não confiável."
    ],
    "title_original": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
    "category": "IA",
    "translated": true,
    "enriched": true,
-   "why": "Importa porque oferece uma nova abordagem para garantir a segurança e a correção do código gerado por inteligência artificial.",
-   "todo": "Utilize esta ferramenta apenas em ambiente de investigação e evite aplicá-la na verificação de código não fidedigno ou malicioso."
+   "why": "Importa porque oferece novas abordagens matemáticas para garantir a segurança do código gerado por inteligência artificial.",
+   "todo": "Acompanhe a evolução de ferramentas de verificação formal, mas evite utilizar projetos em fase de investigação para sistemas em produção."
+  },
+  {
+   "id": "2f64cd8c28ad95fd",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UbTEwUVNWazhFeW1ESjZXaExEc1VfNmdEdVNnd0VIYzUxcDJLVllYX25naGs0ck02WkFHUEhaREt1Qm9GenhXbnJ1Z1FIRHoydGZLSlRfbmlTY2NRS0lQUm9BM0M3QkxVYWRTMFFJY01keGFINEZnYg?oc=5",
+   "published": "2026-12-20T23:05:00+00:00",
+   "title": "Um ciberataque não espera por despacho",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "ddd1c90d53036937",
@@ -20633,28 +20650,6 @@
    "enriched": true,
    "why": "Evidencia como a evolução das ferramentas de IA pode acelerar e potenciar a capacidade ofensiva de potenciais atacantes.",
    "todo": "Implemente defesas em profundidade e mantenham os sistemas atualizados para mitigar o impacto de exploits automatizados."
-  },
-  {
-   "id": "0a626900c90abb50",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33628",
-   "published": "2026-12-16T00:11:40+00:00",
-   "title": "Quem pode desligar a tomada a 24 de dezembro?",
-   "summary": "Aproxima-se o dia 24 de dezembro e muitos dos responsáveis por tomar decisões críticas estarão ausentes devido a viagens ou festividades familiares. Nestas alturas, os telemóveis encontram-se frequentemente incontactáveis nos bolsos dos casacos. Esta situação deixa as organizações mais vulneráveis a incidentes durante o período festivo. A falta de supervisão imediata pode atrasar drasticamente a resposta a potenciais emergências.",
-   "image": null,
-   "points": [
-    "Feriados e festividades afastam os decisores habituais.",
-    "Telemóveis silenciosos dificultam a comunicação urgente.",
-    "A ausência de pessoal crítico aumenta o risco de inação."
-   ],
-   "title_original": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a ausência de decisores durante a época festiva pode atrasar a resposta a incidentes críticos de cibersegurança.",
-   "todo": "Garanta equipas de piquete e planos de contingência claros para o período de férias."
   }
  ]
 }

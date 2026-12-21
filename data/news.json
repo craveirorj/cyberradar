@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T09:03:31.986474+00:00",
+ "updated": "2026-12-21T09:23:57.372021+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,12 +14,12 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,12 +344,95 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 3,
   "pending": 113,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "1f901c42bc4a4cbf",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
+   "published": "2026-12-21T09:15:00+00:00",
+   "title": "ICO alerta para ano recorde de incidentes de violação de dados relacionados com cibersegurança",
+   "summary": "O regulador britânico de proteção de dados, o ICO, registou um valor histórico de incidentes cibernéticos. Foram contabilizadas milhares de ocorrências que resultaram em brechas de dados pessoais. Esta situação demonstra um aumento significativo nos problemas de segurança reportados à entidade. O impacto reflete-se na exposição massiva de informações confidenciais de cidadãos.",
+   "image": null,
+   "points": [
+    "O ICO registou 3270 incidentes cibernéticos.",
+    "As ocorrências resultaram em violações de dados pessoais.",
+    "O regulador britânico assinala um ano recorde nestas incidências."
+   ],
+   "title_original": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra o agravamento contínuo das falhas de segurança e a necessidade urgente de melhor proteção de dados nas organizações.",
+   "todo": "Reforce as medidas de segurança e monitorização para evitar perdas de dados pessoais."
+  },
+  {
+   "id": "c3c0706b71cb38cf",
+   "source": "Plataforma Media",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFFnVFdfYy1mZFRDN1ZzWUVkVFQ4aFRGRzdkOXFuNDlJT2lXRHpiWi1NekFVeGxlZlNDX2tEWkRkRDJ4Z2oyNVQ2VENSczFEZ1dYRGVYU2w3bnowTTRaNzlNbk1zR1p4VXRMeWdUX3NCU285cUw5NjVoamNzVWlUQTQ0a09hajhDMTFjSzNYWDhMLWFCeU9lYXdfM1FsNDBYMmVUc3BrcHdPLVV0cWJFRURIZzVBMGhpS2hyUENXNUtiZFJaVmdB?oc=5",
+   "published": "2026-12-21T09:06:04+00:00",
+   "title": "Alerta mundial: hackers estão a varrer a Internet à procura de servidores vulneráveis",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "09446fe838ce8b9b",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
+   "published": "2026-12-21T09:03:18+00:00",
+   "title": "Da acumulação de privilégios à violação cibernética",
+   "summary": "A acumulação excessiva de permissões ao longo do tempo, conhecida como 'privilege creep', facilita o trabalho dos atacantes quando comprometem uma conta. Contas antigas, acessos temporários não revogados ou mudanças de funções deixam utilizadores com privilégios desnecessários sobre dados sensíveis. Se a conta for invadida, o cibercriminoso obtém o mesmo nível de acesso do utilizador legítimo. O impacto traduz-se em brechas de segurança severas cujas vulnerabilidades foram construídas ao longo de anos.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4263163-0-98440200-1797843797-DC-Studio_shutterstock_2379921221_16z9.jpg?quality=50&strip=all",
+   "points": [
+    "O fenómeno 'privilege creep' acumula permissões excessivas ao longo do tempo.",
+    "Contas comprometidas dão aos atacantes o acesso dos utilizadores legítimos.",
+    "Falta de visibilidade sobre acessos dificulta a identificação de riscos."
+   ],
+   "title_original": "From privilege creep to cyber breach",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permissões excessivas mal geridas ampliam drasticamente os estragos causados por um ataque informático.",
+   "todo": "Reveja regularmente os acessos dos utilizadores e elimine privilégios que já não sejam necessários."
+  },
+  {
+   "id": "a9e72c59bff107ff",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/microsoft/windows/windows-11-nova-funcao-apagar-discos-vender-pc-cloud-rebuild/",
+   "published": "2026-12-21T09:00:35+00:00",
+   "title": "Vai vender o PC? Nova função do Windows 11 apaga o disco e impede roubou de dados",
+   "summary": "Vender ou reciclar um computador antigo apresenta riscos de segurança, pois uma simples reposição não apaga permanentemente os ficheiros. Pessoas com conhecimentos básicos conseguem recuperar fotografias, documentos e credenciais através de ferramentas específicas. Para solucionar este problema, a Microsoft introduziu uma nova funcionalidade no Windows 11 focada em apagar totalmente o disco. O objetivo é impedir o roubo de dados pessoais antes de o equipamento mudar de mãos.",
+   "image": null,
+   "points": [
+    "A reposição comum de fábrica não apaga totalmente os dados do PC.",
+    "Ferramentas de recuperação conseguem extrair ficheiros e credenciais antigas.",
+    "A Microsoft integrou no Windows 11 uma nova ferramenta de limpeza segura de discos."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "É fulcral para evitar que dados pessoais e credenciais caiam em mãos erradas ao descartar um computador.",
+   "todo": "Utilize a nova função do Windows 11 para apagar o disco em segurança antes de vender ou reciclar o seu computador."
+  },
   {
    "id": "a7e5bd7c8c976cc6",
    "source": "Infosecurity Magazine",
@@ -20284,80 +20367,6 @@
    "enriched": true,
    "why": "Destaca a vulnerabilidade da sociedade face a falhas prolongadas em infraestruturas digitais e essenciais.",
    "todo": "Criar planos familiares de contingência e preparar alternativas para o acesso a bens e serviços essenciais."
-  },
-  {
-   "id": "c837d4cf2e9b4464",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QaFo3alIwbUtNOWZKZHlJak85dXMxTGl3VHRRWnJUYkllYklpbnQ1WVdKOFhXMV9tMTJlcHdjMm01cWI2U3RDZVAyaHJ6TldtdVdNQ252X0lRUjRkUUdWZjZNMmhVVTBZc2dac0xReEZQYzNRNUVoM2FwV2lrOG8?oc=5",
-   "published": "2026-12-16T09:17:22+00:00",
-   "title": "Falha hotd0g no iPhone permite a um app ler os dados dos outros",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "381e128b2c2f1778",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlMlNrSG0xR1NnVXYtdHJCcjJYbUJLejlsb2k0aF9BTmFDekxzZ19fN1NLQWpKRGlkUDhvRGNPQ2doVHEwY0I3Z0IxdV9uMVdrZzF1aVpfVjNHc0taYUV1YlJ3RzE2WWJxUkI4Rk1UcGVxTDA?oc=5",
-   "published": "2026-12-16T09:11:22+00:00",
-   "title": "ZAP, o que é e como usar para testar a segurança do seu site",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3a0b9250088e66a9",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
-   "published": "2026-12-16T09:08:17+00:00",
-   "title": "Askeal Starter traz inteligência artificial e OSINT curada para equipas de segurança",
-   "summary": "A empresa Askeal desenvolveu uma nova plataforma pensada para profissionais de TI e cibersegurança. Esta ferramenta junta inteligência artificial com o conhecimento de investigadores e dados de inteligência de fontes abertas curados. O objetivo é garantir maior precisão técnica, rastreabilidade e fiabilidade nas respostas geradas pela IA. Com esta solução, as equipas conseguem tomar decisões operacionais mais informadas e fundamentadas no seu dia a dia.",
-   "image": null,
-   "points": [
-    "A Askeal criou uma plataforma para equipas de segurança e TI.",
-    "A ferramenta combina inteligência artificial com OSINT e especialistas.",
-    "O sistema foca-se na precisão técnica e na origem da informação.",
-    "Ajuda os profissionais a tomarem decisões operacionais mais informadas."
-   ],
-   "title_original": "Askeal Starter brings AI and curated OSINT to security teams",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque melhora a fiabilidade da inteligência artificial utilizada nas decisões críticas de cibersegurança.",
-   "todo": "Avalie a integração de ferramentas de IA com curadoria especializada para apoiar a análise de segurança da sua organização."
-  },
-  {
-   "id": "5da8d056b845f5a3",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0k1TlZQNldFYjVPdW5Lb0MzcE9CWUx3VWI3a1R2MWF5VVhBcDVsdFR1NGVNenZhSkwxcy12Qnh0bmdYQzhVRGdldXVQV1B5Y2RkT1pPaXVoR0hVMHgtdVBTWmZZR2dfeHlWcnVvV1hhUHRqMEhqQkFoRW9JeEtrQmlJWUNFZU1QZzlMbg?oc=5",
-   "published": "2026-12-16T09:07:18+00:00",
-   "title": "Em quanto tempo os bots acham um servidor novo",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

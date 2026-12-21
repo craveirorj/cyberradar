@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T17:42:54.462418+00:00",
+ "updated": "2026-12-21T18:04:40.133138+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,18 +18,18 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Canaltech Segurança",
@@ -139,7 +139,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "AWS Security Blog",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -259,7 +259,7 @@
   {
    "source": "Check Point Research",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Securelist (Kaspersky)",
@@ -274,7 +274,7 @@
   {
    "source": "Troy Hunt",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Cyber Centre Canadá",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 4
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,17 +314,17 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,12 +344,85 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 145,
-  "unenriched": 0,
+  "done": 1,
+  "pending": 143,
+  "unenriched": 1,
   "errors": []
  },
  "items": [
+  {
+   "id": "0a253965d8e505c8",
+   "source": "SAPO Tek",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://tek.sapo.pt/noticias/computadores/artigos/cgd-notificou-centro-de-ciberseguranca-ontem-servicos-ainda-podem-demorar-dois-dias-a-ser-repostos/",
+   "published": "2026-12-21T17:58:16+00:00",
+   "title": "CGD notificou Centro de Cibersegurança ontem. Serviços ainda podem demorar dois dias a ser repostos",
+   "summary": "A Caixa Geral de Depósitos foi alvo de um ciberataque, tendo notificado o Centro Nacional de Cibersegurança a 20 de dezembro. O CERT.pt está a colaborar com a instituição bancária para normalizar a situação com a maior brevidade. Contudo, a recuperação total dos serviços poderá ainda demorar até dois dias.",
+   "image": null,
+   "points": [
+    "A CGD comunicou um ciberataque ao Centro Nacional de Cibersegurança a 20 de dezembro.",
+    "O CERT.pt e a CGD trabalham conjuntamente para repor a normalidade.",
+    "A reposição completa dos serviços afetados pode demorar dois dias."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque afeta a disponibilidade dos serviços bancários para os clientes da instituição.",
+   "todo": "Acompanhe os canais oficiais do banco para obter atualizações sobre o estado dos serviços e siga as recomendações de segurança habituais."
+  },
+  {
+   "id": "71438a4349985e0d",
+   "source": "Tek Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeHc2WXRzbmFQVmRCT1JrbjBRcEE4Z1dtZ051by1UNTJ2SmdpUHp4c1FYMnJydUpaRU00MmpGYS0xVjBkaW4yX0tlX0tSS2dZNXpiaG9TQ3BraU8wQlpzSk91UXJWOUhSSWhHN2xoang3OTZIWXZEMXJhZkU5SmhpVGdMc0FSQkZhZC15T2JFQzc1TTR0NDFDVkYycEFBOElPa1R1X0hSM0Vpa0ZkeFltVG9MbERMblVHU01JN3VkbHNXaEtwVWRzbTQ4UnFWLW9IN0k3T1QxQXhFLVBOa3U4U01hZw?oc=5",
+   "published": "2026-12-21T17:58:16+00:00",
+   "title": "CGD notificou Centro de Cibersegurança ontem. Serviços ainda podem demorar dois dias a ser repostos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f80b3fcf54eadd73",
+   "source": "New Age BD",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlpQRzBIdzBldEdZNV8xY3hnMG5wUnRVRmM3YnhIazBrWVhPWWxadGJ6cGlUTXp3YVE5ck9zcHpFR29pQWxqNUcxeEFTMl9XNGQ5TEhOQnROWHRmbjhSakx0dGZRcUcyY0pRaUg3UjhPR09oeDdCQ24wR2Z2ZXBuVFc3T25OMVM4R2JzV0p6YTRhdWtxem1VVzQtaW1vMV9vTGNudm9kYWg0UUU0VV9scnlhR0x6ejBjd3FDR0JZdw?oc=5",
+   "published": "2026-12-21T17:58:00+00:00",
+   "title": "Portugal’s largest bank hit by cyberattack amid spate of breaches across Europe",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f9217c984ecb5383",
+   "source": "Wintech.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0dlhnckVrZ0ZzM0YzQTlOSnNVcWhzeTNXcU5TX1NRSUdfLW1tSFBmcXBTVWFNTWtWT1VzMlpIMnlNempjQ3l0cTJjMWYyc3dJWjBQTlYyd3pqQmpTb1RwdnhhbkdBTHNNX1lKVXFmUlBYc092OGFr?oc=5",
+   "published": "2026-12-21T17:51:47+00:00",
+   "title": "O backup que ninguém testou",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "596c2159ca008e25",
    "source": "Troy Hunt",
@@ -378,6 +451,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0JxRXZSTGk0ZVQ3dWRtLUxTdlhpS2JWanlrUDI5OHRBY2hCMjFKTUhoQ0EzVUsyZmdmbTA2MEFmdDVkSFppY1plbG83a21DQTg2WHlnWWxtaVBaX3VkanZwenpuS0RzcVBJcHA5M3hKMHJ3dzZkY1U5OVpRd3FZWm1aYUNSV0ZhREVnVFdESEo1VUdfWXVFeklpOWY5RGVfS1ZKMmt0Y19rT0Uz?oc=5",
+   "published": "2026-12-21T17:36:02+00:00",
+   "title": "17h Bancos têm de investir em cibersegurança, diz Santos Pereira",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "cbeab9b7b0309306",
+   "source": "RTP",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0doUGVYWTdObG5OQmJGd2FtWWU3RWJOTjYwb2Q1WmNuR3JuX05WSkVhbEhWR3dHUnV2aFhpNDhVNTRKaTRId1BIN3JodnZtSnZkWUdIektzRlpyd09fY2tmYjJjdURSRFRrbTVkdXdaN0hfVUNOZ2I5MWtUSDV5RVR3aHFXMXlwQno1T3N0c0NaWjRVOGFKcDBLZkNMRmVnWFdQdzBKVks4TkFOaDlzQmhvZGwxT3dYU3lNUzN3?oc=5",
    "published": "2026-12-21T17:36:02+00:00",
    "title": "17h Bancos têm de investir em cibersegurança, diz Santos Pereira",
    "summary": "",
@@ -436,6 +526,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "c342f3a2a3e74644",
+   "source": "Pasquale Pillitteri",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNci1uZ25XcFFLclo3SmN5RlpZMDFzUHVNY1kwSVEzUGtxeHgyZFN2SFNUWWJlZWYtckxhV3pFcnU5VGRIeFhCcUZEMHhQTHpFSlVzdHFab3RqSEJIVHF2U09PcVhQSC01R1YxN2JBeGFwWXhxU3poOHlsTnlqV05RdEFFT3dyeTFSSVJHd1JiVXhPQ1Vj?oc=5",
+   "published": "2026-12-21T17:26:00+00:00",
+   "title": "Vazamento na AU10TIX atinge usuários de Coinbase, Saxo e Payoneer",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -652,6 +759,23 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "fafce131718cec91",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "published": "2026-12-21T16:48:41+00:00",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "In this article Why organizational leaders should care CyberStrikeAI at a glance CyberStrikeAI in the wild Defensive priorities Mitigation and protection guidance The takeaway References Artificial intelligence has changed how quickly and widely threat actors can find and exploit weaknesses. Agentic offensive frameworks (AOFs) let operators direct AI agents that can take an objective, plan attack steps, run established security tools, interpret the results, and adjust when something fails. At scale, that loop can work through unpatched applications, exposed credentials, and overly permissive servers across many organizations at once. While ARTEX has received significant media attention as a prominent AOF adopted by threat actors in the recent weeks, it is far from the only framework of its kind. Public reporting has also documented malicious use of others, including CyberStrikeAI, HexStrike AI, and PentAGI. Microsoft has linked activity associated with CyberStrikeAI in attacks, namely during an intrusion at an internet service provider (ISP). First released as an open-source, AI-powered penetration testing platform, CyberStrikeAI has been used by threat actors in malicious operations since early 2026. This article examines CyberStrikeAI’s capabilities, its linked use in malicious operations, implications for the evolving threat landscape, and how organizations can defend against these threats. Why organizational leaders should care AOFs enable threat actors to pursue several attack paths in parallel and adapt when one fails. In one intrusion Microsoft investigated, the operation placed web shells on three additional servers within 13 minutes of its first observed command. At that speed, defenders cannot count on identifying and stopping an intrusion manually once it sta"
   },
   {
    "id": "a3abdb671f39f79f",
@@ -21651,154 +21775,6 @@
    "category": "Ransomware",
    "translated": true,
    "enriched": true
-  },
-  {
-   "id": "a950ed0d843a9136",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS2lON2ZYNDRyLWtSZmh6OTJ2RE10R1lCM0NCX1diOFF2ejNaY3E4cHlrS0RHMTN4dWxnUk1CdzJ3Q2tKaTlaTDhqb2F0ODdIMkhXd0JDem9CRDBZaGpxVzk2dFVTNnZBTGt2MkZlMmtnX1ktc3h4UjRxNjRtSDk4aVVWeHFKMllEbkQ2UDJLRVdtWGtBcVhqWlIxdGRGZw?oc=5",
-   "published": "2026-12-16T17:55:08+00:00",
-   "title": "Google lança o Gemini Titanium, modelo de cibersegurança só para parceiros aprovados",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "4af3ea35559007fd",
-   "source": "ECO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdHhNeUVYdS0tYVQtZFhabnpRQ3dfWTNTWHV5VC15ZXNnQjkyd1hxcUZuUUhmOGpxVHBMQ09ULUs1VU9hT3ZkMHh3eWYza0JYVEVBQzNpMnZHSGhtWnlUNU9mTDRBdm9CdlBCdEhzUW43Mm50ejNIMGNOeWhOMTdoV1NWMzVxVS1mcEpJVUpNMTRGMXk0aTlrNmFqNzVPRGF3YW9Fd3VnM2JWWFdIQ0VfTktORGhwWlZBN2wzaHQ3N0NKM1lnUFowWWh0SEFZT3o0MHNlV1NuU0Q?oc=5",
-   "published": "2026-12-16T17:50:33+00:00",
-   "title": "Polónia sobe limite aos dividendos da banca mas impõe ‘almofada’ para cibersegurança. Banco do BCP cai mais de 7%",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "99be3d922ba2f48b",
-   "source": "Malwarebytes",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUNwazNrdkVySlR3d0ZWTHlEYUl3MjJMS3BwZ3FSMHhUTzYxY2N6Z2hZWnFSaWpGSjdiR05zVHhPM1Npa293bEtNbUg3OFRuMVdqWjNtMHRHXzRJM0l5LW9sOENydWN1RzMwLTlsNlp5UU9KNW1WdXVZejBsSDl6TExIbFB2eTFBa3lhVTZ4cldWNHNsT2RUOHRBcjFaczJUbkRFNnRfMzNUaGJRcmo2eg?oc=5",
-   "published": "2026-12-16T17:49:31+00:00",
-   "title": "Chrome A atualização corrige 236 falhas de segurança, sendo 22 delas críticas.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e2b9b06a4543d9eb",
-   "source": "Zamin.uz",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkFVdmdOSmxMZFhhM0hLVmgzRnVDckt5dkxFQU9RNXdFNHBNaE4xYWo5VEd1TEpQN2FaMEo3VDNhemZ3NzVCaDNxUmxtY0p1SnhCZ05CYTJYYTRrRWlWNGV3Mk1lUDF2ZEUwaHRnOTRVMTFNX3hkdGllZ3diRHhHdGRfODYzTVh5OHk5MlBXUXhqMUtFWlBNRzdxWTBucjJPcVpHVDMzb2JJcnZ0cGlVNXZNbHctU3ljVGhnS2JJYm4?oc=5",
-   "published": "2026-12-16T17:46:00+00:00",
-   "title": "2030 World Cup: FIFA approves quotas, Asia allocated 8 spots",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ab8f2dd2ad81441a",
-   "source": "Zamin.uz",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmxEODRoLVkycURNeXZXeUxnODVYTDB6V21peXV5cG94NlhUQXFtTVM4UHdDamNZMkt5V3hkR0czX29lMGJnUy1xU2ZVZndFRWhDVlpQNEEzT1dXa1k4TElKMUxzYTl6RmpjOG5BU3NkRm9zWDRSRUxkS21jOS01b1hqaFY2bE5wckV6MndmTFVIMjRqS1hIRktzYjM?oc=5",
-   "published": "2026-12-16T17:46:00+00:00",
-   "title": "2030 World Cup: FIFA approves quotas, Asia allocated 8 spots",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ce24da9bde63cd79",
-   "source": "Executive Digest",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdINlVoUXNXWTgtcUZzSlM3NXlxOVE3VGRjNDQ2X1F0V3M4dGJfeFRwdDNGVlFCQTRudWtyMDAtRXM1a2JRb3NyUHVoUGVtTTU2QkZlckVNUVEtaWU5ZDVCekNHN1JZWjRZQzd6N3R2VGVqdVprLURUTldNZkd2UGFuM2pCZzdTYUNSQm5ZN0YzWWZ4Q2x3MXpBSTM0cjAzY1dnQzJ6MEVSS2lDWlBUS0JKN3JJNVI1X1Blbmo0LXBDTXc?oc=5",
-   "published": "2026-12-16T17:46:00+00:00",
-   "title": "Ciberataque à Bimby expõe 4,68 milhões de registos com dados de clientes e agentes comerciais",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "328230a69db86fc0",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
-   "published": "2026-12-16T17:44:00+00:00",
-   "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
-   "summary": "Uma falha de segurança na Microsoft foi explorada por hackers para invadir mais de uma dezena de agências federais em poucas horas. O ataque teve uma escala massiva e recorreu a capacidades de inteligência artificial. Perante a gravidade da situação, os democratas do Congresso já prometeram tomar medidas.",
-   "image": "https://imgproxy.divecdn.com/lxfs1zJVz8s3b4SHVN6cny7lkrXe3Jnr1HuR27unGIo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jaXNhX29mZmljZS5qcGc=.webp",
-   "points": [
-    "Hackers invadiram mais de uma dezena de agências federais norte-americanas.",
-    "O ataque ocorreu no espaço de poucas horas através de uma vulnerabilidade da Microsoft.",
-    "Foram utilizadas ferramentas e capacidades de inteligência artificial nos ataques.",
-    "Membros do Congresso prometeram intervir e agir na sequência das invasões."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como vulnerabilidades em grandes fornecedores e tecnologias de IA podem ser usadas rapidamente contra entidades públicas.",
-   "todo": "Mantenha os softwares atualizados e monitorize de perto os sistemas para detetar acessos não autorizados invulgares."
-  },
-  {
-   "id": "fcfd4fc150c747ad",
-   "source": "Zero Day Initiative",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
-   "published": "2026-12-16T17:43:38+00:00",
-   "title": "The Apple Security Update Review for December 2026",
-   "summary": "A Apple lançou um pacote massivo de atualizações de segurança para dezembro de 2026, corrigindo 347 vulnerabilidades únicas em múltiplos sistemas operativos e produtos. Entre as falhas destacam-se vulnerabilidades críticas de execução remota de código, como a CVE-2026-132473 no OpenSSH e a CVE-2026-131524 no CUPS. Estas falhas afetam vários sistemas Mac, permitindo que atacantes remotos executem código malicioso sem exigir interação do utilizador.",
-   "image": "https://images.squarespace-cdn.com/content/v1/5894c269e4fcb5e65a1ed623/1797365364999-XIBB0JZVLUSN61M0YH41/Apple+Patch+Blog+Title+Card.png?format=1500w",
-   "points": [
-    "A Apple corrigiu 347 CVEs em vários dispositivos, incluindo iOS, macOS e watchOS.",
-    "Foram identificadas falhas críticas de execução remota de código no OpenSSH e CUPS.",
-    "As vulnerabilidades permitem a atacantes remotos executar código ou causar falhas nos sistemas.",
-    "Apenas uma parte das pontuações de gravidade foi inicialmente publicada por bases de dados externas."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Demonstra o volume imenso de correções mensais que afetam o ecossistema Apple e os riscos associados a falhas em subsistemas centrais.",
-   "todo": "Atualize rapidamente todos os dispositivos Apple suportados para as versões mais recentes disponibilizadas."
   }
  ]
 }

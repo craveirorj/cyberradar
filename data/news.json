@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T21:25:22.739784+00:00",
+ "updated": "2026-12-21T21:42:58.817782+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -229,12 +229,12 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Sophos News",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
@@ -344,12 +344,57 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 151,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "de80848a753c540e",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
+   "published": "2026-12-21T21:23:47+00:00",
+   "title": "Apache corrige falhas de gravidade máxima no Traffic Server que podiam expor recursos protegidos",
+   "summary": "A Apache Software Foundation corrigiu 39 vulnerabilidades no Traffic Server, destacando-se duas falhas com a pontuação máxima de gravidade 10.0. O problema principal, identificado como CVE-2026-150543, afeta versões específicas do software de proxy e cache e resulta de falhas nas regras de controlo de acesso baseadas em IP. Esta falha permitia que um atacante remoto e sem autenticação acedesse e modificasse dados protegidos sob configurações específicas. A organização recomenda a atualização imediata para as versões corrigidas.",
+   "image": null,
+   "points": [
+    "A Apache corrigiu 39 vulnerabilidades no Traffic Server, incluindo duas com gravidade máxima.",
+    "A falha CVE-2026-150543 permite acesso indevido a recursos protegidos por falhas nas regras de ACL.",
+    "Atacantes remotos podiam explorar o problema sem autenticação para ler e modificar dados.",
+    "A Apache insta todos os utilizadores a atualizarem para as versões corrigidas."
+   ],
+   "title_original": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas vulnerabilidades críticas em servidores proxy podiam permitir o acesso remoto e não autorizado a dados protegidos.",
+   "todo": "Atualize o Apache Traffic Server para as versões corrigidas mais recentes e reveja as configurações das regras de acesso."
+  },
+  {
+   "id": "4dd8e20cb6ef8472",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "published": "2026-12-21T21:20:00+00:00",
+   "title": "EUA revelam acusação contra dois alegados membros do grupo de cibercrime ShinyHunters",
+   "summary": "As autoridades dos Estados Unidos revelaram uma acusação formal contra dois homens, que já enfrentam processos judiciais em França por crimes informáticos. A acusação detalha a participação de ambos no gangue de cibercrime ShinyHunters e no fórum BreachForums. Esta medida legal expõe o envolvimento dos suspeitos nestas conhecidas plataformas de atividades maliciosas.",
+   "image": "https://cms.therecord.media/uploads/doj_logo_green_code_f20ed46844.jpg",
+   "points": [
+    "Dois homens foram formalmente acusados num tribunal dos Estados Unidos.",
+    "Os suspeitos estão ligados ao gangue de cibercrime ShinyHunters e ao fórum BreachForums.",
+    "Os indivíduos já enfrentam processos judiciais anteriores em França."
+   ],
+   "title_original": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra a cooperação internacional na responsabilização de membros de gangues de cibercrime e fóruns ilícitos.",
+   "todo": ""
+  },
   {
    "id": "40dd48507e0b8c17",
    "source": "The Register Security",
@@ -21992,114 +22037,6 @@
    "enriched": true,
    "why": "O aumento exponencial de ataques demonstra que o setor das criptomoedas continua a ser um alvo prioritário e altamente lucrativo para o cibercrime.",
    "todo": "Adote medidas rigorosas de custódia de ativos e realize auditorias de segurança frequentes em contratos inteligentes e plataformas de investimento."
-  },
-  {
-   "id": "0e570f4b2e8a199a",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "published": "2026-12-16T21:37:40+00:00",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "summary": "A plataforma de reservas online Hostelworld foi vítima de uma violação de dados após atacantes explorarem uma vulnerabilidade nos seus sistemas informáticos. O incidente resultou no acesso indevido a informações sobre reservas e contactos de hóspedes. A empresa já iniciou o processo de notificação aos clientes afetados para os alertar sobre o sucedido. Esta falha de segurança expõe os utilizadores a potenciais riscos de engenharia social e tentativas de phishing.",
-   "image": null,
-   "points": [
-    "Plataforma de reservas Hostelworld sofreu violação de dados.",
-    "Atacantes exploraram uma vulnerabilidade nos sistemas informáticos da empresa.",
-    "Dados de reservas e contactos de hóspedes foram acedidos indevidamente.",
-    "Clientes afetados estão a ser notificados pela empresa."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque expõe dados pessoais sensíveis de clientes, aumentando o risco de fraudes e contactos maliciosos direcionados.",
-   "todo": "Fique atento a contactos suspeitos em nome da Hostelworld e altere passwords caso utilize credenciais semelhantes noutros serviços."
-  },
-  {
-   "id": "3fe8e0ec61909af2",
-   "source": "Terra",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM2VaRTlXWmFSR2xoeE5PTVItbnozb1dnenpuMjFTczN5RnlGdEc5bUtveGNOdEJwUEd4aW04ZWx2Nzd1Q0tqeGIzWWtzYXhGazJseGdhM2hrUG1OSW9vanVURDFzQ3cwaE9salU0TlY3MnRxcjZLWmVjMDEta0hHQVBhc3hmaVo4YUJUZnFPSFM1Mmk2d1BrZlZRQ0o3Uk9IMmVUOTZkNzR5Q3FDa2ZZV01maksyUjQ2VDNoak9jUzRjRHJiUVBWUkxR?oc=5",
-   "published": "2026-12-16T21:33:00+00:00",
-   "title": "Check Point prevê fraudes com IA no Brasil em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0e018bbc532f643a",
-   "source": "www.itsecurity.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVN5UDJOaWJqWFRxY3RwWm5SenlMV1YwSHQ2NHBJYzBPc1VRQ1RSNjFpOVlVN0JCRGxwWEljTGpfTFdmTFY4X2ladkVEY1djSVh1VGpISlBkOC1OYTJyc1lKRXJkVHlFbGVaWHhTWkFlQ2UzcE4ta1h5YU1hZ3RLaEpuWlhNU0dvUEZUWHY4WDBwODlT?oc=5",
-   "published": "2026-12-16T21:32:59+00:00",
-   "title": "CISA alerta para exploração de falha no VMware Tools",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "5b86012bf5ec7064",
-   "source": "TI INSIDE Online",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXBTWHA5XzZMZjFRX3cxanpJbENHMGFTdHdXRy1OcGhKVkJsdXA0MG5sVDZjZUdfSlAzU0s1eXVtN3lxVFJZMkN3d3JLTXF6WW1DZUlJVjJ4OXFwdW1hT1U5WlNHN090d0ZQMmhCRTFEWkltd2JtaWpCYU9mQTJCNlkxSEw2Y01rWnhZSm9tRE5LTy1HY2tFUkppMWVtQ2hHZWxlWHA0WGR0dHhaejJuTlZVdGRFMGN2NWdsNTBrRGs4QmM?oc=5",
-   "published": "2026-12-16T21:27:57+00:00",
-   "title": "Golpes com reservas reais de hotéis atingem 72 países e miram dados de cartões de crédito",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e89db4bde0ddad17",
-   "source": "SAPO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHFsVEtmNTVHYWN6VGV5SmdFVzVfZGJ5MXo1VnJoWVp5cnNMcHA4X2x2TnlBTXpMcHRURWZNUVZiMm9KMjM2Z1BZdVVDQnpKQ08yZlpKT3RKTkJCYU1CSXVmVTA1cm1xM2k1YXh4SFZ5THo3bzVyX0p5aTBadXdYTVN2Q1FqMGVDVFM3ODYzTE9lOWxERFJaaVZsQ1JDUjh2RE13ZmhZR2t0RUNJbllMSFhmU00?oc=5",
-   "published": "2026-12-16T21:27:00+00:00",
-   "title": "Tem uma Bimby? Empresa investiga possível fuga de dados de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "6fff728f05508712",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WdzhNSGNiZlVYbDBjQ1RETkdfU1U0cG1CcnA4RmJ1R0ZiWlNXOU10QV9yTFd5R29XTUd1T3BjVDdfSnJmZXl6SzJweEp3RzRfaXI5WmlpV0NxNzlxZXh6RkVhcENldWxUNHhYdzhaaWZqdw?oc=5",
-   "published": "2026-12-16T21:21:46+00:00",
-   "title": "Gemini Titanium vs GPT-6 Cyber: Um Terço do Preço por Token",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

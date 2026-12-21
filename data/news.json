@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T07:42:27.246213+00:00",
+ "updated": "2026-12-21T08:04:13.661647+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
   },
   {
    "source": "Infosecurity Magazine",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -343,13 +343,35 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 118,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "f22b26f961876ba7",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "published": "2026-12-21T07:27:23+00:00",
+   "title": "FBI expõe empresa falsa de blockchain ligada à Coreia do Norte e associada a assalto de 6,3 mil milhões de dólares na Binance",
+   "summary": "O FBI emitiu um alerta sobre uma campanha de engenharia social conduzida pelo grupo norte-coreano TraderTraitor, também conhecido por Jade Sleet, Slow Pisces e UNC4899. Os atacantes criaram uma empresa fictícia chamada 'CITA' para visar colaboradores de operações de desenvolvimento em empresas de criptomoedas e blockchain. O objetivo desta operação maliciosa passa por roubar ativos virtuais a estas organizações.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg",
+   "points": [
+    "O grupo TraderTraitor visou funcionários de DevOps em empresas cripto.",
+    "Foi criada uma empresa fictícia denominada 'CITA' para apoiar o ataque.",
+    "A campanha de engenharia social tem como objetivo o roubo de ativos virtuais."
+   ],
+   "title_original": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela táticas avançadas da Coreia do Norte para roubar criptomoedas a partir de ataques a trabalhadores do setor.",
+   "todo": "Verifique rigorosamente a autenticidade de potenciais empregadores e adote medidas reforçadas de validação de identidade em processos de recrutamento remoto."
+  },
   {
    "id": "f47e5974a590fba5",
    "source": "Help Net Security",
@@ -20315,45 +20337,6 @@
    "enriched": true,
    "why": "Importa porque a automação acelerada por IA introduz vulnerabilidades complexas que a segurança tradicional ainda não consegue travar.",
    "todo": "Monitorize de perto a utilização de ferramentas de IA no desenvolvimento de software e reforce a supervisão humana nos processos."
-  },
-  {
-   "id": "39cbf1f1454c3e31",
-   "source": "Securelist (Kaspersky)",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://securelist.com/python-pickle-exploitation/122317/",
-   "published": "2026-12-16T08:00:30+00:00",
-   "title": "Ataques Pickle: como os atacantes usam modelos de IA e o PyInstaller para execução furtiva de código",
-   "summary": "O formato de serialização Pickle em Python permite guardar e reconstruir objetos complexos facilmente, mas esconde um grave risco de segurança. Os ficheiros Pickle podem incluir instruções para executar código arbitrário durante o carregamento, permitindo que atacantes comprometam sistemas. Foram descobertos modelos maliciosos alojados na plataforma Hugging Face que executam scripts perigosos assim que são carregados para a memória. Esta técnica permite aos atacantes acederem a recursos sensíveis, como o sistema de ficheiros e a rede.",
-   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/15205720/pickles1_securelist-featured_1200x600.jpg",
-   "points": [
-    "O formato Python Pickle permite a execução de instruções maliciosas durante a desserialização.",
-    "Atacantes distribuem modelos de IA falsos em plataformas como o Hugging Face.",
-    "Carregar ficheiros Pickle comprometidos dá acesso não autorizado ao sistema."
-   ],
-   "title_original": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o uso de modelos de IA e bibliotecas populares pode esconder código malicioso capaz de comprometer totalmente um sistema.",
-   "todo": "Utilize o formato Pickle apenas em ambientes totalmente fidedignos e evite descarregar modelos de IA de fontes desconhecidas."
-  },
-  {
-   "id": "9c27052da85b35f4",
-   "source": "TechRitual",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMVHZJcHlXQ182T3JBUW5hcmpvbDdyaVdMUTJsMUU3UVY4Q213LXhQTWR5MHdhaXAtUzRBV3ZETEF4azRaZThHZ1pfcHgyRkdpRUMzU2tiR24yaUpYS2I0eEJUS1ZZZGpKY2NYdVJtX0hqTF8zeWp3Yw?oc=5",
-   "published": "2026-12-16T08:00:00+00:00",
-   "title": "Chamadas e mensagens fraudulentas em Taiwan aumentam 93%; incidentes frequentes de violação de dados pessoais",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

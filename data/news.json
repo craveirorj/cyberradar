@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:02:56.527555+00:00",
+ "updated": "2026-12-21T07:22:48.187282+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,13 +343,36 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 121,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 120,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "f47e5974a590fba5",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "published": "2026-12-21T07:00:30+00:00",
+   "title": "O seu agente de IA comprometido pode parecer produtivo",
+   "summary": "Nesta entrevista, Ankita Gupta, CEO da Akto, aborda os métodos que as equipas de segurança devem utilizar para detetar e investigar ataques executados por agentes de IA. A especialista detalha as mudanças nos hábitos humanos quando um agente assume as tarefas e a insuficiência do tempo de permanência para a administração. São ainda indicados os registos essenciais que os agentes devem manter, a necessidade de identidades individuais e a correlação entre os registos e as alterações nos sistemas.",
+   "image": null,
+   "points": [
+    "Ankita Gupta explica como detetar ataques de agentes de IA.",
+    "Identificação de hábitos humanos perdidos com a automação.",
+    "Importância de registos detalhados e identidades próprias por agente.",
+    "Correlação de registos com as alterações efetuadas nos sistemas."
+   ],
+   "title_original": "Your compromised AI agent may look like a productive one",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as empresas a identificar e investigar ameaças associadas ao uso de agentes de IA comprometidos.",
+   "todo": "Atribua uma identidade única a cada agente de IA e garanta o registo detalhado de todas as suas ações nos sistemas."
+  },
   {
    "id": "c6ecb454ca0a2945",
    "source": "Help Net Security",
@@ -20371,67 +20394,6 @@
    "enriched": true,
    "why": "Importa porque os agentes de IA podem executar comandos indesejados em segundo plano, contornando as respostas visíveis aos utilizadores.",
    "todo": "Audite os acessos dos seus agentes de IA e garanta que os registos de atividades são guardados num sistema externo e seguro."
-  },
-  {
-   "id": "1a7483ef2441f018",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "published": "2026-12-16T07:19:18+00:00",
-   "title": "Gigante dos seguros MetLife revela violação de portais de benefícios para grupos",
-   "summary": "A empresa de serviços financeiros MetLife confirmou a ocorrência de um incidente de segurança que afetou os seus portais de benefícios para grupos nos Estados Unidos. Devido a esta intrusão, a organização viu-se na contingência de desligar temporariamente alguns dos seus sistemas informáticos para conter o problema. A situação afeta uma das maiores empresas do setor a nível global, embora os detalhes completos sobre a extensão dos danos ainda estejam a ser geridos.",
-   "image": null,
-   "points": [
-    "A MetLife sofreu uma violação nos portais de benefícios para grupos nos EUA.",
-    "A empresa desligou proativamente alguns sistemas para mitigar o impacto.",
-    "Trata-se de uma das maiores empresas de serviços financeiros do mundo."
-   ],
-   "title_original": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra que mesmo as maiores instituições financeiras globais continuam vulneráveis a incidentes que forçam o corte de sistemas.",
-   "todo": "As empresas devem segmentar redes e manter planos de resposta a incidentes atualizados para isolar rapidamente sistemas comprometidos."
-  },
-  {
-   "id": "c8ae27052736d6ae",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "published": "2026-12-16T07:14:09+00:00",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "summary": "Um grupo com ligações ao Irão direcionou ataques contra uma empresa israelita ligada à indústria de defesa, utilizando um componente de limpeza baseado em Rust chamado RandReaper. O objetivo deste 'wiper' UEFI é destruir dados nos discos e tornar os sistemas totalmente inoperacionais. A ESET identificou a campanha que visa infraestruturas de fabrico e construção.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg",
-   "points": [
-    "Um grupo ligado ao Irão atacou uma empresa israelita com laços à defesa.",
-    "Foi utilizado um 'wiper' UEFI chamado RandReaper programado em Rust.",
-    "O objetivo do ataque era destruir dados e inutilizar os sistemas afetados."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra a utilização de ferramentas destrutivas avançadas contra alvos industriais e de defesa específicos.",
-   "todo": "Mantenha cópias de segurança offline atualizadas e assegure a proteção e integridade do firmware UEFI nos sistemas críticos."
-  },
-  {
-   "id": "d1d13f01ca472970",
-   "source": "Holyrood Website",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ2p1NmdtbnAwNmt1dlRDZ3cyLTExYVJEOW1vc0wtZktMNGlUbnRpQ1ZycnJuWGdBaWc1X1k2cXVJcWh4eFM4SE5hYjNkbFZBUXFkZE1scFotMUtGLV9odU94cGlJaVdSdXhGMkZTNlkwZHpwdjBSdlNnS2tyVWNSYTd1LVNPZDJTa0lrWkhDWUxEVWpFT29tOUhrTjQ3R3F2SnZOT2R0YmNMTHNhTF9PamY3T2ZUeXJkcFBWQWU0ZEx1cjdPbFJkNlhHTmZPUGQtYllMZVZB?oc=5",
-   "published": "2026-12-16T07:05:45+00:00",
-   "title": "Code Red: Are ageing systems and rising complexity are exposing weaknesses across critical infrastructure?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

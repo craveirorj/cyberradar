@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T18:43:55.636811+00:00",
+ "updated": "2026-12-21T19:03:14.481377+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -28,8 +28,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Canaltech Segurança",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -144,7 +144,7 @@
   {
    "source": "AWS Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cisco Talos",
@@ -233,8 +233,8 @@
   },
   {
    "source": "WeLiveSecurity (ESET)",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Sophos News",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Check Point Research",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · dark web",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 4
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,13 +343,135 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 143,
+  "provider": "gemini",
+  "done": 7,
+  "pending": 144,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "dfc95b7439e7db3d",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21T18:53:31+00:00",
+   "title": "Ivanti suspende ITSM na cloud após atacantes usarem credenciais roubadas para aceder ao Microsoft 365",
+   "summary": "A empresa Ivanti suspendeu o seu serviço de Gestão de Serviços de TI na cloud após detetar que atacantes acederam a uma base de dados de credenciais partilhadas pelos clientes. As credenciais recolhidas foram utilizadas maliciosamente contra alguns ambientes de clientes da plataforma. O incidente foi confirmado pela própria empresa num aviso dirigido aos utilizadores e verificado por uma firma de segurança parceira. Esta situação expõe riscos críticos na gestão de acessos e bases de dados partilhadas em ambientes corporativos.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
+   "points": [
+    "A Ivanti suspendeu temporariamente o seu serviço cloud de ITSM após um incidente de segurança.",
+    "Atacantes acederam a uma base de dados com credenciais de clientes e utilizaram-nas no Microsoft 365.",
+    "A campanha afetou um número limitado de ambientes de clientes, conforme confirmado por uma empresa parceira."
+   ],
+   "title_original": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como o roubo de credenciais em plataformas na cloud pode ser explorado para comprometer contas corporativas.",
+   "todo": "Ative a autenticação multifator (MFA) em todas as contas e altere credenciais que possam ter sido expostas."
+  },
+  {
+   "id": "e8371cc2ba9e8faf",
+   "source": "RTP",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFIyZHduVmUxN1IxbzlNX082YWVCel9NeHlpa2pPeHNEeEdNdGFpNTRfZ2pXcmFFOTI3emVRemJzQWdSdDc0aU5jbzczaklhSS1CYWtjQlpqVlJQM2NLTDllMTN5amlpWVUtUDFVWXVpVzVWS1cwaVpQRWFIbHRhSTlnM1p5bkNEeGdtV1lfc04tZENwX1ZCQ1Q3LVRiZ05Na1duVDVheFNITmtoUUY5T2piMGlVS2otSG1GUXNvY2lwT29NMWFqQzVxV0VJT2Z1ZVByVU1NRGVRUQ?oc=5",
+   "published": "2026-12-21T18:44:00+00:00",
+   "title": "Ciberataque à Caixa Geral de Depósitos. Serviços digitais deverão ser restabelecidos até quarta-feira",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4ed36f8d1ad086e7",
+   "source": "AWS Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+   "published": "2026-12-21T18:41:58+00:00",
+   "title": "AWS obtém relatório de atestação C5 Tipo 2 para 2026 com 186 serviços incluídos",
+   "summary": "A Amazon Web Services concluiu com sucesso o ciclo de atestação do Catálogo de Critérios de Conformidade para a Segurança da Computação em Cloud para 2026. A avaliação abrangeu 186 serviços e várias regiões adicionais, sendo auditada por entidades independentes terceiras. O referencial C5, criado pelo organismo federal alemão, ajuda as organizações a demonstrarem segurança operacional contra ameaças cibernéticas comuns. Os clientes já podem descarregar o relatório através do portal de conformidade da própria plataforma.",
+   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/06/10/teajio.jpg",
+   "points": [
+    "A AWS concluiu a atestação C5 Tipo 2 para o ano de 2026 com 186 serviços no âmbito.",
+    "O esquema C5 foi criado pelo Gabinete Federal para a Segurança da Informação da Alemanha.",
+    "Auditores independentes avaliaram a conformidade entre outubro de 2025 e setembro de 2026."
+   ],
+   "title_original": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Garante aos utilizadores que os serviços da AWS cumprem rigorosos critérios de segurança e conformidade na cloud.",
+   "todo": "Consulte o portal AWS Artifact para descarregar os relatórios de conformidade aplicáveis aos seus serviços."
+  },
+  {
+   "id": "59864026f993a213",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+   "published": "2026-12-21T18:39:31+00:00",
+   "title": "Ardian confirma violação em CRM enquanto piratas informáticos WhiteArmor exigem resgate pelo roubo de dados",
+   "summary": "A sociedade de investimento francesa Ardian confirmou ter sofrido uma violação de dados num sistema de gestão de relacionamento com clientes. O ataque foi reivindicado pelo grupo de piratas informáticos WhiteArmor, que alega ter roubado quinhentos gigabytes de dados sensíveis. Os atacantes exigiram o pagamento de dez milhões de dólares em Bitcoin pelo material exfiltrado. O incidente coloca em evidência a vulnerabilidade de sistemas corporativos de CRM a ataques de extorsão.",
+   "image": null,
+   "points": [
+    "A empresa Ardian confirmou uma violação de segurança num sistema CRM.",
+    "O grupo WhiteArmor assumiu a autoria do ataque e o roubo de quinhentos gigabytes de dados.",
+    "Os atacantes estão a exigir um resgate de dez milhões de dólares em Bitcoin."
+   ],
+   "title_original": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra os riscos severos de extorsão e roubo de dados sensíveis em empresas do setor financeiro.",
+   "todo": "Implemente controlos rigorosos de acesso aos sistemas de CRM e mantenha backups offline seguros."
+  },
+  {
+   "id": "8ee614fb2cae66ea",
+   "source": "pressnet.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHItUkZsNmMxbFpWN01vT2NhQ2t5R2pPT3U0UkRPVHY4RlBjUE5WbHlPeHB2SEJsY1JKSTlyQTQ5UmVqdGtUOG8tMGpIU2o5V2F0cmV5MGROM0swcDdUc3RzWGowdTV4cm9nWWR4dkhKczZ3b3NLWC14OUhjSlRwRWs1VHhNeHVZcFZHdU4wUm1sbGVUbTJ1Zm5JaV9GOVRuRkRSamJrSUJWbHhyQTlv?oc=5",
+   "published": "2026-12-21T18:35:00+00:00",
+   "title": "Acesso ao site e à app da CGD deve ser reposto antes do Natal, após ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "9adcd3568737c0bc",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "published": "2026-12-21T18:33:29+00:00",
+   "title": "Suspeito do grupo ShinyHunters acusado de planear homicídio de investigador e ex-membro",
+   "summary": "Um suspeito associado ao grupo cibercriminoso ShinyHunters tentou tramar o homicídio de duas pessoas, segundo revelado por procuradores neerlandeses em tribunal. Os alvos identificados incluem um especialista em ameaças que investigou o grupo na Google e um antigo elemento da própria fação criminosa. Esta revelação ocorreu durante a primeira audiência pública do suspeito realizada em Roterdão. O caso sublinha o grau extremo de perigosidade associado a investigações de cibercrime organizado.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg",
+   "points": [
+    "Procuradores neerlandeses acusaram um alegado hacker do grupo ShinyHunters de planear homicídios.",
+    "Os alvos são um investigador da Google e um antigo membro do próprio grupo criminoso.",
+    "A informação foi divulgada publicamente durante uma audiência em tribunal em Roterdão."
+   ],
+   "title_original": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o risco físico extremo que investigações de ameaças cibernéticas podem por vezes acarretar.",
+   "todo": ""
+  },
   {
    "id": "eef0bfce42dc1173",
    "source": "The 420.in",
@@ -402,6 +524,23 @@
    "no_ai": true
   },
   {
+   "id": "82d00df2b16405ec",
+   "source": "BeritaJejaring.co.id",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xWERNT0RJa3VlS3ZnaUVLY0FKQWZjaU9Ka0pfRktfUkxOVmhLbkYtZlpCRkt1RUN0a0VZblBpRllxYXI4VU1SMVRhUG53SHRzR3dyZXdwMVdNUUNkdk5zZ2pZenN1dWdNWWNQVXpwSXdwaWlGQ2VsUUxGNA?oc=5",
+   "published": "2026-12-21T18:26:00+00:00",
+   "title": "Portugal Bank Confirms Cyberattack and Urges Cash Reserves",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "af4eb66613b035fd",
    "source": "Expresso",
    "region": "PT",
@@ -417,6 +556,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "9559a4de8ecef263",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published": "2026-12-21T18:09:44+00:00",
+   "title": "Investigador encadeia falha em anexos RCS para execução de código sem cliques no Google Messages",
+   "summary": "Uma vulnerabilidade na aplicação Google Messages permite a um atacante executar código num telemóvel Android através de mensagens RCS, sem que o utilizador tenha de abrir ou tocar em qualquer conteúdo. A demonstração foi efetuada por um investigador de segurança, combinando uma falha no armazenamento de anexos com outras fragilidades da aplicação. Na sequência da descoberta, a Google atualizou as versões mais recentes do software para mitigar o problema. A falha representa um vetor perigoso de ataque de zero-clique em dispositivos móveis.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg",
+   "points": [
+    "Um investigador demonstrou uma falha de execução de código sem cliques no Google Messages.",
+    "O ataque utiliza mensagens RCS e explora falhas no tratamento de anexos recebidos.",
+    "A Google já atualizou as versões recentes da aplicação para corrigir o problema."
+   ],
+   "title_original": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como vulnerabilidades de zero-clique em aplicações de mensagens móveis podem comprometer telemóveis sem ação do utilizador.",
+   "todo": "Mantenha o sistema operativo e todas as aplicações de mensagens atualizadas para a versão mais recente."
   },
   {
    "id": "d43dfefd2b32373e",
@@ -507,6 +668,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "31472bf1e9224a6e",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published": "2026-12-21T17:56:57+00:00",
+   "title": "Alegados hackers do Silver Fox visam a Bielorrússia com ValleyRAT em ataques de phishing no Telegram",
+   "summary": "Um grupo de cibercriminosos conhecido por atuar principalmente na Rússia e na Ásia foi detetado a atacar alvos na Bielorrússia, indicando uma possível expansão geográfica das suas atividades. A campanha, identificada por uma empresa russa de segurança, recorre a mensagens de phishing através do Telegram para distribuir o trojan de acesso remoto ValleyRAT. Esta ameaça informática possui capacidades avançadas de recolha de informação e espionagem nos sistemas infetados. O caso alerta para a proliferação de campanhas maliciosas em aplicações de mensagens populares.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg",
+   "points": [
+    "O grupo Silver Fox expandiu as suas operações para atacar alvos na Bielorrússia.",
+    "Os ataques utilizam o Telegram para campanhas de phishing direcionadas.",
+    "É distribuído o trojan ValleyRAT para recolha de dados e acesso remoto."
+   ],
+   "title_original": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para a utilização de plataformas de chat como vetor de distribuição de malware de acesso remoto.",
+   "todo": "Evite abrir ficheiros executáveis ou links suspeitos enviados por canais ou contactos desconhecidos no Telegram."
   },
   {
    "id": "f9217c984ecb5383",
@@ -805,6 +988,23 @@
    "enriched": true,
    "why": "Mostra como a IA está a nivelar por cima as capacidades ofensivas, exigindo defesas mais rápidas e dispendiosas.",
    "todo": "Mantenha os sistemas atualizados com urgência e reforce a monitorização face à velocidade dos novos ataques."
+  },
+  {
+   "id": "fb98a58140b7027e",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXQ3Wkpha2wzSGtNOHhZYk5XODdZVm9RTFFsSGJIdlN4MC1acHRYY1VnbVFFQ1pSQ2xpSi1rWVFjZk5iZTJiVURkemxOcm1KV25CRU11czJJcU54YnBfMy1EQ1p5NjVGQnZDZkVTelJaZmt4cl9GeXk5ZE5abU5PZWhZVGR6ZE5aSnFpVmV4SXlXeGZhQUFRc0J1cWFIWnhUbUZwYWo2QWNDdU1aZ1lhTGJMYzE?oc=5",
+   "published": "2026-12-21T17:00:00+00:00",
+   "title": "Ciberataque à Caixa Geral de Depósitos: quais são os verdadeiros riscos?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "a9305b21338ca334",
@@ -1129,6 +1329,23 @@
    "enriched": true,
    "why": "Ilustra como os cibercriminosos exploram novas marcas e tecnologia de IA para burlas sofisticadas.",
    "todo": "Desinstale imediatamente apps suspeitas, termine todas as sessões ativas do Facebook e altere a sua palavra-passe."
+  },
+  {
+   "id": "7a4c14471f9236b4",
+   "source": "Jornal de Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQnJYLThIbU5ROTJlcl9rQzhZTWg2SVRNUk1JU0VtU2V6Q3NIOEdNT1dFN013ZGx1aE4tZEZEa3NSdWltaDY1UFd4bm12M0tReE9qbkd5TG1HcWI3Ui0zXzhzMnBNTWFDZlJaTDF0QzFYdFlfN2hwUVVENWFZUHlqY1dwY0VtUmtlOGdreDNfcG1KN1lpbWFUYjQtNkx6NTNSdWxhV1M4TDc0VFBiV3NEQlZEZmlmam55aFoyeXIzNFdnQ0c2ZGVxZkVMbWU4bVHSAb8BQVVfeXFMTnI1VGV3WHhQMXJfU1hwYUVxRE1KWWY3aFRFYmFZR2V5dTYtcDA0QnREYnBWVllYVGRnZTRmdnJoNzZPZTFxcVNxaEtYODFKc1RRWmlEVlNpU1hjcXhSdVRicmVsaGg2MVlHQ1ZBeDRLWW4xdHNGa2EzN1ViaDI4YzhQbUV3bFlJMVdzSzVvb1Z4WElVSldFOUFDblQwMHVjM012VnVpQjNRelVoVWFvVVVOb25ldklKR3EtR1oxMG8?oc=5",
+   "published": "2026-12-21T16:14:00+00:00",
+   "title": "Ter dinheiro em casa e conta em mais do que um banco: o que fazer para fintar um ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "57683c06c0db34e1",
@@ -5364,6 +5581,23 @@
    "enriched": true,
    "why": "Ajuda as empresas a identificar e investigar ameaças associadas ao uso de agentes de IA comprometidos.",
    "todo": "Atribua uma identidade única a cada agente de IA e garanta o registo detalhado de todas as suas ações nos sistemas."
+  },
+  {
+   "id": "74a4ebeed09dc8b3",
+   "source": "CA Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2OTExXzFsTnJpVjB1RTZiN0pRRkxtOE16WjFpNk0wcjFCZjdueW1lNVFtQkZWMTZleWtXODlCSEx3UllTeGZuQnJkWG0wbnhqemQ2YUxnLU5UVVhQOEpmMGx1M05RUkhXV2c?oc=5",
+   "published": "2026-12-21T06:47:26+00:00",
+   "title": "CGD e AforroNet em baixo pelo terceiro dia: o que se sabe e o que ainda funciona",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "c6ecb454ca0a2945",
@@ -21424,6 +21658,28 @@
    "no_ai": true
   },
   {
+   "id": "c802561633f17a93",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+   "published": "2026-12-16T19:44:26+00:00",
+   "title": "Alerta de segurança da Cisco (AV26-1273) avisa sobre vulnerabilidade explorada ativamente na firewall",
+   "summary": "A Cisco emitiu um aviso de segurança devido a uma vulnerabilidade crítica que afeta o software de várias versões de firewalls Secure Firewall ASA e Secure Firewall Threat Defense. A falha permite a execução remota de código e problemas em servidores VPN SSL, estando já a ser ativamente explorada por atacantes em ataques reais. Na sequência disso, a CISA adicionou a CVE-2026-131524 ao seu catálogo de vulnerabilidades conhecidas exploradas. As autoridades e o fabricante recomendam a aplicação imediata das atualizações de correção disponíveis.",
+   "image": null,
+   "points": [
+    "A Cisco reportou uma falha crítica de segurança em firewalls ASA e Threat Defense.",
+    "A vulnerabilidade (CVE-2026-131524) já está a ser ativamente explorada por atacantes.",
+    "A CISA adicionou o problema ao seu catálogo de explorações conhecidas."
+   ],
+   "title_original": "Cisco security advisory (AV26-1273) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Expõe dispositivos perimétricos essenciais a explorações ativas que podem comprometer toda a rede empresarial.",
+   "todo": "Aplique imediatamente as atualizações de software recomendadas pela Cisco para as versões de firewall afetadas."
+  },
+  {
    "id": "3990012e5a6ef6bf",
    "source": "Público",
    "region": "PT",
@@ -21586,160 +21842,6 @@
    "enriched": true,
    "why": "Protege infraestruturas de rede críticas contra a perda total de controlo por parte de atacantes.",
    "todo": "Verifique imediatamente os equipamentos Cisco afetados e aplique as correções ou mitigações disponibilizadas pelo fabricante."
-  },
-  {
-   "id": "2b07355b05b66568",
-   "source": "bra1.com.br",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFBxTnVMemlocjNXWHpWNjZ3eWJGUlhrSGJsQWRUYmloNnk4X1E0akY3YW51NmgwODYxZ2Fmb1FiYTFqMjJraXNaV1FJVUlsc2FSbUxpb2FMNTZTRldoRENxNWRMeU9VdU80cFhBQTJJaW9zck5zMDlhOUxPZC11eXE0WERWdTBDMHVSZVVKaFFpN0tHSG8xS1dRRWJ1am4wWnoyeHBCMA?oc=5",
-   "published": "2026-12-16T18:57:57+00:00",
-   "title": "Cibersegurança não pode ficar só nas mãos da TI, diz artigo",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0a258362976635fd",
-   "source": "bra1.com.br",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUFKelN4MVRFSXY3MlotS0pJLW44OS1xUDFIMkRjT3h1YzVqZFRxQjNoLWttam9pNlFOb0t6VEFfVlpoSU9nWlhmOE1kbGstWGEwOXhOdnV3ZXpFTHVWNHNWZ1VPVmVkSFRITlV1Vnc1UE0wUWpTU0VaU0pkS1dJQUNLOEU5bTZSRkJyakhZa2JYME9zZHZ0cFEyal9CS0w4V1RnV0dR?oc=5",
-   "published": "2026-12-16T18:57:57+00:00",
-   "title": "Cibersegurança não pode ficar só nas mãos da TI, diz artigo",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "c90160ac11839a8d",
-   "source": "Xataka Brasil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWNxT3c0ZFl0SnVmTkRmNHhkNjYwTHQxeHRhTFdUOS1sRm90b0h1ZXVjSkF6SW11NjhYRklYbzRDTXNJRmRTRVJsUnUxT05PS01lTHdTQjRnRGpubDF5Z3RxZDA5OG9saTVqLUZySjhlcUdLbmFNdjhXT2syLW41WTVFa1BjU1FIdFNlZXNzRjJreXE0aEppYjBraVpPSmMzeWwtUXRrc05GdVRqYndrUnV5Wi0?oc=5",
-   "published": "2026-12-16T18:57:24+00:00",
-   "title": "Dark web vira supermercado do cibercrime e IA deve facilitar ataques em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d6014188e611e5ae",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-   "published": "2026-12-16T18:54:00+00:00",
-   "title": "Estados processam gigantes da IA para travar o desenvolvimento de novos modelos",
-   "summary": "Os procuradores-gerais de Rhode Island, Novo México e Kentucky apresentaram um processo num tribunal distrital de Rhode Island contra empresas como a OpenAI e a Anthropic. A acção jurídica acusa estas organizações de ignorarem os avisos emitidos pelos seus próprios dirigentes sobre os perigos associados à inteligência artificial. O objetivo central do processo é suspender o desenvolvimento de novos modelos de IA para travar potenciais riscos.",
-   "image": "https://cms.therecord.media/uploads/raul_torrez_a2c11816fb.jpg",
-   "points": [
-    "Procuradores de vários estados processaram empresas de IA como OpenAI e Anthropic.",
-    "A acção foi apresentada num tribunal distrital de Rhode Island.",
-    "As empresas são acusadas de ignorar alertas internos sobre os perigos da IA.",
-    "O processo pretende parar o desenvolvimento de novos modelos de inteligência artificial."
-   ],
-   "title_original": "States sue AI giants to halt development of new models",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra uma tentativa legal inédita de governadores estaduais para travar o avanço não regulado de gigantes da IA.",
-   "todo": ""
-  },
-  {
-   "id": "259df4aa0e7287fc",
-   "source": "WeLiveSecurity (ESET)",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
-   "published": "2026-12-16T18:51:30+00:00",
-   "title": "Servidores IIS sob cerco: Por dentro de uma semana de exploração massiva do NemesIIS",
-   "summary": "A empresa ESET bloqueou milhões de tentativas de exploração direcionadas a uma falha crítica em servidores IIS. Criminosos cibernéticos e grupos apoiados por estados competiram para comprometer servidores vulneráveis utilizando a ameaça NemesIIS. Este ataque em massa colocou em risco a estabilidade e a segurança de numerosas infraestruturas digitais. O impacto traduz-se na exposição em larga escala de servidores empresariais e institucionais.",
-   "image": null,
-   "points": [
-    "A ESET bloqueou milhões de tentativas de exploração do NemesIIS.",
-    "Criminosos e grupos estatais atacaram servidores IIS vulneráveis.",
-    "A exploração em massa ocorreu ao longo de uma semana.",
-    "Uma falha crítica foi o alvo principal dos ataques."
-   ],
-   "title_original": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela uma vaga massiva e coordenada de ataques contra infraestruturas de servidores amplamente utilizadas.",
-   "todo": "Aplique imediatamente as correções de segurança (patches) disponibilizadas para a vulnerabilidade e monitore os registos de acesso aos servidores IIS."
-  },
-  {
-   "id": "85e7263061ac3e81",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "published": "2026-12-16T18:49:03+00:00",
-   "title": "Cisco revela falha crítica de execução remota de código com CVSS 10.0 em firewalls ASA e FTD ativamente explorada",
-   "summary": "A Cisco emitiu um aviso sobre uma vulnerabilidade crítica com a pontuação máxima de 10.0 no sistema CVSS, identificada como CVE-2026-131524, que está a ser ativamente explorada. O problema afeta o software Cisco Secure Firewall ASA e FTD, especificamente no servidor web da VPN quando esta funcionalidade está ativa. A falha permite que um atacante remoto, sem necessidade de autenticação ou credenciais de acesso, execute código com privilégios de root ou provoque a falha do dispositivo. Esta situação coloca em risco direto as redes empresariais que utilizam os equipamentos vulneráveis.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg",
-   "points": [
-    "Falha crítica CVE-2026-131524 descoberta em firewalls Cisco ASA e FTD.",
-    "Vulnerabilidade com pontuação CVSS de 10.0 a ser explorada ativamente.",
-    "Permite execução remota de código sem autenticação prévia.",
-    "Afeta o servidor web da VPN quando se encontra ativa."
-   ],
-   "title_original": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque expõe redes empresariais a ataques remotos críticos sem necessidade de autenticação prévia.",
-   "todo": "Aplique imediatamente as correções e atualizações disponibilizadas pela Cisco para mitigar a vulnerabilidade nas firewalls."
-  },
-  {
-   "id": "dd7f779d87b3b4f4",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3ZWZTIwcHRtSDcwSDI1RGFIUDMyTXlrejExMmw1REoyWjNWQ1NGdExQUlNIN3Rod0tHSElqNDZWSHp4QkdBQWxfOUROS1hqZnlRbXo3VmNtZm51ZzNoS1ZGV05ZQm5jVWFFQjRTQlQxdGFfdDBDaWh6S0xUWXFTanA1ZGliQkR6eWFNc1M2QmZkQ3o3UDZfd0pqYnlxUDl3SmFRanM2YlNhU0ZHR2tseElOaDJSMHhrc2F3emRsbGc?oc=5",
-   "published": "2026-12-16T18:45:35+00:00",
-   "title": "Governo aprova estratégia nacional de cibersegurança para os próximos quatro anos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "985997d816c77c0b",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONHZRU1o2bG9wRVJNdjJLLW50cUpTd3habnk0MWhiY0xxc0VhTWpvWkg1Tl9sdkwyeFhQcWxvV1NDdzVqSUlQR2lfN0x2N1V1eHYzbEU2aVp2Ulo3ai1lODd3cC1GWGFzTnZCdmpHRkNwbTFRaktzUm1YTENhb04zcHI5YnFQcWl0V3Nhc1VnZEk5eENzcm1wMF82SkVZSmlXVWNaNUxCVWZQUXBHeExrRFhtQ3REQjY4TndVcXkwZk16b3VWZGlERjg1d1Y0TWRxdHBaUWF2SVJLdXVvXzNTdGZxV0FhVDlh?oc=5",
-   "published": "2026-12-16T18:42:54+00:00",
-   "title": "Polónia sobe tecto dos dividendos da banca e impõe almofada para cibersegurança. Banco do BCP cai 7%",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

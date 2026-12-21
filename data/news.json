@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:05:24.219716+00:00",
+ "updated": "2026-12-21T12:23:59.872427+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -119,12 +119,12 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&query=tag:security"
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 5
+   "added": 4
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,12 +344,108 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
-  "pending": 115,
+  "done": 2,
+  "pending": 114,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "be8532d114b2d4b6",
+   "source": "UA.NEWS",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWU5DNEowRHhGQmJJY1BhQ3RxT3E3MGlhOEp4NklWanpQRlZRbEtwMFVnT1JNUWpIVXMtYjByUGt4SFJqckZEc3g2V2tVdU5IbHlXSE1leExNc1VBaFpPRm1WemtQRF8ybU9zdW52NzBtVjhqNm9uUTdiWTZqelFYa2dBbFh6cEVOcUJVOE5lY0NsSzlJNTBDUHRuWGRoTlZoV05hTFlOVmdWb3hfOFplSW5LNmVFMWZSd0E?oc=5",
+   "published": "2026-12-21T12:19:55+00:00",
+   "title": "Portugal’s Caixa Geral de Depositos bank reports cyberattack — Channel NewsAsia",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "55dbc07872966038",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html",
+   "published": "2026-12-21T12:16:05+00:00",
+   "title": "Testes de segurança afetaram o Azure durante as falhas da Microsoft em meados de dezembro",
+   "summary": "Uma atividade interna de testes de segurança da Microsoft desencadeou um defeito num componente que gere a saúde dos servidores do Azure Storage. Esta falha provocou a indisponibilidade de recursos de armazenamento em várias regiões de nuvem pública, afetando o acesso aos dados dos clientes. A Microsoft garantiu que não houve atividade maliciosa, que a durabilidade dos dados nunca esteve em risco e que a normalidade foi restaurada após a intervenção. Como medida preventiva, a empresa suspendeu as implementações na plataforma a nível mundial durante o incidente.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4259799-0-83762100-1796992228-shutterstock_2662877349.jpg?quality=50&strip=all",
+   "points": [
+    "Uma análise interna de segurança ativou um erro num componente de gestão de servidores do Azure.",
+    "Várias regiões de nuvem pública sofreram interrupções no acesso a recursos de armazenamento.",
+    "A Microsoft assegurou que os dados dos clientes estiveram sempre seguros e sem acesso não autorizado.",
+    "A empresa implementou correções e suspendeu temporariamente novas implementações globais."
+   ],
+   "title_original": "Security testing tripped Azure during mid-December Microsoft outages",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como verificações de segurança internas podem despoletar falhas operacionais inesperadas em grandes infraestruturas de nuvem.",
+   "todo": "As empresas devem monitorizar de perto a estabilidade dos seus serviços na nuvem e assegurar planos de contingência robustos para falhas de fornecedores."
+  },
+  {
+   "id": "c65b19fe687c2fb1",
+   "source": "TVI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVWF5SVFnLXkzSlpNUGF0YXJUMC1pZk1SZFdwUS1vd2c2elU4Yjl0U2I5SDd5YkhGRTZSNXB3N3lJR29sY0Zud2pOSzhCdDdxU0xXdUdVS2lBdGlmQXhXZWhlVjFOWTItVGVld182RVRqeHljOE8tZGlkYm1NY056NU5SVk5PNUt4clVmbzZhR05VTjVpS000djlSd0xWb0gwZVBVOGNETFduOVBKbGVMb1VGdWVNWEZfYlNoREpsZXAwSG9SYmg5XzVmMVU0MmFocE5fMnpCczVLT1c2bDFtdzZWdU9RZHlEVkxuN1NHSkkzdy1McUpGQW1pUk81VVM4LTM0a1Bfbk9LZ2o1bTd6Y1BNSQ?oc=5",
+   "published": "2026-12-21T12:11:43+00:00",
+   "title": "Ciberataque: Caixa Geral de Depósitos \"tem todas as responsabilidades\" e pode ser \"responsabilizada com processos indemnizatórios\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "637136b0e6fef507",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33644",
+   "published": "2026-12-21T12:07:47+00:00",
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "summary": "Um estagiário do programa SANS.edu BACS publicou um artigo prático sobre a conversão de milhares de registos de honeypot em dados úteis de observação de ataques através da utilização de um script. O autor demonstra o processo de tratamento e análise de eventos de segurança recolhidos por sistemas de armadilha. A partilha serve como um diário técnico para ajudar outros profissionais a interpretar melhor o tráfego malicioso. O documento foca-se na otimização da recolha de inteligência sobre ameaças.",
+   "image": null,
+   "points": [
+    "Um estagiário do SANS.edu demonstrou a análise de dados de honeypots.",
+    "Foi utilizado um script para transformar milhares de registos em observações claras de ataques.",
+    "O artigo funciona como um diário técnico para profissionais de cibersegurança."
+   ],
+   "title_original": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda profissionais de cibersegurança a transformar dados brutos de armadilhas em informação acionável sobre ameaças.",
+   "todo": "Utilize scripts automatizados para filtrar e analisar logs de segurança, facilitando a identificação rápida de padrões de ataque."
+  },
+  {
+   "id": "27fc8ac9cd9853c5",
+   "source": "Expresso",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRU9WQ0xLN1E1aU53U3NYaVNlVi16ekpSNFNBMlhzaGhWZXVZdFo2LVFpNmx3SHVESlNZV0tXNDQtMVBPSExMUXZsdzhLSlBkcTk5N2ZCaGtGX2UxZ25GVlhsZDNoRU1xbG8xaTZlVm9PZDBoRWo1MzlMVVZJUkFPcl9Ca2hSQ1RxM2w3R1NaMXlfSzRyazd3Y1NGS2ZOdzgwYnYzQmlQdk5PeFdCSFNIZUhwZXZUNzJFRFNyQWZSX3pMOEc0bTZBYmprZkxqSzAzWEk4MVFvbzNXS1hYREo5N2lNWEtQQ245ZnByVXNnZnJ6U2F2OFBEbFVUekM?oc=5",
+   "published": "2026-12-21T12:05:16+00:00",
+   "title": "Banca dos EUA está numa \"corrida contra o tempo\" para combater ciberataques com Inteligência Artificial",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "27448f7f45e7123a",
    "source": "Schneier on Security",
@@ -380,6 +476,23 @@
    "lang": "en",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1peG9JWUdWZXZVNnNLVXVlQVhBNjRNQW1aaHd4WVBJTmd3NnZfblNSNkVuWVlRMVZybzRIdWxhSHUyR2dlb1VBMXJsRUQ2MTkxVlVLWnpnUWphM1pkSTRwRDBNTmV4SVBycGRWV0NBcnVBZW5lM0ZZUzV5alIwNnB3RjlBd0cwLTdGcGtFN0VHSTI0QkpHdXktbS1ScXhTakE?oc=5",
    "published": "2026-12-21T11:58:08+00:00",
+   "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d17d2979ff7863df",
+   "source": "CNA",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRmFUVU54Zjk3S3pNZ3NrNTEwUzVnckNidDN5NXY2b0dSZWctLTBlaEczSm5JcEdTaWtoN2RnQm9pOU5WcEtjRHNndVRNczRpTzhfbWlyMWpTc1lmaDVqOTdNRUZVNVA5bXloTERPcFZwRzZPbU1QYmtWRHplMXZWTXlPUVRYY2hDeGVCeVF3eUJOaGFrMk5raWRzWjhwQm9YMlpiS2Fzcw?oc=5",
+   "published": "2026-12-21T11:57:42+00:00",
    "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
    "summary": "",
    "image": null,
@@ -511,6 +624,23 @@
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQWxzcTRiU1VwUkR0REVIQWg1UTJNMTRTY0JKM0JhSTlqem9TZkU1UzhRN0NveUdadmxETVUzWDFmMzd1aTVGNVRTel9fNmE2MnhwblNJZHNGOWprNEhLMi1nQUdJYmMzdUpaN1lWSHVNSkRYRjJJZHJ6eV80NUNiUjBDNnlKNDRFcGhtOXZBUWZ1cFhGbDBDSFgtTlJoNlVMYk9jVVRJVTNkeGxNbTV1dkZiZlpNRktBSjA3RzVVX1ZVRjJfeV9ieS0wUTloNDdvMEQ1eVlMT2FQdTJMNmFSRHdra0dxeVdFMUJ5Si03c1JvNkk1YTlkYnV6a0FFbHpON2Fr?oc=5",
    "published": "2026-12-21T11:45:54+00:00",
    "title": "Paulo Macedo: “A cibersegurança é um risco maior do que o próprio risco de crédito neste momento”",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4cf2f2595fa01dce",
+   "source": "Expresso",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPR29weGV4VndIcmZOUm9XdmNBUzVrQjZYMXRLalZOMmt2djVrQV9wQzkwWXRrQ25VdlJ3U0tFMXFyMDR6TmtQOVJwNHNVUlBTQ1lfdDhpQVhidWJIYTByYnZCdGh4V2IteDJfSndoYWxac2VqZ0NhRXQ5ZFBpQkE0Y0laYTlzRzBpdmpDS3otSDhMMHZCNUVKM3hRTktwWVN1NFpNbUlYRkszTUd2dFhFT21UNGl5eDRXTWMwTHlxN0gyY0lDSjVuUnVXTjRTRjdBUWI1TmdIbEptQnduSFN0ckNKYmFrNXM5QWhGRkRxRTlvQ3pLWGZwUWdMcEgzV3FNanhmeXRacnhMYjZPWk1JWDNITGdNNGRHZnZuT1hBWVlBRTF1R2l5MA?oc=5",
+   "published": "2026-12-21T11:45:54+00:00",
+   "title": "Paulo Macedo, presidente executivo da Caixa Geral de Depósitos: “A cibersegurança é um risco maior do que o próprio risco de crédito neste momento”",
    "summary": "",
    "image": null,
    "points": [],
@@ -895,6 +1025,23 @@
    "no_ai": true
   },
   {
+   "id": "89ae01ff8269097f",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxPU2FWU01UU0w3WDkyekZaRXRwTWNZV3pfbTRtQkNkZjFXekxZYUxTdmhXdWs5N3lhRGZsaHh0NWdnaU1tUC1XTzFrc2RVdU9KWUFYamdQaHRmWGxDa3NudEJ6R3U4d212OUxGaEtVUFhVM2pwNU1hc0Y2WXRneGRIaEZLblZSR0hJcFJndWsyZVFyYWp4MWpIbnFILVR4X0YyM0ZYVFdBV2hSUW5TYXdLWld5bU9iTldpTGJvVVIzbEtmM0p4dHFJbVczNnpTTGtjcUg2NzZESG13SFdIMWoxX3NuUTkwdjJacHlYaXNNT2xoVnl4cTlZV1FyczZQTlNTdWxCR1ZXeEZSQjN6Q1FGa2NOdzc1UGtyLTNiakdiWGktNWM1a1EyYWxmWXNCT1dSTk1heXRMcXpXZTBKam55cWdScDN5OUJYM0NIMnhiVjYzS0w4SHlyaEZiSm1kdkJXNUVwdGFwN3FHZkM5YnYyMnA4MnZfWU51TGhYYTlKTmRKVEpwRlIwaGRIMmgwQjAwZVliWmRFME5nWW1TRFVaVkdYSjNLMzhGNmlwTVoxNVVYb1hjZUlibWRIMFhZMkR0bDFUM2JwN3J5TUZKSUJRWlc2SXIycTJTYmc?oc=5",
+   "published": "2026-12-21T11:14:02+00:00",
+   "title": "Ciberataque à CGD mostra que \"Portugal não está preparado para ataques desta dimensão\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "27c4e7b3de76703e",
    "source": "Portugal Resident",
    "region": "PT",
@@ -988,6 +1135,23 @@
    "enriched": true,
    "why": "Representa um risco financeiro e de privacidade direto para os clientes e prejudica a reputação das lojas online infetadas.",
    "todo": "Atualiza regularmente todas as plataformas de comércio eletrónico e monitoriza scripts de terceiros integrados no site."
+  },
+  {
+   "id": "8f251219e0cd5cf6",
+   "source": "Cryptopolitan",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVk5dlpKV09fdjI2bTdEWl81c3FUTmVWV0ZoNlZLTV9HbHFWZkp0Zjk0eDVvNThkSngydk9JYXl0YTd3ZjVqa1BlWmRsVFdObi1pTnd1c1dqNWVzUGhuSlZwWVFPYXNCaVlNeWxrV0RBMkJ4YjhkR1ZHVW5VeTFKMHpTbjNrZlpXaFFWSWNLTXRvT0lLLTd3QTZFRDNuU1dHM2c?oc=5",
+   "published": "2026-12-21T10:50:50+00:00",
+   "title": "WhiteBIT lista sete hábitos para evitar golpes com cripto neste dezembro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "06bbca50cbe0d3e7",
@@ -1406,6 +1570,23 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXVMcUxSZU51enNNMEpTd0toeU1ZbWJPbS0tZ1BSNEhlajdlRHNFS3FHa0o5aTc3Y050dmsyOHZGNHkxNW5vQlNlbkJ6RmpfS1VpZnJuX1YxSVNrZnJlWVpYRGlMLWMtS19EVkNtbVNCa19VTW5WQ3pjeGktYzhpQUlhaUxJM3ZvemFaRHV4RVB1a2RHNFpqazRHRER1Z2NHaDQwSkF1NHdRdk9nNEpkTHd2NVY3bDdROGJNLVdoVEFLNlZYTnfSAcABQVVfeXFMTmdCQ25vZXRNVm5scXY0eHRJMHB3b2VpQlpOTG5NUTZuVldIbVBybHVPX0d3TFhERG9XTDF6MDZKMFhqb056bHJCRWpFbWlLV2lFajFObk4yMDFNdjQwd0lFcC1Lam9kOThsMmZrN3JRcXJoUEZ1TWJnSHJIZ2NMczRhR1RVRTgyaDNTWVBIUDlzMUp3TDhoT2hqeFpJbW5MaGg2Tjd5MmN4VnpsVVVpaGN5UWMyYzdVMUhCc1JDMkla?oc=5",
    "published": "2026-12-21T10:24:06+00:00",
    "title": "Caixa Geral de Depósitos alvo de ciberataque. Banco suspende acesso ao site e à aplicação",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3c171096a42c9109",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTRzUHByVUdzd3lMdUVLbWNYdy1KcVNOTzJpV1pnTkxMZmdIT0Jibk00bDdlOFlJMUxkX0JJU0FKZG5ESm1SSVR1NzBYeGNzR2VySklfSjZiRVBmU0ZjTVJpcWp0WGhvRzRrTDVZTDV2NGVjSWJRd043S25tQTBwdWZneGV6a0s0cGhEbUNqMGlNMUJzRGRHTkotV20taklCYWFZZC10MzdkWTltYzhNN2Fn?oc=5",
+   "published": "2026-12-21T10:23:00+00:00",
+   "title": "Onda de ciberataques na Bélgica chega a supermercado Carrefour e banco Argenta",
    "summary": "",
    "image": null,
    "points": [],
@@ -3955,6 +4136,23 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0RHQUF2aWN4M2o3M1NnRWlLaWlfZ211cHVEdDVsd1NULU5OS0dHZllXU1VzZUd1ZjZtV0NpcnpuRzA1RVppWnpJRkJDVFp3R1dldU1zYmxoMk5SbzRuTlRqSThOSFhISllmbEJaQ18yYko5NTQxWk8ybkVDSzd6S2xqSlk1X0Y2NlM1dzMwQkZYaGtNeUR2ejQyYWFUMmdlY0VSSjZzS0R4dGlEUjQ4bUllZk1CNUVrSm5CN3Y2bVp6RVY3dDcxaGYyMNIBxgFBVV95cUxQaGFqUDQ3QWlwRlFzQXZ4WWh2MTJFQllWUVdvQlhMaUh4VFNpMjFTUFo1U2YyTzdiYk9ubEJkQ3FKN2dhVF9TcTF2LWVOVkJ6WFkwak5WS09HYkhQVWJZLWw1bXlBakZQSURIbjV4UXNXUXR4MWkyZTZhbkpteFR5d0MzcElNeFN1UVRNSFp5Z1I2c045MzNUMDZobkRRaXk5bVdTcnRiRGlkLThwTEFuSmNjZDlWUnhtNGRYMEcyVnlVa0l2Z0E?oc=5",
    "published": "2026-12-20T10:18:25+00:00",
    "title": "\"Site\" do Serviço de Proteção Civil dos Açores restabelecido após ataque informático",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "cee6c6fd119744d2",
+   "source": "BOL",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVdZRXgybzJTMTctd0dmNXpjcU93bjFQcm1vNnMxS1NZTW9iRXdOSzZBRXBHQlVFU2NocHpqcDFEUXNxckRsWkZQVEJrcUdLZXppelFrMVhwT0RBVVN0cTY5bXBlMjRIcGdmM0dISXptU3BybHk0em1uUlNXd05xdkk4aERDb1A4LTdLcWM4MFlIblRqRFNBZXlUQ2hORkJEU016ZFVwUW55WDhIR3ZNaVJ6WUdheEHSAbcBQVVfeXFMTkVXWUV4Mm8yUzE3LXdHZjV6Y3FPd24xUHJtbzZzMUtTWU1vYkV3Tks2QUVwR0JVRVNjaHB6anAxRFFzcXJEbFpGUFRCa3FHS2V6aXpRazFYcE9EQVVTdHE2OW1wZTI0SHBnZjNHSEl6bVNwcmx5NHptblJTV3dOcXZJOGhEQ29QOC03S3FjODBZSG5UakRTQWV5VENoTkZCRFNNemRVcFFueVg4SEd2TWlSellHYXhB?oc=5",
+   "published": "2026-12-20T10:18:15+00:00",
+   "title": "Ataque hacker deixa prateleiras de mercado vazias na Austrália antes do Natal",
    "summary": "",
    "image": null,
    "points": [],
@@ -20906,84 +21104,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8745427e6d88006b",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
-   "published": "2026-12-16T12:16:00+00:00",
-   "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
-   "summary": "A Trend Micro confirmou ter sido alvo de um ataque informático que explorou a falha NemesIIS, resultando numa fuga de dados. Informações sensíveis de clientes, incluindo nomes, endereços de email e palavras-passe, foram divulgadas na sequência da intrusão. O incidente afetou diretamente a privacidade e a segurança dos utilizadores dos serviços da empresa. O impacto principal é a exposição pública de dados pessoais de clientes que exigem medidas de proteção.",
-   "image": null,
-   "points": [
-    "A Trend Micro confirmou um ataque bem-sucedido baseado na exploração da falha NemesIIS.",
-    "Dados sensíveis de clientes, como nomes, emails e passwords, foram divulgados.",
-    "O incidente resultou na fuga de informações confidenciais."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta para o risco de exfiltração de dados pessoais de clientes após compromissos de infraestruturas.",
-   "todo": "Utilize palavras-passe fortes e únicas e ative a autenticação multifator (MFA) em todas as contas de cliente."
-  },
-  {
-   "id": "1e840d96526b1431",
-   "source": "Escudo Digital",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXVHOTFjR1lIZ0JKTXVCbWVOX1NzMW1jV20wY3JqQTVnQ2J1My0tX2U2aWlLcGpnT2dhdzFlLTJnSTZmRC16MFNPVjJWWS1vY1Q0aXp4bWZBUUlGWmhxOEVyellUcFdGa0NHcVVySEtLVWVKdHI3ZWdMYXhiV3hsV3lhc2tmY2NTOGlWN2kzVTRST3NqSkdQSTVjRmVpYXFNeldPNzFGS1lFX0xOX0pNdnFUTVBRYi1kLWQyM2FmTGRnUHFlOVY1ZDNleHc3Zw?oc=5",
-   "published": "2026-12-16T12:15:56+00:00",
-   "title": "Oracle patches critical 24-year-old flaw allowing unauthenticated server takeover",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9db22032202a2a2e",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/universidade-da-madeira-alvo-de-ataque-informatico-alerta-para-possiveis-tentativas-de-phishing/",
-   "published": "2026-12-16T12:05:13+00:00",
-   "title": "Universidade da Madeira alvo de ataque informático. Alerta para possíveis tentativas de phishing",
-   "summary": "A Universidade da Madeira foi alvo de um ciberataque que resultou na extração de dados pessoais de estudantes, docentes e funcionários. O incidente provocou o condicionamento do funcionamento de várias plataformas internas da instituição de ensino. Dados confidenciais da comunidade académica terão sido expostos na Internet, gerando riscos de engenharia social. As autoridades acompanham o caso e foram emitidos alertas devido a potenciais tentativas de phishing.",
-   "image": null,
-   "points": [
-    "A Universidade da Madeira sofreu um ataque que expôs dados de alunos e funcionários.",
-    "O funcionamento de várias plataformas institucionais ficou condicionado.",
-    "Foram lançados alertas para possíveis tentativas de phishing direcionadas."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como ataques a instituições públicas expõem dados académicos e aumentam o risco de fraudes direcionadas.",
-   "todo": "Desconfie de comunicações inesperadas em nome da instituição e evite clicar em links suspeitos recebidos por email."
-  },
-  {
-   "id": "46ef9ec181a1edee",
-   "source": "Pplware",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd254bXBPaThmSGhTZWh5U0I0RmVLOVU1aFFoaksyempieUtoa0Q0NVRQeUFZd1JUVk9aX3ByVUF4N0NnTW00UHhtVUdhaHFmT1dPQkpiWWM0eDF0ckcxZjd2ZEVHbTU4M0JGZ3ZzaDkwSDRsOGRjRnNxaXYxYW4xYmV4YjM0MmNmcjR4V0h6NTlTMUI4SUNpU1dtVUVHdmtlRFRNRTZBSmE0ZS0tMVZ3Vi1UdjZ1NnRCc1FaQ1FjSUJ5NjFodlRRWjIwdHpEU0Q1Ni1OLVl30gHbAUFVX3lxTFBVb3h6YzlYWnF5bThtcnl1MUhPNmJSejlhdDlwNjVuam95cGtWZ3VJMDdQaGE1b01aVUR1U05Ma3M3SlkyWTBUVU1kMkRDTndnbHA5N2RWRF8zM005QXVhWWc0VnQxZXpoYUFaTElTdy1sdFN1czJPMXV2S2gwd3o4dE9wWnFkQmpucUhrR01QZ0NjRkp0V3JPS1ZiX3JKX3ZablZhek5mdzhSRURXRjBLWmJvWi13OFF3M1Nwb1hibEE5a0VNY05Rc3JxVWZmejI0bk1iUGRESkZhRQ?oc=5",
-   "published": "2026-12-16T12:05:13+00:00",
-   "title": "Universidade da Madeira alvo de ataque informático. Alerta para possíveis tentativas de phishing",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
    "translated": false,
    "enriched": false,
    "no_ai": true

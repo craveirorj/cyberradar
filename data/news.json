@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:25:01.515900+00:00",
+ "updated": "2026-12-21T15:44:24.517706+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -94,7 +94,7 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CSO Online",
@@ -208,8 +208,8 @@
   },
   {
    "source": "CERT-EU",
-   "ok": false,
-   "error": "502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/security-advisories-rss"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -234,7 +234,7 @@
   {
    "source": "WeLiveSecurity (ESET)",
    "ok": true,
-   "added": 0
+   "added": 5
   },
   {
    "source": "Sophos News",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -324,12 +324,12 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,17 +344,29 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 129,
-  "unenriched": 7,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-3.1-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
-   "nenhum modelo Gemini respondeu (gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest )"
-  ]
+  "done": 15,
+  "pending": 123,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
+  {
+   "id": "67eef6c5539475c7",
+   "source": "Crypto Briefing",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ec2xETGFkcWtfWWhqYVV0WFpKQmh4VGRnZ1NIQ0NhOEQyYWstNVkwVUk2eFN3M01XQlZmemhQS1N0Zk5DbGgyMk1SVkFJeGdHeEx5WlhQSm43dGMzaHZiMlIxRk9PelVRUXBVYVhTdHNhQVVpQXAyMzBiSQ?oc=5",
+   "published": "2026-12-21T15:34:47+00:00",
+   "title": "Caixa Geral de Depósitos confirms cyberattack behind multi-day outage hitting 2.6 million clients",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "006278598f52a0c7",
    "source": "Dark Reading",
@@ -376,6 +388,50 @@
    "enriched": true,
    "why": "Mostra que a conformidade regulamentar pode ser um catalisador para melhorar a segurança global da infraestrutura.",
    "todo": "Utilize auditorias de conformidade como uma oportunidade para rever e restringir permissões de acesso desnecessárias."
+  },
+  {
+   "id": "cee293d629becc94",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "published": "2026-12-21T15:26:55+00:00",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "summary": "A Coinbase foi vítima de um incidente de segurança após um ataque ao fornecedor de serviços de verificação de identidade AU10TIX. Os atacantes conseguiram aceder e roubar dados de verificação KYC de alguns clientes da plataforma de criptomoedas. Este acontecimento expõe informação sensível de utilizadores gerida por entidades terceiras. O caso demonstra os riscos associados à cadeia de fornecimento digital.",
+   "image": null,
+   "points": [
+    "Alvo: Clientes da Coinbase através da AU10TIX.",
+    "O quê: Roubo de dados de verificação KYC.",
+    "Impacto: Exposição de informação sensível de utilizadores."
+   ],
+   "title_original": "Coinbase data breach exposes customer KYC verification information",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como vulnerabilidades em fornecedores terceiros podem comprometer os dados dos clientes de grandes empresas.",
+   "todo": "Monitorize os seus fornecedores e verifique que medidas de segurança adotam para proteger os dados partilhados."
+  },
+  {
+   "id": "36f29f09aeb472c9",
+   "source": "Cybersecurity Dive",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cybersecuritydive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886304/",
+   "published": "2026-12-21T15:22:00+00:00",
+   "title": "Senators press regulators on banks’ cyber preparedness",
+   "summary": "O senador Mark Warner pressionou os líderes das agências bancárias a definirem um novo calendário para a preparação contra ameaças quânticas. Foi destacado que os bancos de pequena e média dimensão poderão necessitar de apoio adicional neste processo. A iniciativa pretende garantir que todo o setor financeiro se adapta a futuros desafios tecnológicos. O objetivo é evitar falhas de segurança sistémicas perante a evolução da computação.",
+   "image": "https://imgproxy.divecdn.com/1hbEkwR1uiSLcgb7DLfW3ZSD147pUFhCYdRK7feo2N8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzEwMDU3MjY3LmpwZw==.webp",
+   "points": [
+    "Quem: Senador Mark Warner e reguladores da banca.",
+    "O quê: Exigência de um novo calendário de preparação quântica.",
+    "Impacto: Necessidade de apoio especial para bancos pequenos e médios."
+   ],
+   "title_original": "Senators press regulators on banks’ cyber preparedness",
+   "category": "Regulação",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a urgência de preparar o setor financeiro para os avanços tecnológicos futuros, como a computação quântica.",
+   "todo": "Comece a avaliar o impacto futuro da tecnologia quântica na encriptação e segurança dos dados da sua organização."
   },
   {
    "id": "bb6dd9dc017b2bcf",
@@ -412,6 +468,45 @@
    "no_ai": true
   },
   {
+   "id": "2bfa370fefb6ac67",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "published": "2026-12-21T15:10:41+00:00",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "summary": "Uma falha de segurança antiga foi descoberta e já está a ser explorada ativamente por atacantes. O panorama atual inclui também incidentes variados, desde ataques originados em entrevistas de emprego até downloads de software malicioso. Outros vetores incluem pedidos de amizade que colocam telemóveis em risco sem o conhecimento dos utilizadores. Estas situações demonstram a diversidade e persistência das ameaças cibernéticas atuais.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg",
+   "points": [
+    "O quê: Descoberta de uma vulnerabilidade antiga e múltiplos ataques recentes.",
+    "Como: Exploração de falhas em software, entrevistas falsas e pedidos de amizade maliciosos.",
+    "Impacto: Comprometimento de dispositivos e sistemas sem intervenção direta evidente."
+   ],
+   "title_original": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Resume a multiplicidade de vetores de ataque ativos, desde bugs antigos a novas táticas de engenharia social.",
+   "todo": "Mantenha todo o software atualizado e adote uma postura de desconfiança perante contactos ou downloads inesperados."
+  },
+  {
+   "id": "bee33b7fb8f690c5",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaFZhT1VYaDlfVERlNDJFUXJ4SVlDS2Y2TTF0anlSRlFfUnpneU5PMjdEcjA5NUN4ODRzY0tGc2VQNmVrcWY5d2t6Wmk0dU1iNlVKa2NCaG1JZWxPUEg5engwNks5aWlrNXd6WFl5anFVcDRQR0N0Ul9WdzhPaTVEdFlOREIxb19VRjdHb3RmQnJKWkhMcnhJYUVn?oc=5",
+   "published": "2026-12-21T15:02:38+00:00",
+   "title": "Que cuidados devem ter os clientes da Caixa depois do ciberataque?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "d98fb7b1696184fb",
    "source": "BleepingComputer",
    "region": "US",
@@ -419,14 +514,19 @@
    "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
    "published": "2026-12-21T15:01:11+00:00",
    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "summary": "As palavras-passe roubadas por 'infostealers' continuam a poder ser utilizadas durante meses ou anos, mesmo após a remediação da infeção original. A Specops Software analisou os motivos pelos quais estas credenciais representam uma ameaça duradoura para as organizações. A investigação foca-se em como detetar estas senhas expostas e evitar a sua reutilização contínua. O perigo mantém-se ativo muito depois de o malware inicial ter sido eliminado dos sistemas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Specops Software.",
+    "O quê: Análise sobre a persistência de palavras-passe roubadas por 'infostealers'.",
+    "Impacto: Credenciais continuam utilizáveis muito tempo após a limpeza do malware."
+   ],
+   "title_original": "Why Infostealer-Stolen Passwords Outlive the Infection",
    "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "raw": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]"
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para o facto de a remoção de um vírus não invalidar automaticamente as credenciais que já foram roubadas.",
+   "todo": "Implemente a autenticação multifator (MFA) e verifique regularmente se as credenciais da empresa foram expostas."
   },
   {
    "id": "586192a4b30e60f7",
@@ -436,14 +536,19 @@
    "link": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
    "published": "2026-12-21T15:00:00+00:00",
    "title": "Fake IT Support Call Precedes Mass SharePoint Download",
-   "summary": "Bulk SharePoint downloads ran under an account targeted in a fake IT support call on Teams",
+   "summary": "Foi efetuada uma descarga em massa de dados do SharePoint através de uma conta específica. Esta conta tinha sido visada anteriormente numa chamada telefónica fraudulenta de falso suporte técnico realizada via Teams. O incidente ilustra como a engenharia social é utilizada para obter acesso inicial a sistemas empresariais. A partir daí, os atacantes conseguem extrair grandes volumes de informação corporativa.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Como: Chamada de falso suporte técnico no Teams.",
+    "O quê: Descarga massiva de dados no SharePoint.",
+    "Impacto: Extração não autorizada de grandes volumes de informação da empresa."
+   ],
+   "title_original": "Fake IT Support Call Precedes Mass SharePoint Download",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Bulk SharePoint downloads ran under an account targeted in a fake IT support call on Teams"
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a eficácia da engenharia social por voz na obtenção de acessos privilegiados a plataformas de colaboração.",
+   "todo": "Forme os colaboradores para nunca fornecerem credenciais ou aprovarem acessos através de pedidos telefónicos suspeitos."
   },
   {
    "id": "52d266e1514df70d",
@@ -453,14 +558,19 @@
    "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
    "published": "2026-12-21T15:00:00+00:00",
    "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "summary": "A empresa estatal de telecomunicações Libya Telecom and Technology (LTT), com sede em Trípoli, foi alvo de um ciberataque. As equipas governamentais e de resposta uniram-se para conter a intrusão, apurar a origem e repor os serviços afetados. O ataque resultou na interrupção de vários serviços governamentais essenciais dependentes da operadora. As autoridades continuam a trabalhar para normalizar a situação.",
    "image": "https://cms.therecord.media/uploads/tripoli_libya_ahmed_almakhzanji_unsplash_475972fee4.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Alvo: Libya Telecom and Technology (LTT).",
+    "O quê: Ciberataque a infraestruturas de telecomunicações estatais.",
+    "Impacto: Perturbação de serviços governamentais em Trípoli."
+   ],
+   "title_original": "Hackers target Libyan state-owned telecom provider, disrupting government services",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services."
+   "translated": true,
+   "enriched": true,
+   "why": "Sublinha o risco crítico de ciberataques contra operadores de telecomunicações e o impacto na governação.",
+   "todo": "Reforce a monitorização de redes críticas e estabeleça planos de resposta rápida para incidentes em infraestruturas essenciais."
   },
   {
    "id": "c304cf275ca66922",
@@ -470,14 +580,19 @@
    "link": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
    "published": "2026-12-21T14:56:40+00:00",
    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-   "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+   "summary": "Um grupo de procuradores-gerais de vários estados norte-americanos conseguiu obter milhões de dólares por parte da AT&T. Esta ação legal ocorreu na sequência de reportagens jornalísticas sobre duas violações de dados ocorridas na empresa em 2024. Os incidentes expuseram informação pertencente a milhões de clientes da operadora de telecomunicações. O acordo financeiro resulta da pressão regulatória após a revelação pública das falhas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: 43 procuradores-gerais dos EUA e a AT&T.",
+    "O quê: Acordo financeiro após duas violações de dados em 2024.",
+    "Impacto: Exposição de dados de milhões de clientes e penalização monetária."
+   ],
+   "title_original": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "raw": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024."
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra as consequências legais e financeiras severas para grandes empresas que falham na proteção de dados de clientes.",
+   "todo": "Assegure uma transparência rigorosa na gestão de incidentes de segurança e cumpra estritamente as obrigações regulatórias."
   },
   {
    "id": "e56c69343d9aa343",
@@ -521,14 +636,36 @@
    "link": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
    "published": "2026-12-21T14:50:51+00:00",
    "title": "Ivan Montik on how to identify and develop future business leaders",
-   "summary": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions.",
+   "summary": "Ivan Montik partilha perspetivas sobre como detetar futuros líderes empresariais dentro das organizações. O autor aborda a importância de preparar os empregados para futuras promoções e transições de cargo. É também sublinhada a necessidade de dar autonomia aos novos diretores executivos para gerirem decisões diárias. O foco reside no desenvolvimento interno de talentos e na estabilidade de liderança.",
+   "image": null,
+   "points": [
+    "Quem: Ivan Montik.",
+    "O quê: Estratégias para identificar e promover líderes empresariais.",
+    "Impacto: Melhoria na preparação de colaboradores e autonomia para novos CEOs."
+   ],
+   "title_original": "Ivan Montik on how to identify and develop future business leaders",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a estruturar processos internos de progressão de carreira e liderança corporativa.",
+   "todo": "Crie programas internos de tutoria e planos de transição claros para identificar e preparar novos talentos de liderança."
+  },
+  {
+   "id": "ce4bca01ff9b5685",
+   "source": "Anadolu Ajansı",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR3ZjR2QxdEJ4WUUyZnJUVGttU1B1cmlCakF2YW5hYm1EeElhSGExVkpoMW80NkN3alZOMmRRZFBhR0FjbzFkbXJGalkyVldoUkN5aDd2UUEtUWNGZWx1VEVsSFdLUkt0NG1LZkFwVVdmNGN0NlJQQldKcXRlMFVHU3NoQ3M5ZFlJczk4cXRKeU5VUEljQ0ROMHJxYzc4b3BWWmhCWQ?oc=5",
+   "published": "2026-12-21T14:48:45+00:00",
+   "title": "Portugal’s largest bank suspends online services after cyberattack",
+   "summary": "",
    "image": null,
    "points": [],
    "title_original": null,
    "category": "Geral",
    "translated": false,
    "enriched": false,
-   "raw": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions."
+   "no_ai": true
   },
   {
    "id": "bd4678a0ef8552ff",
@@ -555,14 +692,19 @@
    "link": "https://hackread.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
    "published": "2026-12-21T14:40:50+00:00",
    "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
-   "summary": "Ramat Gan, Israel, 21st December 2026, CyberNewswire",
+   "summary": "A Reflectiz detetou um 'skimmer' de cartões de pagamento oculto no código do ArrowPOS. Esta falha resultou na exposição de 290 páginas de pedidos online afetas a restaurantes. O código malicioso foi injetado para intercetar dados financeiros inseridos pelos clientes. O incidente afeta diretamente a segurança das transações em plataformas de restauração.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Reflectiz.",
+    "O quê: Descoberta de um 'skimmer' de pagamentos no código ArrowPOS.",
+    "Impacto: Exposição de 290 páginas de pedidos de restaurantes e dados de cartões."
+   ],
+   "title_original": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Ramat Gan, Israel, 21st December 2026, CyberNewswire"
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o risco de componentes de software de terceiros em plataformas de comércio eletrónico e pagamentos.",
+   "todo": "Audite regularmente o código de terceiros e scripts externos integrados em páginas web de pagamento."
   },
   {
    "id": "563e93e662e993a0",
@@ -572,14 +714,19 @@
    "link": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
    "published": "2026-12-21T14:37:35+00:00",
    "title": "Red Hat security advisory (AV26-1291)",
-   "summary": "",
+   "summary": "O Centro de Cibersegurança emitiu um aviso de segurança referente a vulnerabilidades detetadas em vários produtos da Red Hat. Os problemas afetam soluções como o AWS Load Balancer Operator, ferramentas de migração para virtualização e o Red Hat Certificate System. Recomenda-se aos administradores que consultem a informação técnica disponível e apliquem as atualizações necessárias. A ação visa mitigar potenciais explorações nestes sistemas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Quem: Red Hat e Centro de Cibersegurança.",
+    "O quê: Alerta de vulnerabilidades em múltiplos produtos e operadores.",
+    "Impacto: Sistemas específicos expostos a falhas de segurança se não forem atualizados."
+   ],
+   "title_original": "Red Hat security advisory (AV26-1291)",
    "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "raw": "Serial Number: AV26-1291 Date: December 21, 2026 As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products: AWS Load Balancer Operator All versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.0 Version 1797360215 Red Hat Certificate System 10 / 11 / 9 / 10 / 6 / 7 / 8 All versions bpfman Operator All versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Red Hat Security Advisories"
+   "translated": true,
+   "enriched": true,
+   "why": "Permite mitigar falhas críticas de segurança em ambientes baseados em tecnologias Red Hat.",
+   "todo": "Consulte os avisos oficiais da Red Hat e aplique os patches de atualização necessários nos sistemas afetados."
   },
   {
    "id": "ebe5bb6f54605180",
@@ -603,6 +750,23 @@
    "enriched": true,
    "why": "A utilização de agentes de IA por grupos de ameaças aumenta drasticamente a velocidade e a escala dos ciberataques.",
    "todo": "Reforce a monitorização de redes para detetar comportamentos anómalos e mantenha as políticas de acesso privilegiado rigorosamente atualizadas."
+  },
+  {
+   "id": "2ed4899879220f15",
+   "source": "Dinheiro Vivo",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWFLOEhmZ3hHamhLVGVlSnpRZWVhQTF0a24wRU0xNWVYQi1VNlBIX0hpRmhpcGpQZWFUYXFZSHZpUmxaQ1lwS05UX09GTjYzRlRsV0k3bW0tRDJnV3lCdFc5UF9ieFNUaVl3cWlaQ3BCbHM2T2JxaE1JblAyTE90WDlCUTRmT3Z1MWYtQUswOWQycTZFeEpoYmRHWmFSRm1BaldSenRZN0ZNVlhWZnc?oc=5",
+   "published": "2026-12-21T14:34:00+00:00",
+   "title": "Cidadãos pela Cibersegurança exigem mais do que um comunicado à CGD após ataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "e5091fd2a156ce2e",
@@ -6195,6 +6359,23 @@
    "no_ai": true
   },
   {
+   "id": "3bf6acfe762acac2",
+   "source": "Acia Araçatuba",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd3NvN2EyWVVsOWotR1FhZ045TkVOVnpFTFVkSlZsOVJkZUJJdmRUcUhrQUpSZVpnNzA3UUV1VmJmUkx0NkZXeG5ZZGVDS3B4SHlXUDhIX25BSjNDYWhWd1VkTjdtUm1kS3R6TmFfRUJUekJlUk1Rc3ZxaHBSMWxVcUgydzg3Qzd0M3BGanZR?oc=5",
+   "published": "2026-12-20T00:31:38+00:00",
+   "title": "Varejo ajusta operação à escala 5×2 e arca com custo de R$ 1,7 bilhão",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "36d6b416210ab2e5",
    "source": "CrowdStrike Blog",
    "region": "US",
@@ -11017,6 +11198,28 @@
    "no_ai": true
   },
   {
+   "id": "8daa1e09a84edc67",
+   "source": "WeLiveSecurity (ESET)",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
+   "published": "2026-12-18T10:30:30+00:00",
+   "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
+   "summary": "A priorização de correções de segurança depende frequentemente tanto do custo de interromper as operações empresariais como da gravidade da própria vulnerabilidade. As organizações enfrentam o dilema de decidir que falhas devem corrigir em primeiro lugar. Esta gestão exige um equilíbrio entre o risco técnico e o impacto operacional. O objetivo é proteger a empresa sem paralisar desnecessariamente o negócio.",
+   "image": null,
+   "points": [
+    "O quê: Dilema na priorização de correções de vulnerabilidades.",
+    "Como: Avaliação entre gravidade da falha e custo de interrupção operacional.",
+    "Impacto: Decisões de segurança que equilibram proteção e continuidade do negócio."
+   ],
+   "title_original": "The patching dilemma: Which vulnerabilities should your business fix first?",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a otimizar a gestão de patches, ponderando o risco real face ao impacto na atividade comercial.",
+   "todo": "Adote uma estratégia de gestão de riscos que avalie o impacto operacional antes de aplicar correções urgentes."
+  },
+  {
    "id": "55f5c4622a9f1c79",
    "source": "Pplware",
    "region": "PT",
@@ -11185,6 +11388,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "0521ad76d947cd04",
+   "source": "WeLiveSecurity (ESET)",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
+   "published": "2026-12-18T10:00:00+00:00",
+   "title": "Vibe coding: When AI code works but isn’t secure",
+   "summary": "Com o apoio da inteligência artificial, qualquer pessoa consegue atualmente desenvolver software de forma simples. No entanto, existe uma discrepância significativa entre uma aplicação que apenas funciona e uma aplicação que é verdadeiramente segura. O uso massivo de código gerado por IA pode introduzir vulnerabilidades ocultas se não forem aplicados critérios rigorosos de segurança. O resultado são programas funcionais mas vulneráveis a explorações.",
+   "image": null,
+   "points": [
+    "O quê: Desenvolvimento facilitado de software através de inteligência artificial.",
+    "Como: Criação de código automatizado sem validação de segurança robusta.",
+    "Impacto: Aplicações funcionais mas vulneráveis a falhas críticas."
+   ],
+   "title_original": "Vibe coding: When AI code works but isn’t secure",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para os perigos de confiar cegamente em código gerado por IA sem validação de segurança.",
+   "todo": "Revele e teste sempre o código gerado por IA com ferramentas de análise de segurança antes de o colocar em produção."
   },
   {
    "id": "d5da60d94907f32a",
@@ -17494,6 +17719,29 @@
    "todo": "Evite utilizar plataformas de investimento desconhecidas e descarregue aplicações apenas das lojas oficiais verificadas."
   },
   {
+   "id": "fe3df64b6b2b4fbe",
+   "source": "WeLiveSecurity (ESET)",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
+   "published": "2026-12-17T09:45:00+00:00",
+   "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targeting iOS",
+   "summary": "Investigadores da ESET detetaram novos malwares móveis direcionados aos sistemas Android e iOS. A ameaça GhostBroker utiliza centenas de perfis de exploração para obter privilégios de root em dispositivos Android, permitindo o controlo remoto e a transmissão de ecrãs. Em simultâneo, o DarkSwordBroker foca-se em dispositivos iOS para roubar dados de carteiras de criptomoedas e do porta-chaves do sistema. O impacto afeta a privacidade e a segurança financeira dos utilizadores destes sistemas operativos.",
+   "image": null,
+   "points": [
+    "GhostBroker atinge dispositivos Android com dezenas de perfis de exploração.",
+    "Malware Android permite controlo remoto e transmissão ao vivo do ecrã.",
+    "DarkSwordBroker compromete dados do iOS e de carteiras de criptomoedas.",
+    "Investigadores da ESET descobriram ambas as ameaças móveis."
+   ],
+   "title_original": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os atacantes estão a diversificar ferramentas avançadas para comprometer tanto dispositivos Android como iOS.",
+   "todo": "Evite descarregar aplicações de fontes desconhecidas, mantenha o sistema operativo atualizado e utilize soluções de segurança móveis fidedignas."
+  },
+  {
    "id": "f3a2d2021289b864",
    "source": "The Register Security",
    "region": "EU",
@@ -18048,6 +18296,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "3b48333c6fea5a89",
+   "source": "WeLiveSecurity (ESET)",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
+   "published": "2026-12-17T08:00:00+00:00",
+   "title": "O que fazer se o seu e-mail for pirateado",
+   "summary": "A conta de correio eletrónico funciona como a chave central para a vida digital de qualquer pessoa ou empresa. Quando um atacante consegue aceder ilicitamente a esta conta, ganha o controlo sobre serviços associados. O texto aborda a vulnerabilidade destas contas e a necessidade de reagir quando o acesso é comprometido. O impacto recai sobre a perda total de controlo das informações pessoais e profissionais armazenadas.",
+   "image": null,
+   "points": [
+    "A conta de e-mail controla o acesso a grande parte da vida digital.",
+    "O comprometimento ocorre quando terceiros mal intencionados acedem à caixa de correio.",
+    "A segurança de outros serviços fica em risco após a invasão do e-mail."
+   ],
+   "title_original": "What to do if your email is hacked",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o e-mail é frequentemente o vetor inicial para ataques mais amplos à identidade e aos negócios.",
+   "todo": "Altere imediatamente a palavra-passe, termine todas as sessões ativas e ative a autenticação multifator (MFA)."
   },
   {
    "id": "7c065cdc192c9a5a",
@@ -19989,6 +20259,29 @@
    "todo": ""
   },
   {
+   "id": "259df4aa0e7287fc",
+   "source": "WeLiveSecurity (ESET)",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+   "published": "2026-12-16T18:51:30+00:00",
+   "title": "Servidores IIS sob cerco: Por dentro de uma semana de exploração massiva do NemesIIS",
+   "summary": "A empresa ESET bloqueou milhões de tentativas de exploração direcionadas a uma falha crítica em servidores IIS. Criminosos cibernéticos e grupos apoiados por estados competiram para comprometer servidores vulneráveis utilizando a ameaça NemesIIS. Este ataque em massa colocou em risco a estabilidade e a segurança de numerosas infraestruturas digitais. O impacto traduz-se na exposição em larga escala de servidores empresariais e institucionais.",
+   "image": null,
+   "points": [
+    "A ESET bloqueou milhões de tentativas de exploração do NemesIIS.",
+    "Criminosos e grupos estatais atacaram servidores IIS vulneráveis.",
+    "A exploração em massa ocorreu ao longo de uma semana.",
+    "Uma falha crítica foi o alvo principal dos ataques."
+   ],
+   "title_original": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela uma vaga massiva e coordenada de ataques contra infraestruturas de servidores amplamente utilizadas.",
+   "todo": "Aplique imediatamente as correções de segurança (patches) disponibilizadas para a vulnerabilidade e monitore os registos de acesso aos servidores IIS."
+  },
+  {
    "id": "85e7263061ac3e81",
    "source": "The Hacker News",
    "region": "INT",
@@ -21071,145 +21364,6 @@
    "enriched": true,
    "why": "A utilização de ferramentas legítimas para fins maliciosos torna os ataques mais difíceis de identificar pelas equipas de segurança.",
    "todo": "Desconfie de comunicações inesperadas de autoridades e restrinja o uso de ferramentas de acesso remoto a software aprovado e monitorizado."
-  },
-  {
-   "id": "e5dc704f4f3c51af",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33632",
-   "published": "2026-12-16T15:38:20+00:00",
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries",
-   "summary": "O Dr. Johannes Ullrich, decano de investigação na SANS.edu, vai reformar-se no final do ano. Para assinalar a ocasião, antigos analistas foram convidados a regressar durante um dia para agradecer o seu trabalho. A iniciativa celebra o quarto de século de atividade das diárias do ISC.",
-   "image": null,
-   "points": [
-    "O Dr. Johannes Ullrich vai reformar-se a 31 de dezembro.",
-    "Antigos analistas regressaram para prestar homenagem.",
-    "O evento celebra 25 anos de diárias do ISC."
-   ],
-   "title_original": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Marca a reforma de uma figura central na partilha de diárias e investigação de cibersegurança.",
-   "todo": ""
-  },
-  {
-   "id": "ac355e25c0168ef8",
-   "source": "www.itsecurity.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeW5BVmItYmdZUjEwVXlOX0Zzd0NRbkdjNl8yTXlHWlZ0VGVIVGJZZnF4c2FZdVRJZ3lObWR2UTJONWVJTUQ2RmVUUnEyNWV1MENmNF9vWEtFeVU4bUNiMlB5MGExeHhYNG1BNDhGUERrSnB5b2JDcmRqck9PN0ZxVUJGYWh1ZDg1bHdWSHdXZHA0Z3NyU04xNV9YcXVST3VxSzRR?oc=5",
-   "published": "2026-12-16T15:36:40+00:00",
-   "title": "CNCS alerta para vulnerabilidades sob exploração ativa",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8e7373bc4ca15e7a",
-   "source": "ECO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXUtcTMweF9zOXh4NkswdHZpdUJOeVh6TzBhQURUd0tSLVA4bklmVE5zZ19LTVhWYlBhOS1wTHRSRi1zaGNtU0dDSDJIQVI4N2pqQ2dTV3N4UnFNVks5cVVUeVJjUkxTM3BXVkc0c2dLZXhNbjhMRGpObWtjYVc1T0hublpiWXpSc0NEYWtSNzV2X3BqMkNuWGpFaXBNLUZSWml0NndVX0l4N1labEozVTFFMA?oc=5",
-   "published": "2026-12-16T15:32:54+00:00",
-   "title": "Governo aprova estratégia nacional de cibersegurança para os próximos quatro anos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "590a1452e5d89699",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
-   "published": "2026-12-16T15:31:03+00:00",
-   "title": "Aviso de segurança da JetBrains (AV26-1272)",
-   "summary": "A JetBrains foi afetada por vulnerabilidades detetadas em vários produtos, incluindo o plugin Bazel, Exposed e Hub. O Centro Cibernético aconselha os utilizadores e administradores a consultarem os links disponibilizados. É fundamental aplicar as atualizações necessárias assim que estiverem disponíveis para mitigar riscos.",
-   "image": null,
-   "points": [
-    "Produtos afetados incluem o plugin Bazel, Exposed e Hub da JetBrains.",
-    "O alerta foi emitido pelo Centro Cibernético com o identificador AV26-1272.",
-    "Utilizadores devem consultar os avisos e atualizar os softwares."
-   ],
-   "title_original": "JetBrains security advisory (AV26-1272)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege os sistemas contra falhas ativas em ferramentas amplamente utilizadas no desenvolvimento de software.",
-   "todo": "Consulte os avisos oficiais da JetBrains e aplique as atualizações de segurança mais recentes para os produtos afetados."
-  },
-  {
-   "id": "e9304a479178c617",
-   "source": "Elastic Security Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-   "published": "2026-12-16T15:30:00+00:00",
-   "title": "Como a equipa de InfoSec da Elastic recolhe telemetria de segurança em Linux com o Auditbeat",
-   "summary": "A equipa de InfoSec da Elastic utiliza o Auditbeat para recolher telemetria de segurança de mais de dois milhões de contentores em execução na Elastic Cloud diariamente. Esta abordagem permitiu detetar explorações de vulnerabilidades de dia zero em serviços em nuvem antes mesmo de receber relatórios externos. O processo foca-se na monitorização de eventos de processos, rede e ficheiros em ambientes dinâmicos baseados em Linux.",
-   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt2cb90f9c35f342b4/6b20ba5b6a006efb150ea49e/image1.jpg",
-   "points": [
-    "Recolha de telemetria em mais de dois milhões de contentores diários.",
-    "Utilização do Auditbeat com um único binário e ficheiro de configuração.",
-    "Deteção precoce de ameaças e explorações de dia zero em serviços cloud."
-   ],
-   "title_original": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Demonstra como monitorizar eficazmente ambientes de contentores em nuvem e detetar ameaças ativas em sistemas Linux.",
-   "todo": "Implemente agentes de telemetria leves como o Auditbeat e configure regras de deteção para monitorizar processos, rede e ficheiros."
-  },
-  {
-   "id": "bded8154ecec102d",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "published": "2026-12-16T15:28:51+00:00",
-   "title": "CISA alerta para falha crítica no VMware vCenter Server explorada em ataques",
-   "summary": "A Agência de Cibersegurança e Segurança de Infraestruturas dos EUA (CISA) emitiu um aviso sobre ataques que exploram vulnerabilidades críticas. O VMware vCenter Server e o ONLYOFFICE Workspace estão a ser visados por agentes maliciosos. Estas falhas permitem obter acesso não autenticado e executar comandos arbitrários nos sistemas afetados.",
-   "image": null,
-   "points": [
-    "CISA alerta para exploração de vulnerabilidades críticas.",
-    "Produtos afetados incluem o VMware vCenter Server e o ONLYOFFICE Workspace.",
-    "Atacantes obtêm acesso não autenticado e executam comandos arbitrários."
-   ],
-   "title_original": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Envolve falhas críticas de execução de comandos que comprometem o acesso a plataformas empresariais.",
-   "todo": "Reveja os avisos da CISA e aplique imediatamente os patches de segurança fornecidos pelos fabricantes."
-  },
-  {
-   "id": "1b1c6b6a47374dbf",
-   "source": "Executive Digest",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeldxVXhNUGt0VGNHVDVHNVFGcXg5NjZQTDdxcGVNU0Y5NDJ1Y21fNVBZVU1VX2lrdVphTTV6dlNoMXBRXzRIREI4QWxUSm1tUzQyZVZXbERJa0pmbnlVQ3FudEJ5YUtNMW5GNDAwYnR6aEVnX3pUdEJYb2VyMGp2QXFzSDBSTUhrWElLdTNtX0NEY1k4bTVvZnNKU2NKaVRxYV80ZkJERmppRkpvdkhzOGNQQTF0NkdZUUh1WW53VkIzMzVHVGhjVzBsZXlxTUlya2RMNXNHd3dlVmRKeG1j?oc=5",
-   "published": "2026-12-16T15:24:00+00:00",
-   "title": "Cibersegurança deixa de ser tema técnico e passa a ser reputação: as sete tendências que vão marcar as PME em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

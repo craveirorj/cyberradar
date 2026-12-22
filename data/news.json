@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:03:17.414286+00:00",
+ "updated": "2026-12-22T02:23:47.558483+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -124,7 +124,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -338,8 +338,8 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
@@ -350,6 +350,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "1db97fabba6fa7e8",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
+   "published": "2026-12-22T02:04:53+00:00",
+   "title": "Outra fuga à sandbox da ServiceNow gera dúvidas sobre a segurança da plataforma",
+   "summary": "A plataforma ServiceNow foi alvo de uma nova falha crítica de fuga à sandbox, identificada como CVE-2026-138442, que foi explorada por atacantes antes da aplicação de correções. A vulnerabilidade permite que utilizadores não autenticados fujam às restrições e executem código arbitrário, colocando em risco dados sensíveis como tickets e credenciais. Adicionalmente, foi divulgada uma falha XSS de alta gravidade, a CVE-2026-129922, que também não requer autenticação para ser explorada. Os clientes afetados foram notificados diretamente e a empresa aconselhou a atualização imediata dos sistemas.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/08/4215430-0-01063400-1787957985-servicenow_shutterstock_editorial_2356641345.jpg?quality=50&strip=all",
+   "points": [
+    "Falha crítica CVE-2026-138442 permite fuga à sandbox e execução de código.",
+    "Vulnerabilidade XSS CVE-2026-129922 afeta navegadores de utilizadores.",
+    "Nenhuma das falhas requer autenticação prévia por parte dos atacantes.",
+    "Empresa notificou clientes e disponibilizou atualizações de segurança."
+   ],
+   "title_original": "Another ServiceNow sandbox escape raises questions about platform security",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas críticas permitem que atacantes sem conta comprometam dados empresariais sensíveis guardados na plataforma.",
+   "todo": "Aplique imediatamente as atualizações ou atualize para uma versão corrigida disponibilizada pela ServiceNow."
+  },
   {
    "id": "012d6d54ebf415e2",
    "source": "SANS ISC",
@@ -2154,6 +2177,23 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0doUGVYWTdObG5OQmJGd2FtWWU3RWJOTjYwb2Q1WmNuR3JuX05WSkVhbEhWR3dHUnV2aFhpNDhVNTRKaTRId1BIN3JodnZtSnZkWUdIektzRlpyd09fY2tmYjJjdURSRFRrbTVkdXdaN0hfVUNOZ2I5MWtUSDV5RVR3aHFXMXlwQno1T3N0c0NaWjRVOGFKcDBLZkNMRmVnWFdQdzBKVks4TkFOaDlzQmhvZGwxT3dYU3lNUzN3?oc=5",
    "published": "2026-12-21T17:36:02+00:00",
    "title": "17h Bancos têm de investir em cibersegurança, diz Santos Pereira",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "94b8987bc9d48d72",
+   "source": "Malwarebytes",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXpJeExHa2xvVE1VdHFYdng3MXI5a0ZCUmlyRUFTd0l2UklVQ0FEMnpJQW42aW9VaWRON0QyVVB0VEJYandnUnV1dDlyZTdoQkdTSF9GRU5jR2JMUGZYdWNjbzI3bzBVa1BNZ2Q0RFRBMFVwV0xSaUI5aDdxbmpmOG5mcWNmajJ1WlhveHhSemZoNXBfWlU4Q0xCa3ZWSGtNM1ZBaU5QMWprNTVaZDZHZ2JrV1hveEVuRmNCemZCTVRkbjl5bUNJUmwxc1U1WnpXZHk1bXdhN0s?oc=5",
+   "published": "2026-12-21T17:36:01+00:00",
+   "title": "A Quest Diagnostics revela a dimensão da violação de dados, notificando 2,45 milhões de pacientes.",
    "summary": "",
    "image": null,
    "points": [],
@@ -22354,50 +22394,6 @@
    "enriched": true,
    "why": "Permite mitigar rapidamente incidentes na nuvem e proteger os recursos empresariais contra danos maiores.",
    "todo": "Ative o AWS Security Incident Response na sua conta e defina procedimentos claros de preparação para falhas."
-  },
-  {
-   "id": "29cb70a6e3b778c3",
-   "source": "CISO Advisor",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.cisoadvisor.com.br/servico-aluga-celulares-android-fisicos-perfil-oculto/",
-   "published": "2026-12-17T02:08:00+00:00",
-   "title": "Ameaça a onboarding bancário, device farm chega ao Brasil",
-   "summary": "Cibercriminosos no Brasil estão a utilizar a técnica de 'device farm' para fraudar o onboarding bancário. O método consiste em criar perfis temporários em telemóveis alugados, que são apagados após cada operação, dificultando o rastreio. Esta tática, anteriormente observada na Ásia e Leste Europeu, representa um novo desafio para a segurança das instituições financeiras.",
-   "image": null,
-   "points": [
-    "Técnica de 'device farm' no Brasil",
-    "Perfis temporários para fraudar bancos",
-    "Dificulta a deteção e rastreio"
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Esta técnica contorna os mecanismos tradicionais de verificação de identidade e dispositivo dos bancos.",
-   "todo": "Implemente sistemas de análise comportamental e verificação de dispositivos mais robustos para detetar acessos anómalos."
-  },
-  {
-   "id": "03fd0d11e96c10a3",
-   "source": "Risky Bulletin",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://risky.biz/srsly-risky-biz-brace-for-impact/",
-   "published": "2026-12-17T02:05:27+00:00",
-   "title": "Srsly Risky Biz: Preparem-se para o impacto",
-   "summary": "O setor da cibersegurança enfrenta um ano muito negativo, com previsões de agravamento para 2027, impulsionado por uma vaga massiva de violações de dados. Apenas numa única edição de uma newsletter recente foram reportados ataques a entidades como a Tesouraria Francesa, o governo de Nova Gales do Sul, a Trend Micro, a Barnes and Noble e a cadeia Sainsbury's. Este aumento drástico nas intrusões resulta do desenvolvimento conjunto de modelos de inteligência artificial com capacidades cibernéticas e de frameworks de hacking autónomas.",
-   "image": null,
-   "points": [
-    "Vaga massiva de violações afetou governos, empresas de tecnologia, saúde e retalho.",
-    "Ataques recentes visaram a Tesouraria Francesa, Trend Micro e Sainsbury's, entre outros.",
-    "O crescimento resulta do uso de inteligência artificial e frameworks de hacking autónomas."
-   ],
-   "title_original": "Srsly Risky Biz: Brace For Impact",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a evolução tecnológica dos atacantes está a escalar drasticamente o número de incidentes globais.",
-   "todo": "Reforçar as defesas tecnológicas e adotar uma postura de segurança proativa face a ameaças automatizadas."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:03:25.415041+00:00",
+ "updated": "2026-12-22T23:23:11.221669+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Threat Intelligence",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,8 +338,8 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
@@ -350,6 +350,46 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "d2717148a20eabc3",
+   "source": "Rádio Itatiaia",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeW1MM0xRQ0J3WnNqWkV5NXBMQzllQUVKQm5tNDkzWXJFblJCRFJIejdCeWUtVjBiRnM4azUySmRPUm15NkdKX2R5ZEM0dEJ1bWZ4d1VuNklSVUZNanZidFo5OWVFOTkyR0h3MVN3NnJuWE5Ic3R1blNBSkJwdGFEQWJOTnkzbFNkUXVVN0FCVjhmNjItVlpzZm8zZ29rNjUydVNKc25LVUtiQkFWTEQ4T2ZaeTRpUGtPTDZJUw?oc=5",
+   "published": "2026-12-22T23:18:22+00:00",
+   "title": "O problema humano que está impulsionando os cyberataques com inteligência artificial",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "93c902b0e029381c",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "published": "2026-12-22T23:00:48+00:00",
+   "title": "Uma assinatura válida na zona errada: perspetivas de DNSSEC da ACM CCS 2026, DNS-OARC 47 e IETF 127",
+   "summary": "Uma análise conjunta das especificações RFC do DNSSEC revelou falhas ocultas na gestão de cache que permitem a atacantes falsificar respostas DNS validadas. Esta vulnerabilidade levou à implementação de correções em vários resolvedores importantes de mercado. A descoberta resultou de investigações apresentadas em conferências da especialidade, destacando fragilidades na forma como o protocolo valida certas assinaturas. O impacto traduz-se no risco de manipulação de tráfego se as correções não forem aplicadas.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Listicle_Category_1505x922-1.jpg",
+   "points": [
+    "Análise conjunta de RFCs expôs falhas de cache no DNSSEC.",
+    "Atacantes conseguem forjar respostas DNS validadas.",
+    "Várias marcas de resolvedores importantes já aplicaram correções.",
+    "Descoberta apresentada em eventos técnicos como ACM CCS e IETF."
+   ],
+   "title_original": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha permite burlar a validação do DNSSEC e comprometer a integridade das respostas de nomes de domínio.",
+   "todo": "Atualizar os resolvedores DNS e servidores afetados com as correções mais recentes disponibilizadas pelos fornecedores."
+  },
   {
    "id": "2c315887506a6aa6",
    "source": "The Register Security",
@@ -435,6 +475,23 @@
    "no_ai": true
   },
   {
+   "id": "d63c3f9a6ffbcf2c",
+   "source": "Now Canal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWlnMDhBSE43WE83bzhldUNkQWxEUFNFNHIxbG5yT3dUTzJFa2cwaXd1SzMzV1VwME9rUVgyY1JYNkZjVU92a2NYV084OFdBYnBUVDFJUXQ2LUp4RVhxQzZUdGVkZV9xeEY4Mnc3M1VjbW1Jb3doRm9rdGIzSi02SEhfeWZqQXQtdkl5OHBJU2ZZXzE4X2RCSDlzZGtMM3Bpb3J6ZjVDaw?oc=5",
+   "published": "2026-12-22T22:18:00+00:00",
+   "title": "Crise para a cibersegurança: «Estamos na vulnerabilidade sistémica»",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "0ce2739143cd52a6",
    "source": "Wrestling PT",
    "region": "PT",
@@ -442,6 +499,23 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xSVUtUmFwZkxWVHVwM2JlVzRUTGJubXgxZ0RjNWZpZnBmY1NwTFB0RG9iNWVvVjA5V3lsa3QxSjMybHd0WklCdUdMSzctU0dmdV9Nc01scGNHQ2dXQkJNQVZCQVZadks4THduYkpsYWE2anpWWUE?oc=5",
    "published": "2026-12-22T22:05:31+00:00",
    "title": "WWE tem grandes expectativas para Shiloh Hill",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "af76daa5f3e26e5e",
+   "source": "SAPO",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSi1RUXpZcEk5NnZZRC1YdUltVXhKeFZXMDdMWGpYREdfNTY2U3pSRWsxX2pSNktkN3ZDbEpiNHRjcDg3NkYwTjZNS3ZZLVZrLUhEV0VFdGVidmFLdHVodVM1VTNVSUdvMlNzQTFnRExLSGlseks0ZEtOUHpkN1I5eDFyQUdfaFhZaExzTm5CeFRnNmxPa0Q2VXlOUDAtbFNYSE16VnZZa0c4aU9IYmw1Nzg5OWlJZUdaMmhPeXdmbnJIdDJmQnZYY2RfYjcxMUpjaUNURGVXeDBtSFpIaEtCUw?oc=5",
+   "published": "2026-12-22T22:00:00+00:00",
+   "title": "Leitão Amaro responde ao DD sobre cibersegurança: «Não vou estar a pôr focos em nenhum setor especial»",
    "summary": "",
    "image": null,
    "points": [],
@@ -4879,6 +4953,23 @@
    "no_ai": true
   },
   {
+   "id": "1807a03ee0da161b",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajJQb2JwMnBUZVFhUXNKOWhDcU5Xc0dtLXM1aVFXWUcxenpsSllnZFRkeHZPX21YWmluRWZQVHByaU9QNmxWbFQwTnpPQkFkR3NWQjd5OFZQeHNnSnZWTlA2elpETWNmSnB3QzBlR1JkRmFqM0k0NzZpQjVGUjRienU0QlBKVjkxcWJjVFM2NEk2NFYwWFBsYVJkV3pwSDQ5NEUwZ2dFQjBJcm5Zc0pSTDYtTXQ3V2Z5LUlQa0pCRkRHSVVVanVrcUkzbGdrR0ZSWUNlaDYyOUNKQWFf0gHXAUFVX3lxTE9KMi1FcjAyajFyNXVtbVNGbU9RVlRDd19HSWJ6T18wYlVjd2t4MGlxcUhsdmhFaGItT0ZLSFpGYXJ3YnM0OTFuUHAwMVR6eklOUC1wOXBsV05fc29Mdk9MRkx2U2JLUG11c2VHRDNYTnRFS2JrMHZQeEV2MUZlQTdvSlZGdHVxUUJrVm1HYUd2dW1kckV5Ums4cmpKYlpOYXNXc1VhdGM2MjAxaWNRZXlHMFlPSzlnb2piSnFVNmxQSXJRMTJCNkRDeTZIdjdnS3ZuUmY1Mm1J?oc=5",
+   "published": "2026-12-22T08:25:38+00:00",
+   "title": "Dez cotadas sobem mais de 1% na bolsa de Lisboa. Mota-Engil lidera subidas com salto de 2,5%",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "b3494002a6ae8cb1",
    "source": "Mena FN",
    "region": "PT",
@@ -6955,6 +7046,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "09f640ffe7da8f6b",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWDNsczdVUzZiQlYzeHMyeWZLSFFfei1yanBPbDdXRWVZNjM5aEl1RjNsNTZEMW04VF9WSlo4cGVKTU0xWG1MS2NqeTBaejduR01zQjNpc25BeGRyV01QOHRoZENlckZLU2ZZekJkaHFteF9OQ3NXMEFVZktzekhCYk56NHEySzFrOV9nTjNtUTdkZGhlN2lZQ3NYMGVrd1FGeUlyUWpZREt0MVNiRUlxa2tDZ1hJUE5xOEtPNXBB0gG4AUFVX3lxTE1EejZlQnZjcC1IdE95UFJIc3k5bThDRGMzSTRyTWk1MXQxV1VpOXdwZF9pN21FUnM5YVdOclBUYzIweXJacVV5Z3JqLWNzRlFjSVpKVUh5dzJvZzBnSjRMUktCaXVQUGw2bjV1U1owVVJGdjNnVldidklLVGxScU1JM3hnbENBQUUxSVlGTHNfX1ZYLWJRZzBvdHU2eW9xR0FlT0hwbDI2N18wQ2piclprR2RtVGpEWkU?oc=5",
+   "published": "2026-12-21T20:20:00+00:00",
+   "title": "Dona da Efacec entre quatro candidatos à privatização da Azores Airlines",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -22751,74 +22859,6 @@
    "enriched": true,
    "why": "Esta falha crítica permite o compromisso total de dispositivos de rede essenciais e já está a ser explorada ativamente.",
    "todo": "Atualize urgentemente o software dos equipamentos Cisco afetados e verifique se existem sinais de intrusão prévia."
-  },
-  {
-   "id": "3101a052be741207",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
-   "published": "2026-12-17T23:20:14+00:00",
-   "title": "Cidadão russo condenado a 100 meses de prisão por conspiração de pirataria informática em infraestruturas de petróleo e gás",
-   "summary": "Um cidadão russo de 31 anos foi condenado a 100 meses de prisão nos Estados Unidos por colaborar com um grupo de pirataria informática patrocinado pelo governo russo. O indivíduo atuou como intermediário de acessos, ajudando a comercializar serviços do grupo Sector16 e financiando ataques a sistemas industriais em vários países ocidentais e aliados. Para além disso, esteve envolvido num esquema de fraude com cartões de crédito roubados para reservar quartos de hotel. O impacto centrou-se na ameaça direta a infraestruturas críticas e na tentativa de comprometer sistemas de controlo industrial essenciais.",
-   "image": null,
-   "points": [
-    "Artem Vladimirovich Revenskii foi condenado a 100 meses de prisão.",
-    "O russo colaborou com o grupo Sector16 contra infraestruturas de petróleo e gás.",
-    "O agressor atuou como intermediário, financiando ataques e vendendo serviços ilícitos.",
-    "Os alvos incluíam sistemas SCADA em países considerados inimigos do governo russo."
-   ],
-   "title_original": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como agressores cibernéticos patrocinados por estados utilizam intermediários para financiar e atacar infraestruturas críticas internacionais.",
-   "todo": "As organizações devem reforçar a segurança e a monitorização dos seus sistemas de controlo industrial e adotar práticas rigorosas de gestão de acessos."
-  },
-  {
-   "id": "c7f326d2a7c0e35c",
-   "source": "CISO Advisor",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.cisoadvisor.com.br/php-corrige-duas-falhas-criticas-de-rce-no-apache-mod_php/",
-   "published": "2026-12-17T23:07:53+00:00",
-   "title": "PHP corrige duas falhas críticas de RCE no Apache mod_php",
-   "summary": "O PHP lançou atualizações para corrigir vulnerabilidades críticas que permitem a execução remota de código (RCE) em servidores web Apache. O problema afeta especificamente configurações que utilizam o PHP como módulo do Apache (mod_php). Servidores que utilizam outras arquiteturas, como o PHP-FPM, não estão expostos a estas falhas específicas.",
-   "image": null,
-   "points": [
-    "Correção de falhas críticas de RCE",
-    "Afeta apenas a configuração mod_php",
-    "Atacantes não autenticados podem executar código"
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "A execução remota de código é uma das vulnerabilidades mais graves, permitindo controlo total sobre o servidor.",
-   "todo": "Verifique se o seu servidor utiliza mod_php e atualize o PHP para a versão mais recente disponível."
-  },
-  {
-   "id": "7a3207e799806a9a",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
-   "published": "2026-12-17T23:02:46+00:00",
-   "title": "Suíça acusa dois cidadãos russos no âmbito da investigação ao ransomware 8Base; suspeitos confessaram crimes",
-   "summary": "Uma investigação internacional contra o ciberccrime, envolvendo a Suíça, a Tailândia, os Estados Unidos e outros países, atingiu um marco legal importante. Os procuradores federais suíços formalizaram a acusação contra dois cidadãos russos suspeitos de integrarem a rede de ransomware 8Base. O Ministério Público da Confederação Suíça anunciou a acusação numa quinta-feira de dezembro. Durante o processo, os suspeitos acabaram por admitir a prática dos crimes.",
-   "image": null,
-   "points": [
-    "Procuradores suíços acusaram formalmente dois cidadãos russos.",
-    "Os suspeitos estão ligados à rede de ransomware 8Base.",
-    "A operação envolveu a cooperação internacional de vários países.",
-    "Os indivíduos admitiram a autoria dos crimes investigados."
-   ],
-   "title_original": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra o avanço e a eficácia da colaboração policial internacional na responsabilização criminal de operadores de ransomware.",
-   "todo": "Manter cópias de segurança atualizadas, isoladas da rede, e implementar políticas rigorosas de gestão de acessos e autenticação."
   }
  ]
 }

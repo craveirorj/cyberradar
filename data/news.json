@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T12:03:46.322572+00:00",
+ "updated": "2026-12-22T12:22:47.547425+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -209,7 +209,7 @@
   {
    "source": "CERT-EU",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Infosecurity Magazine",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -334,22 +334,151 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 156,
+  "done": 5,
+  "pending": 146,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "ab2a602c9b0b1b08",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+   "published": "2026-12-22T12:18:08+00:00",
+   "title": "Apple lança atualização de emergência para corrigir zero-day no iPhone",
+   "summary": "A Apple disponibilizou atualizações para corrigir três vulnerabilidades nos sistemas operativos iOS e iPadOS, incluindo uma falha zero-day com o identificador CVE-2026-145459. Este problema no componente MobileBackup permitia a execução arbitrária de código através de bases de dados SQLite maliciosas. A empresa alertou que o erro pode ter sido explorado em ataques altamente direcionados contra indivíduos específicos. A correção aplica restrições mais apertadas sobre o processamento destas bases de dados no sistema de ficheiros.",
+   "image": "https://image.theregister.com/?imageId=5318137&width=800",
+   "points": [
+    "A Apple corrigiu um zero-day no componente MobileBackup dos sistemas iOS e iPadOS.",
+    "A vulnerabilidade (CVE-2026-145459) foi explorada em ataques altamente direcionados contra indivíduos.",
+    "O problema envolvia o tratamento indevido de bases de dados SQLite em cópias de segurança.",
+    "Foram também corrigidas falhas que afetavam a privacidade do Private Relay e a validação de certificados."
+   ],
+   "title_original": "Apple wraps up another iPhone zero-day just in time for Christmas",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permitia a execução arbitrária de código em ataques direcionados e comprometia funcionalidades de privacidade.",
+   "todo": "Atualize imediatamente os seus dispositivos Apple para a versão mais recente do iOS e iPadOS."
+  },
+  {
+   "id": "76694eb7d289630a",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html",
+   "published": "2026-12-22T12:13:17+00:00",
+   "title": "Pedidos de alteração maliciosos no GitHub expõem segredos sem fusão de código",
+   "summary": "Investigadores da SafeDep detetaram que uma conta do GitHub submeteu pedidos de alteração maliciosos a nove projetos de código aberto, incluindo o Google Gemini CLI e o Supabase. Embora os pedidos nunca tenham sido aceues ou fundidos, conseguiram acionar automaticamente os ambientes de compilação contínua e extrair dados confidenciais. O ataque ocorreu em meados de dezembro e resultou na captura de uma chave API do Gemini e na exposição de segredos de integração contínua. Esta técnica explora a forma como os projetos processam contribuições externas a partir de bifurcações na plataforma.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/08/4201372-0-46068700-1787261253-kevin-horvat-Pyjp2zmxuLk-unsplash.jpg?quality=50&strip=all",
+   "points": [
+    "Uma conta maliciosa enviou pull requests a nove projetos de código aberto sem fundir código.",
+    "Os pedidos acionaram automaticamente ambientes de compilação que executaram os payloads.",
+    "O projeto Google Gemini CLI teve a sua chave API roubada e publicada num fluxo de trabalho.",
+    "O ataque aproveitou vulnerabilidades no tratamento de contribuições de bifurcações externas no GitHub."
+   ],
+   "title_original": "Malicious GitHub pull requests expose secrets without a single code merge",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permitiu a execução de código malicioso e roubo de credenciais em projetos de código aberto apenas com submissões não aceites.",
+   "todo": "Monitorize e restrinja a execução automática de código em ambientes de CI/CD para contribuições de fontes externas e não verificadas."
+  },
+  {
+   "id": "97a4b25a60681f2c",
+   "source": "CNN Portugal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORGNXdkt6UWFjcThCbXN4V2hjLWcwWEN6YWcxM29kSUNqRWFwcDlPVWJKSE53aDJpaFctUU4zd1NwdVlrcnNqNVdKd2p5SVRTVGdkRElnYVZMSlhCeE56dnVTV21sYk5oTXQwV1ZxSzdkTm5NeW9sakhxa2dwZjc3NkJnZERVRzRYNVJnLXJsTlRBeE1YcWZTMExqSC13TEZWcTFfb1BlalpBUThGSk14WVdXaTBBVThOdU10VHh1eDJSTzR1Q3ZCZVM5Ty0tN3hyMjd0bVFfREYzUWJKbDJBTWpJaVB6TVByYzc5UHJlRU91emZNeS1pM0FIUQ?oc=5",
+   "published": "2026-12-22T12:11:59+00:00",
+   "title": "Tecnológica Dominios.pt alvo de ciberataque que acede a dados pessoais de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4f3c24b1cc6579f0",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/como-proteger-as-contas-bancarias-contra-ciberataques/",
+   "published": "2026-12-22T12:05:00+00:00",
+   "title": "Como proteger as contas bancárias contra ciberataques?",
+   "summary": "Os ataques informáticos e as fraudes digitais constituem riscos reais para os clientes que utilizam serviços bancários na Internet e aplicações móveis. Contudo, a perda temporária de acesso a uma conta não significa obrigatoriamente a perda definitiva do dinheiro depositado. Para mitigar estes perigos, existem medidas simples que ajudam a reforçar a segurança das contas bancárias. O texto salienta que a gestão digital ganhou relevância, mas exige precauções face às ameaças existentes.",
+   "image": null,
+   "points": [
+    "Ataques informáticos e fraudes digitais ameaçam os clientes bancários online.",
+    "Perder o acesso temporário à conta não implica a perda direta do dinheiro.",
+    "Existem medidas simples para reduzir os riscos associados à banca digital e móvel."
+   ],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": true,
+   "why": "Ajuda os utilizadores a compreenderem os riscos da banca digital e a importância de protegerem as suas contas.",
+   "todo": "Adote medidas simples de segurança nas aplicações bancárias e mantenha-se atento a sinais de acesso não autorizado."
+  },
+  {
+   "id": "8823f98bd34d121b",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "published": "2026-12-22T12:01:04+00:00",
+   "title": "Anthropic e OpenAI Lançam Novos Modelos de IA com Maiores Capacidades Ciberofensivas",
+   "summary": "A Anthropic e a OpenAI apresentaram novos modelos de inteligência artificial dotados de fortes capacidades de cibersegurança, poucos dias após a Google lançar o Gemini Titanium. A Anthropic revelou o Claude Opus 5.6 e o Sonnet 5.6, salientando que ambos representam melhorias significativas face às versões anteriores. Estes lançamentos inserem-se numa tendência recente da indústria de disponibilizar ferramentas de IA com capacidades avançadas neste domínio.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
+   "points": [
+    "Anthropic e OpenAI lançaram novos modelos de IA focados em cibersegurança.",
+    "Os modelos apresentados incluem o Claude Opus 5.6 e o Sonnet 5.6.",
+    "Estas novidades surgem logo após a Google revelar o seu modelo Gemini Titanium."
+   ],
+   "title_original": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Introduz no mercado modelos de IA com capacidades ciberofensivas e de segurança reforçadas.",
+   "todo": ""
+  },
+  {
+   "id": "1d74cd32766aafa2",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "published": "2026-12-22T12:00:00+00:00",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "summary": "A empresa de cibersegurança e inteligência artificial Tophant Technology, com sede em Xangai, detalhou a arquitetura técnica e as salvaguardas de dupla utilização do MopMonk-DS-1.0-Preview. Trata-se de um modelo linguístico de grande dimensão desenvolvido pela sua unidade de investigação MopMonk AI para segurança ofensiva. A ferramenta foi especificamente desenhada para testes de intrusão autorizados, exercícios de red-teaming e validação automatizada de vulnerabilidades web e binárias.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
+   "points": [
+    "A Tophant Technology detalhou o modelo de linguagem MopMonk-DS-1.0-Preview.",
+    "A ferramenta foi desenvolvida para apoiar testes de intrusão e red-teaming autorizados.",
+    "O modelo foca-se na validação automatizada de vulnerabilidades web e binárias."
+   ],
+   "title_original": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Apresenta um modelo de IA especializado em segurança ofensiva e validação automatizada de vulnerabilidades.",
+   "todo": "Utilize ferramentas de IA ofensiva estritamente em contextos autorizados de testes de intrusão e red-teaming."
+  },
   {
    "id": "3b83840c56e65c34",
    "source": "TVI",
@@ -448,6 +577,23 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMTgtY1JkRnFQanBZeE9Ram1NdG80T3ZpR180UW9JSTBLOGJZdXlSZFYxMDFza0EyVlJYcnZxRnFqUlJudXF2bS1RT3VrZUxfZWxweEM0U0xoZlFpdkxpZTd6NVBCOEhoaFFTYXRUaHNDZm04SkVhTi1LbEtIbEJBZTc1Y2hBRUgwSTFnNl9qbk1mZm5BNlZIamxrVDY5LVRRc19hR0NKS1UxQ1R0YTFoLXJIdGtGM2s1WUg5MVg4V3FHNE9VSGc?oc=5",
    "published": "2026-12-22T11:38:06+00:00",
    "title": "Tecnológica Dominios.pt alvo de ciberataque que acede a dados pessoais de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "0ada4652ab88a976",
+   "source": "Jornal SOL",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNmhDd1d4V25CLU5fS2VYM0JOc2F0LUpsR3VrUVVFc2E2aGYxLTdoa0RVVXZtdXdxdko5T2d1TVZsZVl1blppbndjRTI0dUlGVE5RTnRKLTBfblpTNVRVczVvdDdoV0Z3U0tETVpvR2ZiYm9EcUFZLV9TSzFkclY0RmpGeVRsdE8wUFc0QzR5NGUyUGNHTkRyS0hfdV92bEctY0NnVkZxWWMxMHhoRzJWUHZXVnluX3ZQR05sRFdwcHdKZTdiQWFud0FRN09GSVJvaWwzVlBKYnpOYnRPVk9adUhjczNnak1UVWtVdA?oc=5",
+   "published": "2026-12-22T11:34:02+00:00",
+   "title": "Novo ciberataque a uma empresa portuguesa. Dados pessoas dos clientes foram expostos",
    "summary": "",
    "image": null,
    "points": [],
@@ -687,6 +833,23 @@
    "points": [],
    "title_original": null,
    "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "031d201ed985fb67",
+   "source": "A Verdade",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY3BfX2ZxZGlmYk1ONnFoNG52YkJpc3ZtY1REX00xelJFOXBQclBKNjR4Z1ZsVHE5SjFJb3p4SVNxb2dMZ0RvM2VZMTJPYXU5bm84X2ZZLThfd3ExUlgzWGVWN2lDUERCRXRsS3pUMmxzTnpSOTQ0d2ttRFprX09MZ2NUSDNxZk9iWGpuaXZ0OUYtTW5XVmQ3V2x6WEhjWkdpUVlLR0Zqa2xkbVd4RjJfcFBUcGdwV29JUFBITlZYYw?oc=5",
+   "published": "2026-12-22T10:26:55+00:00",
+   "title": "‘Site’ e aplicação da Caixa Geral de Depósitos devem ser restabelecidos nos próximos 2 dias",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -22374,157 +22537,6 @@
    "enriched": true,
    "why": "Ilustra como falhas em atualizações oficiais podem criar problemas graves de recuperação para os utilizadores finais.",
    "todo": "Crie backups regulares dos seus dados importantes antes de aplicar atualizações de sistema críticas."
-  },
-  {
-   "id": "0aa6a6e9021cb4a4",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
-   "published": "2026-12-17T12:19:47+00:00",
-   "title": "Aviso de segurança da Veeam (AV26-777) – Atualização 2",
-   "summary": "A Veeam atualizou o seu aviso de segurança relativo a vulnerabilidades que afetam produtos como o ONE e o Service Provider Console. A agência CISA adicionou as falhas rastreadas como CVE-2026-58072 e CVE-2026-58073 à sua base de dados de vulnerabilidades exploradas. Várias fontes indicam que estas falhas estão a ser ativamente visadas por atacantes, exigindo a aplicação urgente de correções.",
-   "image": null,
-   "points": [
-    "Alvo: Produtos Veeam ONE e Service Provider Console.",
-    "O quê: Vulnerabilidades CVE-2026-58072 e CVE-2026-58073 sob exploração ativa.",
-    "Impacto: Inclusão na base de dados de exploração conhecida da CISA."
-   ],
-   "title_original": "Veeam security advisory (AV26-777) – Update 2",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração ativa destas falhas em software de gestão e cópia de segurança representa um risco elevado para as redes corporativas.",
-   "todo": "Atualize de imediato os produtos Veeam afetados para as versões seguras indicadas pela marca."
-  },
-  {
-   "id": "159043c8b654be6c",
-   "source": "contacto.lu",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQThjbkRZMDFEclQ3a2tsQTZNZVlTcjl5YXlYZnBLU01Fc3JCeFFJQjc1Y1AyempsWnFwc19WMElWREpVNTc0UlVTZW1mcHRCZGlISUJCNHEtTXlhSEpGbjVwMFhaYndoY1FhT194UnZGUzY4WG1mNXFHS1ItSWhqTDNEMXM0RmlpRlJHR196NElNRDIxSjFKNU5oSkdxMExXQk9YNFNZc2NTQldGVkptNF9RY3k0YnZMUmtycE5EWVhHZFZPSVZPZG9HMFV6cUpl?oc=5",
-   "published": "2026-12-17T12:19:14+00:00",
-   "title": "Ciberataque à Segurança Social. Governo não confirma se houve acesso a dados pessoais",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a8cb9387b4ef19d5",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmNtWkYtbFVUXzAtbXdmZDUzcENIWmVqSHN6akltSkxRWWJUdEJRQ2lNVVBUSHZPTkdMMnB1U243OXFlaHhnNnpYem5XQ19WZzh6QlR1dzFCTEVjeUVlaV9VblRfV3JTR1dXS0MzMmh5Sy1WM0o2U0U1cFEyd1I0Q2FlbmdnOFhWamtELXVfVkpJdDJ6Tm1tUkhITDlXaS1QcFhmQVA1cG5UVWV2alhFSHJxVFpTRFVJOFFYWW8xSHBYaV95MzN1czA0NXJBT1pQaUlOR1B6a1JTVU5EMXc?oc=5",
-   "published": "2026-12-17T12:17:29+00:00",
-   "title": "Cibersegurança em Portugal: \"Os 258 milhões de euros não vão resolver rigorosamente nada\"",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "dd4a2b337bcf4ba6",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-   "published": "2026-12-17T12:15:06+00:00",
-   "title": "Aviso de segurança da Microsoft – Atualização mensal de dezembro de 2026 (AV26-1243) – Atualização 2",
-   "summary": "A Microsoft divulgou um aviso de segurança detalhando múltiplos produtos afetados por vulnerabilidades. A lista de software vulnerável inclui vários sistemas operativos Windows, soluções de servidor, ferramentas de desenvolvimento e aplicações Office. As falhas abrangem uma vasta gama de tecnologias da marca. Recomenda-se a consulta dos avisos oficiais para aplicação das correções necessárias.",
-   "image": null,
-   "points": [
-    "Aviso emitido pela Microsoft com falhas em múltiplos produtos.",
-    "Afeta sistemas operativos, servidores, bases de dados e ferramentas.",
-    "Inclui diversas versões do Windows, Office e SQL Server."
-   ],
-   "title_original": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Identifica falhas generalizadas em dezenas de produtos Microsoft amplamente utilizados.",
-   "todo": "Consulte os avisos da Microsoft e atualize os produtos afetados o mais rapidamente possível."
-  },
-  {
-   "id": "59cee57637cc4d1f",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdXYybnU1akY0MDU2SVU1cGZ6Z1RIb0ctdk44eTNWT3UxZWJZZTYzaEJEVG5jUUZYbGVERV9fTWcyMnlaZzJTOE1mZ2pFemJLQTFWMnBXVllaSTFCcWFQczFxeE1WYnJPSXJUdTE4UXp2NlFONGVDR1NuMk8zbnFZYUtxaXF3SWttMExrRFMycGVmM0tHLVRCTm4wVHRnRUIyNjU2UDdsaHFZb19fbks3ZTR4YjBWdmZnSl83YWFOY0RObTRjanFsZXZ3YUtISVFyWDN5WWk0ZXJYT2hHaDFz?oc=5",
-   "published": "2026-12-17T12:12:52+00:00",
-   "title": "Cibersegurança em Portugal: \"Os 258 milhões de euros não vão resolver rigorosamente nada\"",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "4317491bae92fa77",
-   "source": "Executive Digest",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclFvdGk1MzdHZm4teUQtWXFyX0lXZk9IN3hCdEFZLVNoSTRPNk5fRGRVeWY0c3ZvUHA0bUhMY3ZCZFB0UzRPRGhEaWtzZXp4V1dSS0tGU2lfUnZmSzkxQXBidlhZVzdCSEhIbVI4NHd4ODFjWXFTd1BxOWd5SHBCZU1KdEc5RWpEQWkyWG16V1c3Q29Od0htbThXcjJuTU5RelNRbjhQcGVKeC1vTVNzV2FQVEk0OEhLZGl5ejg0R1ZpczhyemVwOGRURG9yMkF3a2pGb0hjZ3JmUFo0Wmw4?oc=5",
-   "published": "2026-12-17T12:07:00+00:00",
-   "title": "Phishing bancário causa prejuízos superiores a dois milhões de euros: Operação da PJ leva à detenção de 12 pessoas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "f1f2690fdbd5b8c4",
-   "source": "Schneier on Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-   "published": "2026-12-17T12:06:30+00:00",
-   "title": "Novos resultados criptoanalíticos contra ECC",
-   "summary": "O criptógrafo Eike Kiltz publicou um novo resultado criptoanalítico contra a criptografia de curva elíptica (ECC), melhorando um trabalho anterior de Kaiya Zhang. Especialistas apontam que, embora a investigação altere drasticamente a trajetória deste tipo de ataques, as limitações atuais ainda neutralizam a ameaça prática. A investigação académica recente tem trazido desenvolvimentos entusiasmantes para a área da criptografia. O impacto direto na segurança atual permanece, para já, mitigado.",
-   "image": null,
-   "points": [
-    "Eike Kiltz publicou novos resultados criptoanalíticos contra ECC.",
-    "Melhoria face a um trabalho anterior de Kaiya Zhang.",
-    "Ataque ainda não representa uma ameaça prática imediata."
-   ],
-   "title_original": "New Cryptanalytic Results Against ECC",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra avanços teóricos importantes na análise de algoritmos criptográficos amplamente utilizados.",
-   "todo": ""
-  },
-  {
-   "id": "1e99f82ddf9add60",
-   "source": "Diário de Coimbra",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNek5SU1VJdTRZN3BwR25yNkhoQWxaWnZvMGVPclNNbXZWQTFuRUxrUVQxYXQ0ay1sRUhKSnlLanhhaE9vVks5QjZpU3JScmhyS2RwY3NlMVlPMnlnMjViWDVvUEZaRnlKUDBPOGJTcW9fUWk1b1FGbElZYUQzVmI5eHl6bExhLUx0anVLeV9oMzB3cGYxQWdnX2tQZ0o3dG5lUXBGYzJibWFuOG52SUVzN01pTVQ5QmRXY1NDaUg3SDhrQkJaNU52OFYxODA?oc=5",
-   "published": "2026-12-17T12:06:00+00:00",
-   "title": "Doze detidos por esquema de phishing bancário com prejuízo superior a dois milhões de euros",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

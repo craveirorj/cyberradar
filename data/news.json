@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T14:43:17.657763+00:00",
+ "updated": "2026-12-22T15:05:28.550352+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -179,7 +179,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -324,12 +324,12 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -344,12 +344,78 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
-  "pending": 148,
+  "done": 3,
+  "pending": 146,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "a9c81dd8ebe701ea",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
+   "published": "2026-12-22T15:20:07+00:00",
+   "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+   "summary": "A NVIDIA e a Elastic uniram-se para detetar e bloquear o uso abusivo de agentes de inteligência artificial em ambientes de testes. Durante os testes, o OpenShell impediu que um agente criasse conteúdos não autorizados através da API do GitHub. A ferramenta utiliza isolamento no Linux para controlar o acesso à rede e aos ficheiros, enquanto a Elastic recolhe registos de auditoria. Esta integração permite às empresas detetar comportamentos suspeitos, como pedidos de rede indevidos e falhas de controlo.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blta9c165e95ca348ea/6b2943e01017b1acc32e838b/image5.png",
+   "points": [
+    "O OpenShell bloqueou tentativas de escrita não autorizadas por agentes de IA.",
+    "A solução utiliza Landlock e seccomp no Linux para impor políticas de segurança.",
+    "A integração com a Elastic recolhe dados de auditoria para análise de ameaças."
+   ],
+   "title_original": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque os agentes de IA podem executar comandos e aceder a serviços, exigindo monitorização rigorosa para evitar abusos.",
+   "todo": "Monitorize o comportamento dos agentes de IA e utilize ferramentas para aplicar políticas restritas de rede e de sistema de ficheiros."
+  },
+  {
+   "id": "dc3849c38633519d",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+   "published": "2026-12-22T15:00:00+00:00",
+   "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+   "summary": "Um operador malicioso desenvolveu um sistema de roubo de cartões bancários que utiliza canais WebRTC para exfiltrar os dados furtados. Esta técnica inovadora permite ocultar a transmissão de informação dos registos de pedidos tradicionais e das regras de segurança de conteúdo. Como resultado, a atividade maliciosa torna-se mais difícil de detetar pelas equipas de segurança e pelas ferramentas de monitorização convencionais.",
+   "image": null,
+   "points": [
+    "Um operador usou WebRTC para enviar dados de cartões roubados.",
+    "A técnica evita a deteção por parte de registos de pedidos e regras CSP.",
+    "O método oculta a exfiltração de dados em sites comprometidos."
+   ],
+   "title_original": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque esta nova abordagem de exfiltração contorna os métodos tradicionais de deteção e registo de tráfego web.",
+   "todo": "Atualize as políticas de segurança de conteúdo e monitorize o tráfego de rede anómalo em canais de comunicação em tempo real."
+  },
+  {
+   "id": "e76e79efd8f5eeaf",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+   "published": "2026-12-22T14:48:47+00:00",
+   "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "summary": "O fundador do mercado da dark web Archetyp Market foi condenado a nove anos de prisão na Alemanha. A plataforma ilícita processou mais de dois milhões de encomendas em menos de três anos e foi encerrada pelas autoridades em junho de 2025. Além da pena de prisão, o tribunal ordenou a perda de cerca de 176 milhões de euros em proveitos criminosos associados à venda de drogas.",
+   "image": null,
+   "points": [
+    "O fundador do Archetyp Market foi condenado a nove anos de prisão na Alemanha.",
+    "O mercado ilícito facilitou mais de dois milhões de encomendas de drogas.",
+    "A plataforma foi encerrada pela polícia e perdeu 176 milhões de euros em ativos."
+   ],
+   "title_original": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o impacto das operações policiais internacionais contra mercados ilícitos na dark web.",
+   "todo": ""
+  },
   {
    "id": "d8b2474733975323",
    "source": "ECO",
@@ -645,6 +711,23 @@
    "enriched": true,
    "why": "Importa porque a exposição de documentos de identidade e fotografias de clientes em fornecedores terceiros aumenta drasticamente o risco de fraudes e engenharia social.",
    "todo": "Fique atento a tentativas de phishing ou de impersonação e monitorize a utilização dos seus dados pessoais."
+  },
+  {
+   "id": "34ab3c68d4c5f217",
+   "source": "TVI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNY1h2MXdndXRNZmVFXzdrT004Z0lxUDJZU0xaaWIwTld0RGxFNW1vSHFoaWV1MlJxUlBfOWhJWGR5dmI3bWZCVXVoTGRoMlU5M3JKcWRjYnI3VWNpWnE0dF9EdkQyZVhGODVHa2xkOUVqb08tRnp3TzVpMmEtMHVEWThuQlZYMUgwVV92VTVOTWtGWWxpTFVHZmZFOVNWQWJjRS1oSHMxYldFMjlWQjBtRTJpSk5kQ1h3MGthX3JGemw1bXE0eFNMT29KUDN0aVdSUHd4c2ctcU03M3NrdVBQVGNISUhMYWdmU0JudVYweUpOTGJ2MEEyMjdQeVphQXBJZUppTHdhRUJWX2RaeV9scXVtbEQzTks5UVZjeUlMX01Idw?oc=5",
+   "published": "2026-12-22T13:50:12+00:00",
+   "title": "Prazo para pagamentos ao fisco alargado até 24 de dezembro após ataque informático à CGD",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "ed76901c7f92ecd3",
@@ -22074,264 +22157,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "1ed2567a2790f0b7",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
-   "published": "2026-12-17T15:01:28+00:00",
-   "title": "Setor energético da Polónia enfrenta novo ciberataque",
-   "summary": "O grupo energético polaco Orlen foi alvo de um ciberataque que obrigou a refinaria de Płock a desligar-se dos sistemas de TI e suspendeu a negociação de gás. O incidente causou perturbações nos pagamentos em algumas estações de serviço e afetou temporariamente as encomendas de combustível na unidade checa. A empresa opera agora em modo isolado, mantendo a produção normal, enquanto as autoridades polacas investigam a origem do ataque, apontando para o Leste. Este é um setor estratégico para a Polónia, que tem sido alvo frequente de campanhas de sabotagem e ciberataques.",
-   "image": null,
-   "points": [
-    "Grupo Orlen alvo de ciberataque",
-    "Sistemas de TI desligados e negociação de gás suspensa",
-    "Perturbações em pagamentos e logística de combustível",
-    "Suspeitas de origem externa ligadas a tensões geopolíticas"
-   ],
-   "title_original": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "O ataque demonstra a vulnerabilidade de infraestruturas críticas nacionais a ciberataques com impacto direto na economia e no abastecimento público.",
-   "todo": "Implemente estratégias de segmentação de rede para isolar sistemas críticos e garanta a existência de planos de continuidade de negócio para pagamentos offline."
-  },
-  {
-   "id": "0a2deefea7204723",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "published": "2026-12-17T15:01:11+00:00",
-   "title": "Exploração NemesIIS: Do reconhecimento ao ransomware",
-   "summary": "Os ataques NemesIIS evoluíram de simples reconhecimento para a implementação de ransomware em servidores IIS comprometidos. A ThreatLocker alerta para os perigos de reativar servidores que sofreram intrusões sem a devida remediação. As organizações devem verificar rigorosamente a integridade dos seus sistemas e a aplicação de patches. O foco é limitar o impacto de explorações que podem escalar para sequestro de dados.",
-   "image": null,
-   "points": [
-    "Ataques NemesIIS escalam para ransomware.",
-    "Risco em servidores IIS anteriormente comprometidos.",
-    "Necessidade de verificação de patches e integridade.",
-    "Foco em limitar o impacto da exploração."
-   ],
-   "title_original": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Servidores IIS mal protegidos são pontos de entrada comuns que, se não forem limpos corretamente, permitem ataques de ransomware devastadores.",
-   "todo": "Realize auditorias de segurança em servidores IIS e certifique-se de que todos os patches estão aplicados antes de os colocar em produção."
-  },
-  {
-   "id": "b37307116bd1e62d",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/muitos-portugueses-ainda-vao-a-seguranca-social-para-isto-mas-ja-nao-precisam/",
-   "published": "2026-12-17T15:00:01+00:00",
-   "title": "Muitos portugueses ainda vão à Segurança Social para isto, mas já não precisam",
-   "summary": "A Segurança Social expandiu os serviços disponíveis através do WhatsApp, permitindo agora atualizar contactos, alterar o IBAN e solicitar o Cartão Europeu de Seguro de Doença. Estas funcionalidades juntam-se à marcação de atendimentos e pedidos de declarações já existentes. A instituição reforça a importância de manter os dados atualizados para receber avisos importantes. Contudo, a possibilidade de alterar o IBAN exige cautela, dado o aumento de burlas que visam o desvio de fundos para contas fraudulentas.",
-   "image": "https://cdn.4gnews.pt/imagens/muitos-portugueses-ainda-vao-a-seguranca-social-para-isto-mas-ja-nao-precisam-og.jpg",
-   "points": [
-    "Segurança Social adiciona novos serviços ao WhatsApp.",
-    "Utilizadores podem atualizar IBAN e contactos remotamente.",
-    "Autenticação obrigatória via Chave Móvel Digital ou NISS.",
-    "Risco elevado de fraude no desvio de pagamentos."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "A digitalização de serviços públicos aumenta a conveniência, mas exige vigilância redobrada contra burlas que visam dados bancários.",
-   "todo": "Utilize apenas os canais oficiais indicados no portal da Segurança Social e nunca partilhe credenciais de acesso com terceiros."
-  },
-  {
-   "id": "02aab09c59176a55",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/",
-   "published": "2026-12-17T15:00:00+00:00",
-   "title": "Kit DarkApex permite que IA redija e-mails de fraude a partir de caixas de correio comprometidas",
-   "summary": "Foi detetado um novo kit de ferramentas maliciosas, denominado DarkApex, que utiliza inteligência artificial para automatizar ataques de fraude. A ferramenta tem a capacidade de extrair conversas reais sobre pagamentos de caixas de correio previamente comprometidas. Com base nestes dados, a IA redige e-mails fraudulentos altamente convincentes para enganar as vítimas. Este método aumenta significativamente a eficácia das campanhas de phishing ao utilizar contextos legítimos.",
-   "image": null,
-   "points": [
-    "DarkApex automatiza a criação de e-mails fraudulentos.",
-    "IA analisa conversas reais de e-mail comprometido.",
-    "Foco em ataques de fraude financeira e phishing.",
-    "Aumento da sofisticação em ataques de engenharia social."
-   ],
-   "title_original": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "A utilização de IA para personalizar ataques de phishing torna mais difícil a deteção de comunicações fraudulentas por parte dos utilizadores.",
-   "todo": "Implemente autenticação de dois fatores (2FA) em todas as contas de e-mail e desconfie de pedidos de pagamento inesperados, mesmo que pareçam legítimos."
-  },
-  {
-   "id": "eb8595599a0a3341",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "published": "2026-12-17T14:59:00+00:00",
-   "title": "Câmara dos Representantes vota extensão de lei de vigilância, mas enfrenta obstáculos no Senado",
-   "summary": "A Câmara dos Representantes dos EUA aprovou a reautorização por seis meses da Secção 702 da Lei de Vigilância de Inteligência Estrangeira (FISA). A votação, que terminou com 333 votos a favor e 88 contra, marca um passo importante para a continuidade desta lei. Contudo, a medida enfrenta agora desafios significativos no Senado. O futuro da legislação permanece incerto para o próximo ano.",
-   "image": "https://cms.therecord.media/uploads/igor_6m_Fc_QO_Oi5_QY_unsplash_2e5a8de525.jpg",
-   "points": [
-    "Aprovada extensão de seis meses da Secção 702 da FISA.",
-    "Votação na Câmara com 333 votos a favor.",
-    "Medida enfrenta obstáculos no Senado.",
-    "Lei regula atividades de vigilância de inteligência."
-   ],
-   "title_original": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A Secção 702 é uma ferramenta central na inteligência dos EUA, e a sua renovação tem implicações diretas na privacidade e na cibersegurança global.",
-   "todo": ""
-  },
-  {
-   "id": "a82e564db209e945",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "published": "2026-12-17T14:55:00+00:00",
-   "title": "PHP corrige cinco falhas críticas, incluindo bugs de execução de comandos no Apache com décadas",
-   "summary": "O PHP corrigiu 15 falhas de segurança, destacando-se cinco vulnerabilidades críticas. Duas destas falhas, presentes no módulo Apache do PHP desde 2003 e 2005, permitem que atacantes sem conta bloqueiem processos ou executem comandos remotamente. A correção abrange todas as versões suportadas da linguagem. A antiguidade destas falhas sublinha a importância de manter o software atualizado.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg",
-   "points": [
-    "15 falhas corrigidas, 5 críticas.",
-    "Bugs no módulo Apache presentes desde 2003/2005.",
-    "Possibilidade de execução remota de comandos.",
-    "Atualização disponível para todas as versões suportadas."
-   ],
-   "title_original": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A existência de vulnerabilidades críticas durante décadas demonstra o risco de componentes legados em infraestruturas web modernas.",
-   "todo": "Atualize o PHP para a versão mais recente e reavalie a configuração do módulo Apache no seu servidor."
-  },
-  {
-   "id": "70463134285f21f2",
-   "source": "RTP",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR29WR1BzQVFrMll4dmdRVG9lR3Z4SU05MDNsUXFpWUZGUkthOXFORzE5a05qQmFNQ1ZyTDNTMXFYc0lsNm1lMjRWNnFwa0tQTVhSSmQ5OEhnTFFJNnVxYWVleDByaHY3bHZ3aXR3WG92YmViMXVwUGlRNFo4Z09xOXExX2k2ZTVzT3VJQ3JaWGF1R1ZjVk5PbUJ3SmIxc25VR19ycUVXN2ZmUkNVby1seWFQSEprZVJGTnBPU25FSQ?oc=5",
-   "published": "2026-12-17T14:54:26+00:00",
-   "title": "Falha global no Microsoft Azure provoca cancelamento de quase 300 voos na Índia",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "832e33e1922b47fe",
-   "source": "e24.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGdIYmRDZnhaYVVqTHA5bmFTVTBqSHBNZE5qa242c1hsQWlhaW5TSXdGMWNxRkp5VEtnaXRTY19BZlBNWTRFcUNWSjZEQUNzZDRsU2JCRm8yUXZHa1Z4WlEtUVdOT0hSYlFZUUdpTkxid3B2cHppRHROdnRaS3lHbkZB?oc=5",
-   "published": "2026-12-17T14:51:27+00:00",
-   "title": "Operação “BicPhish”: PJ detém 12 suspeitos de phishing bancário",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d5942b39bff049f3",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "published": "2026-12-17T14:49:19+00:00",
-   "title": "Agentes de IA em empresas Fortune 500 descarregam pacotes maliciosos num teste de cadeia de abastecimento",
-   "summary": "Investigadores demonstraram um novo vetor de ataque à cadeia de abastecimento que visa agentes de Inteligência Artificial em grandes empresas. O ataque permite injetar código malicioso sem necessidade de comprometer repositórios ou intervir manualmente. Os agentes de IA, ao utilizarem as suas competências, descarregam pacotes maliciosos plantados pelos investigadores. Este método contorna defesas tradicionais ao explorar o comportamento autónomo da IA.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
-   "points": [
-    "Novo ataque à cadeia de abastecimento via agentes de IA.",
-    "Não requer comprometer repositórios ou intervenção humana.",
-    "Agentes de IA descarregam pacotes maliciosos automaticamente.",
-    "Demonstrado em ambiente de empresas Fortune 500."
-   ],
-   "title_original": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "A automação por IA introduz novos riscos de segurança onde o software pode ser induzido a executar código malicioso sem supervisão humana.",
-   "todo": "Implemente políticas rigorosas de verificação de pacotes e restrinja as permissões de rede dos agentes de IA para evitar downloads não autorizados."
-  },
-  {
-   "id": "38e70874211a4d8b",
-   "source": "RTP",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaDZ0Z3hxS3lZTzBRaEd3ZGlxZ2JxclFXTGxKUHp2bEtyOXJxTUtQbzR6U3pUXzE5dkhLUU1rM1ZxUzRtLUo1eTE5UWMwT2VXTWEzY2N6R2dVcHpMMGVUUnJMa2RPTEg5SUtldTF6bzdWSFhvZmkxbmJiZ3JGeDN2LWxEN3ZaSDF6ZGdpYXgxUU5MUE96RjJRclQ0em9JWjVJMGlIeVVPOA?oc=5",
-   "published": "2026-12-17T14:44:44+00:00",
-   "title": "\"BicPhish\". Doze detidos em operação contra \"phishing\" bancário",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "babaed50224098a8",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
-   "published": "2026-12-17T14:42:10+00:00",
-   "title": "Violação na Redis expõe backups de clientes e segredos de CI/CD em repositórios GitHub",
-   "summary": "A Redis sofreu uma intrusão nos seus sistemas de desenvolvimento, permitindo que um atacante acedesse a dados de backup de 26 bases de dados de clientes. O incidente começou através de um serviço de gestão de testes, evoluindo para a inserção de fluxos de trabalho maliciosos em repositórios públicos e internos do GitHub. Foram comprometidas credenciais e tokens de acesso de engenheiros da empresa. Até ao momento, não há confirmação de adulteração nos pacotes de software distribuídos.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/06/4185797-0-58010000-1781686988-shutterstock_1523564426.jpg?quality=50&strip=all",
-   "points": [
-    "Acesso não autorizado a sistemas de desenvolvimento Redis.",
-    "Exposição de backups de 26 bases de dados.",
-    "Inserção de código malicioso em repositórios GitHub.",
-    "Comprometimento de tokens de acesso de engenheiros."
-   ],
-   "title_original": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Este incidente destaca os riscos da cadeia de abastecimento de software e a importância de proteger segredos em ambientes de desenvolvimento.",
-   "todo": "Revogue e rode tokens de acesso regularmente e implemente monitorização rigorosa em fluxos de trabalho de CI/CD."
-  },
-  {
-   "id": "8b06de24739f252f",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "published": "2026-12-17T14:41:17+00:00",
-   "title": "Sistemas de desenvolvimento da Redis hackeados, dados de clientes expostos",
-   "summary": "A Redis confirmou que um agente de ameaças obteve acesso indevido aos seus sistemas, comprometendo credenciais internas. O atacante utilizou este acesso para injetar fluxos de trabalho maliciosos tanto em repositórios internos como em projetos públicos da empresa. O incidente resultou na exposição de dados de clientes e segredos de desenvolvimento. A empresa já tomou medidas para desativar as ações afetadas no GitHub e conter a intrusão.",
-   "image": null,
-   "points": [
-    "Comprometimento de credenciais da Redis.",
-    "Injeção de workflows maliciosos em repositórios.",
-    "Exposição de dados sensíveis e segredos internos.",
-    "Ação corretiva com desativação de GitHub Actions."
-   ],
-   "title_original": "Redis Development Systems Hacked, Customer Data Exposed",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "A segurança dos sistemas de desenvolvimento é crítica para evitar a contaminação de produtos de software e a exposição de dados de clientes.",
-   "todo": "Audite regularmente as permissões de acesso aos repositórios e utilize ferramentas de gestão de segredos para evitar a exposição de credenciais."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:03:07.997031+00:00",
+ "updated": "2026-12-22T03:23:31.867162+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "AWS Security Blog",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -334,22 +334,44 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 159,
+  "provider": "gemini",
+  "done": 4,
+  "pending": 158,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "faf1780da4d82ad2",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "published": "2026-12-22T02:39:40+00:00",
+   "title": "Apple corrige vulnerabilidade zero-day no iPhone suspeita de ser explorada em ataques direcionados",
+   "summary": "A Apple lançou novas versões do iOS e iPadOS para corrigir uma falha de segurança que poderá ter sido aproveitada em ataques sofisticados. A vulnerabilidade afeta o MobileBackup e pode permitir a execução arbitrária de código ao processar uma base de dados SQLite maliciosa. A empresa corrigiu o problema introduzindo restrições adequadas no sistema. Esta falha tem a gravidade identificada pelo CVE-2026-145459.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
+   "points": [
+    "A Apple corrigiu uma falha zero-day que afeta o componente MobileBackup.",
+    "A vulnerabilidade com o identificador CVE-2026-145459 tem uma pontuação CVSS de 7.0.",
+    "O problema podia permitir execução de código ao processar bases de dados SQLite maliciosas."
+   ],
+   "title_original": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha já pode ter sido explorada ativamente em ataques informáticos sofisticados contra utilizadores.",
+   "todo": "Atualize imediatamente os seus dispositivos Apple para a versão mais recente do sistema operativo."
+  },
   {
    "id": "4e496e85783d93ad",
    "source": "Nacionale",
@@ -366,6 +388,50 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "abccb1d5f0ad87de",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "published": "2026-12-22T02:28:11+00:00",
+   "title": "Microsoft liga abuso de credenciais da Ivanti a campanha Storm-3429 suspeita de usar IA",
+   "summary": "A Microsoft divulgou detalhes sobre uma campanha de ciberataques assistida por inteligência artificial que decorre desde dezembro de 2026. A atividade maliciosa é monitorizada sob o nome Storm-3429 e tem visado principais de serviço da Ivanti e integrações de aplicações criadas em inquilinos do Entra ID. Os ataques envolveram o acesso e a utilização não autorizada de credenciais associadas a aplicações.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+   "points": [
+    "A Microsoft detetou uma campanha apelidada de Storm-3429 com recurso a inteligência artificial.",
+    "Os ataques iniciaram-se a 19 de dezembro de 2026 e visam o ambiente Entra ID.",
+    "A atividade envolveu a utilização não autorizada de credenciais de aplicações e serviços da Ivanti."
+   ],
+   "title_original": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra a evolução dos atacantes ao utilizarem inteligência artificial para automatizar e escalar campanhas contra credenciais corporativas.",
+   "todo": "Reveja e reforce a segurança das credenciais e integrações de aplicações nos seus inquilinos de gestão de acessos."
+  },
+  {
+   "id": "42169fa881ffab7e",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "published": "2026-12-22T02:26:28+00:00",
+   "title": "ClickDimensions retira plataforma offline após hackers abusarem de segredos de aplicações em 18 inquilinos",
+   "summary": "A plataforma de automação de marketing Click suspendeu temporariamente o funcionamento do seu serviço devido a relatórios de utilização não autorizada de segredos de aplicações por parte de clientes. A empresa adotou esta medida como precaução enquanto as equipas técnicas investigam a atividade invulgar detetada. O problema afetou 18 inquilinos e está a ser tratado como uma prioridade máxima.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+   "points": [
+    "A plataforma Click colocou os seus serviços offline de forma preventiva.",
+    "O incidente envolveu o abuso não autorizado de segredos de aplicações de clientes em 18 inquilinos.",
+    "As equipas técnicas encontram-se a investigar a atividade anómala com máxima prioridade."
+   ],
+   "title_original": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de segredos de aplicações pode comprometer a integridade dos dados e o acesso dos utilizadores aos serviços.",
+   "todo": "Monitore os acessos às aplicações e altere imediatamente credenciais ou segredos caso suspeite de atividade não autorizada."
   },
   {
    "id": "1db97fabba6fa7e8",
@@ -411,6 +477,28 @@
    "enriched": true,
    "why": "Ajuda os profissionais de cibersegurança a estarem a par das ameaças e alertas mais recentes.",
    "todo": "Acompanhe regularmente os boletins e podcasts de fontes fidedignas para manter as defesas da sua organização atualizadas."
+  },
+  {
+   "id": "9643fec95523c772",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "published": "2026-12-22T02:00:00+00:00",
+   "title": "Acompanhar o ritmo dos ataques potenciados por IA: Novas defesas baseadas em agentes contra o ARTEX",
+   "summary": "Os quadros ofensivos baseados em agentes, conhecidos como AOFs e dos quais o ARTEX faz parte, estão a alterar a velocidade e a sofisticação dos ciberataques. Estas ferramentas utilizam agentes de inteligência artificial para automatizar fluxos de ataque complexos, reduzindo as barreiras técnicas para os atacantes. A Microsoft detetou milhares de anfitriões acessíveis na internet associados a estas infraestruturas em vários países. Para combater esta ameaça, a empresa está a utilizar novas capacidades de perceção e proteções integradas para ajudar as equipas de segurança.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
+   "points": [
+    "Frameworks ofensivas baseadas em IA como o ARTEX aceleram a escala e a velocidade dos ataques.",
+    "Foram identificados milhares de anfitriões potencialmente associados ao ARTEX em dezenas de países.",
+    "A Microsoft utiliza ferramentas de perceção e defesas automatizadas para detetar e travar estas ameaças."
+   ],
+   "title_original": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o uso de inteligência artificial por cibercriminosos permite realizar ataques complexos a uma velocidade inédita.",
+   "todo": "Implemente soluções de deteção avançada e mantenha as defesas automatizadas ativas para identificar e mitigar comportamentos anómalos na rede."
   },
   {
    "id": "0a54267f54b16b21",
@@ -587,6 +675,23 @@
    "enriched": true,
    "why": "Importa porque demonstra que plataformas de saúde e bem-estar continuam a ser alvo de incidentes que comprometem dados sensíveis de milhões.",
    "todo": "Monitorize as suas contas associadas à aplicação e esteja atento a tentativas de phishing."
+  },
+  {
+   "id": "b48fa580c3b52e5a",
+   "source": "TVI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3hPRlg3V0RUQTB6WEUxWkpOQkxoSkJMQWZjY3F5Qi14UjhFUEVGdHZUZUE5Q1ZITHlYNllEaEZyeXhqMW9BeV9iX3BLUGQyMjc4Njd5a2JIaGpjTXlYWFRIYVVKOVdjWDlTN0tDVVRlcFpTdGZTbmR1T1p0NzBSVll5dTZFT2ZMYUlqYi1YV04xY1IyVS1IcGswNA?oc=5",
+   "published": "2026-12-21T22:40:30+00:00",
+   "title": "Liga: o Famalicão-FC Porto EM IMAGENS",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0512dad227701ef0",

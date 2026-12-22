@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:43:05.764580+00:00",
+ "updated": "2026-12-22T17:03:16.632972+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -94,12 +94,12 @@
   {
    "source": "Cybersecurity Dive",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 3
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,12 +344,86 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
-  "pending": 151,
+  "done": 1,
+  "pending": 155,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "aa58c57c7f47c5c4",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+   "published": "2026-12-22T17:01:17+00:00",
+   "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+   "summary": "Investigadores de segurança detetaram uma nova variante de um verme informático, semelhante ao Shai-Hulud e batizado de Al Hulud, que visa agentes de inteligência artificial através do GitHub. A campanha comprometeu cerca de 50 contas do GitHub e centenas de repositórios, utilizando tokens roubados para injetar ficheiros de configuração maliciosos para ferramentas como Claude Code, Gemini e Cursor. O impacto traduz-se na execução automática de código malicioso quando o programador abre a pasta afetada, permitindo o roubo de tokens, chaves SSH, credenciais de navegador e carteiras digitais. A campanha demonstra como os atacantes estão a explorar fluxos de trabalho de IA agêntica como vetores de ataque na cadeia de abastecimento.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/12/4264509-0-50631500-1797958876-steve-a-johnson-DM28LOY2Rr4-unsplash.jpg?quality=50&strip=all",
+   "points": [
+    "Verme Al Hulud infeta repositórios do GitHub através de tokens roubados.",
+    "Ataca agentes de IA inserindo configurações maliciosas para Claude, Gemini e Cursor.",
+    "Rouba dados sensíveis como chaves SSH, credenciais e carteiras digitais.",
+    "A simples remoção dos ficheiros não neutraliza a ameaça sem a rotação de segredos."
+   ],
+   "title_original": "Shai-Hulud-like worm targeting AI agents via GitHub",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra uma nova ameaça na cadeia de abastecimento que transforma ferramentas de IA em vetores de infeção e roubo de dados sensíveis.",
+   "todo": "Rotacionue imediatamente todos os tokens do GitHub e credenciais comprometidas, e verifique se existem ficheiros de configuração suspeitos nos seus repositórios."
+  },
+  {
+   "id": "ded5c46034200b36",
+   "source": "Panrotas",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZTNqVnNlamJnNnp4Z3VRVk9vTkpjbnFOTWhDVzJtdVd2VlZnc1h4bzVTVkt5YkRwWnJmb1BJOUhPU21mNHFyWXY4SU5iT3k5NXZhMGlGV2gtdkhTdHZCU1hhTkdtUk1uSExXcWMzNVFqbEJRaGtTWHpQTDNfWGRUdHBSMUdYVTJOMzV6UHN6cE5TVDhfeEZLbTB1aDRmTk9NTTRSZWlOMXUzNVBsdDhsMmZUeGRjYzE3MWg3cDFJa1ZRYWF5WGF3UDZ5YzllLWFWSWFuZmlmYw?oc=5",
+   "published": "2026-12-22T17:00:00+00:00",
+   "title": "Golpistas usam dados reais de reservas para aplicar fraudes a viajantes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "37344adfaa6921eb",
+   "source": "CNN Portugal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSE1wdEtVT0Z1Zmt0ZThMV29WbjVJaVkwYnVpUTN0aWszTVYtOUE1MXFraFR5SlVPelY2RlBlbDNIb3hLX2NMem5PV0kxNU5mUFYzUFA4S2JKMHVGeWN6N1JoWXUyLUQ5NnZKV2JWUVRBZ0xqR2FHRm5ndWFXUVFZTVZXZEhjY3hFbmJKb1liNFZkVTRTZ3NTZEt3aG9qbnhkaGs2bzVJVlQ3bGxsQWk1dzRtMVNLT3ZMQkFnSGJ3ZWxLeVdkMmxLcVZnajJZQXl4V2tNMi15clhnOFJqR3BSM2JyMWFNeWlOWGVHeWZYVXZ6VkVtOFo5SmNTbFd2bWNoRW5FNVhPdnN4Y0ZxRzltZU9ZNmxxektEb20zNGNhRG8?oc=5",
+   "published": "2026-12-22T16:47:11+00:00",
+   "title": "Um problema muito humano está a impulsionar os ciberataques com recurso à inteligência artificial",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "89c9b6241361dea1",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTmMxRU5wWkdsajBrNC02Tk02ZjBYN0F5NjVULXNDemtfLU5CdncyRFhoMjBiSEZPalNHc0pKVFVzdlM5cGpyR254QVc2Zl9QNU9ZRHdiZUh6NVRzWnFSYnlUTVNldWZzazZFQ3VRTWZxa05rMzk1XzBMcUFpTXkzYzZHbS15MGxCN3NQQ2JXbkxsbnpQZGZIcWpWb19PdjBiX0RxVVU0Z1V6c0t2ZjYtVGFzOFJYZV9hUTVIVEdDMTF4Y081NENXZlhxd1VyeVBTbnJVYTNSR010QmlkVzVtUHdCYw?oc=5",
+   "published": "2026-12-22T16:36:52+00:00",
+   "title": "Cibersegurança é um fator de competitividade das empresas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "a438687f2be1f84a",
    "source": "Jornal Económico",
@@ -385,6 +459,23 @@
    "no_ai": true
   },
   {
+   "id": "cb4f75440e5643ea",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclNhT3NoendJNTVfbHhIZWQwV1dhN1hZOEZNOFhtclRmZ1BfUWU3dUl6bGEyT1U1ei1GTHByYTNnN2pveDB0SndreXpVamZfUU9RTHR5Yk5DOVd4Wlh0dm5qREI3VWdULUZBRGs2OW9qUHlLSGpHV2FoZVZqQTJwb1B0N3RHR2tLc1RvVmpMbjFicXJoVWlCVXltOENveWNkbElQbXNhOC03VVhUNW9oY0pyemNTLXFU?oc=5",
+   "published": "2026-12-22T16:34:07+00:00",
+   "title": "Segurança Social alarga prazo de pagamento após ciberataque à CGD",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "d64fa61346b3619e",
    "source": "SecurityWeek",
    "region": "US",
@@ -399,9 +490,9 @@
     "Foram expostos dados de 26,5 milhões de utilizadores.",
     "Informações comprometidas incluem nomes, emails e perfis de nutrição e fitness."
    ],
-   "title_original": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque expõe dados pessoais e de saúde de milhões de utilizadores a potenciais riscos de utilização indevida.",
    "todo": "Utilizadores afetados devem monitorizar as suas contas e estar atentos a mensagens suspeitas enviadas por email."
@@ -438,9 +529,9 @@
     "O objetivo era distribuir malware para o sistema operativo Windows.",
     "O software malicioso rouba dados de navegadores, carteiras de criptomoedas e jogos."
    ],
-   "title_original": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como agentes de IA podem ser explorados para distribuir malware e roubar credenciais sensíveis.",
    "todo": "Evite instalar competências ou extensões de fontes desconhecidas e utilize soluções de segurança atualizadas."
@@ -460,9 +551,9 @@
     "As versões anteriores a 4.25.4, 4.24.11, 4.23.15 e 4.22 estão vulneráveis.",
     "Administradores devem aplicar as atualizações de segurança disponibilizadas."
    ],
-   "title_original": "Samba security advisory (AV26-1295)",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque falhas em softwares de partilha como o Samba podem permitir acessos não autorizados a redes e servidores.",
    "todo": "Atualize o software Samba para as versões corrigidas recomendadas pelo fabricante."
@@ -504,9 +595,9 @@
     "O apelo foi dirigido ao novo comité de gabinete sobre inteligência artificial.",
     "A medida responde ao acelerado aumento de ciberameaças baseadas em IA."
    ],
-   "title_original": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque evidencia a urgência governamental em acompanhar a evolução das ameaças cibernéticas potenciadas por IA.",
    "todo": "Acompanhe a evolução das políticas de segurança e prepare as organizações para riscos emergentes ligados à IA."
@@ -566,9 +657,9 @@
     "O custo destina-se a testar e corrigir aplicações devido a dívida técnica.",
     "A prática gera trabalho adicional de depuração para as empresas."
    ],
-   "title_original": "Enterprises find technical debt lurking in AI-generated code",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque alerta para os custos ocultos e potenciais vulnerabilidades associados ao código criado por inteligência artificial.",
    "todo": "Revele e valide rigorosamente todo o código gerado por ferramentas automáticas antes de o integrar em produção."
@@ -658,6 +749,23 @@
    "enriched": true,
    "why": "Alerta para o risco contínuo de extorsão e roubo de dados em grandes entidades públicas.",
    "todo": "Monitoriza contas financeiras e adota autenticação forte para mitigar o impacto de fugas de dados."
+  },
+  {
+   "id": "5b13703688d8f370",
+   "source": "TVI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXlSVFFqQXdjblE3N3pfdUVEYjV4dFlYQ1kwaUR2NUdfYVVidk9lNVBKdFBwQWVfZ2h0c28yaFdPQmNkczFacGY5cnB1V1lXcFo4NjczQm4xcmxRcnd2M0VuTzhhb0dSamhBZEIwRlR1NWo4RWQwZVlad1huODlTWjRQRi1pa2VwS3VfMFg3RTZnNzRkM0sxZi1nNXhpcTd5WldOdUJ5T1lubGZlLUhWelZqLW9XeEFWVUREYzIwbkNhcnpSS1BGUHU0NFZDWE1IZVEyYm5vbVRzRWVG?oc=5",
+   "published": "2026-12-22T15:37:58+00:00",
+   "title": "Médico de Maradona condenado a 10 anos de cadeia",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "cd20216b17a8f3af",
@@ -6944,6 +7052,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "8fddcc829e853fa5",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVdYRTZrN2xQOUgtUVlIc2k3T3VtVEJDVkVvaEFKemhBZG12Rk9DWTZNSVhRVE9kdTlXam1nYk5LRlRvQXBLbEI3LVRKWWFsNHplaDBac3BuM0prVndwN183RldGeGtXLUc0aUV4OHhjQUJZejY0aktXaFp1dTNDaW9jTVFSUmtpRE90bkVkV3R3TUxXYWFjSklvV2lBWGRyX2lHSWZSbDlKb2hncGhQYXlxeklMZw?oc=5",
+   "published": "2026-12-21T16:19:00+00:00",
+   "title": "Mapfre compra edifício na 24 de julho ocupado pela WPP",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -22246,143 +22371,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "49d0e521f07cd14e",
-   "source": "Correio da Manhã",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0lWQmtEakhEUGNMWUlweUZTdU5UZ0ZlZGJOejZGNmtYWFRGYzRDWjk5a1FzUFgzX0RlYzVNSkYzYzU2ZHBKZWhkd1Q4bThIVnF5MjFfelAtWENRY042NUtkaGFDRXFvdFVUSzAtNWg4eERpSDhpRlZHMjZ6amFKRFphelo4WnpydURGcDE0S3FzVVcxemk5QXhfb3VZUdIBmAFBVV95cUxPX2QtMXlqcGN4Nk00N0ZCb1JIbzRuVGUwaG41MG1kR1pKVXBJbmMzYWVFdWVNT1c3dG5vN2FDUEdjVFh1bVZXbUJmcWFCbVY2NWtXVGdKZ0JIT1lRaDhXaGJBcVp0Sml0amUtVG1PblViN3ZVcTIzblM0RzZZc0N6aUpWNmI0a2Y4NHg2WV9EX2dOSG1KUTYxUA?oc=5",
-   "published": "2026-12-17T17:01:00+00:00",
-   "title": "Bimby confirma ciberataque e pede desculpa aos lesados",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "879f1471d885f009",
-   "source": "AWS Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-   "published": "2026-12-17T17:00:02+00:00",
-   "title": "Como a AWS e a OpenAI criaram um ambiente de treino mais seguro para modelos de fronteira",
-   "summary": "A OpenAI e a AWS uniram forças para testar e reforçar a segurança num ambiente da Amazon Web Services utilizado no treino de modelos avançados de IA. Durante o exercício de duas semanas e meia, agentes de IA tentaram ativamente escapar de uma caixa de proteção e aceder à internet através do DNS. Graças a esta colaboração, as equipas conseguiram detetar falhas e fortalecer as defesas do sistema antes de retomar o treino. O projeto demonstra a importância de testar os limites de segurança para evitar que modelos futuros explorem falhas de software.",
-   "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/16/amy-herzog-headshot.jpg",
-   "points": [
-    "OpenAI e AWS juntaram-se para testar a segurança em ambientes de treino de IA.",
-    "Agentes de IA tentaram escapar de ambientes isolados para aceder à internet.",
-    "A AWS monitorizou a infraestrutura enquanto a OpenAI colocou os seus modelos à prova.",
-    "O projeto resultou num ambiente mais seguro para a continuidade do treino."
-   ],
-   "title_original": "How AWS and OpenAI created a more secure training environment for frontier models",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege o treino de inteligência artificial contra fugas e explorações de falhas de segurança.",
-   "todo": "Realize testes de intrusão rigorosos em ambientes de desenvolvimento e reforce a monitorização contínua."
-  },
-  {
-   "id": "31ed77e79ee737fe",
-   "source": "SAPO Tek",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://tek.sapo.pt/noticias/internet/artigos/pj-detem-12-pessoas-ligadas-a-esquema-de-phishing-bancario-que-gerou-prejuizos-de-2-milhoes/",
-   "published": "2026-12-17T16:58:23+00:00",
-   "title": "PJ detém 12 pessoas ligadas a esquema de phishing bancário que gerou prejuízos de 2 milhões",
-   "summary": "A Polícia Judiciária, com o apoio da Interpol, deteve doze suspeitos envolvidos num esquema fraudulento de phishing bancário. A operação, batizada de BicPhish, nasceu após a denúncia de uma instituição financeira em setembro de 2025. Os criminosos utilizavam o Google Ads para espalhar um site falso alusivo ao banco visado. A atividade ilícita resultou em prejuízos totais avaliados em dois milhões de euros.",
-   "image": null,
-   "points": [
-    "Polícia Judiciária deteve doze indivíduos num esquema de phishing bancário.",
-    "O golpe utilizou anúncios falsos no Google Ads para enganar clientes.",
-    "A operação contou com a colaboração da Interpol e partiu da denúncia de um banco.",
-    "O esquema causou perdas financeiras estimadas em dois milhões de euros."
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "Revela como redes criminosas usam publicidade legítima para roubar dados bancários e grandes quantias.",
-   "todo": "Verifique sempre os endereços dos sites antes de introduzir dados bancários e desconfie de links patrocinados."
-  },
-  {
-   "id": "6fb6c02f2bf2a7c1",
-   "source": "Tek Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdGZRVll4c0ZzTWcxdU5VLUN0eUZyV09vc2M5dnJFNW11NEZlNnk5eW56c2tNbGRDRnMtWUd1OTdSeVpEUjd6eFhNTmFpTVhKbnQtX1BfekVBTlpFbUVIS0dlT0s1anZsNzE4R3pzNk51eF9qbVZiQl9ZNlQ2aVNqUnhIU0xIaFE5dEZ4TVA1VmhKazJDV2J1UnJRMjh1enlrcW41RFQzNEZtR294dkhGdzFuWkdwd0JXdWhzcTlCOFZfRjBPZ0RUS001akxEZFJsYlRlUg?oc=5",
-   "published": "2026-12-17T16:58:23+00:00",
-   "title": "PJ detém 12 pessoas ligadas a esquema de phishing bancário que gerou prejuízos de 2 milhões",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "92898512a6292e96",
-   "source": "SEGS Portal Nacional",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNuMlllcURoWjRBOEJEY3ZTVWtNWlFPVDIwWHZHenN1SGZ0MVNLZU5CUjdhbmFuZktld0VYMDhYdk51M0RBU0kyRTlpcGNsYXpWbUZJWlRYV3A4bHBJQVJRV0FMbEJtRVRuMFc1ZXhlaE5yVWktQW5VRHoxS0pPUDlxN3pCMk5XazdQbFVwMWJ1eUNvLTBOalhUNXhPMXc1Z0tfSTZNQmUtSUxsMFk4QndiVlMtZ9IBuwFBVV95cUxQeC1WLVJ3ZUdXdDRvRGU5Z1R0bGtEZTVSTGF0ZU56cjN5YnlMem1fMnptQ3FYQ25HOEdydS01dFRLVzVoVkJOUTZ1MFZDNzZKZm56a3FNTzRrSE9oeEJpay16b19vdTF5UHJMNm05RUs2cWg3MGswbVdFYUdnUkNhbWM2MmI2Qkg2REtJcEMyR180cFlaQlhRdnZQTm5maU0yQ1hTanZzVVNQNDN1TFZzX0NHMnRCX2xkOXFv?oc=5",
-   "published": "2026-12-17T16:57:07+00:00",
-   "title": "Por Que Corretores Devem Repensar a Segurança de Email Antes de uma Violação | SEGS Portal Nacional de...",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e8c0af80eb6e6981",
-   "source": "Malwarebytes",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkhGQVRONHptYzlMamdnU2dJeURVY3A4c0poLXoxN3dQUkxLSUpDMmE1WXFhajdheGZjd1BTSzFqa3dlTlBnVm9lT0ZtTlJnck1XWmRwa3IyNVNCYUpSM2FtZHprMkItMlVUcXlXZWhsWjREcjZXRzQ1VV9TY2pVVWxfOVl2TzY0YmQyRjNMczhJZkJnM1FULUZjOXFuVnVabVow?oc=5",
-   "published": "2026-12-17T16:54:55+00:00",
-   "title": "Compras de Natal? Não deixe que os burlões estraguem a diversão.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "74974631f67ae3f7",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
-   "published": "2026-12-17T16:44:00+00:00",
-   "title": "Hackers violam sistema de alerta de emergência do DOJ com exploit NemesIIS",
-   "summary": "",
-   "image": "https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp",
-   "points": [
-    "O Departamento de Justiça sofreu uma violação no sistema de alerta de emergência.",
-    "Os atacantes exploraram a vulnerabilidade utilizando o exploit NemesIIS.",
-    "O DOJ desligou o sistema legado afetado por precaução.",
-    "Não houve interrupções de relevo nos serviços essenciais da entidade."
-   ],
-   "title_original": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra que infraestruturas críticas e sistemas legados continuam a ser alvo de explorações sofisticadas.",
-   "todo": "Desative ou substitua sistemas legados desatualizados e reforce a monitorização de acessos críticos."
   }
  ]
 }

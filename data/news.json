@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T15:22:46.784612+00:00",
+ "updated": "2026-12-22T15:43:35.725342+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Malwarebytes Labs",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,13 +343,153 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 149,
+  "provider": "gemini",
+  "done": 7,
+  "pending": 152,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
+  {
+   "id": "cd20216b17a8f3af",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "published": "2026-12-22T15:36:47+00:00",
+   "title": "USPS confirma ciberataque após grupo 'The Cabal' reivindicar roubo de dados",
+   "summary": "O Serviço Postal dos Estados Unidos (USPS) confirmou a ocorrência de um incidente de cibersegurança. O grupo de extorsão conhecido como 'The Cabal' alega ter roubado dados de clientes, funcionários e informações financeiras da agência. O USPS está a investigar o caso para determinar a extensão do impacto.",
+   "image": null,
+   "points": [
+    "USPS alvo de ciberataque",
+    "Grupo 'The Cabal' reivindica roubo de dados",
+    "Dados de clientes e funcionários comprometidos",
+    "Agência em processo de investigação"
+   ],
+   "title_original": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "A confirmação de uma intrusão numa entidade governamental crítica sublinha a vulnerabilidade de infraestruturas públicas a grupos de extorsão.",
+   "todo": "Monitorize regularmente as suas contas financeiras e esteja atento a comunicações suspeitas que solicitem informações pessoais."
+  },
+  {
+   "id": "cc941b5564a4dc78",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+   "published": "2026-12-22T15:32:48+00:00",
+   "title": "Reino Unido: Violação de dados na HMRC expõe 8,5 milhões de contribuintes",
+   "summary": "A autoridade fiscal britânica, HMRC, sofreu uma violação de dados em 2023 devido a uma vulnerabilidade num servidor não corrigido. O incidente expôs informações pessoais de 8,5 milhões de contribuintes. A agência foi repreendida pelo regulador de proteção de dados devido a falhas de segurança e pela falta de transparência na notificação dos afetados.",
+   "image": null,
+   "points": [
+    "HMRC expôs dados de 8,5 milhões",
+    "Vulnerabilidade em servidor não corrigido",
+    "Regulador ICO repreendeu a agência",
+    "Falha na notificação dos cidadãos"
+   ],
+   "title_original": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Este caso destaca a importância crítica da gestão de patches e da transparência na comunicação de incidentes de segurança.",
+   "todo": "Mantenha todos os sistemas e servidores atualizados com os patches de segurança mais recentes para evitar explorações conhecidas."
+  },
+  {
+   "id": "794bd170f8a44106",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+   "published": "2026-12-22T15:32:40+00:00",
+   "title": "Violação de dados na Yazio expõe informações pessoais de 26,5 milhões de utilizadores",
+   "summary": "A aplicação de controlo de calorias Yazio sofreu uma violação de dados num ambiente interno de análise. O incidente, ocorrido em novembro, expôs informações pessoais de mais de 26 milhões de utilizadores. A empresa alemã divulgou a falha no início de dezembro, após detetar o acesso não autorizado.",
+   "image": null,
+   "points": [
+    "Yazio sofreu violação de dados",
+    "26,5 milhões de utilizadores afetados",
+    "Comprometimento em ambiente de análise",
+    "Incidente detetado em novembro"
+   ],
+   "title_original": "Yazio data breach exposes personal data of 26.5 million users",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados de milhões de utilizadores em aplicações de saúde reforça o risco de privacidade associado a plataformas de recolha de dados pessoais.",
+   "todo": "Utilize palavras-passe únicas e fortes para cada serviço e ative a autenticação de dois fatores (2FA) sempre que disponível."
+  },
+  {
+   "id": "e050070da7925177",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "published": "2026-12-22T15:32:12+00:00",
+   "title": "Austrália: Queensland Health confirma violação de dados que afeta quase 29.000 pessoas",
+   "summary": "O departamento de saúde de Queensland, na Austrália, confirmou um ciberataque que comprometeu a plataforma tecnológica MAPLE. O incidente, que afetou cerca de 29.000 indivíduos e empresas, ocorreu através de um acesso não autorizado a um sistema de licenciamento. O departamento está a colaborar com um fornecedor externo para resolver a situação.",
+   "image": null,
+   "points": [
+    "Queensland Health alvo de ataque",
+    "Plataforma MAPLE comprometida",
+    "29.000 indivíduos e empresas afetados",
+    "Colaboração com fornecedor tecnológico"
+   ],
+   "title_original": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "O incidente demonstra como a dependência de fornecedores externos pode alargar a superfície de ataque de uma organização.",
+   "todo": "Avalie regularmente a segurança dos fornecedores externos e garanta que o acesso a dados sensíveis é estritamente controlado."
+  },
+  {
+   "id": "e492fc310c7cfb06",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "published": "2026-12-22T15:30:00+00:00",
+   "title": "USPS afirma ter contido ciberataque após detetar atividade suspeita nos servidores",
+   "summary": "Após a identificação de hackers nos seus sistemas, o Serviço Postal dos Estados Unidos (USPS) tomou medidas imediatas. A agência procedeu à investigação, contenção e remediação da atividade maliciosa detetada nos seus servidores. O objetivo foi neutralizar a ameaça e restaurar a segurança da infraestrutura.",
+   "image": "https://cms.therecord.media/uploads/usps_4c9968eebc.jpg",
+   "points": [
+    "USPS detetou hackers nos sistemas",
+    "Medidas de contenção ativadas",
+    "Foco na remediação da atividade",
+    "Segurança dos servidores restaurada"
+   ],
+   "title_original": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "A capacidade de resposta rápida e contenção é fundamental para limitar os danos após uma intrusão confirmada.",
+   "todo": "Implemente sistemas de monitorização contínua para detetar comportamentos anómalos na rede o mais cedo possível."
+  },
+  {
+   "id": "c6f59c1e13fbc405",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/imposto-do-selo-irs-e-irc-prazo-de-pagamento-e-alargado-apos-ataque-a-cgd/",
+   "published": "2026-12-22T15:25:01+00:00",
+   "title": "Imposto do selo, IRS e IRC: prazo de pagamento é alargado após ataque à CGD",
+   "summary": "O Governo português alargou o prazo de pagamento de impostos até 24 de dezembro devido ao ciberataque à Caixa Geral de Depósitos (CGD). A suspensão dos canais digitais do banco impediu muitos contribuintes de cumprirem as suas obrigações fiscais a tempo. A medida abrange o imposto do selo, retenções na fonte de IRS e IRC, entre outros pagamentos, sem aplicação de penalizações.",
+   "image": "https://cdn.4gnews.pt/imagens/imposto-do-selo-irs-e-irc-prazo-de-pagamento-e-alargado-apos-ataque-a-cgd-og.jpg",
+   "points": [
+    "Ataque informático à CGD",
+    "Suspensão de serviços digitais",
+    "Prazo fiscal alargado até 24 de dezembro",
+    "Isenção de multas para contribuintes"
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Este incidente ilustra como um ataque a uma infraestrutura financeira pode causar um efeito cascata nas obrigações fiscais dos cidadãos e empresas.",
+   "todo": "Tenha sempre planos de contingência para pagamentos críticos e utilize canais alternativos caso o seu banco principal sofra indisponibilidade."
+  },
   {
    "id": "a9c81dd8ebe701ea",
    "source": "Elastic Security Labs",
@@ -432,6 +572,29 @@
    "enriched": true,
    "why": "Importa porque demonstra o impacto das operações policiais internacionais contra mercados ilícitos na dark web.",
    "todo": ""
+  },
+  {
+   "id": "b3ca019e2df8e9a0",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206181/cyber-crime/my-new-book-is-out-the-cybercrime-factory-the-new-illegal-industry-at-the-crossroads-of-cybercrime-geopolitics-and-artificial-intelligence.html",
+   "published": "2026-12-22T14:40:59+00:00",
+   "title": "Novo livro: THE CYBERCRIME FACTORY: A Nova Indústria Ilegal na Encruzilhada do Cibercrime, Geopolítica e Inteligência Artificial",
+   "summary": "O novo livro de Pierluigi Paganini explora a evolução do cibercrime para uma indústria global organizada. A obra analisa como o crime digital se cruza com a geopolítica, a guerra híbrida e a inteligência artificial. O autor detalha o funcionamento dos mercados ilegais, redes financeiras e o impacto destas ameaças para governos e empresas.",
+   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/La-fabbrica-del-cybercrimine_en.png?resize=683%2C1024&#038;ssl=1",
+   "points": [
+    "Cibercrime como indústria global",
+    "Interseção com IA e geopolítica",
+    "Análise de modelos de negócio ilegais",
+    "Obra focada em profissionais e líderes"
+   ],
+   "title_original": "My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Compreender a estrutura industrial por trás do cibercrime é essencial para desenvolver estratégias de defesa mais eficazes.",
+   "todo": "Mantenha-se informado sobre as novas tendências de ameaças e a evolução das táticas dos grupos criminosos para antecipar riscos."
   },
   {
    "id": "d8b2474733975323",
@@ -839,6 +1002,23 @@
    "todo": "Reforce os sistemas de deteção de intrusão e garanta planos de continuidade de negócio para mitigar paragens operacionais."
   },
   {
+   "id": "2ab5bd432f1622b1",
+   "source": "StratNews Global",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam9BSWJET201RlVPTlVaR1ZTYVhUSXRoU0doQnkycUh1S01IUzF6czhmV0pTOV9VTEphUHRNNmlhNzgwVVJtX2pMSmg1cVdZRUJMZEJqbXhwM1hKY09ibEZkbG9VbS1tRUlCM0FKMjB0SzFwVjc3Zk9lS2xkejVhM2V5UjRCU0FSZlRPLVY5cDNKSG1WN2ZhNWw2MmY0Q0py?oc=5",
+   "published": "2026-12-22T13:33:33+00:00",
+   "title": "Portugal Warns of Surge in AI-Powered Cyberattacks After Major Bank Disruption",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "ebc3db3a3fcffb7b",
    "source": "Executive Digest",
    "region": "PT",
@@ -974,6 +1154,23 @@
    "enriched": true,
    "why": "Importa porque demonstra como a automação e a inteligência artificial já transformam a prática diária de segurança.",
    "todo": "Integre ferramentas automatizadas e assistentes de IA nas operações de segurança para acompanhar o volume de ameaças."
+  },
+  {
+   "id": "eed330accc3454a4",
+   "source": "Madeira Island News Blog",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUVyTnNUdmhUNnZTMkR1djhpMVVYNHZYY1k0a19XT2V6MnZ0SGwwUHc2R0VGcmQ1U3pxdUFINnFXLWNqdUZMMFVLYURIQmsxRXp2SENnQ2hfQlJmV09fM3k1cEhCUTNiN0t1a0tselVKS1RqcWI2WWlKYUF4a1daRFZmVGV1SlpNb0RQVnRuaThUUDJ3VHZwbGphWXFRYXY5MVVIZEs4SUdPeS1udTE2RTQ4dzZXaW0x?oc=5",
+   "published": "2026-12-22T12:59:08+00:00",
+   "title": "CGD assures that the cyberattack did not affect customer money or data.",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "27033ed3399eca14",
@@ -2168,6 +2365,23 @@
    "todo": "Avalie a integração de ferramentas de IA avançadas para reforçar a auditoria e a segurança do seu software."
   },
   {
+   "id": "428555a5292c7d8f",
+   "source": "MaisTecnologia",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnV0b2djRWFSMi13OGpneWJzcU1sQ0drejNKS3lpc2lTYXBvVEo2RnFkRUwxd0JJOXlwazBEOVFOcVNGTnVrYnhQNHgya1hIdUF5UTdac3FOZlF2aGhMM1p2amlDRHF3MDhlWU5qZmRoajYzckppV1lyekJqazhLQlRpejNTWEtJcGNXVUp3?oc=5",
+   "published": "2026-12-22T09:28:42+00:00",
+   "title": "Tens conta na Coinbase? Há um novo alerta de segurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "17f9e8cea6654ed7",
    "source": "Infosecurity Magazine",
    "region": "EU",
@@ -2725,6 +2939,23 @@
    "no_ai": true
   },
   {
+   "id": "93424e2eb5340447",
+   "source": "TradingView",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iQ1Y2S0pLU0pKRkpGNmZCUnhPUFItcXBGQzZqZHFpeVZGRHRqb250TnM4cDNYYmt4WGxTd2VrWDYybEFIcnBBeGptYWFuY3BaYjREZ2d1Ym9zWGt0amFQNFFrQVBodUltV2gzNHVxTnFsc1pSM0JyYw?oc=5",
+   "published": "2026-12-22T06:58:00+00:00",
+   "title": "Agência italiana de cibersegurança alerta para aumento do risco de ataques durante os feriados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "95d00e6606e807f4",
    "source": "SANS ISC",
    "region": "US",
@@ -3021,6 +3252,23 @@
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa1hoWDc1TzZZVlZRZWMzckZtNTktODE5bW0yVy1xOFhaSXVnWDNXekt1QS1vYkdpb01yVmVhN0J1cUY5TjhUUHB5cEtlS29BZHltSklwNDJfaGZKbVg5ckN4TjVIX3N4QU81REtfUUFFdTZoYTc0Z0FUWUZFZ0ZlU3RydVBIeGRXOEExeTgxOF9uSWJwbXkzNGd2OUlBYTUyTUUtd2JGSXhSZjFkM3Y4bTFVbzF2cXN1ZFpNTVRmMTRjQVp6Q3FsZC14VVNramlRcE1feWdlM2ZvWjUwYnVzQmVIc21QcmhCalV3ZtIB8gFBVV95cUxPR3RWa1dINXFfR01lLWwtTWo0eWZWQmx4UzMxSjJYUV9lb2FpSDhqSVgwTjF4OENDcmFjUEU4SUQ0ZG1wbjBOSTRrQ0o5UnFQWTZNLXdDMVMwRWRuRGpMNkR2RkJqWklYQlY1OWRuUkw2V2doWUNFWFJ6WVhMMGhQTEhpejZET2psOFByQWk4TmNGZFdGOVB6d2NDbUVBU3ZiRzRPclN5SEdLSW9QMVRpY3NlTUhIRTRyNkY3eDJ1X3o0bS01UFphY09Ta1hpdjhEYkhfMllRdmlNazc4YTEtcEg5UFR0dHdKOFNSVXVWSFgtZw?oc=5",
    "published": "2026-12-22T03:26:38+00:00",
    "title": "Cyberattacks hit Europe: Portugal's biggest bank, Ikea, Fnac-Darty and Spain's traffic authority affected",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "2322e79230ff2c8e",
+   "source": "Howl.link",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FT21Jd2tacl9xRW1leGhzamtXWnAzY2xOeXFNY1pkMnVrdW1JYkdMVEczakRFVnBiREk4?oc=5",
+   "published": "2026-12-22T03:02:00+00:00",
+   "title": "Portugal's Largest Bank Suspends Online Banking After Cyberattacks - Hokanews",
    "summary": "",
    "image": null,
    "points": [],
@@ -21946,159 +22194,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "0e0046954ad7de79",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
-   "published": "2026-12-17T15:38:39+00:00",
-   "title": "Aviso de segurança da SonicWall (AV26-1277)",
-   "summary": "A SonicWall identificou vulnerabilidades críticas que afetam o seu software Email Security. O problema abrange diversas versões de appliances e ambientes virtuais, incluindo VMWare e Hyper-V. A falha compromete a consola Capture ATP, exigindo atenção imediata dos administradores. Recomenda-se a consulta dos links oficiais para verificar a disponibilidade de atualizações e proceder à correção.",
-   "image": null,
-   "points": [
-    "SonicWall Email Security afetado por múltiplas falhas.",
-    "Vulnerabilidades na consola Capture ATP.",
-    "Aplicações em VMWare e Hyper-V em risco.",
-    "Necessária atualização urgente para versões posteriores a 10.0.37.8833."
-   ],
-   "title_original": "SonicWall security advisory (AV26-1277)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração destas falhas pode comprometer a segurança do correio eletrónico da organização.",
-   "todo": "Verifique a versão do seu software SonicWall Email Security e aplique as atualizações de segurança disponibilizadas pelo fabricante."
-  },
-  {
-   "id": "b73aa0bbd20fcc56",
-   "source": "Malwarebytes Labs",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-   "published": "2026-12-17T15:38:00+00:00",
-   "title": "Estados dos EUA processam gigantes da IA para exigir medidas de segurança mais fortes",
-   "summary": "Quatro estados norte-americanos avançaram com uma ação judicial contra nove empresas de inteligência artificial, incluindo OpenAI, Google e Meta. O processo visa travar o desenvolvimento e lançamento de modelos de IA considerados de alto risco. Os estados exigem a implementação de verificações de segurança independentes e maior transparência sobre incidentes. A queixa alega que estas empresas estão numa corrida desenfreada para criar tecnologias cada vez mais poderosas sem salvaguardas adequadas.",
-   "image": null,
-   "points": [
-    "Quatro estados dos EUA processam nove empresas de IA.",
-    "Alvo inclui OpenAI, Google, Meta, Anthropic e SpaceX.",
-    "Exigência de auditorias independentes e maior transparência.",
-    "Preocupação com o desenvolvimento acelerado de modelos de alto risco."
-   ],
-   "title_original": "US states sue AI giants to force stronger safety measures",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Esta ação legal pode ditar novas regras globais para o desenvolvimento e regulação de sistemas de inteligência artificial.",
-   "todo": ""
-  },
-  {
-   "id": "d8342b3d9e055bcd",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
-   "published": "2026-12-17T15:35:06+00:00",
-   "title": "Cisco confirma que atacantes estão a explorar ativamente defeito de severidade máxima em firewalls",
-   "summary": "A Cisco confirmou que a grave vulnerabilidade detetada nos seus firewalls está a ser ativamente visada e explorada por atacantes. O defeito de segurança pode desencadear uma negação de serviço ou resultar no compromisso total e completo do dispositivo afetado. Esta situação afeta diretamente a integridade e disponibilidade das infraestruturas de rede das organizações.",
-   "image": "https://imgproxy.divecdn.com/fzVj4kdp52IOKIDpsqAEeCIdDfmPVnQSSAjo4aa07a8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTQ2NzE0Nzg4LmpwZw==.webp",
-   "points": [
-    "Atacantes estão a explorar ativamente uma falha de severidade máxima em firewalls Cisco.",
-    "O defeito provoca negação de serviço ou compromisso total do equipamento.",
-    "A integridade das redes empresariais fica em risco elevado."
-   ],
-   "title_original": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque o compromisso de um firewall coloca toda a rede corporativa e os seus dados expostos a intrusos.",
-   "todo": "Instale urgentemente os patches de segurança recomendados pelo fabricante nos equipamentos de rede afetados."
-  },
-  {
-   "id": "df60d944f6c081d3",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "published": "2026-12-17T15:34:00+00:00",
-   "title": "Departamento de Justiça dos EUA afetado por campanha de pirataria NemesIIS impulsionada por IA",
-   "summary": "O Departamento de Justiça dos EUA confirmou que está a investigar um ciberataque a um sistema de emergência legado. A intrusão ocorreu através da exploração da vulnerabilidade NemesIIS (CVE-2026-142748) em aplicações ASP.NET. Investigadores descobriram registos de ataques expostos que revelaram o uso de IA para analisar vulnerabilidades e roubar dados. O incidente resultou na exfiltração de ficheiros com dados de colaboradores, incluindo números de telefone e comunicações.",
-   "image": "https://image.theregister.com/?imageId=5317293&width=800",
-   "points": [
-    "Hactivistas utilizaram IA através do framework Artex para explorar vulnerabilidades.",
-    "O ataque afetou o sistema de emergência do Departamento de Justiça dos EUA.",
-    "A exploração baseou-se na vulnerabilidade NemesIIS (CVE-2026-142748).",
-    "Foram exfiltrados dados e comunicações de funcionários governamentais."
-   ],
-   "title_original": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes já utilizam inteligência artificial para automatizar a exploração de vulnerabilidades críticas em infraestruturas governamentais.",
-   "todo": "Atualize e corrija imediatamente aplicações ASP.NET afetadas pela vulnerabilidade NemesIIS e desative sistemas legados que já não estejam em uso ativo."
-  },
-  {
-   "id": "9620e9e43540e5d5",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "published": "2026-12-17T15:29:51+00:00",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "summary": "A Federal Trade Commission (FTC) está a negociar um acordo financeiro no valor de mil milhões de dólares com a Google. O processo surge na sequência de acusações de que a empresa violou a lei de proteção de privacidade online infantil (COPPA) e o ato da FTC. As infrações estão ligadas à recolha e tratamento de dados de menores associados à ferramenta Gemini.",
-   "image": null,
-   "points": [
-    "A FTC exige mil milhões de dólares num acordo com a Google.",
-    "As acusações envolvem violações da lei COPPA e do FTC Act.",
-    "O caso está relacionado com a privacidade de crianças no uso do Gemini."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia o rigor crescente dos reguladores na proteção estrita de dados de menores face ao desenvolvimento de novas tecnologias e inteligência artificial.",
-   "todo": "Garanta que as plataformas e ferramentas utilizadas pela sua empresa cumprem escrupulosamente as leis de proteção de dados e privacidade de menores."
-  },
-  {
-   "id": "1e7c791acee223fb",
-   "source": "Observador",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbzVhTUxVUC1ON3Q5dHl0UVhiUGNtTTA5a0hoa25MVHNUYUMzT2dtUnFSQTlvRVhQRWwxRW9xT19yWjdvcjhXQmNScEFEeXYwbVBaalBqb3Vxc1RVWlloWWZra0xjWDdSM2lkWnd0VnQ5aWw2WDJGeUJkdDJPMFIyeGFyUnNyUHc1RTlOejM5YThLU3JyNkZkY3U3M2N0QU5ReVBka1BPb3ZJclh6MkYxc0NRYXZPWTlERjB2MXU4M0NHdTZm?oc=5",
-   "published": "2026-12-17T15:22:00+00:00",
-   "title": "Doze detidos em operação contra phishing bancário com prejuízo superior a 2 milhões de euros",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a1a8681a1a19c0a5",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
-   "published": "2026-12-17T15:21:25+00:00",
-   "title": "Aviso de segurança do Drupal (AV26-1276)",
-   "summary": "O núcleo do Drupal apresenta uma vulnerabilidade crítica, identificada como CVE-2026-154269, que permite a exposição de informações sensíveis. Esta falha já está a ser explorada ativamente por atacantes em cenários reais. O problema afeta diversas versões anteriores à 10.6.24, 11.4.15, 11.5.1 e 12.0.1. É essencial que os administradores de sistemas verifiquem as suas instalações e procedam à atualização imediata.",
-   "image": null,
-   "points": [
-    "Vulnerabilidade crítica no núcleo do Drupal",
-    "Exploração ativa da CVE-2026-154269",
-    "Risco de exposição de dados confidenciais",
-    "Necessária atualização para versões corrigidas"
-   ],
-   "title_original": "Drupal security advisory (AV26-1276)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "A exploração ativa desta falha crítica coloca em risco a confidencialidade dos dados alojados em sites que utilizam Drupal.",
-   "todo": "Atualize o núcleo do Drupal para as versões mais recentes disponibilizadas pelo fabricante."
   }
  ]
 }

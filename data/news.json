@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T12:43:14.320587+00:00",
+ "updated": "2026-12-23T13:05:01.703178+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 6
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "source": "Check Point Research",
@@ -279,12 +279,12 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,18 +338,121 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 6,
-  "pending": 168,
+  "done": 5,
+  "pending": 174,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "9ac96b16330e2c20",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/ataque-a-dominios-pt-foi-pior-do-que-parecia-ha-dados-pessoais-em-risco/",
+   "published": "2026-12-23T13:00:01+00:00",
+   "title": "Ataque à Dominios.pt foi pior do que parecia: há dados pessoais em risco",
+   "summary": "A empresa portuguesa Dominios.pt concluiu a investigação a um ciberataque recente e admitiu que os atacantes conseguiram aceder e exfiltrar dados pessoais dos clientes. Entre a informação comprometida encontram-se nomes, contactos, moradas e documentos enviados para o suporte técnico desde outubro de 2026. A empresa isolou os sistemas afetados, repôs as palavras-passe e notificou a Comissão Nacional de Proteção de Dados. O impacto abrange a privacidade dos utilizadores, cujos dados confidenciais e documentos de suporte ficaram expostos.",
+   "image": "https://cdn.4gnews.pt/imagens/ataque-a-dominios-pt-foi-pior-do-que-parecia-ha-dados-pessoais-em-risco-og.jpg",
+   "points": [
+    "Dominios.pt confirmou exfiltração de dados pessoais de clientes após investigação.",
+    "Informações roubadas incluem nomes, contactos, moradas e documentos de suporte.",
+    "A empresa isolou os sistemas, alterou as passwords e avisou a CNPD.",
+    "O impacto afeta a privacidade dos utilizadores devido à exposição de documentos enviados."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque revela que um ataque a um fornecedor de alojamento pode expor documentos sensíveis e dados pessoais de centenas de clientes.",
+   "todo": "Atualize as palavras-passe associadas aos seus serviços e mantenha-se atento a tentativas de phishing usando os seus dados reais."
+  },
+  {
+   "id": "bc0bee83d085be98",
+   "source": "Expresso",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ3cwNC1vc0NhMXR0cEtPLTF2b3ZuS3VUa3J1Z1RMaUtQd3hqWjJwLXg1ZVlyRUlWNHNhbXVmcnR5NlNIdGJQUEc3NVEzQ0VaRmxZYW5FS0xmandQT2hMd2p1TkJKamlxeGFscE5vMzE3eHltVzRkRFZQdzJ5bEtPZ3hYVGhBdC1BV1hCOHFfOVZJYThDTnNpd3Ezd2EtZkUxcVhhVnBQSGtvZF9IN1VTRG9ROHp6M054dG8zaWNnRjdmc290a1BaWk1icGxueFNRaU5jWU5SYURaMzdTWWxHb0Q1SUxpMGM4ZTBsa0s1Zkc?oc=5",
+   "published": "2026-12-23T13:00:00+00:00",
+   "title": "Bancos sob pressão para se defenderem de vaga de piratas: \" é preciso detetar vulnerabilidades de forma contínua\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d462eaecc142b595",
+   "source": "SempreUpdate",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBabW5QeGJjMFRlSmVTRHZ5UVhrNk9pYXRoSlJOU2gyUGlTQ2JXbmNTbEd4aGlrLUFKS005emxhR3pCb3g1aHNVdU9YVWdXUlNGWkF2S0VZN21TMzNUV3ZuSGNjUzY0LVNhVFVaMlVmTQ?oc=5",
+   "published": "2026-12-23T13:00:00+00:00",
+   "title": "Nubank nega vazamento de 120 milhões de registros em 2026",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "631e03dd2bad5661",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+   "published": "2026-12-23T12:58:44+00:00",
+   "title": "Aviso de segurança da TeamViewer (AV26-1297)",
+   "summary": "Foram detetadas vulnerabilidades de segurança que afetam várias versões do TeamViewer Full Client e Host para Linux e Windows. O Centro Cibernético emitiu um alerta a instar os utilizadores e administradores a consultarem os advisories oficiais. O impacto prende-se com potenciais falhas que podem comprometer a segurança dos sistemas onde a aplicação está instalada. Como resposta, é recomendada a aplicação imediata das atualizações disponibilizadas pelo fabricante.",
+   "image": null,
+   "points": [
+    "Vulnerabilidades detetadas em versões específicas do TeamViewer para Linux e Windows.",
+    "O alerta foi emitido pelo Centro Cibernético com base em avisos de segurança.",
+    "O impacto afeta a integridade e segurança dos dispositivos com o software vulnerável.",
+    "A correção exige a atualização do TeamViewer para as versões mais recentes."
+   ],
+   "title_original": "TeamViewer security advisory (AV26-1297)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque falhas em ferramentas de acesso remoto podem permitir que atacantes controlem ilegalmente os computadores afetados.",
+   "todo": "Atualize imediatamente o TeamViewer para as versões seguras indicadas no boletim de segurança."
+  },
+  {
+   "id": "09d44830e4662a34",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23T12:56:04+00:00",
+   "title": "Falha no DNSSEC permite a atacantes enganar principais resolvedores DNS com respostas falsas",
+   "summary": "Uma fragilidade na validação do DNSSEC permitiu que três resolvedores DNS populares, nomeadamente BIND, Knot Resolver e PowerDNS Recursor, aceitassem e autenticassem endereços forjados para nomes inexistentes. Para explorar a falha, um atacante apenas necessitava de um domínio próprio assinado por DNSSEC para forçar os resolvedores vulneráveis a servirem respostas falsas na zona superior. O impacto afeta a fiabilidade da resolução de nomes na internet. Não foram indicados detalhes sobre mitigação específica no excerto.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+   "points": [
+    "Falha de validação no DNSSEC afeta resolvedores como BIND, Knot e PowerDNS.",
+    "Atacantes conseguiram induzir resolvedores a autenticar respostas falsas para nomes inexistentes.",
+    "O ataque utilizava um domínio próprio com DNSSEC sem requerer interceção de tráfego.",
+    "O impacto compromete a confiança na autenticidade das respostas do sistema de nomes de domínio."
+   ],
+   "title_original": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque enfraquece a segurança estrutural da internet, permitindo manipular para onde apontam os endereços web.",
+   "todo": ""
+  },
   {
    "id": "0f93ff0b827da3a6",
    "source": "DataBreaches.net",
@@ -365,9 +468,9 @@
     "Impacto: Servidores de 13 instituições ficaram inoperacionais.",
     "Resposta: Recuperação parcial após diretrizes da National Cyber Security Agency."
    ],
-   "title_original": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+   "title_original": null,
    "category": "Geral",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra como um ataque coordenado pode paralisar simultaneamente múltiplos alvos num setor crítico.",
    "todo": "Garanta planos de recuperação de desastres atualizados e valide regularmente os backups dos servidores."
@@ -387,9 +490,9 @@
     "Contexto: Ocorrido após o corte de centenas de empregos tecnológicos.",
     "Impacto: Falhas sistémicas que bloquearam o acesso dos clientes a contas online."
    ],
-   "title_original": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Evidencia a vulnerabilidade operacional que as empresas enfrentam quando sofrem perturbações tecnológicas em períodos de reestruturação de pessoal.",
    "todo": "Monitore continuamente os acessos aos sistemas e reforce a segurança contra ameaças automatizadas por inteligência artificial."
@@ -409,9 +512,9 @@
     "Autores: Grupo de hackers WhiteArmor.",
     "Ação: Suposto roubo de dados divulgado na dark web após um relatório da empresa."
    ],
-   "title_original": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Demonstra que até empresas de cibersegurança podem ser visadas por grupos zangados com investigações públicas.",
    "todo": "Mantenha rigorosas medidas de inteligência de ameaças e proteja os dados sensíveis contra potenciais retaliações."
@@ -431,9 +534,9 @@
     "Origem: Acesso não autorizado num fornecedor externo (Scala Communications).",
     "Impacto: Potencial exposição de dados de milhões de registos de clientes."
    ],
-   "title_original": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Sublinha os riscos de segurança associados a fornecedores e parceiros externos com acesso a dados corporativos.",
    "todo": "Audite regularmente os níveis de segurança e os acessos de fornecedores terceiros aos seus sistemas."
@@ -453,9 +556,9 @@
     "O quê: Declaração de estado de desastre e ordem executiva.",
     "Motivo: Ciberataque orientado por IA contra o Kansas Department of Labor."
    ],
-   "title_original": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Ilustra como ataques cibernéticos graves podem forçar a intervenção governamental ao mais alto nível através de estados de emergência.",
    "todo": "Estabeleça protocolos de comunicação e resposta rápida com as autoridades locais em caso de incidente crítico."
@@ -475,9 +578,9 @@
     "Incidente: Ciberataque impulsionado por inteligência artificial em serviços cloud.",
     "Medida: Suspensão total dos ambientes ITSM cloud após falha de restrições anteriores."
    ],
-   "title_original": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Mostra a velocidade com que ataques baseados em IA se propagam e obrigam a desligar infraestruturas críticas.",
    "todo": "Implemente segmentação de rede rigorosa para impedir que um ataque se propague rapidamente entre diferentes ambientes cloud."
@@ -517,6 +620,29 @@
    "no_ai": true
   },
   {
+   "id": "56c3806de4bc408e",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "published": "2026-12-23T12:16:48+00:00",
+   "title": "548 CVEs do kernel do Linux num só dia, liderados por vulnerabilidade de leitura de memória com 14 anos",
+   "summary": "O projeto do kernel do Linux publicou um total de 548 CVEs num único dia, superando em muito o volume das semanas anteriores. Entre as falhas destacadas encontra-se uma vulnerabilidade com 14 anos no driver de rede TUN, que permite a utilizadores locais sem privilégios lerem memória do kernel em configurações específicas. O impacto abrange sistemas Linux que permitam a criação de namespaces e dispositivos de rede virtuais por utilizadores comuns. As correções já se encontram integradas nas versões estáveis do kernel.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+   "points": [
+    "Lançamento massivo de 548 CVEs para o kernel Linux num só dia.",
+    "Inclui uma falha com 14 anos no driver de rede TUN.",
+    "Permite a utilizadores locais sem privilégios ler memória do kernel sob certas condições.",
+    "As correções já foram aplicadas nos lançamentos de kernels estáveis."
+   ],
+   "title_original": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o risco histórico acumulado em componentes centrais de sistemas operativos amplamente utilizados.",
+   "todo": "Atualize o kernel do Linux nas suas infraestruturas para as versões estáveis mais recentes."
+  },
+  {
    "id": "19f6ebbc64ac757f",
    "source": "Jornal Económico",
    "region": "PT",
@@ -532,6 +658,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "f8548b41fbc0b125",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "published": "2026-12-23T12:09:21+00:00",
+   "title": "Redis confirma que credenciais roubadas foram usadas para acesso não autorizado após intrusão",
+   "summary": "A empresa Redis confirmou que as credenciais expostas durante a violação dos seus sistemas de desenvolvimento na semana anterior foram utilizadas para obter acessos não autorizados. A empresa já restringiu os acessos indevidos detetados e continua a monitorizar tentativas contínuas de utilização das mesmas credenciais. O impacto limitou-se aos sistemas comprometidos, não se identificando novos clientes afetados. Os detalhes exatos sobre os sistemas acedidos e a autoria do ataque permanecem por apurar.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+   "points": [
+    "Redis confirma utilização de credenciais roubadas num ataque recente aos sistemas.",
+    "A empresa já restringiu os acessos não autorizados detetados internamente.",
+    "Não foram identificados novos clientes afetados por esta intrusão.",
+    "A origem e a cronologia exata dos acessos continuam sob investigação."
+   ],
+   "title_original": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque ilustra como falhas em sistemas de desenvolvimento podem evoluir rapidamente para acessos indevidos e persistentes.",
+   "todo": "Reveja e revogue credenciais de desenvolvimento expostas e reforce a monitorização de acessos internos."
   },
   {
    "id": "d962f79150380211",
@@ -10074,6 +10223,23 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yWGh4dnFaM0pKa0pTWWxGLXVIaEpsU3NVRWt5aERTX1JkYzlwcUtwSnhIekhGSmZfM0lza2JkYVNPRWk2b1k5ZmdVSEh0NUlIb1RrWTNvS24xRjhseHlLUE9zUC1oSFpE?oc=5",
    "published": "2026-12-21T18:04:45+00:00",
    "title": "Tech Bit do Dia: o resumo e as notícias de 21 de dezembro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "82a51e33b78c8aa2",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzBPUF9ycEhlOVdtdFlfRkhrak91YnNsRXdOelc5dm5YaEhzOE5seGpzVndIdkdMb2JEdHpZcWYzMlZOQmJUT1ZYak5hMy1rQ1FTNHZYN3ZFTWhCeDNZYnN0ZGtDOTFuMlVyVVc1YlZoNnRHY2tLQVdVY0NCZ25ZQ05DLTRhbkh1TGpsSTRYZENBWWVDMGVqQlNOQVVLTnFzOXEzUDNtUDNSLWxiRlRRR3JR?oc=5",
+   "published": "2026-12-21T18:03:00+00:00",
+   "title": "Anthropic cai 12%, a caminho do pior dia desde a entrada em bolsa",
    "summary": "",
    "image": null,
    "points": [],
@@ -22430,96 +22596,6 @@
    "enriched": true,
    "why": "O acesso root permite aos atacantes controlo total sobre o dispositivo, comprometendo a segurança do correio eletrónico.",
    "todo": "Aplique a correção de segurança disponibilizada pela Barracuda e monitorize os registos do sistema em busca de atividades suspeitas."
-  },
-  {
-   "id": "f055506286166982",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "published": "2026-12-18T12:53:57+00:00",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "summary": "Um rastreio de segurança interno da Microsoft ativou inadvertidamente um erro que estava inativo num agente de alojamento. Esta falha técnica provocou a interrupção do funcionamento dos servidores do Azure Storage em várias regiões geográficas. Como consequência direta, os serviços associados ficaram offline e sofreram perturbações significativas. O incidente demonstrou como verificações internas podem despoletar vulnerabilidades imprevistas em infraestruturas em nuvem de grande escala.",
-   "image": null,
-   "points": [
-    "Um rastreio interno da Microsoft ativou um erro num agente de alojamento.",
-    "Servidores do Azure Storage ficaram offline em várias regiões.",
-    "A falha resultou de um problema técnico que estava inativo no sistema."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como operações internas de rotina podem causar falhas globais em serviços críticos na nuvem.",
-   "todo": "As empresas devem diversificar os seus fornecedores de nuvem e implementar planos robustos de continuidade de negócio."
-  },
-  {
-   "id": "a97e6ab9766db252",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
-   "published": "2026-12-18T12:47:39+00:00",
-   "title": "Fornecedor de spyware comercial Candiru utilizou exploit zero-click para atingir utilizadores Android do WeChat",
-   "summary": "Investigadores do Citizen Lab descobriram que a empresa Candiru desenvolveu o BADFRIEND, um exploit zero-click focado na versão Android da aplicação WeChat. O ataque explorava falhas na lógica da aplicação através da funcionalidade de pedidos de amizade, permitindo acesso total sem qualquer interação da vítima, bastando abrir ou colocar a aplicação em primeiro plano. O achado ocorreu por acaso após a identificação de um painel de controlo mal configurado com registos detalhados que expunham o funcionamento da ameaça. Embora provavelmente usado apenas para testes, o caso demonstra os riscos avançados do software espelho comercial e o potencial uso de IA no setor.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-27.png?resize=1024%2C599&#038;ssl=1",
-   "points": [
-    "Candiru criou o exploit zero-click BADFRIEND contra o WeChat para Android.",
-    "Ataque executado sem interação da vítima através de falhas de lógica.",
-    "Investigadores descobriram o servidor de testes e painel de controlo por acaso."
-   ],
-   "title_original": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o perigo de vulnerabilidades do tipo zero-click em aplicações populares, capazes de infetar dispositivos sem que o utilizador cometa qualquer erro.",
-   "todo": "Mantenha todas as aplicações móveis e sistemas operativos rigorosamente atualizados com as versões mais recentes disponibilizadas pelos fabricantes."
-  },
-  {
-   "id": "b01a0807a64a22bc",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205878/malware/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
-   "published": "2026-12-18T12:47:39+00:00",
-   "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
-   "summary": "Investigadores do Citizen Lab descobriram que a empresa de spyware comercial Candiru desenvolveu um exploit do tipo zero-click direcionado à versão Android da aplicação WeChat. A falha, batizada de BADFRIEND, explorava vulnerabilidades de lógica através da funcionalidade de pedidos de amizade, permitindo acesso total sem qualquer ação por parte da vítima. A descoberta ocorreu após detetarem um painel de controlo exposto na Internet que continha registos detalhados da ferramenta. A investigação sublinha os riscos colocados pelas ferramentas de espionagem comercial e o potencial uso de inteligência artificial no setor.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-27.png?resize=1024%2C599&#038;ssl=1",
-   "points": [
-    "A empresa Candiru criou um exploit zero-click chamado BADFRIEND contra utilizadores do WeChat no Android.",
-    "A falha permitia o acesso total à app sem exigir cliques ou aprovação prévia por parte da vítima.",
-    "Investigadores do Citizen Lab descobriram a ferramenta através de um painel de controlo exposto com registos detalhados.",
-    "O ataque explorava falhas na lógica da aplicação ligadas à funcionalidade de pedidos de amizade."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como empresas de spyware desenvolvem ataques furtivos e avançados que não requerem interação do utilizador.",
-   "todo": "Atualiza sempre as tuas aplicações móveis para as versões mais recentes disponibilizadas nas lojas oficiais."
-  },
-  {
-   "id": "44df895cb87e7968",
-   "source": "CISO Advisor",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.cisoadvisor.com.br/industrial-security-summit-estreia-maio-2027-sao-paulo/",
-   "published": "2026-12-18T12:43:58+00:00",
-   "title": "Industrial Security Summit estreia em maio de 2027 em SP",
-   "summary": "",
-   "image": null,
-   "points": [
-    "Primeira edição do Industrial Security Summit marcada para maio de 2027.",
-    "O evento realiza-se no SP Hall, em São Paulo.",
-    "Destina-se a CISOs e especialistas em tecnologia operacional e infraestruturas críticas.",
-    "A organização estima reunir mais de 200 participantes."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque destaca a crescente necessidade de debater a segurança em infraestruturas críticas e tecnologia operacional na região.",
-   "todo": ""
   }
  ]
 }

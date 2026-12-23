@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:23:04.931010+00:00",
+ "updated": "2026-12-23T09:43:20.555478+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -338,18 +338,64 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
-  "pending": 160,
+  "done": 2,
+  "pending": 161,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "eba3854b1d5805c9",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264772/demon-cookies-aitm-campaign-exploits-calendar-invites-to-keep-microsoft-365-phishing-links-alive.html",
+   "published": "2026-12-23T09:31:19+00:00",
+   "title": "Campanha Demon Cookies AiTM explora convites de calendário para manter ativas as\"",
+   "summary": "Uma nova campanha de phishing visou utilizadores do Microsoft 365 através de pedidos falsos da Adobe Sign e convites de calendário. A operação utilizou um kit malicioso inédito chamado Demon Cookies para roubar cookies de sessão e contornar a autenticação multifator. O impacto permite que os criminosos acedam a contas corporativas sem deixar registos nos sistemas da Microsoft. A campanha foi descoberta pela empresa de cibersegurança ZeroBEC após rastrear emails enviados com acordos de financiamento e lembretes de pagamento.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2025/07/4032009-0-81697400-1753960152-shutterstock_2477533867.jpg?quality=50&strip=all",
+   "points": [
+    "Atacantes utilizaram falsos pedidos da Adobe Sign e convites de calendário com links maliciosos.",
+    "O kit Demon Cookies permite roubar cookies de sessão e ultrapassar a autenticação multifator.",
+    "A página falsa validava localmente um código de verificação sem gerar registos no Microsoft Entra.",
+    "A campanha foi associada a servidores em França que alojavam o painel administrativo da ferramenta."
+   ],
+   "title_original": "Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite que atacantes acedam a contas corporativas do Microsoft 365 sem deixar rastos nos registos oficiais de acesso.",
+   "todo": "Desconfie de convites de calendário e ficheiros PDF inesperados e valide sempre a autenticidade das páginas de início de sessão."
+  },
+  {
+   "id": "38749b4077a4542e",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published": "2026-12-23T09:22:29+00:00",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "summary": "A CISA emitiu um apelo urgente para a correção de uma vulnerabilidade no ServiceNow que está a ser explorada ativamente como zero-day. Esta falha de segurança consiste numa fuga de sandbox que afeta instâncias da plataforma. O impacto permite que atacantes remotos e não autenticados executem código arbitrário nos sistemas afetados. A gravidade da situação exige a aplicação imediata dos patches de segurança disponíveis.",
+   "image": null,
+   "points": [
+    "A CISA exigiu a correção urgente de uma falha de segurança no ServiceNow explorada como zero-day.",
+    "A vulnerabilidade é uma fuga de sandbox que afeta instâncias do software.",
+    "Atacantes remotos sem autenticação conseguem executar código arbitrário.",
+    "A exploração desta falha compromete a integridade e segurança dos sistemas afetados."
+   ],
+   "title_original": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha está a ser ativamente explorada por atacantes para executar código não autorizado em sistemas vulneráveis.",
+   "todo": "Atualize de imediato as instâncias do ServiceNow afetadas com os patches de segurança fornecidos pelo fabricante."
+  },
   {
    "id": "56b179f4e26ec60e",
    "source": "Help Net Security",
@@ -425,6 +471,23 @@
    "lang": "en",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS2ZTcElodG1zNDVNLXRmcFdaZk1MUnEwQU0wcEZ4c3k0c3gwdlJabU9jdTRsWlRJSkdBU3A1cXpQTHlXTzlUZHd1Zk5fVUxmTF9KeEM4VWF4ZlBOcG5WNkdOdWZzY3JDRE1qNDlGX0pEcHNJOHFWOFMzeDYxQi1hWTM3T3VYNVRIUzZ3R0luNUVUVTdfX1h2RGhTUEpKc3BkcjVIc2NmalhkaU1RWDdQQ1d6djY3SDlITFZYQ2RLdE12Y1FuUjJCaXhLbndwYVY5TDAxU0hPTTZLaV9QU01Cd2VvYXpleWvSAewBQVVfeXFMUHpQTUFWTWxhdTZtMDAzcEFyeWRxX21lM2tlY3FUUl83U1czdElnenRBOVUtdHM3aUdTY3FfSTcwMXVGVXlJX3RkTEZKYjg5clhITWFQZkpWUEpaVlhvQXg4d2FxUkJWSnVJYmFSOWctY19qNloyTXN0STlZY2d6WGhQb1NOV2U5UUN3cVByRHg2a0ZpcTlENjlZRk9OSTZxTUE5SzdrTnRyUzVHZ2pqN3NDbXQ5U2VLOHFmSFFiNGJDY2h6Y1NvN3h2TUMxNldrVVQ5RGxxN19aX2JEYWpTSVA1c1VGRkd2TUd3SWQ?oc=5",
    "published": "2026-12-23T09:11:44+00:00",
+   "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f3abf46f2aed41f1",
+   "source": "Reuters",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGFDS2kwdm5YRHZRWVVXWi1LaFllUWVOaWN1b1dvbWsyRGJVZmpOeElnTEloX2IzTFdaUFR0NHRKUjVaMUFadE9wM2lVSThnU2NpU291eWk1dzBuaUFYSE95MTFvSUZGbFYyYlQ1MWItdm9LbTFCYXYzZm9LWU9FQnpUUFJjY0NsWTVQaUxPa0tIdTY3TnBkdkdYa2hTMVNjZWNqNHdrYWxvZGJiTlBiNklKeGVhWlk?oc=5",
+   "published": "2026-12-23T09:09:01+00:00",
    "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
    "summary": "",
    "image": null,
@@ -22692,131 +22755,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "c22e32d92c97bb94",
-   "source": "Vinetur",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWc0aWROWWtTYmVXRWhaUnkxWHNRZzJDbjlWN1ZZTGp3YXpheFQwdUxWTnN0UW5uRlR4VWhXUVd0Tk51TVQ0R0hQUGtfQlFVZVRaNjIxajRrRXAtWFlMTzZfZFV1NXdmUDFWbXVaNlRIQm1NRm9USUowU3pkS0JUR0lQZ0tfNzFsRGEtc2dR0gGTAUFVX3lxTE9BZTZSazV1cUhoTWtwWmphUzEtZ09fTXZBM2QxRy1vSzVXM2d1dXgzQ2lLblNvUGNFdUFMbEl5RjAzQlhqLVAwVVBpS0wyNHRST0VRMnl3THFackd6Z3h1NF9HZFNoUlVDOWUyNUFhS3hORDhiSVhHVTQ2cEhrQ3Myc0NJZXl0TmppeWRRNjZ1MnBUdw?oc=5",
-   "published": "2026-12-18T09:39:13+00:00",
-   "title": "Como o ciberataque afetou a Suntory?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9b5773106d9816ec",
-   "source": "澳門廣播電視股份有限公司",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54R3RtSE1Nb2hueDhNT0hjUEV4dE1NaFdpZUx3bkdieHJyc1prODZBZERUREc0YjBQeDAyWFlxYmU4RTB3YjkybE9jSUVhZENpVmphYWRyM1RMMGM1Y19zTC1teDhSY0NiSE1IREtVMGR1cl9EcDB2TG5jVjU?oc=5",
-   "published": "2026-12-18T09:34:14+00:00",
-   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "399b15ffc8ab4928",
-   "source": "Jornal SOL",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3ZtSjBTbEd3T1h5TkV3UDhlbXI1WmhjZU1aamt0RS1WYWNnRTlWSTJiWVUwcmdzN2F4UUNHNXpUQldKMWQtR3BFSmwxQThTZ0hTTDhZSkxfMGN2T1E2SXZKSHdVUDh3YU51eU5vdjZoX1FwOXV2cUhJa3ZBbFo2RDVtbnV2Q256RnZQVzRiNHdKTDc3dWpPYTh3aDBFbU5mUnp5WHY4alhrbFpPdzJRbUNNX0xxR1AwcjJIc2FEaUpic3NFZlFRQWtyS2NFQTg?oc=5",
-   "published": "2026-12-18T09:31:52+00:00",
-   "title": "O comboio de ciberataques saiu da estação. O que fazer?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "826347db8a795baa",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DRFVTdTR4ekE5aElqQmtCT2wxMXdSUFVLek0zT3hZQjdMeDdXcWZBREFyNjAtTV9kREZ5TmN5YW1QRTNPQWw2WjlzMV84S0RhOWY1dFhWaEgtdEM5NEE?oc=5",
-   "published": "2026-12-18T09:31:06+00:00",
-   "title": "Pentesting gratuito: três caminhos e o que cada um custa",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0edb06220525942d",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-   "published": "2026-12-18T09:30:00+00:00",
-   "title": "Detalhes pessoais de titulares de Blue Badge expostos em violação de fornecedor de estacionamento",
-   "summary": "A operadora de parques de estacionamento APCOA UK alertou os titulares do cartão Blue Badge de que os seus dados pessoais e registos foram expostos devido a um ciberataque a um fornecedor tecnológico. O incidente afetou especificamente o portal Blue Badge da empresa, comprometendo informações como nomes, moradas, contactos e detalhes das matrículas e das autorizações. A APCOA garantiu que os dados bancários, de pagamento e as passwords não foram comprometidos. A empresa reagiu para proteger os sistemas afetados com o apoio de especialistas em cibersegurança e alertou os clientes para ficarem atentos a contactos suspeitos.",
-   "image": "https://image.theregister.com/?imageId=249585&width=800",
-   "points": [
-    "A operadora APCOA UK sofreu uma exposição de dados através de um fornecedor tecnológico chamado Mobile Worker Plus Limited.",
-    "Foram expostos dados como nomes, moradas, contactos, matrículas e detalhes das autorizações Blue Badge de utilizadores.",
-    "A APCOA confirmou que os dados bancários e as passwords dos clientes afetados ficaram totalmente protegidos.",
-    "Os utilizadores devem manter-se vigilantes perante mensagens ou chamadas inesperadas que solicitem informações pessoais ou financeiras."
-   ],
-   "title_original": "Blue Badge holders' personal details exposed in parking supplier breach",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a exposição de dados pessoais detalhados pode facilitar campanhas de phishing e engenharia social direcionadas contra cidadãos vulneráveis.",
-   "todo": "Fique atento a contactos inesperados por email, telefone ou SMS a pedir dados pessoais ou financeiros, e nunca partilhe senhas ou informações sensíveis."
-  },
-  {
-   "id": "f1197e6f7aa83756",
-   "source": "TugaTech",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1FXckJYd1NaWHFWZ0FqMVlQMWFPUURwR3JTOE1fa1cyWWdMQ1U5cVFyZ01mdHN5dllvRnFyei1BMmZKdFFwWFFMZHRsVjNlakx3QXMwYjUzNkV1M2pwRlJCRFJmWkZUWGlJS3E2UVBkOGJRV2ZueFplcEFBMnU4NXh5LTVzVG13RTRablFiVm9zck9MWFM5ZFpMU0dRMjJ5MEdWcEtOQUhfTkpRMFE?oc=5",
-   "published": "2026-12-18T09:28:36+00:00",
-   "title": "Booking.com alerta para fuga de dados em parceiro de verificação de identidade",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "21d52776a9292769",
-   "source": "Jornal de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjUzTmdIaDhpeXhXaGdPTVBRaTNMOEstTi1aa0NUT213aGNmQVZXMnlnRXRlNzFySjN5SzFSUTAtNi1ldWhqb00yakRTWUNPVEl2eXZKZUhqcEdwWkVzRVFjWmxCbEdjSncyYm9NTGJhUGFXRG90RkxDbzY0NlNZdWlrdk1pNEk3allwTTFrWklzSjBfYThtTFdsTjhsbC1mTS1uWjRjSDdnOUpRbkNPUF9sMUFqd9IBqgFBVV95cUxON2F1WkVsZXA0Tmo0UWFEUTJMMEFhWDhaQUhUcEliZ2hLU3ZSYlF6SUs1WVlQeHFzajMyMmVvZjRzbjhKeVh5eFR2YkhSUU9YSEd6T1RfQ0oyYS0xSW13S3ZiZTBGR1lmUDZqMnB2SWQtanFMaVZFdEdUWVVOWVVUWjd3cm5nd0RjY1NHZ0lEaGhZVzR2S1BNQ1ZUNExTS1huYTRLWVIxQUsxdw?oc=5",
-   "published": "2026-12-18T09:27:00+00:00",
-   "title": "Ciberataque pode ter divulgado dados pessoais de dezenas de alunos em Macau",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

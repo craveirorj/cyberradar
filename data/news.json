@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:23:11.530193+00:00",
+ "updated": "2026-12-23T17:43:25.919979+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Exame Informática",
@@ -24,7 +24,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
@@ -345,9 +345,11 @@
  "translation": {
   "provider": "gemini",
   "done": 2,
-  "pending": 174,
+  "pending": 173,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "JSON ilegível (lote de 2): [   {     \"i\": 0,     \"t\": \"Sites da DigiCert e da Barnes & Noble comprometidos para roubar cartões de crédito\",     \"s\""
+  ]
  },
  "items": [
   {
@@ -373,6 +375,51 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "eddce57f8f85b865",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-23T17:40:49+00:00",
+   "title": "Sites da DigiCert e Barnes & Noble comprometidos para roubar cartões de crédito",
+   "summary": "Piratas informáticos conseguiram comprometer scripts de terceiros utilizados por várias empresas, incluindo a DigiCert e a Barnes & Noble. Os atacantes inseriram código malicioso com o objetivo de intercetar e roubar dados de cartões de pagamento diretamente na página de finalização de compra da DigiCert. Este incidente afeta a segurança das transações online nestas plataformas e expõe dados financeiros confidenciais dos clientes.",
+   "image": null,
+   "points": [
+    "Piratas informáticos comprometeram scripts de terceiros de empresas.",
+    "Foi colocado código malicioso na página de checkout da DigiCert.",
+    "O objetivo principal foi roubar dados de cartões de pagamento dos utilizadores."
+   ],
+   "title_original": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a vulnerabilidade em fornecedores externos pode expor os dados financeiros de clientes em sites de grandes empresas.",
+   "todo": "As empresas devem auditar regularmente os scripts de terceiros integrados nos seus websites e os utilizadores devem monitorizar os extratos bancários em busca de transações suspeitas."
+  },
+  {
+   "id": "1f563d42b0cbafaf",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/apple-pede-a-todos-os-utilizadores-de-iphone-que-atualizem-o-quanto-antes/",
+   "published": "2026-12-23T17:30:01+00:00",
+   "title": "Apple pede a todos os utilizadores de iPhone que atualizem o quanto antes",
+   "summary": "A Apple lançou as atualizações iOS 27.3.1 e iPadOS 27.3.1 para corrigir várias falhas de segurança graves, incluindo uma vulnerabilidade que poderá ter sido explorada em ataques direcionados. O problema principal, registado como CVE-2026-145459, afeta o componente MobileBackup e permite a execução de código não autorizado através de bases de segurança maliciosas. A empresa apela à instalação imediata das correções em iPhones e iPads compatíveis para mitigar os riscos.",
+   "image": "https://cdn.4gnews.pt/imagens/apple-pede-a-todos-os-utilizadores-de-iphone-que-atualizem-o-quanto-antes-og.jpg",
+   "points": [
+    "A Apple lançou atualizações urgentes para o iOS e iPadOS.",
+    "A falha CVE-2026-145459 afeta o MobileBackup e pode permitir execução de código.",
+    "Foram corrigidas três vulnerabilidades, incluindo problemas no WebKit e validação de certificados.",
+    "A vulnerabilidade principal pode ter sido explorada num ataque sofisticado."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque a falha corrige uma vulnerabilidade grave que pode já estar a ser explorada por atacantes para comprometer dispositivos.",
+   "todo": "Atualize o seu iPhone e iPad para a versão mais recente o mais rapidamente possível."
+  },
+  {
    "id": "14262765d3fe5fec",
    "source": "SAPO Tek",
    "region": "PT",
@@ -394,6 +441,23 @@
    "enriched": true,
    "why": "Mostra que grandes marcas e bancos continuam vulneráveis a vagas de ataques informáticos que afetam serviços e utilizadores.",
    "todo": "Monitorize os sistemas regularmente, reforce a autenticação e esteja atento a eventuais fugas de informação pessoal."
+  },
+  {
+   "id": "c7fabb8b45516487",
+   "source": "techbit.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mR1R4bFZ3bUxNSnpKMDZ3R3ZfOHp6M1pTeWp2bWxaaFF6ODVyWm5mekI0WkhlNDBaMTFyX29jWFN6SG9JSUc4UEVtdXBnWm1LcktTX1loWjlkY2xZZ1ZmaW9XTHYtcGktOUE?oc=5",
+   "published": "2026-12-23T17:07:13+00:00",
+   "title": "Tens um Renault ou Dacia? Há uma fuga de dados de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "ab2da6e61297a8a2",
@@ -623,6 +687,23 @@
    "enriched": true,
    "why": "Importa porque demonstra a vulnerabilidade coordenada de plataformas financeiras do mesmo setor num curto espaço de tempo.",
    "todo": "Mantenha planos de resposta a incidentes atualizados e reforce a monitorização de redes em períodos críticos."
+  },
+  {
+   "id": "7196a40e44ed4e2e",
+   "source": "ESET",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUZVRThxeTg0SGFwQ3ZicW9Id21uSXFWSVV1YXZjVnFBVTE3cTI1Mlhwbm9BOFRmRjQ3MEpaeHBLcXpoWHNrR2RpSDk3OXRDNHVCcWllM01jM1diWWNUTkhPU253bzBPenZmekdxeEY4R1lWQnV4VzkweWIyWTgyOXZVaGRGeHk1dUdpV1pqVll6bGhxeXl1Sg?oc=5",
+   "published": "2026-12-23T16:18:31+00:00",
+   "title": "Ataques cibernéticos no Brasil em 2026: 4 lições para empresas e instituições",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "280c9be8135b12c9",
@@ -22527,90 +22608,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "fe65a8be8d560f9c",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
-   "published": "2026-12-18T17:31:56+00:00",
-   "title": "Hackers mascaram-se de suporte de TI no Microsoft Teams para roubar ficheiros do SharePoint",
-   "summary": "Criminosos fingiram ser apoio técnico através do Microsoft Teams para comprometer dados no SharePoint de duas organizações. A empresa Cynet detetou evidências de que sessões do Microsoft 365 foram reutilizadas no ataque. Esta tática permitiu o acesso não autorizado a ficheiros confidenciais das empresas afetadas. O incidente demonstra como os atacantes exploram canais de comunicação corporativos fidedignos para obter controlo.",
-   "image": null,
-   "points": [
-    "Falsas chamadas de suporte de TI no Microsoft Teams.",
-    "Roubo de dados corporativos no SharePoint em duas organizações.",
-    "Reutilização de sessões do Microsoft 365 detetada pela Cynet."
-   ],
-   "title_original": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como os atacantes usam engenharia social em ferramentas de trabalho diárias para contornar defesas e roubar dados sensíveis.",
-   "todo": "Desconfie de pedidos de suporte técnico inesperados por chat ou chamadas e valide sempre a identidade dos contactos."
-  },
-  {
-   "id": "082c5a01747b0198",
-   "source": "10tv.com",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxObXlKQXcwQnFXMGZHMWZpR2VXQndtR2pJTjdGTzlRX3BqUzgycmR2ay0xVDhWQ1FXQkhaNHpsdzhBaUVuQWRucGpyWEN2ZEU3NHZIN0pqNnFSMUlENDlfc0k2UndKdHkwREx6VEpjNHFuWTB1bC1aZzUtNDREVm1TLUU1WU8teTItbTN3eXBvNjJtX2xIZDR4TW15eU5leDNjek10cTFUR1h1N08yMXhPaVRIaXBBZGtodTBiZGh0OXZCMEk2NnJYcTNUcnNvT0J1UTFtRTVmWHdkMGFEblUxQlBSV0d2YVdwZ0liRU5qWEswLXRFNURtbnVUbGd2Tmx0WlVUY3UtMFgtX1REWDFrQXdtRVNENjNJcXVYejFUVHRRcHlYSXc?oc=5",
-   "published": "2026-12-18T17:25:00+00:00",
-   "title": "Roberto Martinez in negotiations to take over as US men's national team coach, AP source says",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e54c613aa544f195",
-   "source": "Ars Technica Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "published": "2026-12-18T17:23:52+00:00",
-   "title": "Uma nova era de ataques de skimming de cartões de pagamento mais furtivos e agressivos está a nascer",
-   "summary": "Os ataques de roubo de dados de cartões de crédito em lojas online regressaram em larga escala, afetando mais de uma centena de propriedades populares desde setembro. Sítios como lowes.com, spectrum.com e vevor.com viram os seus ficheiros de processamento de pagamentos alterados para recolher dados inseridos pelos clientes. Em alguns casos, a comprometimento ocorreu diretamente nos servidores das empresas, enquanto noutros afetou fornecedores externos. Como resultado, a informação de pagamento introduzida pelos utilizadores era enviada diretamente para os atacantes.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
-   "points": [
-    "Mais de 100 lojas online infetadas com códigos para roubar cartões desde setembro.",
-    "Plataformas como Lowe's, Spectrum e Vevor foram atingidas.",
-    "Alterações de ficheiros ocorreram por invasão direta ou através de fornecedores externos."
-   ],
-   "title_original": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Exponde o risco grave que os cibercriminosos representam para as transações de comércio eletrónico e para os dados financeiros dos clientes.",
-   "todo": "Monitorize regularmente a integridade dos códigos de pagamento e use soluções de segurança para detetar alterações não autorizadas em plataformas de comércio eletrónico."
-  },
-  {
-   "id": "990f4175d5b52358",
-   "source": "CrowdStrike Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-   "published": "2026-12-18T17:21:33.525787+00:00",
-   "title": "CrowdStrike estabelece parceria com o CyLab da CMU para promover a ciência da ciberdefesa autónoma",
-   "summary": "A CrowdStrike uniu forças com o CyLab da Universidade Carnegie Mellon para investigar novas abordagens na ciberdefesa autónoma. Esta colaboração visa aplicar a ciência avançada para melhorar a capacidade de resposta a ameaças digitais de forma automática. O projeto foca-se no desenvolvimento de tecnologias que permitam sistemas de segurança mais resilientes e inteligentes. A iniciativa pretende elevar o padrão da proteção contra ataques cibernéticos complexos.",
-   "image": null,
-   "points": [
-    "CrowdStrike e CMU CyLab colaboram",
-    "Foco em ciberdefesa autónoma",
-    "Investigação científica aplicada à segurança",
-    "Melhoria na resposta a ameaças"
-   ],
-   "title_original": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "A parceria procura antecipar a evolução das ameaças através da automatização da defesa cibernética.",
-   "todo": "Acompanhar os desenvolvimentos de investigação em IA aplicada à segurança para futuras implementações nas empresas."
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T09:43:20.555478+00:00",
+ "updated": "2026-12-23T10:06:02.341907+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -334,22 +334,127 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 161,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 165,
+  "unenriched": 3,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  ]
  },
  "items": [
+  {
+   "id": "a995f76f36d4345b",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+   "published": "2026-12-23T10:00:34+00:00",
+   "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+   "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/22101747/verus-ethereum-incident-featured-image.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "raw": "Introduction On 23 July 2026, the Verus-Ethereum bridge lost millions of dollars in a cross-chain attack. Public sources state the losses amounted to approximately $7.32 million to $7.54 million. Without a single broken signature or stolen validator key, the attacker took advantage of the way two implementations understood the same signed message: while Verus saw one state root, Ethereum accepted another. This mismatch, insufficient to empty the bridge by itself, was compounded by a second weakness concerning the relationship between a transfer proof and the actual value that had been exported from Verus. The attacker was able to present proof material that fit the root Ethereum trusted, then requested payouts that were not supported by a legitimate source-chain transfer of equivalent value. In this article, we will walk through the reconstruction of the attack, the code behavior behind it, and the investigation steps that matter for DFIR teams. How this was possible A cross-chain bridge makes assets usable across blockchains that do not share the same transaction history. If a user exports an asset from Verus and expects an Ethereum-side release, Ethereum needs reliable evidence that the source transaction really happened and that the requested amount is authorized. The Verus-Ethereum bridge uses notarizations to move trusted chain information between the systems. A notarization is a signed checkpoint containing information about chain state. Part of that information is a collection of proof roots, each linked to a system ID and a state root. A state root is a compact cryptographic commitment to data, used later to check whether a claimed transaction or export belongs to the accepted state. The expected flow is straightforward. Verus notaries sign checkpoint data, whic"
+  },
+  {
+   "id": "12e6fc5eefc12403",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
+   "published": "2026-12-23T10:00:00+00:00",
+   "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+   "summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "raw": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack"
+  },
+  {
+   "id": "d584ec38ccec11ac",
+   "source": "24 Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTGp1d3JUcGc4a2UzeUIxNDV1OFkteFVhUFdKaUgzUURNNVMxVzdQNmFRX0w5Q3pla29xRHJoU0lHN1R0VmMzS21oWHQ4VFdFSXJUbWJNcXIzdjRJRXptOTh3QU12VXl2R0M0YVQ2OEhla1Z6MTg3UnZFVS03LVgwNm9SUTN5alAzcHVIdGVDdzFGMThKelJlXy1fUG5FdWdlUnhiazRLbjlEQ0hUc29uRXQ1bXl4Wnl0YzRVRDdpeHlEY1YwVGJwTzliVTVoT2wtVE9rSm9Edw?oc=5",
+   "published": "2026-12-23T09:59:52+00:00",
+   "title": "Centro Nacional de Cibersegurança identifica 5.730 vulnerabilidades em 115 entidades nacionais",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "2deba116ac0e37fd",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+   "published": "2026-12-23T09:58:27+00:00",
+   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+   "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More →",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More →"
+  },
+  {
+   "id": "f7f5642d6baaca67",
+   "source": "techbit.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PSnc4SFRiX0hKRVhQWjkxaml3QS1BTDBqUDRkaWhibWNELTNxVzU3V3ZSSzB0aXpRdTdxZzdobmFaTmg3V2phZWJuTVp6OGcyX200OTVFdWt5ZC1qWi16Y2NGbGFlVGpQS21ZTHZxMVl6em5pVFN1VVVR?oc=5",
+   "published": "2026-12-23T09:43:50+00:00",
+   "title": "Portugal ativou Gabinete de Crise contra ciberataques. O que muda?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "a57934efa9ee26ad",
+   "source": "Jornal Económico",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEtIMjNhMWlyb2JVWU04YXIzZmhnbUx3bjVfRTNBMldfbXNtZEkzMFctZXRhbzRSMDZ6eFEtWVRFemg0VEU4V3VhdkZkbHB5RFNZQVZNRUJaN29NSzhjTmpkUjFRNFc4cXhFS0U1Q3VTVjg5X0hfV3dqR0R1VXh6NlRHZm5aV0gxRHJKWmJEeGs1LUpGcjhDTFZKSEI2RFB2Q2dVamM0SURzdlM3ZW8xNS11OXJRd2U4bkNmMEpRczVOQTJHaUE5Y0JVbHRyUUtH?oc=5",
+   "published": "2026-12-23T09:41:28+00:00",
+   "title": "Observatório IA na Tecnologia: os desafios da cibersegurança na era da Inteligência Artificial",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "eba3854b1d5805c9",
    "source": "CSO Online",
@@ -389,9 +494,9 @@
     "Atacantes remotos sem autenticação conseguem executar código arbitrário.",
     "A exploração desta falha compromete a integridade e segurança dos sistemas afetados."
    ],
-   "title_original": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque a falha está a ser ativamente explorada por atacantes para executar código não autorizado em sistemas vulneráveis.",
    "todo": "Atualize de imediato as instâncias do ServiceNow afetadas com os patches de segurança fornecidos pelo fabricante."
@@ -591,6 +696,23 @@
    "points": [],
    "title_original": null,
    "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "9085efaf841970b4",
+   "source": "Correio da Manhã",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU1FaTWdTMGpyTGJYZ2VHOUZhRTRweDhUbXlKYWFuQVMyY3FGNWdGLXNLS253X1p5WEtJNHJ4Um85WnB1VVVFSFRBWTJfLXRZSlF2N3diMUtOcGZZMFFBbVpOX25OV2I3OFZDVU9PVEJtcGp0ZnBodFdPZ01sX2Z1Qld1WnNsUmFIUTkwSUtvRE1sUU5JUXEtZkVDMll1RDljamJyTDgxcS1vZHhPMlVTaU9IbkhtWjNlRHhhc3BqRGxYT3M?oc=5",
+   "published": "2026-12-23T08:45:00+00:00",
+   "title": "Gabinete de crise para a cibersegurança ativado em modo de alerta",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -2802,6 +2924,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzNHTDdEOHZKbEhNZkc4N1BXSnU5dF84NjFiTEEyT2g2M1hpYlhJbmM3ZnRzZjFqcnpHZ1p0Unk1WXk5bDE4RDE5bG5sU1FDRnlVZlRRaUFYMnlCby1ObURkQmhXMjZRSWFrdTJJV1hlSS1GS3pUWWRSLTJUd1ZkczM3QWJQNFg2X2ppRnhUNWtmMThHRmVueFF1Qk5uaS1rVmVBUzhvZDUxYlk?oc=5",
+   "published": "2026-12-22T17:27:00+00:00",
+   "title": "Gabinete de crise para a cibersegurança ativado em modo de alerta",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "b21e05a0d7d2a088",
+   "source": "LUSA",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT203dmNiTFVjaFNVZnJjTzI3bkpreFI3TWtfOG5MamltMTE4NHRaVXBROEUzWElmTzRhX1NFbDZfdk9LUHV2UC1xS2NlNHdHZEhBeEpnQVlNd0JpeTlyZTZjODc2SGoyYlpaSVhvY3NUbjBHSlhlODEtSUxoN09PVzVsTC1HRTIxb1BhV3NqbHIydlg1VF9OTzFOZHZEbEdBS3p5TGVmMWtKVUdBdFotbERIUU1TaUlLc1ZqR3BLU2JJTFl4SWc?oc=5",
    "published": "2026-12-22T17:27:00+00:00",
    "title": "Gabinete de crise para a cibersegurança ativado em modo de alerta",
    "summary": "",
@@ -22559,205 +22698,6 @@
    "enriched": true,
    "why": "A proliferação de deepfakes ameaça a integridade das provas digitais, tornando essencial a criação de padrões científicos para a sua deteção.",
    "todo": "As organizações devem estar cientes de que a verificação de conteúdos digitais requer ferramentas especializadas e procedimentos rigorosos de análise."
-  },
-  {
-   "id": "3a3a45b69e0d197f",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/cibercriminoso-vende-kit-de-golpes-para-pcs-a-partir-de-us-130-em-forum/",
-   "published": "2026-12-18T10:00:00+00:00",
-   "title": "Cibercriminoso vende kit de golpes para PCs a partir de US$ 130 em fórum",
-   "summary": "Um cibercriminoso identificado como 'uykucuDEV' está a vender o 'ClickFix Builder', um kit para criar páginas falsas de verificação, em fóruns especializados. O software, que funciona por subscrição, permite enganar utilizadores de Windows e Mac através de pop-ups que simulam serviços legítimos como o Windows Update ou a Cloudflare. O kit inclui dezenas de modelos e instruções para convencer as vítimas a executar comandos maliciosos. O pagamento é realizado através de criptomoedas ou sistemas internos do fórum.",
-   "image": "https://www.estadao.com.br/resizer/v2/OSONIP5R4JDPNKMZFQRMNDAJDQ.jpg?quality=80&auth=0304043ce98f8620183add949ae7906f5f3171f1e842241e1f1566bdd7bf6276&width=710",
-   "points": [
-    "Kit ClickFix Builder vendido por subscrição mensal",
-    "Simula serviços legítimos como Microsoft e DHL",
-    "Instrui vítimas a executar comandos maliciosos",
-    "Suporta 11 idiomas e múltiplos sistemas operativos"
-   ],
-   "title_original": null,
-   "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": true,
-   "why": "A facilidade de acesso a ferramentas de phishing prontas a usar reduz a barreira de entrada para criminosos menos experientes.",
-   "todo": "Nunca execute comandos ou scripts sugeridos por pop-ups em sites e mantenha o software de segurança atualizado para bloquear páginas maliciosas."
-  },
-  {
-   "id": "5f161ba21bee7dd4",
-   "source": "Gazeta do Povo",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPekhyWW9DaGZiLWxnSE9xRVNORXNZUnV2eWIxWEZid0pDUXBsZzVhWnRPaUw0QWticWNNcXN1ZWM3MEtlTHU0OGZROXkzUU5uVTRad09rOTNVRzdISjFCRXhMb2tIb2l1eUlMb0JPbDdRWkFfbHZTWWRvdF9YcTVJMWYxbG1KYTNaV2VtYTMwLW5qakNVTXNPOExnU1VwZ3IwQklNdDdmOUQtUzVYMXJXVHQyalVGVmF0bkdUdzZaWGJFUFZtS2NwWUVJeDE2Zk92cDJtVl82bw?oc=5",
-   "published": "2026-12-18T10:00:00+00:00",
-   "title": "Jornalistas do Politico em Bruxelas foram alvo de spyware; universidade holandesa sofre ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Malware",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0521ad76d947cd04",
-   "source": "WeLiveSecurity (ESET)",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
-   "published": "2026-12-18T10:00:00+00:00",
-   "title": "Vibe coding: When AI code works but isn’t secure",
-   "summary": "Com o apoio da inteligência artificial, qualquer pessoa consegue atualmente desenvolver software de forma simples. No entanto, existe uma discrepância significativa entre uma aplicação que apenas funciona e uma aplicação que é verdadeiramente segura. O uso massivo de código gerado por IA pode introduzir vulnerabilidades ocultas se não forem aplicados critérios rigorosos de segurança. O resultado são programas funcionais mas vulneráveis a explorações.",
-   "image": null,
-   "points": [
-    "O quê: Desenvolvimento facilitado de software através de inteligência artificial.",
-    "Como: Criação de código automatizado sem validação de segurança robusta.",
-    "Impacto: Aplicações funcionais mas vulneráveis a falhas críticas."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta para os perigos de confiar cegamente em código gerado por IA sem validação de segurança.",
-   "todo": "Revele e teste sempre o código gerado por IA com ferramentas de análise de segurança antes de o colocar em produção."
-  },
-  {
-   "id": "d5da60d94907f32a",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-   "published": "2026-12-18T09:50:34+00:00",
-   "title": "Upwind posiciona-se para a próxima fase da segurança de IA à medida que o mercado consolida",
-   "summary": "O mercado de segurança de IA está a passar por uma fase de consolidação, com grandes empresas a adquirirem fornecedores especializados. Em contraste, a Upwind optou por integrar nativamente as funcionalidades de segurança de IA na sua plataforma de segurança na nuvem já existente. Esta estratégia visa responder às necessidades dos CISO que procuram soluções capazes de acompanhar a rápida evolução tecnológica. A abordagem é relevante à medida que as organizações deixam a fase de experimentação e avançam para a implementação real de IA generativa.",
-   "image": null,
-   "points": [
-    "Consolidação do mercado de segurança de IA através de aquisições.",
-    "Upwind integra segurança de IA na sua plataforma cloud atual.",
-    "CISO procuram soluções adaptáveis à rápida evolução da IA.",
-    "Transição da experimentação para a implementação de IA nas empresas."
-   ],
-   "title_original": "Upwind positions itself for the next phase of AI security as the market consolidates",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "A forma como a segurança de IA é integrada nas plataformas existentes determina a capacidade de uma empresa proteger os seus ativos contra ameaças emergentes.",
-   "todo": "Avalie se as suas ferramentas de segurança atuais suportam a proteção de modelos de IA ou se necessita de soluções especializadas."
-  },
-  {
-   "id": "0fa46531b4949e06",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fNU5TdEhkTGRKZXJIbEpEb0EwYTlqNl91emlRbDJkLU5XeU1JdWE2NzVrUnZydmJTeXRONkpoVnRYYjdVUnUxUG96NzloeUhDYW16d3lSdG54VTVNay1LYnUtcEs2R1k?oc=5",
-   "published": "2026-12-18T09:46:13+00:00",
-   "title": "CyberStrikeAI vs Strix: Console de Bancada ou CLI em Sandbox",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a9c06c4df1df728f",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-   "published": "2026-12-18T09:46:05+00:00",
-   "title": "Booking.com revela segunda violação este ano com exposição de dados de identificação de clientes",
-   "summary": "A Booking.com alertou alguns utilizadores sobre um incidente de segurança que resultou no acesso não autorizado a dados de verificação de identidade. A falha ocorreu num fornecedor externo de serviços de verificação utilizado pela plataforma de viagens. Até ao momento, a empresa não revelou o nome do fornecedor, o número de clientes afetados ou os detalhes técnicos sobre como o acesso foi obtido. Este é o segundo incidente de segurança reportado pela Booking.com durante o presente ano.",
-   "image": null,
-   "points": [
-    "Acesso não autorizado a dados de verificação de identidade.",
-    "Incidente ocorreu num fornecedor externo de serviços.",
-    "Segunda violação de dados na Booking.com em 2024.",
-    "Detalhes sobre o impacto e a origem permanecem por esclarecer."
-   ],
-   "title_original": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Este incidente sublinha o risco crítico associado à partilha de dados sensíveis com fornecedores externos e a importância de auditar a segurança de terceiros.",
-   "todo": "Esteja atento a comunicações oficiais da plataforma e reforce a vigilância contra tentativas de phishing que possam usar estes dados expostos."
-  },
-  {
-   "id": "ab29e83f819bc004",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqOTJDbzdEN1hJdm1wandjU2twMFFfd2pRY3hoUnhEeGtNYmI1ZUQ0WXFoTXpKeWRSOUM3eVQ0Ymg3RjJaLTJ6Tm5JVXdKcHNvX3RuMmUwMEtfTHNrV0JqY1hqSlBqU0FvMEJHSA?oc=5",
-   "published": "2026-12-18T09:45:56+00:00",
-   "title": "Alternativas ao CyberStrikeAI: 6 consoles de agentes e CLIs",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "97f36e1c9b01a024",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/",
-   "published": "2026-12-18T09:45:00+00:00",
-   "title": "Preparação dos colaboradores para ciberameaças de IA é insuficiente",
-   "summary": "Um inquérito realizado pela Fortinet revela que os líderes de TI estão cada vez mais preocupados com a utilização de ferramentas de IA pelos colaboradores. Existe uma lacuna significativa na capacidade das equipas para identificar e responder a ataques que utilizam inteligência artificial. O estudo destaca que a preparação atual dos funcionários não está a acompanhar a sofisticação das novas ameaças digitais. Esta falta de literacia em segurança de IA representa um risco crescente para as organizações.",
-   "image": null,
-   "points": [
-    "Líderes de TI preocupados com o uso de IA pelos funcionários.",
-    "Dificuldade em identificar ataques impulsionados por IA.",
-    "Preparação das equipas é insuficiente face à evolução das ameaças.",
-    "Inquérito da Fortinet destaca lacunas na literacia de segurança."
-   ],
-   "title_original": "Employee Readiness for AI Cyber Threats Falls Short",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "A falta de formação sobre ameaças baseadas em IA torna os colaboradores no elo mais fraco da cibersegurança empresarial.",
-   "todo": "Implemente programas de formação contínua sobre os riscos da IA e estabeleça políticas claras para o uso destas ferramentas no trabalho."
-  },
-  {
-   "id": "99b070ec3dc73e25",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZFFSQTJ3WlNNS0FMNHRKTmtXNFhtYzhUN2E1TkxvN1NzNWM0ZlRKNlBYcDA3Qi1vZDMyTEZGTVBacE1HQnFSN1AtbVo5RnlZXzJmdlI3aC1IVV81SFFxTEc2d0t5bk5pLVlNMTRUZGhwZUtJbnFmbHB2NkItb3B5bDB0bkdxVUVsRVZlUWhucnVHMnlBT282M0Q5Y25VTjdNYUFzVlhWZVVvY0E1bFhKV2Q0el9ydV85bFlnZC1R?oc=5",
-   "published": "2026-12-18T09:45:00+00:00",
-   "title": "IA e cibersegurança nas finanças: proteger sistemas exige mais do que tecnologia",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e1760483bbc0cef5",
-   "source": "EGW.News",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU2pvbjVtdXNZME1icWR6Uk1nM0NnakNjVVMzT3ZFRXRNa2ozbVFIMnZwODk4Q1JUSk85Tk1tMG5ieXhjRG1NRnBkZlR3UGZKM0pGZ05UdFNEWU1sNXg2OEVIcXEwNlRGYlF4Q2ljSU4yd05hNGwxODNCTnA4dGdJc1h2Vi16anFzbWwydEJ5NWo4SjJqWGJ3dDlLanFjeEk?oc=5",
-   "published": "2026-12-18T09:42:46+00:00",
-   "title": "A Konami sofre uma grave violação de dados – Informações de 2,24 milhões de clientes em risco",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

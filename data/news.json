@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T01:03:38.567242+00:00",
+ "updated": "2026-12-23T01:24:54.772075+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -59,7 +59,7 @@
   {
    "source": "MS-ISAC (CIS)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "BleepingComputer",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -338,8 +338,8 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
@@ -412,6 +412,29 @@
    "enriched": true,
    "why": "Importa porque a escassez de recursos na resposta a incidentes torna o cumprimento dos prazos e regras regulatórias atuais extremamente difícil para as organizações.",
    "todo": "Antecipe cenários de crise reforçando parcerias prévias com fornecedores de serviços forenses e assessoria jurídica."
+  },
+  {
+   "id": "b63a7da8ad5b269a",
+   "source": "MS-ISAC (CIS)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164",
+   "published": "2026-12-23T00:10:23+00:00",
+   "title": "Múltiplas vulnerabilidades na plataforma ServiceNow AI podem permitir a execução arbitrária de código",
+   "summary": "Foram descobertas falhas de segurança na plataforma ServiceNow AI, sendo a mais grave capaz de permitir a execução arbitrária de código. Esta plataforma em nuvem é amplamente utilizada por entidades governamentais, bancos e grandes empresas para gestão de serviços de TI e automação. Com uma exploração bem-sucedida, um pirata informático pode instalar programas, alterar dados ou criar novas contas de utilizador com total privilégio, dependendo das permissões da conta afetada. O impacto tende a ser menor em contas com privilégios reduzidos em comparação com contas administrativas.",
+   "image": null,
+   "points": [
+    "Descobertas falhas graves na ServiceNow AI Platform.",
+    "A vulnerabilidade principal permite a execução arbitrária de código.",
+    "Atacantes podem roubar ou apagar dados e criar contas administrativas.",
+    "Contas com menos privilégios limitam o impacto potencial."
+   ],
+   "title_original": "Multiple Vulnerabilities in ServiceNow AI Platform Could Allow for Arbitrary Code Execution",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a plataforma é muito usada por grandes organizações e o acesso indevido pode comprometer dados críticos e sistemas inteiros.",
+   "todo": "Atualize a plataforma ServiceNow com as correções disponibilizadas pelo fabricante e reveja os privilégios das contas de utilizador."
   },
   {
    "id": "2535d094be875344",
@@ -22758,29 +22781,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "231abe09ebeb70a0",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33636",
-   "published": "2026-12-18T01:04:20+00:00",
-   "title": "Comunicação de Liderança Proativa como Parte da Gestão de Incidentes",
-   "summary": "Quando surge uma nova vulnerabilidade grave nas notícias, os profissionais de segurança enfrentam de imediato uma inundação de mensagens da liderança sénior. Os chefes questionam logo se a organização está vulnerável e o que está a ser feito para resolver o problema. Esta pressão constante acontece antes mesmo de a equipa conseguir avaliar a situação com calma. A falta de preparação para responder a estas solicitações perturba o trabalho técnico de resposta a incidentes.",
-   "image": null,
-   "points": [
-    "Notícias de vulnerabilidades geram pressão imediata da gestão.",
-    "Lideranças questionam frequentemente o risco e o plano de ação.",
-    "Mensagens chegam aos canais das equipas de segurança muito cedo.",
-    "A avalanche de perguntas interrompe a avaliação técnica inicial."
-   ],
-   "title_original": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a pressão da liderança por respostas rápidas pode atrapalhar o trabalho técnico inicial de resposta a incidentes.",
-   "todo": "Estabeleça um canal de comunicação claro e antecipado com a gestão para reportar o estado de vulnerabilidades antes que surjam pedidos de última hora."
   }
  ]
 }

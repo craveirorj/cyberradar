@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T11:42:53.234175+00:00",
+ "updated": "2026-12-23T12:04:41.311296+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -119,7 +119,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SANS ISC",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -343,13 +343,82 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 3,
   "pending": 164,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "61346d50e6c01210",
+   "source": "Schneier on Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+   "published": "2026-12-23T12:01:00+00:00",
+   "title": "Anthropic’s Offer to Fund Biology Research",
+   "summary": "A empresa Anthropic anunciou uma oferta de subvenções até 100 milhões de dólares, em dinheiro e créditos do Claude, para apoiar investigadores académicos a testar hipóteses biológicas geradas pela sua inteligência artificial. No entanto, este financiamento inverte os papéis tradicionais da ciência, transformando os cientistas humanos em meros ajudantes de laboratório ao serviço das deduções da máquina. Esta dinâmica arrisca colocar os investigadores a treinar a sua própria substituição por um modelo de IA privado e centralizado. O impacto desta iniciativa prende-se com a alteração profunda da natureza da investigação científica e da dependência académica face a entidades tecnológicas privadas.",
+   "image": null,
+   "points": [
+    "A Anthropic ofereceu até 100 milhões de dólares em subvenções a investigadores académicos.",
+    "O objetivo é testar hipóteses biológicas geradas pelos modelos de inteligência artificial da empresa.",
+    "A abordagem inverte o papel dos cientistas, tornando-os executores das ordens da máquina.",
+    "O financiamento pode criar uma dependência perigosa da academia em relação a modelos privados de IA."
+   ],
+   "title_original": "Anthropic’s Offer to Fund Biology Research",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a entrada da IA na ciência pode transformar investigadores em subordinados de ferramentas tecnológicas privadas.",
+   "todo": "Avalie criticamente os riscos e as condições associadas a parcerias ou financiamentos oriundos de empresas tecnológicas."
+  },
+  {
+   "id": "9b0c765aee62dbf3",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "published": "2026-12-23T11:49:58+00:00",
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "summary": "Piratas informáticos conseguiram violar o sistema de inquéritos a clientes i-entry, que é operado por um fornecedor de serviços externo chamado Scala Communications. Esta falha de segurança num fornecedor colocou em risco cerca de 27,57 milhões de registos da Sompo. O incidente demonstra como os fornecedores terceiros podem constituir uma porta de entrada vulnerável para as organizações principais. O impacto traduz-se na exposição massiva de dados associados à empresa afetada através de um elo外部 na cadeia de fornecimento.",
+   "image": null,
+   "points": [
+    "Hackers violaram o sistema i-entry de inquéritos a clientes.",
+    "O sistema é operado pelo fornecedor terceirizado Scala Communications.",
+    "A violação colocou em risco até 27,57 milhões de registos da Sompo.",
+    "O incidente expõe os riscos de segurança associados a fornecedores externos."
+   ],
+   "title_original": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia como as falhas de segurança em fornecedores terceiros podem comprometer milhões de registos de grandes empresas.",
+   "todo": "Audite regularmente a postura de segurança e os acessos de fornecedores e parceiros externos à sua rede."
+  },
+  {
+   "id": "56888e989a7726fa",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html",
+   "published": "2026-12-23T11:46:38+00:00",
+   "title": "W3C’s HTML checker checked hackers into its internal network",
+   "summary": "O World Wide Web Consortium (W3C) sofreu um acesso não autorizado à sua rede interna após atacantes explorarem uma vulnerabilidade crítica no seu validador público de HTML. A intrusão manteve-se ativa durante mais de 32 horas e expôs palavras-passe encriptadas, bases de dados internas, documentos e credenciais de comunicação segura. Como resposta, a organização cortou os acessos, revogou chaves roubadas, repôs passwords e começou a reconstruir os sistemas comprometidos. O impacto consistiu na exposição de dados internos e na necessidade de substituir infraestruturas e credenciais em toda a rede.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/09/4217534-0-10111200-1788351894-Hacker-1.jpg?quality=50&strip=all",
+   "points": [
+    "Piratas informáticos exploraram uma vulnerabilidade crítica num validador público de HTML do W3C.",
+    "O ataque permitiu o acesso não autorizado à rede interna durante mais de 32 horas.",
+    "Foram expostas passwords, bases de dados internas, documentos e credenciais de servidores.",
+    "O W3C revogou chaves roubadas, repôs palavras-passe e iniciou a reconstrução dos sistemas."
+   ],
+   "title_original": "W3C’s HTML checker checked hackers into its internal network",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como uma vulnerabilidade numa ferramenta web pública pode ser usada para penetrar na rede interna de uma organização.",
+   "todo": "Atualize e corrija rapidamente ferramentas web públicas e monitorize o tráfego para detetar acessos não autorizados."
+  },
   {
    "id": "d57bf11f9d541390",
    "source": "SAPO Tek",
@@ -6017,6 +6086,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d2362f5dace0d05c",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjkyM2oxc1NBR3JEWTVlbnlqUnNGYkJPeXlVRTdlNk9NWkRHUk8ydFVKRHRjVllwWWNpWWFhQVI4b19QSmZZelJJVkxTU1RaUkExNkZHNHVfQ3pXbV9wOC1PVU1wVG05TUttTTVuWVVHb1lVZjZPVDJqUmxEblBsY0RfWV9iUzJUaDg2OG5sUFpDNXZPbVhzOHFnMHJiZEVITGJ4ZXdfV3hOMFphY0UzVW5iaHk1RWpLWC14LUloamxoMzNMZTZmQ0NJUlh0Y1Z2V2EycVczQTBFVXE1YW1YLUtuUWNFcUdm?oc=5",
+   "published": "2026-12-22T10:39:38+00:00",
+   "title": "Montenegro aguarda \"serenamente\" decisão se Seguro sobre o Orçamento",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -22317,199 +22403,6 @@
    "enriched": true,
    "why": "Revela que a destruição física tradicional de documentos pode deixar de garantir o sigilo devido às capacidades da IA atual.",
    "todo": "Utilize destruidoras de papel com níveis de segurança mais elevados ou recorra à incineração para documentos altamente sensíveis."
-  },
-  {
-   "id": "8c016f0a8d63cc64",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/informacao/ciberataques-disparam-coreia-do-sul-quer-ate-20-anos-de-prisao-para-hackers/",
-   "published": "2026-12-18T12:00:00+00:00",
-   "title": "Ciberataques disparam: Coreia do Sul quer até 20 anos de prisão para hackers",
-   "summary": "O governo da Coreia do Sul decidiu endurecer a legislação contra o cibercrime, propondo penas de prisão até 20 anos para piratas informáticos. Esta medida surge em resposta a um aumento acentuado, com as violações de dados a triplicarem em 2026 no país. Além das sanções mais severas, o plano governamental inclui o reforço da investigação criminal e o uso de inteligência artificial para defender infraestruturas críticas.",
-   "image": null,
-   "points": [
-    "A Coreia do Sul propõe penas até 20 anos de prisão para cibercriminosos.",
-    "A decisão ocorre após as violações de dados terem mais do que triplicado em 2026.",
-    "O governo vai reforçar investigações e usar inteligência artificial em infraestruturas críticas."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Ilustra como os governos estão a reagir ao aumento exponencial dos ciberataques com respostas jurídicas e tecnológicas mais duras.",
-   "todo": ""
-  },
-  {
-   "id": "316a7326916c69c7",
-   "source": "Pplware",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEtGUC1NRndZLTZheGw5dTk5aS1qMV8zRzdUUkhwXzdOYlc1Skw3ck1EdklmZ09aZ19rd3JmYlFscUhKcHp1M2RDZFBNeUtteDlzMmtUd090ZGJzelA5bzUzZnhqWmxhQTBFeGpOeWpubUVGdVZPODdVMG5ueUVES2ZHSVFvZVJEZ1NsejB2eHFiWkkzMFlHX09XaFlpa2lacFZyaHpNZVg2QnZtbVdXZQ?oc=5",
-   "published": "2026-12-18T12:00:00+00:00",
-   "title": "Ciberataques disparam: Coreia do Sul quer até 20 anos de prisão para hackers",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a9ddf10af16b9918",
-   "source": "CISA Advisories",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "published": "2026-12-18T12:00:00+00:00",
-   "title": "CISA adiciona 10 vulnerabilidades conhecidas e exploradas ao catálogo",
-   "summary": "A CISA acrescentou dez novas falhas de segurança ao seu catálogo de vulnerabilidades exploradas, na sequência de provas de exploração ativa. A lista inclui várias falhas de injeção de comandos, injeção de SQL e credenciais hard-coded afetam produtos da Mitel e da Acronis. Estas falhas representam riscos significativos e são frequentemente utilizadas por cibercriminosos para atacar organizações. As agências federais norte-americanas são obrigadas a priorizar a correção célere destas falhas de alto risco.",
-   "image": null,
-   "points": [
-    "A CISA atualizou o catálogo KEV com dez novas falhas ativamente exploradas.",
-    "Os produtos afetados incluem soluções da Mitel e da Acronis.",
-    "As falhas abrangem injeção de comandos, SQL e credenciais hard-coded.",
-    "As diretivas exigem a remediação prioritária e rápida de vulnerabilidades críticas."
-   ],
-   "title_original": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque identifica falhas ativamente exploradas que colocam sistemas em risco elevado de compromisso total.",
-   "todo": "Consultar o catálogo da CISA e aplicar imediatamente as atualizações de segurança para corrigir as vulnerabilidades identificadas."
-  },
-  {
-   "id": "b8502f306cfa8764",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa1RjcWFBeGhvRENBQ2JYVC14M2drTVN0WFZvYWl2blV2ZmdFOGEwSGRHam5rejlFUUpRT0I1emE1b1BQejdacFFzaHpYb2VpQ3p5T3BLWk9qODU5S2xsRUxEdmE1azV0akZ0cEJzZFhCU1g1NDZ4T1FTQk5TTThvdW9fTGZDY3FqYy13TnRVZjNqaWNOTVU3R0hpZzNLV2dIa083UWg3LUF2RzFzWGRMVWpFOHY?oc=5",
-   "published": "2026-12-18T11:54:54+00:00",
-   "title": "Abusa de menina e partilha imagens na dark web. Pode haver mais vítimas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e03cfcadf0c8d9af",
-   "source": "TugaTech",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1FfZ3B4SjVhaThvZElZdmpYWldlVk1uYUdJVG9SaElLeFl1MmJ3RHdJR3NoQVY1VWNweHBRTUk1YnZzVlFJTlUxbXMzRmtoczE0dUR4SGY4WHlBYWpyMmIxWnpJVzhha0c5b1ZhTGNUeWxfb0JUS19uZF93MkotVEZ3MUszQzNieXFaa04zcEdpRDB6N0Z6VzF4WV9UZUtFTWo2RmdnZ2Q3d0RSb2ZjMjNucw?oc=5",
-   "published": "2026-12-18T11:53:47+00:00",
-   "title": "Microsoft confirma exploração ativa da falha IIS2Bleed no Windows e CISA dá 3 dias",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "7132981fe9b69ae7",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzNzQWZVQTBQX1BOWENnVkI2UlF0VGFHekVCYmlNYTRYY1ZjMnBGM1M2dmtIYzg2MmhVSXJHWmFJLUVvNm9hTk1KYTlqYnZzR085S0tmRWc0V05kOFhZNUtBaGtuY19EVUZ1YktmM1hlWnZiT2pHWGtWTmdwdnY1WmU4VmVPbTNVdlRPekpjaVR0THBuOU41Q1p6VnVyT2Vic2dsajdpcjdhemJ6aktZNjNQMV9oTWs?oc=5",
-   "published": "2026-12-18T11:47:00+00:00",
-   "title": "Abusa de menina e partilha imagens na dark web. Pode haver mais vítimas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3ddfa12122c340c8",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-   "published": "2026-12-18T11:45:00+00:00",
-   "title": "Três Câmaras Municipais Britânicas Afetadas por Perturbações Ligadas a Suspeitas de Incidentes com o NemesIIS",
-   "summary": "Três concelhos vizinhos em Cambridgeshire enfrentaram mais de uma semana de perturbações nos serviços online após desligarem os sistemas devido a um incidente de cibersegurança da Microsoft. As câmaras de Huntingdonshire, South Cambridgeshire e Cambridge City começaram a reportar problemas a 10 de dezembro, afetando áreas como habitação, impostos municipais e apoios sociais, embora sem registo de fugas de dados pessoais. Os portais de contratação pública destas entidades mencionam atualizações de segurança para falhas como o NemesIIS e outras vulnerabilidades do IIS. Várias reuniões camarárias foram adiadas e os serviços continuam parcialmente a recuperar dos atrasos acumulados, apesar de os pagamentos terem funcionado sempre.",
-   "image": "https://image.theregister.com/?imageId=246570&width=800",
-   "points": [
-    "Três autarquias de Cambridgeshire sofreram perturbações nos serviços online durante mais de uma semana.",
-    "Os sistemas foram desligados preventivamente após um incidente de cibersegurança da Microsoft.",
-    "Serviços como habitação, taxas e apoios foram afetados, sem indícios de roubo de dados pessoais.",
-    "Os portais de compras públicas mencionam atualizações para resolver falhas em servidores IIS, incluindo o NemesIIS."
-   ],
-   "title_original": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia o impacto operacional prolongado que uma falha ou incidente de cibersegurança pode causar em serviços públicos essenciais.",
-   "todo": "Aplique prontamente todas as atualizações e correções de segurança disponibilizadas para servidores web e mantenha planos de contingência testados."
-  },
-  {
-   "id": "6f2e275d81aef532",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUWd5X3FzNnQ2MGxqdDl4ckhSbDNTR21RVWZDbU5wVnNXLTRQUWxYYTR5NGlfelZUdmw1eHlQU2JOVS1rdFozSE5wVk9RU00tVEtfd3ozZmdPOVo5bUJyMDRoVV9qeVpnWDhxSjZhUG5nMnF5cU4zaFRDM2Fwc0JaV0F5Vk1LaUpYU2NDXzg0dGRvWDlFZkZvcUZ4OWlrNnYwOEFHR2VJVHRWVGJYSmF1WnN0Zk9nQXdDY1BadkpuUm5iQkJNTzRDNTQ5dm9VbDhVZ0loSU5fTjBGalpKVVQxSXhQM0wzV1FYM290U25EbzVhSFlWSkpIZVRlY25FWW1pQlZBUEF3NFNyR1JhbFByQ0gtczdxMllzQlFXNEFwUQ?oc=5",
-   "published": "2026-12-18T11:43:09+00:00",
-   "title": "Homem com antecedentes por pornografia de menores detido por suspeita de abuso sexual de criança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "52eb28b41ea437e9",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-18T11:41:57+00:00",
-   "title": "Vulnerabilidade crítica no Ping Identity explorada em ataques",
-   "summary": "Uma falha de validação inadequada foi detetada em instalações predefinidas e não endurecidas do PingAM autoalojado. Esta vulnerabilidade permite que agentes maliciosos obtenham acesso com privilégios elevados. O problema já está a ser ativamente explorado em ataques no terreno. As organizações que utilizam estas ferramentas correm sérios riscos de compromisso de segurança.",
-   "image": null,
-   "points": [
-    "Falha de validação em instalações predefinidas do PingAM.",
-    "Atacantes conseguem obter privilégios elevados.",
-    "A vulnerabilidade está a ser explorada ativamente em ataques.",
-    "Afecta ambientes autoalojados não endurecidos."
-   ],
-   "title_original": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque permite a intrusos obter acesso privilegiado a sistemas corporativos através de instalações predefinidas vulneráveis.",
-   "todo": "Aceda imediatamente às atualizações de segurança do fornecedor e endureça as configurações predefinidas das instalações do PingAM."
-  },
-  {
-   "id": "1f371a11a9933dba",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPUlBSaTJWckV3RTJMOGxwMU5WRWl6WlVEWnpZS1pzWFFjcHdQMTBSNFg0ektoZlc4bF9rc2k4dnNqcW10TFJtUFB3ejRZM2lpS2pYbUVRLUFYUDI3Y0sxaXJnbWxodVptbC0yOHZCNTNYZ210WDZZOXltbklBWjhKN0MtQUtUaklqR25TNTFpUF8zVklsbVN5VWtxTjRZQkVVc3E4ek5WMjI1TE15N1E3TnRzaWR0SkZiczFqTFpTZ3duaFNENzI5TTFuTXRHOTJjS0Y3S1BkU2pIa3Q2b1ZZcXhjRGNNb1VGLU9TZkdMZWJQbzhBNUJtRkhxR0EyN1dwNE5FNjBfQWNmaVlQem95R2R1NEV3eWxwVDdLckVn?oc=5",
-   "published": "2026-12-18T11:41:41+00:00",
-   "title": "Homem com antecedentes por pornografia de menores detido por suspeita de abuso sexual de criança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

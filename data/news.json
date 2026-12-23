@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:03:38.740071+00:00",
+ "updated": "2026-12-23T00:22:36.540200+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -179,7 +179,7 @@
   {
    "source": "Elastic Security Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Rapid7",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -334,22 +334,45 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 160,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "2535d094be875344",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/ataque-hacker-contra-a-nestle-expoe-mais-de-1-milhao-de-enderecos-de-email/",
+   "published": "2026-12-23T00:00:00+00:00",
+   "title": "Ataque hacker contra a Nestlé expõe mais de 1 milhão de endereços de email",
+   "summary": "Um ataque cibernético à Nestlé resultou na fuga de mais de um milhão de endereços de email e dados pessoais de funcionários e parceiros. A violação envolveu informações do Microsoft Entra ID e foi divulgada após análises de bases de dados expostas por grupos cibercriminosos. A empresa suíça confirmou a intrusão, indicando que colabora com especialistas e notificou as autoridades. Os atacantes exigiram um resgate milionário em troca dos dados exfiltrados.",
+   "image": "https://www.estadao.com.br/resizer/v2/NWULRPQ7Q5KSHKF6QFFQVZHFQ4.jpg?quality=80&auth=597ee5f27f2b4f2d0becc3183f2633a4a3b58b7cd3c9c06d062eb9c08c54f297&width=710",
+   "points": [
+    "Alvo: Sistemas da multinacional Nestlé.",
+    "O quê: Vazamento de mais de um milhão de emails e dados pessoais.",
+    "Autoria: Grupos The Cabal e Emperador reivindicaram a ação.",
+    "Impacto: Exigência de um resgate de 80 milhões de dólares."
+   ],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": true,
+   "why": "Mostra como grandes corporações continuam a ser alvo de ataques que comprometem dados sensíveis de colaboradores e parceiros.",
+   "todo": "As empresas devem reforçar a gestão de identidades e acessos e monitorar continuamente os seus sistemas contra acessos não autorizados."
+  },
   {
    "id": "3bf88309b30ff9e2",
    "source": "The Brussels Times",
@@ -414,6 +437,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "8dcd1b8f85c088f0",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY25SaW43MDJOdGI0a3M2SEJoTzdBeDVqMHM3VkdfcjlzbmJGN1RBM0t3bEdkVTUzb09zaUNBUW5sQVZmb3pzM0toTXRJVU94cl9iN0U2SDVRV2s1cy16ZGJkekw3bU5DWDV6YVhfcmhNajNhZ2lfcE5DSnZsM0ZSczFqSHZWTlVGWVkyMmlJT1Bad0E?oc=5",
+   "published": "2026-12-22T23:03:00+00:00",
+   "title": "Cibersegurança: o poder invisível que decide o nosso futuro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -4441,6 +4481,23 @@
    "points": [],
    "title_original": null,
    "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "bbb1d8434a8f5e4f",
+   "source": "Correio da Manhã",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbVR0SWlTNEZFcUtSQmN3T05HbE91b3k5U0phN1Q3bGNDTENiX0otUmJKTHlNQUEzM1BLVVl2d3Vlc2J3ZHpOTnBLVFlRLXBZQWRVVVZoWkRiRlpNSVBQd0NsSTRGbjJTZHdkamdrRXJiMEFYcWFJR2pFVFF1bzVlWExaSk9yTjJWSGt1bk9nR09JeG5CbzU3blpLeDhlUVBSTlhEZWNMR0JrY1NnRUV2U3luWQ?oc=5",
+   "published": "2026-12-22T10:38:00+00:00",
+   "title": "Dados de 11 milhões de portugueses à venda em suposta base de dados: suspeito quer negociar com o Estado",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -18134,6 +18191,29 @@
    "todo": ""
   },
   {
+   "id": "55dd4f5142613a95",
+   "source": "Elastic Security Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+   "published": "2026-12-18T23:42:23+00:00",
+   "title": "SUOMIRAT: Conheça a backdoor em Rust distribuída via KongTuke com capacidades de worm",
+   "summary": "A Elastic Security Labs está a monitorizar o SUOMIRAT, uma nova backdoor baseada em Rust distribuída através de engodos de engenharia social ClickFix entregues pelo KongTuke. Esta ameaça evoluiu para incluir um módulo de propagação do tipo worm, gestão de persistência e um componente de monitorização em Node.js. O malware utiliza uma DLL maliciosa que executa um agente Rust em memória através de binários legítimos assinados. A sua estrutura apoia operações associadas a brokers de acesso inicial e campanhas de ransomware.",
+   "image": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt61ea298d4d7849dd/6b2474ea7d5ac851d5a33b51/image13.png",
+   "points": [
+    "O quê: Nova backdoor em Rust designada por SUOMIRAT.",
+    "Como: Distribuída através de engodos ClickFix e do KongTuke TDS.",
+    "Capacidades: Inclui funções de worm, persistência e monitorização.",
+    "Impacto: Facilita o acesso inicial e apoia operações de ransomware."
+   ],
+   "title_original": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra a evolução constante de ameaças sofisticadas que utilizam binários legítimos e técnicas de propagação autónoma para infetar redes.",
+   "todo": "Implemente soluções avançadas de deteção de endpoints para identificar comportamentos anómalos em memória e reforce a formação contra phishing."
+  },
+  {
    "id": "f2bf7c7ca86faf41",
    "source": "BleepingComputer",
    "region": "US",
@@ -22686,79 +22766,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d4ef0c89807e34eb",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVl2elBIYklhVXAwRE1BSG83VFBZY1lCblBVUkdLT3BVMU1qeDFzeFRiT2Z3YUY4TlJEbVE2d1VPQ3VhQ0FBN0paeGpxY21Ic2JXZ3h3TDZjTmFaMkxmRmR1UEZmaGxJZHlXT3RubUdoQTNzRUxpNnpPbjRLazlFZjZIMWVnaDlkVXFxd2txZFFuOGNSM2hyMk94U1pNckZEd1J3VVk2bw?oc=5",
-   "published": "2026-12-18T00:15:33+00:00",
-   "title": "Modelo de Cibersegurança Gemini Titanium: 63% vs 140 bugs do Chrome",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "1635c2b72acb2289",
-   "source": "HackRead",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://hackread.com/algorithm-coinspaid-devs-engineering-quantum-security/",
-   "published": "2026-12-18T00:12:22+00:00",
-   "title": "“No Algorithm is Permanent”: Coinspaid Dev’s Engineering Approach to Post-Quantum Security",
-   "summary": "A empresa Coinspaid defende a necessidade de adotar a chamada agilidade criptográfica face aos recentes progressos na investigação de criptografia auxiliada por inteligência artificial. Perante a evolução tecnológica, os responsáveis apelam a uma ação coordenada em todo o setor e a uma comunicação responsável. Esta abordagem visa preparar os sistemas para a futura era pós-quântica, garantindo que a segurança digital não depende de algoritmos permanentes.",
-   "image": null,
-   "points": [
-    "A Coinspaid defende a agilidade criptográfica na engenharia.",
-    "Avanços em IA afetam a segurança criptográfica atual.",
-    "O setor precisa de ação coordenada e comunicação responsável."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a evolução da inteligência artificial e da computação quântica ameaça tornar obsoleta a criptografia atual das empresas.",
-   "todo": "Adote uma estratégia de agilidade criptográfica nos seus sistemas e acompanhe as diretrizes da indústria para a transição pós-quântica."
-  },
-  {
-   "id": "9337d0b20ed62863",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0RQRGdYMEdTbm5QbzdSWE03ZGlNeEwtMkNhSFZ2SVN3dWVOdE5uWVB4Yl9ERWVyYU1QOWJ6MGdXZzRCRzVGTHZ2ZUk3eHFTSnYyakNNSGNCS3Q4SUVGck9vV0ZDVjh2S3o2b1pnekl6RmV4N0hvamhGb2lUV01wZVhzdHlYUXc?oc=5",
-   "published": "2026-12-18T00:08:13+00:00",
-   "title": "Mais cibersegurança é o apelo de alguns deputados antes da ordem do dia na AL",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "737205cf3dbd7a48",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdWhMQ1FFRWU4X3pfLVg0eEcwSFJ5UzdZbGNaN3BvY0tyRVhJdFhKb2lCd2QyMjVoc1NQdlNLbXBhSmVhUEYyOTE0aTVpQ2NwVXl4SURuTEZzZHNiOTVUYVN4UzBhMmV6TVFrcjVPdGtpNjRwQkU4dEpkb2I0S0Q0TVZJQUxhSkE?oc=5",
-   "published": "2026-12-18T00:08:13+00:00",
-   "title": "Deputados pedem revisão da Lei da Cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Regulação",
    "translated": false,
    "enriched": false,
    "no_ai": true

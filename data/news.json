@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T10:06:02.341907+00:00",
+ "updated": "2026-12-23T10:23:32.347421+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Register Security",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Risky Bulletin",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,15 +344,31 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 165,
-  "unenriched": 3,
+  "done": 3,
+  "pending": 162,
+  "unenriched": 0,
   "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ]
  },
  "items": [
+  {
+   "id": "c776bdd7bb8b5960",
+   "source": "Pasquale Pillitteri",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOENyVTdScFBLNlIxSk9zZlBpOTI5eld4bjczTFJKcWNodnFyeWFmQW1maUpZaWpOdnBBUG16MTVWckRrcGVrMlNaSW1DNEpVMFBaVG1BY19PV091TEJMSXdIa3c0S3YzOGw3MUd2VHpyQlIwTUQ0amJzX2l4eThRUENDY19BTm5Hck1BTV9pMWJNNWczZmNqMQ?oc=5",
+   "published": "2026-12-23T10:11:29+00:00",
+   "title": "Violação de dados no OnlyFans atinge utilizadores espanhóis, segundo alerta",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "a995f76f36d4345b",
    "source": "Securelist (Kaspersky)",
@@ -360,15 +376,21 @@
    "lang": "en",
    "link": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
    "published": "2026-12-23T10:00:34+00:00",
-   "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-   "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+   "title": "O checkpoint assinado que contou duas histórias diferentes: o incidente Verus-Ethereum",
+   "summary": "A ponte Verus-Ethereum sofreu um ataque cross-chain a 23 de julho de 2026, resultando em perdas entre 7,32 e 7,54 milhões de dólares. O atacante explorou uma discrepância na interpretação de mensagens assinadas entre as duas redes, sem necessidade de roubar chaves de validadores. Ao apresentar provas que coincidiam com a raiz de estado confiada pela Ethereum, o atacante conseguiu solicitar pagamentos sem uma transferência legítima correspondente na rede de origem. Este incidente destaca vulnerabilidades críticas na comunicação entre diferentes blockchains.",
    "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/22101747/verus-ethereum-incident-featured-image.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Ataque cross-chain na ponte Verus-Ethereum.",
+    "Exploração de discrepâncias na interpretação de dados assinados.",
+    "Perdas financeiras estimadas em mais de 7 milhões de dólares.",
+    "Falha na validação de provas de transferência entre redes."
+   ],
+   "title_original": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "raw": "Introduction On 23 July 2026, the Verus-Ethereum bridge lost millions of dollars in a cross-chain attack. Public sources state the losses amounted to approximately $7.32 million to $7.54 million. Without a single broken signature or stolen validator key, the attacker took advantage of the way two implementations understood the same signed message: while Verus saw one state root, Ethereum accepted another. This mismatch, insufficient to empty the bridge by itself, was compounded by a second weakness concerning the relationship between a transfer proof and the actual value that had been exported from Verus. The attacker was able to present proof material that fit the root Ethereum trusted, then requested payouts that were not supported by a legitimate source-chain transfer of equivalent value. In this article, we will walk through the reconstruction of the attack, the code behavior behind it, and the investigation steps that matter for DFIR teams. How this was possible A cross-chain bridge makes assets usable across blockchains that do not share the same transaction history. If a user exports an asset from Verus and expects an Ethereum-side release, Ethereum needs reliable evidence that the source transaction really happened and that the requested amount is authorized. The Verus-Ethereum bridge uses notarizations to move trusted chain information between the systems. A notarization is a signed checkpoint containing information about chain state. Part of that information is a collection of proof roots, each linked to a system ID and a state root. A state root is a compact cryptographic commitment to data, used later to check whether a claimed transaction or export belongs to the accepted state. The expected flow is straightforward. Verus notaries sign checkpoint data, whic"
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra como falhas de lógica na comunicação entre blockchains podem ser exploradas para contornar mecanismos de segurança robustos.",
+   "todo": "Implementar auditorias rigorosas em protocolos de interoperabilidade e garantir a consistência absoluta na interpretação de dados entre redes distintas."
   },
   {
    "id": "12e6fc5eefc12403",
@@ -377,15 +399,21 @@
    "lang": "en",
    "link": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/",
    "published": "2026-12-23T10:00:00+00:00",
-   "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
-   "summary": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
+   "title": "Ivanti desliga serviço ITSM após ataque ARTEX",
+   "summary": "A Ivanti foi forçada a suspender o seu serviço de gestão de TI (ITSM) na sequência de um ciberataque. O incidente foi classificado como um ataque assistido por Inteligência Artificial, conhecido como ARTEX. A empresa tomou esta medida preventiva para conter o impacto da intrusão nos seus sistemas.",
    "image": null,
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Suspensão do serviço ITSM da Ivanti.",
+    "Ataque cibernético com recurso a Inteligência Artificial.",
+    "Ataque identificado como ARTEX.",
+    "Medida de contenção para proteger a infraestrutura."
+   ],
+   "title_original": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
    "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "raw": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack"
+   "translated": true,
+   "enriched": true,
+   "why": "Sublinha a crescente ameaça de ataques automatizados por IA contra fornecedores de serviços críticos de gestão de TI.",
+   "todo": "Monitorizar comunicações oficiais da Ivanti para atualizações de segurança e rever a dependência de serviços de gestão externos durante períodos de instabilidade."
   },
   {
    "id": "d584ec38ccec11ac",
@@ -411,15 +439,38 @@
    "lang": "en",
    "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
    "published": "2026-12-23T09:58:27+00:00",
-   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-   "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More →",
+   "title": "Supostos membros do ShinyHunters acusados de piratear mais de 60 empresas e fundar o BreachForums",
+   "summary": "Dois cidadãos franceses, Adel Zohair El Mainy e Rafael Lenoir, foram acusados nos EUA de liderar o grupo ShinyHunters e fundar o BreachForums. O grupo é responsável por piratear mais de 60 empresas e extorquir mais de 6,9 milhões de dólares em resgates. Os procuradores afirmam que, mesmo após o pagamento dos resgates, os dados roubados não eram destruídos, contrariando as promessas feitas às vítimas.",
+   "image": null,
+   "points": [
+    "Acusação formal contra dois membros do ShinyHunters.",
+    "Responsáveis por ataques a mais de 60 organizações.",
+    "Fundação do fórum criminoso BreachForums.",
+    "Extorsão de 6,9 milhões de dólares em resgates."
+   ],
+   "title_original": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Ilustra a persistência de grupos de cibercrime e o risco de que o pagamento de resgates não garanta a eliminação dos dados roubados.",
+   "todo": "Nunca confiar na palavra de atacantes sobre a destruição de dados e investir em estratégias de resiliência e backups imutáveis em vez de pagar resgates."
+  },
+  {
+   "id": "683e75810180f63c",
+   "source": "inkl",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzhUSHI0QkJUWEdlWTl2NUxOM3VYNHZHU3BLMEtFdFhjUVhsM1hOTVpWVlRRRHZ0N2lJMVdhcHl4MWUwelRiQ3ZaQ051QWVFT0lpeGZsTk42ampTajlXNjFxZi0zNEF5ZnVmR216QmtZNzBGYVMwZ3RGVE90S2J0a0liUjRMb0NFVEJfUXdsREZOSzFiMjBDRTJB?oc=5",
+   "published": "2026-12-23T09:52:52+00:00",
+   "title": "Portugal puts its cyber crisis office on alert following bank attack",
+   "summary": "",
    "image": null,
    "points": [],
    "title_original": null,
-   "category": "Fuga de dados",
+   "category": "Geral",
    "translated": false,
    "enriched": false,
-   "raw": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More →"
+   "no_ai": true
   },
   {
    "id": "f7f5642d6baaca67",
@@ -22630,74 +22681,6 @@
    "enriched": true,
    "why": "Importa porque impede que assistentes de IA empresariais executem comandos maliciosos escondidos em emails recebidos.",
    "todo": "Adote soluções de segurança de email capazes de analisar e bloquear injeções de comandos direcionadas especificamente a assistentes de inteligência artificial."
-  },
-  {
-   "id": "f23de44869f1aeda",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "published": "2026-12-18T10:20:40+00:00",
-   "title": "Violação de dados na Deloitte expôs informação de quase 390.000 trabalhadores",
-   "summary": "A Deloitte, uma das maiores empresas de contabilidade a nível global, revelou que sofreu um ataque informático no mês de setembro. Durante este incidente, os atacantes conseguiram roubar os dados de folha de pagamentos pertencentes a cerca de 390.000 funcionários. Esta falha de segurança expôs informações sensíveis de uma vasta base de trabalhadores da organização. O impacto traduz-se na exposição massiva de dados pessoais e financeiros de colaboradores perante atores maliciosos.",
-   "image": null,
-   "points": [
-    "Ataque cibernético afetou a empresa de contabilidade Deloitte em setembro.",
-    "Atacantes roubaram dados de folha de pagamentos de quase 390.000 trabalhadores.",
-    "Incidente resultou na exposição de informação pessoal e salarial sensível."
-   ],
-   "title_original": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como grandes prestadores de serviços profissionais continuam a ser alvo de roubo massivo de dados de colaboradores.",
-   "todo": "Monitore os acessos aos sistemas de recursos humanos e reforce a vigilância contra acessos não autorizados a dados salariais."
-  },
-  {
-   "id": "e45d0a08b13aacb0",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-   "published": "2026-12-18T10:12:36+00:00",
-   "title": "Kit de phishing dissimulado para chamadas de vishing visa clientes de 40 bancos",
-   "summary": "Um novo kit de phishing, detetado pela equipa de investigação da urlscan, está a visar clientes de cerca de 40 bancos nos EUA e no Reino Unido. O sistema destaca-se por apenas exibir páginas fraudulentas após a aprovação manual de um operador humano, facilitando ataques de vishing em tempo real. Instituições como Chase, Barclays e Santander estão entre as visadas. Esta técnica aumenta a eficácia do golpe ao combinar a engenharia social telefónica com páginas de autenticação falsas.",
-   "image": null,
-   "points": [
-    "Kit de phishing requer aprovação humana para exibir páginas",
-    "Visa clientes de 40 bancos nos EUA e Reino Unido",
-    "Utilizado em ataques de vishing em tempo real",
-    "Imita instituições financeiras de renome"
-   ],
-   "title_original": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "A necessidade de aprovação humana torna este ataque mais difícil de detetar por defesas automatizadas e aumenta a credibilidade junto da vítima.",
-   "todo": "Desconfie de chamadas telefónicas inesperadas que solicitem a introdução de dados em sites e verifique sempre o endereço URL antes de inserir credenciais."
-  },
-  {
-   "id": "fa6c219e721ce656",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-   "published": "2026-12-18T10:01:21+00:00",
-   "title": "NIST quer que as conclusões forenses sobre deepfakes sejam válidas em tribunal",
-   "summary": "O Instituto Nacional de Padrões e Tecnologia (NIST) dos EUA lançou a iniciativa 'Guardians of Forensic Evidence' para melhorar a deteção de deepfakes. O objetivo é criar um quadro de avaliação e boas práticas para peritos forenses e autoridades. A medida responde à crescente preocupação com a autenticidade de provas digitais em processos judiciais. Pretende-se garantir que imagens, vídeos e áudios manipulados sejam identificados com maior fiabilidade.",
-   "image": null,
-   "points": [
-    "NIST cria iniciativa para validar provas forenses",
-    "Foco na deteção de imagens, áudio e vídeo manipulados",
-    "Objetivo é aumentar a fiabilidade em tribunal",
-    "Desenvolvimento de novas normas e boas práticas"
-   ],
-   "title_original": "NIST wants forensic labs’ deepfake findings to stand up in court",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "A proliferação de deepfakes ameaça a integridade das provas digitais, tornando essencial a criação de padrões científicos para a sua deteção.",
-   "todo": "As organizações devem estar cientes de que a verificação de conteúdos digitais requer ferramentas especializadas e procedimentos rigorosos de análise."
   }
  ]
 }

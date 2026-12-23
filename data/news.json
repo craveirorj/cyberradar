@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:42:44.752285+00:00",
+ "updated": "2026-12-23T01:03:38.567242+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Malwarebytes Labs",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -324,7 +324,7 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
@@ -338,8 +338,8 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
@@ -350,6 +350,29 @@
   "errors": []
  },
  "items": [
+  {
+   "id": "64a5b9cc145ceb33",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
+   "published": "2026-12-23T00:56:03+00:00",
+   "title": "Ivanti desativa serviço ITSM na nuvem e insta clientes a rodarem credenciais",
+   "summary": "A Ivanti suspendeu o seu serviço ITSM na nuvem e pediu aos clientes para alterarem as credenciais partilhadas com a plataforma. A decisão surgiu após uma investigação a um ciberataque impulsionado pela ferramenta ARTEX revelar que piratas informáticos acederam a uma base de dados com credenciais de integração de clientes. Os atacantes utilizaram estas credenciais roubadas para consultar diretórios, pesquisar caixas de correio e estabelecer acesso persistente em inquilinos Microsoft Entra ID. A atividade suspeita foi inicialmente detetada a 17 de dezembro e levou à suspensão total do serviço a 20 de dezembro.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all",
+   "points": [
+    "A Ivanti desativou o serviço ITSM na nuvem devido a um ciberataque detetado em dezembro.",
+    "Atacantes acederam a uma base de dados contendo credenciais de integração de clientes.",
+    "A campanha, monitorizada como Storm-3429, utilizou a ferramenta de IA ARTEX para automatizar ações.",
+    "As credenciais roubadas serviram para pesquisar caixas de correio e criar acessos persistentes."
+   ],
+   "title_original": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque o acesso não autorizado a credenciais de integração expõe os sistemas ligados dos clientes a riscos profundos de infiltração e persistência.",
+   "todo": "Os clientes devem rodar imediatamente todas as credenciais e segredos partilhados com a plataforma da Ivanti, além de monitorizar acessos suspeitos nos seus tenants."
+  },
   {
    "id": "e5e374ddd4c31094",
    "source": "contacto.lu",
@@ -3822,6 +3845,23 @@
    "enriched": true,
    "why": "Ilustra os perigos severos para a privacidade decorrentes de bases de dados na nuvem mal configuradas.",
    "todo": "Assegure-se de que todos os repositórios de dados na nuvem possuem controlos de acesso rigorosos e encriptação."
+  },
+  {
+   "id": "2c3f16365bd95079",
+   "source": "Jornal de Negócios",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM0g0MWZzcF92N1E4d2Y3ekR1MTNzc3ZYZl9rSFgyQnF5MjR5cVZhbFdYeVB2eXlBQTlIbEpqZUlRZGtlbG80Y3lTMnhHWjktMzk0bmg4Rkk1d2hHb0hhdWxxV2w3bHpLX1BqWEZlZ2lKRHRKRUJzeHhTY1A0bVBoc3h2My1TNEtuYmhTU2FvSlBXZTFlbmtMeVh4ZWtKUW9kVjdUZnpPdW5Pa1BXUXRxRWtJZk82VWVLREhONmE3ZzNQcGQwajJUSV9NUnVQcEFtR0lOZURaUzRJeF95LVk1TDgybjdOdUFfckVYb3Q0bFk5d9IB7AFBVV95cUxONXRKYjlPaTNYMG5LQWN2VlR5a18wYlA4Ry1sbjFFdDhJbjhJazJqMGJuelBlWnZmT2ZpMWxmT1BfWWg2RC1KVEE2MU5seFR5VWRmbmxtbGpsVVRBaml4MXVObUZTbVBIb292VkVqYXJNNDdpWjZtUndOSUw4bXdQZ0RNeTlNLXJHV3p5LUpWcTJxcW5jamV3eVVWVTlpdnlEUE9wYjZhOWFfWDE4d2JEYnpwZ2JVWU5PZU1DdkwyS19HT0dYRDhaY3pMb3Z3QjZtV2ZlOWR6Q1B5NlBncEpjWXl1SDFXMjUzbVM2TA?oc=5",
+   "published": "2026-12-22T12:21:03+00:00",
+   "title": "Seguro diz que \"hoje ou amanhã\" anuncia decisão sobre o Orçamento do Estado",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "c13c539a86230e3a",
@@ -22741,74 +22781,6 @@
    "enriched": true,
    "why": "Mostra como a pressão da liderança por respostas rápidas pode atrapalhar o trabalho técnico inicial de resposta a incidentes.",
    "todo": "Estabeleça um canal de comunicação claro e antecipado com a gestão para reportar o estado de vulnerabilidades antes que surjam pedidos de última hora."
-  },
-  {
-   "id": "bbec9b24ca7905a7",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-   "published": "2026-12-18T01:00:00+00:00",
-   "title": "Como a IA permite a prevenção proativa: Apresentando o 'Frontier Virtual Patching'",
-   "summary": "A inteligência artificial está a acelerar as ameaças cibernéticas e a encurtar o tempo entre a revelação de vulnerabilidades e a sua exploração. Para responder a este desafio, foi introduzido o conceito de 'Frontier Virtual Patching', que utiliza IA avançada e inteligência precoce. Esta abordagem visa proteger as organizações contra falhas ainda desconhecidas antes de existirem correções oficiais. Assim, as empresas conseguem manter a continuidade do negócio sem depender de atualizações de software de emergência.",
-   "image": "https://image.theregister.com/?imageId=5317238&width=800",
-   "points": [
-    "A IA acelera os ciberataques e encurta a janela de exposição das vulnerabilidades.",
-    "O 'Frontier Virtual Patching' usa IA para antecipar falhas ainda desconhecidas.",
-    "A tecnologia protege os sistemas antes de existirem correções oficiais.",
-    "Permite garantir a continuidade empresarial sem recorrer a atualizações urgentes."
-   ],
-   "title_original": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a velocidade atual das ameaças torna a aplicação tradicional de correções insuficiente para proteger as empresas.",
-   "todo": "Adote soluções de segurança baseadas em inteligência artificial para antecipar a identificação e proteção contra vulnerabilidades emergentes."
-  },
-  {
-   "id": "5e89bef3e9df01be",
-   "source": "SANS ISC",
-   "region": "US",
-   "lang": "en",
-   "link": "https://isc.sans.edu/diary/rss/33638",
-   "published": "2026-12-18T00:58:50+00:00",
-   "title": "Obrigado, Dr. J!",
-   "summary": "O Dr. Johannes Ullrich, conhecido como Dr. J, vai abandonar o cargo de Diretor do Internet Storm Center no final do ano de 2026. A notícia foi acompanhada por várias mensagens de agradecimento e memórias partilhadas por analistas atuais e antigos ao longo do mês de dezembro. Esta transição marca a saída de uma figura central na liderança daquela organização.",
-   "image": null,
-   "points": [
-    "O Dr. Johannes Ullrich vai deixar a direção do Internet Storm Center.",
-    "A saída está marcada para o dia 31 de dezembro de 2026.",
-    "Analistas partilharam memórias e agradecimentos ao longo do mês de dezembro."
-   ],
-   "title_original": "Thank You Dr. J!, (Fri, Dec 18th)",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque assinala a mudança na liderança de uma entidade de referência na monitorização de segurança.",
-   "todo": ""
-  },
-  {
-   "id": "f5f9c3a735e213b6",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
-   "published": "2026-12-18T00:45:57+00:00",
-   "title": "Escritório de Direitos Civis do HHS resolve investigação de ransomware à Central Kentucky Radiology, PLLC",
-   "summary": "O Departamento de Saúde e Serviços Humanos dos Estados Unidos anunciou um acordo com a Central Kentucky Radiology devido a uma potencial violação de regulamentos de privacidade e segurança. Este processo resultou de uma investigação relacionada com um incidente de ransomware que afetou a entidade. Trata-se da vigésima quarta ação de execução daquela agência focada em ransomware.",
-   "image": null,
-   "points": [
-    "O HHS dos EUA celebrou um acordo com a Central Kentucky Radiology.",
-    "A investigação decorreu devido a um incidente envolvendo ransomware.",
-    "O caso envolve potenciais violações das normas de proteção de saúde.",
-    "Esta é a 24.ª ação de execução do OCR relacionada com ransomware."
-   ],
-   "title_original": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
-   "category": "Ransomware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra a responsabilização legal e regulatória das organizações que sofrem incidentes de ransomware.",
-   "todo": "Assegure o cumprimento rigoroso das normas de proteção de dados e implemente salvaguardas robustas contra ransomware."
   }
  ]
 }

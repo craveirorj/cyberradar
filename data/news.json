@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T13:43:53.180439+00:00",
+ "updated": "2026-12-23T14:03:32.463160+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -74,12 +74,12 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Record",
@@ -189,7 +189,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -214,7 +214,7 @@
   {
    "source": "Infosecurity Magazine",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "The Register Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -279,12 +279,12 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dark web",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,13 +343,140 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 172,
+  "provider": "gemini",
+  "done": 7,
+  "pending": 173,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "185f18018ae7881e",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
+   "published": "2026-12-23T14:00:00+00:00",
+   "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
+   "summary": "A Tenable Research descobriu uma cadeia de vulnerabilidades na plataforma Apigee da Google Cloud Platform que permitia escapar ao ambiente de testes e aceder a dados sensíveis de clientes. Um atacante com permissões básicas de implementação de API conseguia assumir o controlo de uma organização Apigee e ler informações de outros utilizadores na infraestrutura partilhada. A Google já corrigiu todas as falhas no backend, não sendo necessária qualquer ação por parte dos utilizadores para mitigar esta cadeia específica.",
+   "image": "https://www.tenable.com/sites/default/files/inline/images/1%20-%20AgentMap%20maps%20privilege%20escalation%20paths.png",
+   "points": [
+    "Tenable Research descobriu vulnerabilidades na plataforma Apigee do Google Cloud.",
+    "Falhas permitiam fuga do ambiente seguro e acesso a dados de outros clientes.",
+    "A Google já corrigiu todas as falhas reportadas no backend da plataforma."
+   ],
+   "title_original": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a combinação de pequenas falhas em serviços cloud pode expor dados sensíveis de vários clientes.",
+   "todo": "Aplicar o princípio do privilégio mínimo em serviços críticos e mapear continuamente caminhos de identidade."
+  },
+  {
+   "id": "b75fc4cc58400706",
+   "source": "Infosecurity Magazine",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+   "published": "2026-12-23T14:00:00+00:00",
+   "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+   "summary": "A CISA estabeleceu o dia de Natal como prazo limite para as agências corrigirem uma falha crítica de segurança no software ServiceNow. As autoridades tiveram de verificar se os atacantes conseguiram infiltrar-se nos sistemas antes da aplicação da correção. A medida visa traçar o impacto de vulnerabilidades exploradas ativamente no terreno.",
+   "image": null,
+   "points": [
+    "A CISA determinou prazo até ao dia de Natal para correção no ServiceNow.",
+    "As agências tiveram de verificar se houve intrusão prévia por parte de atacantes.",
+    "A falha crítica exigia uma resposta urgente para evitar comprometer os sistemas."
+   ],
+   "title_original": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Impõe um prazo rigoroso para mitigar uma vulnerabilidade ativa e proteger infraestruturas essenciais.",
+   "todo": "Atualizar os sistemas afetados com a máxima urgência e verificar eventuais sinais de intrusão."
+  },
+  {
+   "id": "b818d4dd1419e292",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published": "2026-12-23T13:54:39+00:00",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "summary": "O mercado de jogos independentes itch.io revelou a ocorrência de uma violação de dados após atacantes terem roubado informações de contas registadas antes de abril de 2015. Além dos dados dos utilizadores, o código-fonte do website foi retirado de um servidor mais antigo. A empresa divulgou o incidente para alertar a comunidade afetada.",
+   "image": null,
+   "points": [
+    "O itch.io sofreu uma violação de dados em servidores antigos.",
+    "Foram roubadas informações de contas criadas antes de abril de 2015.",
+    "Os atacantes também acederam ao código-fonte do site."
+   ],
+   "title_original": "Game marketplace itch.io discloses data breach affecting early users",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta utilizadores antigos e plataformas sobre os riscos persistentes associados a servidores desatualizados.",
+   "todo": "Alterar credenciais de acesso antigas e utilizar palavras-passe fortes e únicas em cada serviço."
+  },
+  {
+   "id": "3d71f1d33809b449",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "published": "2026-12-23T13:49:52+00:00",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "summary": "Uma campanha maliciosa assistida por inteligência artificial teve como alvo mais de 130 organizações nos Estados Unidos e na Europa. Entre os alvos afetados encontram-se fornecedores de componentes, fabricantes de armas e instituições políticas. Os atacantes utilizaram ferramentas avançadas para otimizar o alcance e a eficácia da operação.",
+   "image": null,
+   "points": [
+    "Campanha maliciosa apoiada por IA visou mais de 130 organizações.",
+    "Os ataques afetaram os setores aeroespacial e de defesa na Europa e EUA.",
+    "Fornecedores de componentes e fabricantes de armas foram incluídos nos alvos."
+   ],
+   "title_original": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia a utilização de inteligência artificial por atacantes para visar setores estratégicos e industriais.",
+   "todo": "Reforçar a monitorização de ameaças avançadas e sensibilizar os colaboradores para campanhas de phishing direcionadas."
+  },
+  {
+   "id": "1415d02053f1a4b0",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/poucos-portugueses-sabem-o-que-acontece-ao-dinheiro-num-ciberataque-ao-banco/",
+   "published": "2026-12-23T13:45:01+00:00",
+   "title": "Poucos portugueses sabem o que acontece ao dinheiro num ciberataque ao banco",
+   "summary": "Um ciberataque recente que afetou a aplicação e o site da Caixa Geral de Depósitos gerou dúvidas sobre a segurança dos fundos dos clientes. As autoridades e especialistas esclarecem que o dinheiro não desaparece, uma vez que os saldos continuam registados em sistemas com cópias de segurança, afetando apenas o acesso digital. Caso ocorram transações não autorizadas devido a fraudes, a lei obriga os bancos a devolverem o montante rapidamente, salvo negligência grave do utilizador.",
+   "image": "https://cdn.4gnews.pt/imagens/poucos-portugueses-sabem-o-que-acontece-ao-dinheiro-num-ciberataque-ao-banco-og.jpg",
+   "points": [
+    "O ataque à CGD afetou apenas os canais digitais, mantendo o saldo seguro.",
+    "Os depósitos bancários estão protegidos pelo Fundo de Garantia de Depósitos até 100 mil euros.",
+    "O banco deve devolver valores de transferências não autorizadas no dia útil seguinte."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Esclarece os consumidores sobre os seus direitos e a segurança dos seus fundos durante um ciberataque bancário.",
+   "todo": "Desconfiar de mensagens SMS ou e-mails alusivos a ataques e nunca partilhar códigos de acesso pessoais."
+  },
+  {
+   "id": "67b50d994e4243df",
+   "source": "Notícias ao Minuto",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJHUEZ3bjJMOHI4RHBrN1FZaWZ0RncxNS1lR01DeVNHWFhxSVhJWjZzY3phU2dNYnRfYm4xVjlyb0o4WFhEUHVEQ2xodUZoVV9xV1BzZ21CTDVyM3Q5YkhvUVR6aldzSXZoT2UyQlV0Wl9hUVdiWldsY0Z3cWVPV29DVnZsNjgwS0VCNUlXVUJfTldCMlUtaGdXb3NSa3VvQjhWM1lBYmNvdVJjZFpDRWdTRUI2N0JG?oc=5",
+   "published": "2026-12-23T13:44:00+00:00",
+   "title": "Endesa suspende plataforma de clientes após incidente de cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "4b6bcc0f58649dcf",
    "source": "MaisTecnologia",
@@ -552,6 +679,23 @@
    "enriched": true,
    "why": "Importa porque enfraquece a segurança estrutural da internet, permitindo manipular para onde apontam os endereços web.",
    "todo": ""
+  },
+  {
+   "id": "a1f14fdec2ee28da",
+   "source": "O Vilaverdense",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEJEeUdDQk4wWWwtc3hxLThBNFRlOU5MdFlScVBSdGU5cWJLQ1EtczZZWi1qMzQyY1dZeXBGNzlzd3g0UVJNSmQ0YlVuUlFTV3NNODluTU1IQTUyMXF0ZDRFYU9uU2IycUdIRHVNSDZqNHBBdDYybHVOVmxya0FKT1lKbUdXSDltNDZYTW9aUG1GNzU3cjJPNVhhZEc1T2YzNWZ3ZVRMRlhIRzlzU2t1TmY5cEtUSDU5am5TdzM5TXg?oc=5",
+   "published": "2026-12-23T12:49:00+00:00",
+   "title": "Ciberataque à CGD: atendimento ao balcão normalizado, mas serviços digitais continuam indisponíveis",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0f93ff0b827da3a6",
@@ -1215,6 +1359,23 @@
    "lang": "en",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzhUSHI0QkJUWEdlWTl2NUxOM3VYNHZHU3BLMEtFdFhjUVhsM1hOTVpWVlRRRHZ0N2lJMVdhcHl4MWUwelRiQ3ZaQ051QWVFT0lpeGZsTk42ampTajlXNjFxZi0zNEF5ZnVmR216QmtZNzBGYVMwZ3RGVE90S2J0a0liUjRMb0NFVEJfUXdsREZOSzFiMjBDRTJB?oc=5",
    "published": "2026-12-23T09:52:52+00:00",
+   "title": "Portugal puts its cyber crisis office on alert following bank attack",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "e1604ecb2ab22bc5",
+   "source": "The Independent",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDdjQW84WXN3TGptZmczZ2lOWnQwVVRWeVA3SDBraDEyRG9QVzlyQi05QldQcXpnTGRsRG5hbFo5VWlNbE1fNDdXMDJXdWVMRWlSWndLUFU0b05QS1BwcGxQeHY1LTNHdG91SXZ2MWpZeGt2TXIzanFzQUgyQ2VmSzVCOUFxT0FUZ3FINmJfUnNPVUFzYm1nck9kU3oyel9l?oc=5",
+   "published": "2026-12-23T09:52:00+00:00",
    "title": "Portugal puts its cyber crisis office on alert following bank attack",
    "summary": "",
    "image": null,
@@ -2678,6 +2839,28 @@
    "no_ai": true
   },
   {
+   "id": "ffa48b80d66d9f9a",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "published": "2026-12-22T21:30:16+00:00",
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "summary": "Foram apresentadas quatro previsões e recomendações principais para a segurança de identidades de futuro. As tendências apontam para a adoção de IA agêntica, expansão da governação de identidades no mercado médio e a colaboração entre equipas de SOC e identidade. Prevê-se também uma maior consolidação das plataformas de gestão de acessos.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Adoção crescente de IA agêntica na segurança de identidades.",
+    "Expansão das soluções de IGA no mercado médio.",
+    "Necessidade de colaboração estreita entre equipas de SOC e de identidade."
+   ],
+   "title_original": "Identity Security 2027: Four Predictions and Recommendations",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as organizações a anteciparem tendências e a prepararem a estratégia de segurança de acessos para os próximos anos.",
+   "todo": "Consolidar plataformas de gestão de identidade e promover a cooperação entre equipas de segurança defensiva."
+  },
+  {
    "id": "4943ba778cc4ddbd",
    "source": "CEO Economy",
    "region": "PT",
@@ -3013,6 +3196,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "bf88ecbb080c6b95",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+   "published": "2026-12-22T19:30:48+00:00",
+   "title": "ServiceNow security advisory (AV26-1285) – Update 1",
+   "summary": "A CISA adicionou a vulnerabilidade CVE-2026-138442, que afeta a plataforma ServiceNow AI Platform, ao seu catálogo de vulnerabilidades exploradas. Várias versões anteriores a patches específicos lançados em regiões como a Austrália e o Brasil encontram-se vulneráveis. O Centro Cibernético incentiva os administradores a consultarem os avisos de segurança e a aplicarem as atualizações necessárias.",
+   "image": null,
+   "points": [
+    "A vulnerabilidade CVE-2026-138442 afeta o ServiceNow AI Platform.",
+    "A falha foi adicionada ao catálogo de explorações ativas da CISA.",
+    "Relatórios de código aberto indicam exploração ativa da falha no terreno."
+   ],
+   "title_original": "ServiceNow security advisory (AV26-1285) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta para uma vulnerabilidade crítica ativamente explorada que afeta plataformas empresariais amplamente utilizadas.",
+   "todo": "Verificar os avisos de segurança do fornecedor e aplicar os patches de atualização recomendados de imediato."
   },
   {
    "id": "b872206fd0433ccc",
@@ -22357,178 +22562,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "22ae890d552675ad",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
-   "published": "2026-12-18T14:00:05+00:00",
-   "title": "AT&T paga 59 milhões de dólares para resolver processos sobre violações de dados após hackers roubarem 39 milhões de números de Segurança Social e registos de chamadas",
-   "summary": "A empresa de telecomunicações AT&T concordou em pagar um acordo de 59 milhões de dólares a 43 procuradores-gerais estaduais dos Estados Unidos. O acordo encerra acusações de que a operadora falhou na proteção de dados pessoais dos clientes em duas grandes violações de segurança. Os incidentes resultaram na exposição de dezenas de milhões de números de Segurança Social e registos de chamadas. A investigação foi liderada pelos estados de Illinois, Maryland, Nova Iorque e Texas.",
-   "image": null,
-   "points": [
-    "A AT&T pagou 59 milhões de dólares a 43 estados norte-americanos.",
-    "O acordo resolve acusações de falhas na proteção de dados em duas violações.",
-    "Os ataques expuseram 39 milhões de números de Segurança Social e registos de chamadas."
-   ],
-   "title_original": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Evidencia as pesadas consequências financeiras e legais que as empresas enfrentam quando falham na salvaguarda de dados sensíveis dos clientes.",
-   "todo": "Adote medidas rigorosas de encriptação e monitorização para proteger dados sensíveis de clientes contra acessos não autorizados."
-  },
-  {
-   "id": "24098f0ad5561f3f",
-   "source": "Dark Reading",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "published": "2026-12-18T14:00:00+00:00",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "summary": "O Grupo de Trabalho sobre Cibersegurança do G7 alertou que os crescentes ataques cibernéticos direcionados a pequenas e médias empresas representam um sério risco para as cadeias de abastecimento e para a economia global. Perante este cenário de vulnerabilidade, o grupo sublinha a necessidade urgente de as empresas de menor dimensão receberem mais apoio governamental para reforçarem as suas defesas digitais.",
-   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
-   "points": [
-    "O G7 alertou para o aumento de ataques contra pequenas e médias empresas.",
-    "Os incidentes põem em risco as cadeias de abastecimento e a economia global.",
-    "O grupo defende que as PME necessitam de maior apoio governamental."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Destaca que a vulnerabilidade das pequenas empresas afeta diretamente a estabilidade económica global e das cadeias de fornecimento.",
-   "todo": "Procure apoios e parcerias institucionais disponíveis para melhorar o nível de segurança cibernética na sua organização."
-  },
-  {
-   "id": "457591130080032f",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
-   "published": "2026-12-18T14:00:00+00:00",
-   "title": "Agências do governo dos EUA falham na prevenção de falsificação de identidade",
-   "summary": "Várias agências governamentais norte-americanas, incluindo entidades ligadas à segurança nacional, não estão a implementar consistentemente uma tecnologia simples que bloqueia ataques de falsificação de e-mail. Esta falha permite que cibercriminosos continuem a fazer-se passar por organismos oficiais nas mensagens enviadas. O impacto traduz-se numa maior vulnerabilidade a fraudes e comunicações maliciosas em nome do Estado.",
-   "image": "https://imgproxy.divecdn.com/TfJ2jJ7INE9OAa-f-jSszjF46FUK30Q95KvHlRWiREU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTc1NTEyNzUuanBn.webp",
-   "points": [
-    "Agências governamentais dos EUA falham na aplicação de tecnologia anti-spoofing.",
-    "Entidades de segurança nacional estão incluídas nas falhas de proteção de e-mail.",
-    "A ausência desta ferramenta permite que hackers imitem organismos estatais."
-   ],
-   "title_original": "US government agencies are failing to prevent hackers from impersonating them",
-   "category": "Ataque/APT",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falta de proteção em e-mails oficiais facilita fraudes e compromete a confiança nas comunicações do Estado.",
-   "todo": "Implemente protocolos robustos de autenticação de e-mail, como DMARC, SPF e DKIM, para evitar a falsificação de remetentes."
-  },
-  {
-   "id": "a8640d952ec0055e",
-   "source": "Rapid7",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
-   "published": "2026-12-18T14:00:00+00:00",
-   "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
-   "summary": "O texto não contém informações detalhadas para criar um resumo, limitando-se ao título que menciona atualizações e ferramentas do Metasploit, incluindo o NemesIIS, PHP2Shell e um plugin para o scanner garak da NVIDIA.",
-   "image": "https://images.contentstack.io/v3/assets/blte4f029e766e6b253/blt7464fe659cab8a01/6852c358419e54d8e21c3458/blog-metasploit-wrap-up-.webp",
-   "points": [
-    "Atualização semanal do Metasploit.",
-    "Inclusão de ferramentas como NemesIIS e PHP2Shell.",
-    "Novo plugin para utilizar o scanner garak da NVIDIA."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Permite aos profissionais de segurança conhecer novas ferramentas integradas em plataformas de testes de intrusão.",
-   "todo": "Mantenha as suas ferramentas de teste de segurança devidamente atualizadas para avaliar vulnerabilidades."
-  },
-  {
-   "id": "dc23f99d9eddd8c1",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/inteligencia-artificial/deco-alerta-para-riscos-do-muse-da-meta/",
-   "published": "2026-12-18T14:00:00+00:00",
-   "title": "DECO alerta para riscos do Muse da Meta. Veja o que (não) fazer!",
-   "summary": "A DECO analisou o agente de Inteligência Artificial da Meta, o Muse, detetando problemas relacionados com os termos de utilização, a salvaguarda de dados pessoais e a responsabilização por falhas. Devido a estas lacunas, a associação emitiu recomendações para os utilizadores do serviço. O objetivo é alertar os consumidores para os riscos associados à utilização desta ferramenta.",
-   "image": null,
-   "points": [
-    "Quem: DECO e utilizadores do agente Muse da Meta.",
-    "O quê: identificação de problemas de privacidade e termos de uso num assistente de IA.",
-    "Como: através da análise detalhada do serviço.",
-    "Impacto: potenciais riscos para a proteção de dados pessoais dos consumidores."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Ajuda os consumidores a estarem cientes dos riscos de privacidade ao utilizarem novos assistentes de Inteligência Artificial.",
-   "todo": "Consulte os termos de utilização e evite partilhar dados pessoais sensíveis com agentes de Inteligência Artificial."
-  },
-  {
-   "id": "bb93fc4ee0883d89",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
-   "published": "2026-12-18T13:56:34+00:00",
-   "title": "Nodejs security advisory (AV26-1286)",
-   "summary": "Foi detetada uma vulnerabilidade crítica no Node.js que afeta versões anteriores à 26.15.1 e à 27.0.0-alpha.0.4.0, especificamente relacionada com a função JSON.parse. O Centro Cibernético recomenda aos utilizadores e administradores que consultem os links disponíveis e apliquem as atualizações necessárias assim que estiverem disponíveis. A versão 26.15.1 do Node.js foi lançada para corrigir esta falha.",
-   "image": null,
-   "points": [
-    "Foi identificada uma vulnerabilidade crítica na função JSON.parse do Node.js.",
-    "A falha afeta versões anteriores à 26.15.1 e à 27.0.0-alpha.0.4.0.",
-    "A atualização para a versão 26.15.1 resolve o problema de segurança."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Protege aplicações desenvolvidas em Node.js contra falhas críticas de processamento de dados que possam ser exploradas por atacantes.",
-   "todo": "Atualize imediatamente o Node.js para as versões corrigidas recomendadas pelo fabricante."
-  },
-  {
-   "id": "182c13588595839b",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
-   "published": "2026-12-18T13:51:19+00:00",
-   "title": "Mitel security advisory (AV26-1227) – Update 1",
-   "summary": "A Mitel emitiu um aviso de segurança devido a vulnerabilidades ativamente exploradas em produtos como o MiCollab e o MiVoice Business Solution Virtual Instance. Diversas falhas, identificadas por múltiplos códigos CVE, afetam versões anteriores a atualizações específicas lançadas pela empresa. O impacto consiste no aproveitamento destas brechas por atacantes em cenários reais, exigindo ação imediata dos administradores.",
-   "image": null,
-   "points": [
-    "Produtos Mitel afetados incluem MiCollab e MiVoice Business Solution Virtual Instance.",
-    "Várias vulnerabilidades, identificadas por CVEs, estão a ser exploradas ativamente.",
-    "O Centro Cibernético e a Mitel recomendam a aplicação urgente de atualizações."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque existem explorações ativas destas falhas de segurança em sistemas Mitel, ameaçando a integridade das redes afetadas.",
-   "todo": "Consulte os avisos de segurança da Mitel e aplique prontamente as correções e atualizações recomendadas nos produtos afetados."
-  },
-  {
-   "id": "2523ef56839c87da",
-   "source": "Vietnam.vn",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3QzSjlKSUFQRUM5N0Zib0ZmaHlrcDI0TEZYS1J3clZUWE4zcUFCbnU2ZGdpZ3VQTnVwVmRvdzJlVS1wVDZzRlpiampsWHlLTjVQY1NBMzZJSXpTekdtcDdnRWd1bktHaDRYZGpyQkZzSFg3cXhWTk1QcE5PYnFOc21pbkE1aW1QeHlj?oc=5",
-   "published": "2026-12-18T13:51:07+00:00",
-   "title": "PhishingEyes - um escudo digital que protege a segurança financeira de todos os cidadãos.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Phishing/Fraude",
    "translated": false,
    "enriched": false,
    "no_ai": true

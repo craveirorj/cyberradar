@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:23:03.110172+00:00",
+ "updated": "2026-12-23T14:43:27.776812+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -244,7 +244,7 @@
   {
    "source": "Graham Cluley",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "HackRead",
@@ -279,12 +279,12 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -334,22 +334,85 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
   "done": 2,
-  "pending": 176,
+  "pending": 175,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "8601db45fcdacc66",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "published": "2026-12-23T14:33:00+00:00",
+   "title": "Piratas informáticos testam contas bancárias após ataque cibernético a empresa francesa de software de contabilidade",
+   "summary": "A empresa francesa Cegid, especializada em software de contabilidade e salários, sofreu um incidente de segurança que está a investigar. O problema afetou diretamente dois dos seus serviços digitais. Na sequência deste ciberataque, detetou-se que agentes maliciosos começaram a testar contas bancárias. Esta situação coloca em risco a integridade financeira e os dados dos utilizadores afetados.",
+   "image": "https://cms.therecord.media/uploads/cegid_44f7111692.jpg",
+   "points": [
+    "A Cegid detetou um problema de segurança em dois serviços.",
+    "O ataque afetou a empresa francesa de software de contabilidade.",
+    "Piratas informáticos testaram contas bancárias após a falha.",
+    "A empresa investiga o incidente para apurar a extensão dos danos."
+   ],
+   "title_original": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque um ataque a fornecedores de software empresarial pode expor as finanças e os dados confidenciais dos seus clientes.",
+   "todo": "Monitorize regularmente as contas bancárias associadas a serviços externos e ative alertas para qualquer transação suspeita."
+  },
+  {
+   "id": "a35702636da9dc57",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/xiaomi-nova-powerbank-a-prova-de-tudo-chega-ao-mercado-global/",
+   "published": "2026-12-23T14:30:01+00:00",
+   "title": "Xiaomi: nova powerbank “à prova de tudo” chega ao mercado global",
+   "summary": "A marca Xiaomi lançou globalmente a sua nova bateria portátil de 10000 mAh e 55W. O equipamento foi desenvolvido para cumprir normas rigorosas de segurança contra incêndios e explosões em baterias de lítio. Durante os testes extremos, a powerbank suportou elevadas temperaturas e perfurações sem falhar. A bateria inclui ainda um cabo USB-C retrátil e um visor digital informativo.",
+   "image": "https://cdn.4gnews.pt/imagens/xiaomi-nova-powerbank-a-prova-de-tudo-chega-ao-mercado-global-og.jpg",
+   "points": [
+    "A Xiaomi disponibilizou globalmente a sua nova powerbank de 55W.",
+    "O dispositivo cumpre normas rigorosas de segurança contra incêndios e explosões.",
+    "Suportou testes extremos como temperaturas de 135 °C e perfuração.",
+    "Integra um cabo USB-C retrátil, portas adicionais e um visor digital."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra a evolução das normas de segurança para reduzir riscos de incêndio em baterias de lítio de uso quotidiano.",
+   "todo": "Utilize apenas carregadores e baterias certificados que cumpram as normas de segurança em vigor."
+  },
+  {
+   "id": "2a3a711f4c818593",
+   "source": "24 Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS19wYlUyNDk2LTJFWWJHb0tHTVpfSkF0WGFHazl1YUhIdzE4OHJ0V2pzRi1QN3FTVFk1YVQtT1M2Tm91UjNxTlh2SF9LVXlmckk1TnZ1a0FqT294blVIdWhXS3JlSElqYmdUbjlvUk1sMGpIU2RoV0lIbjBDQXl1NDNEbTJJcjdVWGhad0VOd24zd2czMGJIVFZ6NUNyX0hrUk10bWZBSlJUa3BMeTZrT3I2VQ?oc=5",
+   "published": "2026-12-23T14:24:02+00:00",
+   "title": "Endesa bloqueia plataforma digital após incidente de cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
   {
    "id": "c5150c47e196a04e",
    "source": "Expresso",
@@ -22481,108 +22544,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "54b266b7c40cf28b",
-   "source": "TechBit",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DZWxvT3JtcmRqQnJsRFlxSkRNZ3liZzNUeHYwdkkydjB5eWF4bWIwOW10Z0V5RWU0cFh3N1BBenhGcTVJZ2VUblpSZ3ZoRzBWOW1hMl9CT2NZN2tJUnZ3RDRxMno3NURvWTA3ODltVlZ5dmg5a2R4MUVB?oc=5",
-   "published": "2026-12-18T14:40:00+00:00",
-   "title": "Tens contas que já não usas? Guia para as encontrar e apagar",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "74efd26b08a63bad",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlyeEZld2praE1zZllMd0w5M1V4aEl3UVQ4MUVDMnEtRjZ3N0E3MG1tNjdFX2d6blBFbVB4UUVVTmpMS0FIc0dHWERseEFZOHRrZWxXaXIxQXpOakw0dmdfdDk5eWIzczdVaWxwODhGeXFQZjlrZlNVb2d0NlhtNEt2Sk5tMmJzUnN4LXZNbUpadUZPVk43WQ?oc=5",
-   "published": "2026-12-18T14:38:02+00:00",
-   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "890f0950b3438343",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "published": "2026-12-18T14:36:17+00:00",
-   "title": "Outras Notícias: Violação na Deloitte afeta 390 mil, Gemini Titanium da Google e roubo recorde de criptomoedas",
-   "summary": "A Deloitte sofreu uma violação de dados que comprometeu informações de 390 mil pessoas. Paralelamente, a Google introduziu o Gemini Titanium e registou-se um roubo recorde no setor das criptomoedas. Outros incidentes relevantes incluem a propagação do worm NemesIIS e um incidente de cibersegurança na Barnes & Noble. Adicionalmente, foi descoberta uma vulnerabilidade crítica no VMware Kubernetes.",
-   "image": null,
-   "points": [
-    "Violação de dados na Deloitte impacta 390 mil indivíduos.",
-    "Worm NemesIIS e incidente na Barnes & Noble reportados.",
-    "Vulnerabilidade crítica detetada no VMware Kubernetes.",
-    "Roubo recorde de ativos em criptomoedas."
-   ],
-   "title_original": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Estes incidentes demonstram a diversidade de ameaças que afetam tanto grandes corporações como infraestruturas tecnológicas críticas.",
-   "todo": "Mantenha sistemas como o VMware atualizados com os patches mais recentes e reforce a monitorização de redes contra worms."
-  },
-  {
-   "id": "4c319c4a75e37a72",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "published": "2026-12-18T14:31:09+00:00",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "summary": "Um cibercriminoso focou-se num programador da 1Password através de um falso processo de recrutamento. O atacante roubou o token OAuth da GitHub CLI da vítima. Utilizou essas credenciais para descarregar dados sensíveis e injetar código malicioso. O incidente afetou a segurança dos sistemas internos da empresa.",
-   "image": null,
-   "points": [
-    "Alvo: um programador da 1Password.",
-    "Método: falsa entrevista de emprego e roubo de token.",
-    "Ação: roubo de dados e injeção de código malicioso."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como engenharia social direcionada a colaboradores pode comprometer infraestruturas de segurança corporativas.",
-   "todo": "Desconfie de processos de recrutamento com testes de código externos e proteja credenciais de acesso a repositórios."
-  },
-  {
-   "id": "73562f1d93a25fb8",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "published": "2026-12-18T14:27:00+00:00",
-   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "summary": "A 1Password vai retirar os computadores Linux da sua frota interna após um ataque originado numa falsa entrevista de emprego. Um programador foi contactado por um falso recrutador no LinkedIn, executando código malicioso num computador pessoal a 14 de novembro. O intruso acedeu ao equipamento corporativo Linux, roubou um token de autenticação do GitHub e descarregou código-fonte privado. O invasor conseguiu colocar código malicioso em produção durante 24 minutos, roubando nomes, emails, metadados e tokens de recuperação de clientes.",
-   "image": "https://image.theregister.com/?imageId=5265729&width=800",
-   "points": [
-    "Quem: um programador da 1Password e um atacante através de um falso recrutador.",
-    "O quê: roubo de dados de clientes e código-fonte após infeção por teste de código falso.",
-    "Como: transição de um computador pessoal para um equipamento Linux corporativo sem ferramentas de segurança completas.",
-    "Impacto: roubo de dados de clientes e exposição breve de código malicioso em produção."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia as graves falhas operacionais e de segurança que permitiram a um atacante chegar ao ambiente de produção a partir de um computador pessoal.",
-   "todo": "Assegure que todos os dispositivos corporativos possuem o conjunto completo de ferramentas de segurança obrigatórias e reforce o controlo de processos de lançamento."
   }
  ]
 }

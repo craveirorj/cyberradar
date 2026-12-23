@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:22:37.840791+00:00",
+ "updated": "2026-12-23T04:42:48.121596+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -139,7 +139,7 @@
   {
    "source": "Microsoft Security Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "AWS Security Blog",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -324,17 +324,17 @@
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 160,
   "unenriched": 0,
   "errors": []
@@ -366,6 +366,28 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "9a35b8d8d09e3bea",
+   "source": "Microsoft Security Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "published": "2026-12-23T03:35:12+00:00",
+   "title": "Storm-3429 usa AOFs e visa credenciais de integração da Ivanti para reconhecimento no Microsoft Graph e acesso a caixas de correio",
+   "summary": "O grupo Storm-3429 realizou uma campanha maliciosa direcionada a principais de serviço e integrações de aplicações da Ivanti em inquilinos do Microsoft Entra ID. A investigação revelou que uma base de dados da Ivanti com credenciais partilhadas por clientes foi acedida, levando à suspensão dos ambientes cloud ITSM. Os atacantes utilizaram uma framework ofensiva baseada em agentes para automatizar o processo, mapear utilizadores e aceder a caixas de correio em busca de segredos. Como resultado, conseguiram extrair chaves de armazenamento e credenciais de clusters do Azure Kubernetes Service em alguns ambientes.",
+   "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-36.webp",
+   "points": [
+    "O grupo Storm-3429 visou integrações de aplicações da Ivanti no Microsoft Entra ID.",
+    "Foi utilizada uma framework ofensiva automatizada baseada em agentes durante a campanha.",
+    "Os atacantes mapearam utilizadores, acederam a caixas de correio e obtiveram chaves de recursos do Azure."
+   ],
+   "title_original": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de credenciais de integração permite o acesso não autorizado a caixas de correio e a recursos críticos na cloud.",
+   "todo": "Investigue e remova qualquer acesso não autorizado nas aplicações registadas nos seus inquilinos e proceda à rotação de credenciais."
   },
   {
    "id": "85955e3491444df4",
@@ -5426,6 +5448,23 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajJQb2JwMnBUZVFhUXNKOWhDcU5Xc0dtLXM1aVFXWUcxenpsSllnZFRkeHZPX21YWmluRWZQVHByaU9QNmxWbFQwTnpPQkFkR3NWQjd5OFZQeHNnSnZWTlA2elpETWNmSnB3QzBlR1JkRmFqM0k0NzZpQjVGUjRienU0QlBKVjkxcWJjVFM2NEk2NFYwWFBsYVJkV3pwSDQ5NEUwZ2dFQjBJcm5Zc0pSTDYtTXQ3V2Z5LUlQa0pCRkRHSVVVanVrcUkzbGdrR0ZSWUNlaDYyOUNKQWFf0gHXAUFVX3lxTE9KMi1FcjAyajFyNXVtbVNGbU9RVlRDd19HSWJ6T18wYlVjd2t4MGlxcUhsdmhFaGItT0ZLSFpGYXJ3YnM0OTFuUHAwMVR6eklOUC1wOXBsV05fc29Mdk9MRkx2U2JLUG11c2VHRDNYTnRFS2JrMHZQeEV2MUZlQTdvSlZGdHVxUUJrVm1HYUd2dW1kckV5Ums4cmpKYlpOYXNXc1VhdGM2MjAxaWNRZXlHMFlPSzlnb2piSnFVNmxQSXJRMTJCNkRDeTZIdjdnS3ZuUmY1Mm1J?oc=5",
    "published": "2026-12-22T08:25:38+00:00",
    "title": "Dez cotadas sobem mais de 1% na bolsa de Lisboa. Mota-Engil lidera subidas com salto de 2,5%",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "1ac1cae553dd0750",
+   "source": "Diário do Minho",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZU4tczY5X3hCVEZ3VV85QTdhTGZ1ZUZialh5WWVZc0VoS3RLSm4zLVp0U1hSNk5acVJTb1NDMERZc3B6Q2haTmdRa20zZXRETDBYc2Z5Q0NCODREeTgwZmoxekFyX096UTBuX2tMVkJOSVhndl9mSk5VYmEtMVJhdGJRZUdnTWZyVjN6WDI3bTNudWJzZG5GeFZB0gGfAUFVX3lxTE5BSXNwRlpZTk13TWEtS19sa0c0QjV2bDdmU1ZrSV96TXRqbUZJdVBqOVhON25JNUN6M2JoaTRMb3pmLTMyT2h4X1dXTFZoOGtjYjVWOFVjdnpsLW91Z2I1dnM5R3hfdy1IRzN2S3BBXzhYaWgxRWhGMnplMHk4d3pBMzFUeGNGRDR5YmZtMG01bmwxVHhpbnJyaUZkY0NWTQ?oc=5",
+   "published": "2026-12-22T08:24:58+00:00",
+   "title": "Cibersegurança: o peso das coimas!",
    "summary": "",
    "image": null,
    "points": [],
@@ -22771,40 +22810,6 @@
    "enriched": true,
    "why": "Importa porque demonstra que o ZTNA mal configurado deixa de proteger os sistemas se um atacante conseguir roupar uma sessão ativa.",
    "todo": "Implemente validações contínuas de identidade e monitorize o comportamento anormal durante toda a sessão de trabalho."
-  },
-  {
-   "id": "21d9c19462ded38d",
-   "source": "Vietnam.vn",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OWUQ5d1ZtdGZmcDk4TDM2YVRjY3poRVJlbl9LSjBWVjBhTHMxU2kzUVRPTlFxWjZHS3kxVk5LZWRxTkhONk1Ia3czLWRlRVhGOVNJeEs1em93amVxR3VMM1YtUFFWaXdvN2VHNWYxd2pSenFsVklSSHFzYW02eTg?oc=5",
-   "published": "2026-12-18T04:28:34+00:00",
-   "title": "Prevê-se que US$ 10 bilhões em criptomoedas sejam roubados em 2026.",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "147f90e88bf179ec",
-   "source": "Around Prague",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY09WdjRyV3RDem02cVBYaUN2QjNuU2x1NHc5VUNVazRHVUNXcV9xY3VYNm91S1dyWmhBeE9lS3N1b3h6alRRSlpORGR5b3htbzA3d0M3cDZwNzZPWG85Ti1PV2xuREVkX1dOaVRpRURDMzhyTWliUmtrYUhBdFlUVW9LVWg5c0xidmx1SkRvQnJJTE9wY0p2ZUplY0RXLXdQYVFEMXhlRGhocGtn?oc=5",
-   "published": "2026-12-18T04:25:48+00:00",
-   "title": "Why Canada Is Telling Residents to Keep Emergency Cash: Carney Explains Cyberattack Fears",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

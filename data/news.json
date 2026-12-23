@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:03:06.390892+00:00",
+ "updated": "2026-12-23T06:22:55.688805+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -224,7 +224,7 @@
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Security Affairs",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,13 +343,52 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 160,
   "unenriched": 0,
   "errors": []
  },
  "items": [
+  {
+   "id": "8345781c9b09adf1",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1l3b2dxa0NwbEJZbldoWmo4TzBIWjJkR3hQY2M4dE90ZmVvb2lCMG1SejNQMF9aUEVSdV9xTExiWnBnMmRMUDVQWkItaGpraGZIeWM2RHVRLWFPdHEzZUNrcTUzaVpQZ0JmajcydE9xSXRDTTNtY2ZHTDRldVFtQ2lTcjJxWjJERTdYME5zZVlCcEdDRHN6cDhvWGRHYzdsY2JJbkRtNmJ3UWdWMFE0SWE0M1JxTFJ0cjN5ZlNsTkN0eFpHRFQ2aQ?oc=5",
+   "published": "2026-12-23T06:07:20+00:00",
+   "title": "Houve um ciberataque por dia a bancos em Portugal em Dezembro",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "27a15028cc56d00a",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+   "published": "2026-12-23T06:00:30+00:00",
+   "title": "Um plano de 90 dias para proteger a IA empresarial",
+   "summary": "Ben Pietrabella, presidente da AI-Z Group, aborda num vídeo a segurança da inteligência artificial já utilizada nas empresas. Os trabalhadores e programadores recorrem frequentemente a assistentes de chat e código, e ligam agentes aos sistemas corporativos sem validação prévia da segurança. O especialista analisa quatro vertentes principais da superfície de ataque, nomeadamente a IA fantasma, a fuga de dados, a injeção de 'prompts' e os agentes de IA. Além disso, alerta que bloquear ferramentas públicas leva apenas a que o uso transite para contas pessoais dos colaboradores.",
+   "image": null,
+   "points": [
+    "Ben Pietrabella aborda a segurança da IA em uso empresarial.",
+    "Identificação de quatro áreas de risco: IA fantasma, fuga de dados, injeção e agentes.",
+    "O bloqueio de ferramentas públicas desvia o uso para contas pessoais."
+   ],
+   "title_original": "A 90-day plan for securing enterprise AI",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a adoção descontrolada de ferramentas de IA pelos funcionários expõe a empresa a fugas de dados e vulnerabilidades críticas.",
+   "todo": "Estabeleça diretrizes claras de utilização, audite a IA já em uso e ofereça alternativas seguras e aprovadas para evitar o recurso a contas pessoais."
+  },
   {
    "id": "9bbc0a38a181cd02",
    "source": "Help Net Security",
@@ -22652,51 +22691,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "00d2cc132d7ec24f",
-   "source": "The Register Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-   "published": "2026-12-18T06:11:16+00:00",
-   "title": "Três vulnerabilidades críticas da VMware permitem a execução de código no anfitrião",
-   "summary": "A VMware divulgou a existência de falhas graves de segurança nos seus principais produtos, afetando plataformas como o ESX hypervisor, Cloud Foundation, Workstation e Fusion. Entre os problemas destaca-se uma falha de fuga de máquina virtual que permite a execução de código malicioso no anfitrião se existirem privilégios administrativos locais. A empresa já disponibilizou atualizações para corrigir estas fragilidades reportadas. Caso a aplicação imediata dos patches não seja viável, são propostas soluções alternativas temporárias.",
-   "image": "https://image.theregister.com/?imageId=5305212&width=800",
-   "points": [
-    "A VMware corrigiu falhas críticas com pontuações elevadas de gravidade nos seus produtos.",
-    "A vulnerabilidade CVE-2026-149556 permite uma fuga de VM com execução de código no anfitrião.",
-    "Foram identificados problemas adicionais afetando o Workstation, Fusion e o vSphere Supervisor.",
-    "A exploração destas falhas requer privilégios administrativos locais na máquina virtual."
-   ],
-   "title_original": "Three critical VMware vulns allow attackers to execute code on the host",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque estas falhas críticas permitem que atacantes ultrapassem o isolamento das máquinas virtuais para comprometer o sistema anfitrião.",
-   "todo": "Atualize de imediato o software da VMware afetado pelas vulnerabilidades e desative os gráficos 3D nas máquinas virtuais caso não consiga aplicar os patches."
-  },
-  {
-   "id": "1cd8a463c6b19422",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "published": "2026-12-18T06:04:58+00:00",
-   "title": "Ciberaque à 1Password começou com falsa entrevista de emprego e resultou no roubo de dados de clientes",
-   "summary": "Um atacante aproveitou-se de um token de programador roubado para injetar código não revisto num dos serviços de produção da 1Password. Consequentemente, foram descarregados registos de contas de clientes antes de a equipa de resposta conseguir reverter a situação. A empresa garantiu contudo que os cofres encriptados e as respetivas chaves de proteção não foram comprometidos. O incidente foi revelado recentemente em relatórios publicados pela própria empresa de gestão de palavras-passe.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
-   "points": [
-    "Atacante usou token roubado para inserir código não verificado num serviço da 1Password.",
-    "Dados de contas de clientes foram descarregados indevidamente pelos piratas informáticos.",
-    "Equipa de resposta reverteu a alteração e evitou o acesso aos cofres encriptados."
-   ],
-   "title_original": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como esquemas de engenharia social direcionados a colaboradores podem comprometer dados sensíveis de utilizadores.",
-   "todo": "Adotar verificações rigorosas de identidade em processos de recrutamento e reforçar a segurança e revogação de tokens de programador."
   }
  ]
 }

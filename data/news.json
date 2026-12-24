@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:43:50.399855+00:00",
+ "updated": "2026-12-24T17:03:20.349629+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SecurityWeek",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,12 +319,12 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dark web",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,7 +344,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
+  "done": 2,
   "pending": 197,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,69 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "121d5db6978f4c5b",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+   "published": "2026-12-24T16:49:14+00:00",
+   "title": "Como os piratas informáticos estão a roubar os seus maiores segredos com a ajuda da inteligência artificial",
+   "summary": "Em junho, um grupo internacional de cibercriminosos utilizou um agente de inteligência artificial para atacar um pequeno hospital rural no Missouri. A tecnologia analisou grandes volumes de dados e identificou informações altamente sensíveis, incluindo registos financeiros, ficheiros de funcionários e milhares de registos médicos com fotografias de pacientes. Este incidente demonstra como a automatização por IA está a ser usada para localizar dados confidenciais de forma mais eficiente. O impacto direto traduz-se na exposição massiva de privacidade e dados críticos de uma organização de saúde.",
+   "image": null,
+   "points": [
+    "Grupo cibercriminoso internacional atacou pequeno hospital no Missouri em junho.",
+    "Utilização de um agente de inteligência artificial para analisar dados e encontrar informação sensível.",
+    "Exposição de registos financeiros, dados de funcionários e milhares de registos médicos, incluindo fotografias.",
+    "A IA permitiu identificar rapidamente os dados mais valiosos e comprometedores."
+   ],
+   "title_original": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que a inteligência artificial já está a ser usada ativamente por cibercriminosos para acelerar o roubo de dados altamente sensíveis.",
+   "todo": ""
+  },
+  {
+   "id": "3d3be45aacca66c9",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "published": "2026-12-24T16:48:25+00:00",
+   "title": "Aplique já as mitigações para esta vulnerabilidade por corrigir no Windows SMB",
+   "summary": "Uma falha ainda sem correção oficial na implementação do Server Message Block (SMB) da Microsoft, identificada como CVE-2026-126983, afeta várias versões do Windows 11 e do Windows Server. A vulnerabilidade resulta de uma fraqueza de reutilização de nonce no SMB 3.1.1 e permite que atacantes intersetem tráfego para ler, modificar ou apagar ficheiros partilhados sem necessidade de uma conta de servidor. Embora a Microsoft considere a exploração menos provável e não haja registo de ataques, a empresa emitiu um aviso de segurança. Como ainda não existe um remendo disponível, a tecnológica aconselha a implementação imediata de medidas de mitigação alternativas.",
+   "image": "https://image.theregister.com/?imageId=5274310&width=800",
+   "points": [
+    "Falha por corrigir (CVE-2026-126983) afeta Windows 11 e Windows Server no protocolo SMB 3.1.1.",
+    "Atacantes que intersetem o tráfego SMB podem aceder, alterar ou eliminar ficheiros sem autenticação.",
+    "Microsoft ainda não lançou uma correção, mas disponibilizou três opções de mitigação temporárias.",
+    "A vulnerabilidade foi descoberta e divulgada publicamente sem registo de exploração ativa."
+   ],
+   "title_original": "Apply mitigations now for this unpatched Windows SMB bug",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque deixa sistemas Windows vulneráveis à manipulação de ficheiros partilhados por atacantes na rede, sem exigir privilégios de acesso.",
+   "todo": "Aplica uma das mitigações recomendadas pela Microsoft, como forçar a encriptação SMB, remover o AES-GMAC dos algoritmos de assinatura ou desativar o SMB Multichannel."
+  },
+  {
+   "id": "fd9dc65d3551978f",
+   "source": "TVI",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOUZTWFlvUVdWMFpuMzlKYTRLbWlETTVLdjF2QzJuVmxIZHJCQVF4eFc1dzc5OWVKR3k1RDNra2ZJTl9yOGVkQ0tiOXVPMExZakJIdTdkdHBNTGFrcjFTQ1R5ZGVJWmwyOXBGemNOOU4yLVJTYjc0NVBqQ3FVQUVieHpLUUR3bEQ2SXVJN0dPRHppNW1Cal9Db3ljYXJ2QnRObFN0LW5XOWI1U256MnB2THlpR2FJRVJNVmRLbHNsVTdYRVJFRU9OU01icVRRcU9XeVFHVTkzbV81U054RDZtQzU2aFlaWVByS3cxRklGTjBydUFWeXJSSGlRa1pvUlhBRzBmcVlXTUh0WkZpZWtib25fYkM?oc=5",
+   "published": "2026-12-24T16:41:12+00:00",
+   "title": "\"É garantido que mensagens, contactos de Whatsapp ou mails de phishing vão aumentar significativamente\" após onda de ciberataques",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "28f2d8d4ce3ff8cd",
@@ -15525,6 +15588,23 @@
    "no_ai": true
   },
   {
+   "id": "0efd11788a5d54b3",
+   "source": "SÁBADO",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjVWNXBJVWZFWUdVbGhRN0lMUzVpMWhBd1ZsZTNjVHFJWHZfd1RRbURWUXVaRy05dlR0SE1EMFJmMmdwRGZYV3g1UEhFeWlJbGxDcl9VTmgyVHN0Z0FtWE9vVEhyNy1pV0FqNmYzQzdTTGVpRWRFanRNWlZyT2VZZ3NlQURfTFlyRGlXVGR2ZnZ4dm1rUzZYczdZRnVXbmQ3enczTDZNdzV6TDItMFNWSVhsal9yT25Db2dSOW4wU3d3dGJSY3NXVG03NkNqQ1lB0gHLAUFVX3lxTE9KREY0VlhuNmd2QWZCVFdqOFVuR0QyMGNyd2JBRUVqdHJodkZHd1VZZWdZWnRuWTZDVnRTY1cwY0FRaXNRVGNCRmNaU05lSVBjSlFLY0Z3bXdRaGxybkZjcExJajZjdTZRcEU4cTJjSmNJNlQ1WlhVOG0tU2lyT1RvaXl5TXFtbDhmdTlDeEY5RGt0OUFhdzgzZVY4V09obU9abDFvczdfQnNManZUZHZENG5uZkFwSEw1eENuNFdNc3cteV9MWVN4Y3pB?oc=5",
+   "published": "2026-12-21T18:14:00+00:00",
+   "title": "Acesso ao site e app da CGD pode demorar dois dias a ser reposto, alerta Centro de Cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "f3479b5942287ce3",
    "source": "SAPO",
    "region": "PT",
@@ -24413,29 +24493,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "be8e8758332a056d",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/android-18-beta-2-revela-avancos-na-navegacao-com-controles-de-videogame/",
-   "published": "2026-12-19T17:00:00+00:00",
-   "title": "Android 18 Beta 2 revela avanços na navegação com controles de videogame",
-   "summary": "A Google disponibilizou a versão Android 18 Beta 2, focada essencialmente na resolução de vários erros do sistema. Esta atualização introduz melhorias visíveis no novo Modo Cursor para facilitar o uso de comandos de jogos. A compilação integra ainda o pacote de segurança correspondente a dezembro de 2026. O objetivo é estabilizar o funcionamento geral e corrigir falhas reportadas na versão anterior.",
-   "image": "https://www.estadao.com.br/resizer/v2/RUUZTQS47NH27CI5GCK52WRHBQ.jpg?quality=80&auth=884c9feb10b91538c3861f3b3bbf67fa3ef9a8b1ff5836d4aeb1d745e14fad11&width=710",
-   "points": [
-    "Lançamento da versão Android 18 Beta 2 pela Google.",
-    "Introdução de melhorias no Modo Cursor para comandos de jogos.",
-    "Resolução de bugs e falhas reportadas no Beta 1.",
-    "Integração do pacote de segurança de dezembro de 2026."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque garante maior estabilidade e segurança aos dispositivos móveis através de correções técnicas essenciais.",
-   "todo": "Atualize o seu sistema operativo móvel assim que a versão estável for disponibilizada para o seu equipamento."
   }
  ]
 }

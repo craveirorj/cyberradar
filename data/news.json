@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T16:03:26.878864+00:00",
+ "updated": "2026-12-24T16:24:05.931833+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "4gnews",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -344,8 +344,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 195,
+  "done": 1,
+  "pending": 196,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,28 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "c56c5ab286a00876",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "published": "2026-12-24T16:02:30+00:00",
+   "title": "PaperCut Alerta para Ataques Gerados por IA Contra Servidores NG/MF Expostos à Internet",
+   "summary": "A empresa de software PaperCut emitiu um aviso prévio sobre o uso de ferramentas de inteligência artificial por atacantes para planear ataques avançados. O objetivo destes cibercriminosos é atingir servidores PaperCut NG/MF que se encontram ligados diretamente à internet. Foram detetados ataques complexos com múltiplos passos gerados por IA integrados em campanhas de exploração direcionada. Esta situação representa uma nova ameaça para as organizações que utilizam estes servidores vulneráveis.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png",
+   "points": [
+    "Ataques complexos criados com inteligência artificial.",
+    "Servidores PaperCut NG/MF expostos à internet são o alvo.",
+    "Campanhas focadas em exploração direcionada destas plataformas."
+   ],
+   "title_original": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os atacantes estão a utilizar inteligência artificial para criar ataques mais sofisticados contra servidores empresariais expostos.",
+   "todo": "Remova os servidores PaperCut NG/MF da exposição direta à internet e atualize o software para a versão mais recente."
   },
   {
    "id": "8f1de172c96b3178",
@@ -1157,6 +1179,23 @@
    "enriched": true,
    "why": "Importa porque demonstra como vulnerabilidades desconhecidas podem expor código-fonte crítico e dados de clientes em ambientes em nuvem.",
    "todo": "Mantenha os sistemas atualizados, reforce a monitorização dos ambientes de desenvolvimento e produção, e adote políticas rigorosas de gestão de vulnerabilidades."
+  },
+  {
+   "id": "6a680354456db05b",
+   "source": "CNN Portugal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJmTDVQU2d0WW1vS2J5dGVuRzNNcWVSRkMtSTVQLUpjVXlmMjk5QUNvbWdPRjJoRDJkNzQzejhRUGNxdkEyTjF3a0xYVkNwWEZ1dHZXZnVpR2x2VnNMeW5zci1rZmJDLWZZRmhTOW1ILXhpcXF1RWV1VHhfVW5MREpxWUxjTXhXR05lZndhaHhvZzNIRmhuSmxrM1hXNHFZUURiR21vR1VHLTFY?oc=5",
+   "published": "2026-12-24T12:12:00+00:00",
+   "title": "Em Seul, o Natal também se celebra debaixo de água",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "fd50af242cd21f30",
@@ -5620,6 +5659,23 @@
    "enriched": true,
    "why": "Evidencia como as falhas de segurança em fornecedores terceiros podem comprometer milhões de registos de grandes empresas.",
    "todo": "Audite regularmente a postura de segurança e os acessos de fornecedores e parceiros externos à sua rede."
+  },
+  {
+   "id": "79581cc885a5ca30",
+   "source": "ET Enterprise AI",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWlU2YWYtSEJkRWVLcUp1clVOYkVQdzJLcWdtT1lOSEd3ZTV2YmZzUVZyZnRVVUpvRmNMVDBwdWtLakxFUGhCR0pxckZBWHpycndER2VPdU4tYlB0ZVhnZWZEZHhla3hJVi1XRVo1ZFpheXhWRFFzbWdLZUR2RWZsSUtzM3E3aDNseEU5c0poX1R0eTZnV3lPT25XcWRiSXo0N1dNbzZFV0tmNjNpWnBoTFo0Q0dpaFZvVnhQSE16NEE1TXRRZDVtWDVha0k3Y3BvNUxLOGMtRTZXRWc5dERBa2RYQVluRXRsUnEwODJ4ZkhwWHlIN1F4NnVuZFhZWno0VHRiRnc2M3VGZ25BZkdOVGF2dXdDVFE?oc=5",
+   "published": "2026-12-23T11:49:13+00:00",
+   "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "IA",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "56888e989a7726fa",
@@ -24240,69 +24296,6 @@
    "enriched": true,
    "why": "Mostra como a justiça internacional está a punir indivíduos ligados a grupos de pirataria informática patrocinados por estados que visam infraestruturas críticas.",
    "todo": "As organizações, especialmente nos setores críticos, devem reforçar a monitorização de sistemas industriais (ICS/SCADA) e adotar controlos rigorosos de acesso."
-  },
-  {
-   "id": "e63507a8feb5ad74",
-   "source": "CA Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2k0ZkMxc09lMGtHQ2lnX2oxZHVKX2xLcWNXZ05YenphcU9yay16ci1YSGgxeURDX2NISnlpSEYwcnZhSGw5a21jSTJzaGRabEhlVEVib09pcjRNcGlyUTdGMUx3bUFwSFNQSTJYVnVYYVkzbG81aHpDZWpELVBfRTBmVl9nV0k?oc=5",
-   "published": "2026-12-19T16:17:13+00:00",
-   "title": "Plano nacional de cibercrises em vigor: 5.797 incidentes em 2026",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "138fd12c72f00ddf",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
-   "published": "2026-12-19T16:15:43+00:00",
-   "title": "Oxnard Union confirma violação de dados duas semanas após ciberataque",
-   "summary": "O distrito escolar Oxnard Union High School District confirmou que dados pessoais de alunos e funcionários foram comprometidos num ciberataque ocorrido duas semanas antes. Os atacantes contactaram diretamente as pessoas afetadas após a administração não responder às suas exigências. Esta situação evidencia uma tática de pressão direta sobre as vítimas quando os pedidos de resgate ou exigências são ignorados. A confirmação oficial foi divulgada através de uma mensagem aos afetados.",
-   "image": null,
-   "points": [
-    "Oxnard Union confirmou violação de dados pessoais de alunos e funcionários.",
-    "O ciberataque ocorreu duas semanas antes da confirmação oficial.",
-    "Atacantes contactaram diretamente as vítimas devido à falta de resposta do distrito.",
-    "A administração revelou o incidente através de uma mensagem."
-   ],
-   "title_original": "Oxnard Union confirms data breach two weeks after cyberattack",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra a tática agressiva de contacto direto com as vítimas quando as organizações ignoram as exigências dos atacantes.",
-   "todo": "Manter os sistemas atualizados, monitorizar acessos não autorizados e estabelecer planos de resposta a incidentes para comunicar rapidamente com os afetados."
-  },
-  {
-   "id": "6b3845f9ae558f1e",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/",
-   "published": "2026-12-19T16:03:00+00:00",
-   "title": "Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos",
-   "summary": "A empresa Anthropic implementou novas salvaguardas no seu assistente Claude para impedir que utilizadores realizem pesquisas avançadas sobre inteligência artificial de forma descontrolada. Anunciada por Sam McCandlish, a medida foca-se em bloquear investigações ligadas ao pré-treinamento de modelos de linguagem e à descoberta de algoritmos que reduzem o processamento necessário. O objetivo é travar o desenvolvimento acelerado de tecnologias que possam facilitar ataques cibernéticos, a criação de armas ou o aproveitamento por governos autoritários. As restrições foram integradas diretamente na estrutura do modelo para limitar o conhecimento técnico perigoso, redirecionando os pedidos bloqueados para versões anteriores.",
-   "image": "https://www.estadao.com.br/resizer/v2/RYXDDPCGZRFWXFDSJD3TD3NG24.jpg?quality=80&auth=09836c87427b1548bda3a9ec63b093a117e5d3127e4c010d756b1eba2d536b78&width=710",
-   "points": [
-    "A Anthropic limitou as capacidades de investigação do Claude em inteligência artificial.",
-    "O foco é bloquear o pré-treinamento e algoritmos que aceleram o desenvolvimento de modelos.",
-    "A medida previne riscos como ciberataques, armamento e uso por governos autoritários.",
-    "As restrições estão embutidas na estrutura do modelo e redirecionam pedidos bloqueados."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para evitar a proliferação descontrolada de tecnologias de inteligência artificial perigosas que possam ser usadas em ataques ou armamento.",
-   "todo": "Monitore e ajuste o uso de ferramentas de inteligência artificial na sua organização, garantindo que cumprem as políticas de segurança e ética."
   }
  ]
 }

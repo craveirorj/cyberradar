@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:22:47.419312+00:00",
+ "updated": "2026-12-24T09:43:00.317290+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -79,12 +79,12 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Microsoft Security Blog",
@@ -244,7 +244,7 @@
   {
    "source": "Graham Cluley",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "HackRead",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -345,7 +345,7 @@
  "translation": {
   "provider": "gemini",
   "done": 3,
-  "pending": 180,
+  "pending": 183,
   "unenriched": 0,
   "errors": []
  },
@@ -373,6 +373,52 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "5d6d007f96a13f71",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "published": "2026-12-24T09:24:19+00:00",
+   "title": "Investigadores descobrem mais de 40 repositórios do Hugging Face usados para testar ataques a infraestruturas de IA",
+   "summary": "Uma campanha coordenada utilizou mais de 40 repositórios na plataforma Hugging Face para ensaiar ataques contra infraestruturas de inteligência artificial. A investigação da JFrog detetou que estes espaços continham ficheiros maliciosos e cargas úteis perigosas, como objetos SafeTensors corrompidos e payloads pickle. Esta situação demonstra o esforço contínuo dos atacantes para comprometer modelos de IA e os seus sistemas de suporte.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+   "points": [
+    "Mais de 40 repositórios no Hugging Face foram usados numa campanha coordenada.",
+    "O objetivo foi testar métodos para atacar infraestruturas de modelos de IA.",
+    "Foram utilizados payloads pickle e ficheiros de modelo manipulados.",
+    "A descoberta foi feita por investigadores da empresa de cibersegurança JFrog."
+   ],
+   "title_original": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que as infraestruturas e os modelos de inteligência artificial são alvos ativos de testes e ataques por parte de cibercriminosos.",
+   "todo": "Verifique eaudite regularmente os repositórios de IA e os ficheiros de modelos de machine learning obtidos de fontes externas."
+  },
+  {
+   "id": "d888781c5acce011",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "published": "2026-12-24T09:24:16+00:00",
+   "title": "Atacantes exploram três falhas críticas no Trellix HX, incluindo uma vulnerabilidade de execução de comandos com CVSS 10.0",
+   "summary": "Várias agências de cibersegurança europeias alertaram que vulnerabilidades críticas em equipamentos Trellix HX estão a ser ativamente exploradas por atacantes. Entre as falhas encontra-se o CVE-2026-107101, uma vulnerabilidade de contorno de autenticação por injeção de cabeçalho de host. Este problema permite que agentes maliciosos obtenham acesso não autorizado a informações protegidas armazenadas nos sistemas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+   "points": [
+    "Vulnerabilidades críticas em equipamentos Trellix HX estão a ser exploradas ativamente.",
+    "Agências de cibersegurança europeias emitiram alertas sobre estes ataques.",
+    "O CVE-2026-107101 permite o contorno de autenticação através de injeção de cabeçalho.",
+    "O impacto inclui o acesso indevido a dados protegidos nos sistemas afetados."
+   ],
+   "title_original": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque as falhas em dispositivos de segurança corporativa estão a ser exploradas ativamente por atacantes para aceder a redes e dados protegidos.",
+   "todo": "Aplique imediatamente as atualizações de segurança e correções disponibilizadas para os equipamentos Trellix HX afetados."
+  },
+  {
    "id": "fa3f40e02d22658f",
    "source": "Malwarebytes Labs",
    "region": "US",
@@ -388,9 +434,9 @@
     "A proteção comportamental deteve ameaças que escaparam ao bloqueio inicial, sem falsos positivos.",
     "O impacto resulta num reconhecimento elevado da fiabilidade do produto para utilizadores e empresas."
    ],
-   "title_original": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra a eficácia comprovada de uma solução de segurança contra ameaças avançadas.",
    "todo": "Utilize soluções de segurança certificadas por entidades independentes para proteger os sistemas da sua organização."
@@ -434,9 +480,9 @@
     "As capacidades serão integradas na plataforma Cortex da Palo Alto Networks.",
     "O impacto foca-se na melhoria das soluções de cibersegurança e análise de ameaças."
    ],
-   "title_original": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "title_original": null,
    "category": "IA",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque reflete a consolidação de tecnologias de inteligência artificial em plataformas corporativas de segurança.",
    "todo": ""
@@ -457,9 +503,9 @@
     "O objetivo das aplicações era comprometer a segurança das contas dos utilizadores do iPhone.",
     "O impacto evitou potenciais roubos de identidade e acessos ilegítimos."
    ],
-   "title_original": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
+   "title_original": null,
    "category": "Fuga de dados",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque revela como aplicações maliciosas disfarçadas conseguem infiltrar-se em lojas oficiais para roubar contas.",
    "todo": "Verifique sempre a autenticidade das aplicações e dos programadores antes de as descarregar para os seus dispositivos."
@@ -526,6 +572,23 @@
    "enriched": true,
    "why": "Importa porque estas vulnerabilidades críticas já estão a ser exploradas ativamente por atacantes, podendo comprometer totalmente os servidores afetados.",
    "todo": "Atualize imediatamente os sistemas Movable Type e Quantum CatDV Server para as versões corrigidas pelos fornecedores."
+  },
+  {
+   "id": "af01f34e4594551d",
+   "source": "Executive Digest",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNUFXTzdzalhMamZJMUtvRGx4M29WekNGbDFrQjBEenpndE92UXlxVmZ5UGhYY0N6OHI4R3pvNTBDazBvS1ZoVWpxSWgtREVnTi1ka09nd0lPcVQ2SnF2QWZtRzRDSWlOWVAwa1ExY2lXS3dwNHh0Mkl5c21ZX1pwcnQteWdZd2hoSnpKMWdjWjVJYkhHLTM4SEx2SUNNekhya1VWN2ZIN2JJUThvdEhRQUQyOTByUDI0ZFZYME5uWmNRUUpscmlQaXN5MU4tZ29lQVRPSXBQc3E1TGJfSWd4cEF3V2Z3UWwzTjJiZEFOUG9YT3RFZGJWaQ?oc=5",
+   "published": "2026-12-24T08:27:00+00:00",
+   "title": "Ciberataque a fornecedor da Ikea pode ter exposto dados de clientes em Portugal. Veja quem está em risco e que informação foi afetada",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "28f74487528a7006",
@@ -1023,6 +1086,29 @@
    "enriched": true,
    "why": "Importa porque a utilização de inteligência artificial em ataques automatizados torna a defesa digital muito mais complexa e urgente para as organizações.",
    "todo": "Reforce a monitorização contínua dos sistemas e atualize os planos de resposta a incidentes para lidar com ataques automatizados mais rápidos."
+  },
+  {
+   "id": "f9723d4f526d4075",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "published": "2026-12-24T00:00:00+00:00",
+   "title": "SpaceX confirma que impôs limite de velocidade que cortou drones ucranianos, dois meses depois de Musk apontar para Washington",
+   "summary": "",
+   "image": "https://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png",
+   "points": [
+    "A SpaceX confirmou ter aplicado restrições de internet via satélite.",
+    "A medida afetou drones militares ucranianos rápidos durante o mês de outubro.",
+    "A ação contradiz declarações anteriores de Elon Musk que culpavam Washington.",
+    "O impacto traduziu-se no corte das ligações de comunicação dos drones."
+   ],
+   "title_original": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque revela como operadores privados de infraestruturas críticas de comunicação podem influenciar diretamente operações militares no terreno.",
+   "todo": ""
   },
   {
    "id": "7aac8d90f2fef37e",

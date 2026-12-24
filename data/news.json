@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T21:03:17.797644+00:00",
+ "updated": "2026-12-24T21:22:55.691750+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,22 +319,22 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 200,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "1c587e9a43ad1b32",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html",
+   "published": "2026-12-24T21:11:15+00:00",
+   "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
+   "summary": "A MongoDB corrigiu uma falha crítica de segurança no software Ops Manager que permitia a invasão de contas sem necessidade de autenticação prévia. Através de um registo com caracteres Unicode semelhantes aos de um utilizador legítimo, cibercriminosos conseguiam redefinir palavras-passe e obter controlo administrativo total. O problema afetava instalações com o auto-registo de utilizadores ativo por predefinição. Esta vulnerabilidade permitia comprometer contas privilegiadas, incluindo o Global Owner, bloqueando o acesso aos utilizadores legítimos.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/04/4155680-0-59164700-1775651083-shutterstock_2270845563.jpg?quality=50&strip=all",
+   "points": [
+    "Falha crítica no MongoDB Ops Manager com pontuação máxima de gravidade.",
+    "Atacantes sem privilégios conseguiam manipular o sistema usando caracteres Unicode parecidos.",
+    "Permitia obter controlo total da consola e alterar dados confidenciais.",
+    "A empresa já disponibilizou atualizações para corrigir o problema detetado."
+   ],
+   "title_original": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite que atacantes externos assumam o controlo total de bases de dados críticas sem precisar de credenciais.",
+   "todo": "Atualize imediatamente o MongoDB Ops Manager para as versões 9.0.3 ou 8.0.29 e desative o auto-registo de utilizadores se não for necessário."
   },
   {
    "id": "14f72fa6068d8e24",
@@ -1073,6 +1096,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV21NNTV4UnlVUDBRdWNpcHJnUUZ2bnNhaEEwNXcxREt6UG5kbjRjLXdQLXprNC1VUkxxTjN0UEVKVDZTUnkzM2xHbVNYejA3SEdiOUlDQi1oUXBfazAxY0RKMURsWVEzRUtFUE81cE95T2c2cU1xN2ZEekR2ZWxMT2pQdW1CeDBmMXd3RXg4emFUdlozWktodnFHR0tMUThkUVA0LS12OEY1cnpnR25vS253Q2wwRzBxWW5ERHAzdUlZcFNWb3M5a1c0YnE?oc=5",
+   "published": "2026-12-24T15:20:34+00:00",
+   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3aff0c862b66e061",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUUdqcGgtVjNRbW8zY0VBdzdiZG5ES21uLV93R1J6UEFxNmVaLXY2MEpoUExaWWJUaFdvc1c3Zmp5QzVTR0hzYmV2Q0VIa2VSZmZ1TjVFb1k0SnQxTUEyLWdFUXBXYktGTU9YNjF5X3htRl9RVEJ2dGxyeVhLSUxYRE1KWVNhajFOb3FkaFk2RnZQbDdLeHBRRDc1b204UUNGeldKNm1ndkpZMVQ5SEtsSzMxV1RXXzNXTUlnSEgtV1lnaDVnZXBBSDVTdFJBSnp1WWw2aEdmMGdOTkphSVFOdG9xTEM3cnM?oc=5",
    "published": "2026-12-24T15:20:34+00:00",
    "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
    "summary": "",

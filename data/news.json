@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T08:03:06.953860+00:00",
+ "updated": "2026-12-24T08:24:06.630791+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Risky Bulletin",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 180,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "37ef9f0cb0a3cf78",
+   "source": "Securelist (Kaspersky)",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+   "published": "2026-12-24T08:00:08+00:00",
+   "title": "Detetar vulnerabilidades do SO: os problemas que enfrentámos e como os resolvemos no Kaspersky VM",
+   "summary": "A gestão de vulnerabilidades exige um inventário de software completo, sendo o sistema operativo a base ideal para começar. A abordagem inicial de comparar avisos dos fornecedores com as versões instaladas e atualizações em falta gerou demasiados alarmes falsos e dados imprecisos no Windows. A dependência exclusiva da versão do produto e das atualizações KB revelou-se insuficiente para determinar o estado real do sistema. Os responsáveis tiveram de refinar a lógica de deteção para ultrapassar estas falhas e obter resultados fiáveis.",
+   "image": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/21183015/os-vulnerability-management_1_securelist-featured_1200x600_x2.jpg",
+   "points": [
+    "Inventário rigoroso do software e do sistema operativo é fulcral na gestão de vulnerabilidades.",
+    "A comparação simples entre avisos de segurança e versões gerou muitos falsos positivos no Windows.",
+    "O modelo inicial baseava-se na versão do produto e nas atualizações KB em falta.",
+    "A análise puramente teórica dos avisos da Microsoft provou ser insuficiente para o estado real dos hosts."
+   ],
+   "title_original": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que a deteção automatizada de falhas em sistemas operativos pode gerar falsos alarmes se não for refinada, afetando a segurança das empresas.",
+   "todo": "Valide os alertas de vulnerabilidades com análises adicionais e mantenha os sistemas operativos atualizados com os patches recomendados pelos fabricantes."
   },
   {
    "id": "cabc139d7f0c6524",
@@ -23176,23 +23199,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a02688b70565c2f6",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDBybUpMWmZjRTVtWWJDOHhEVXk1RFFJaUFkSi1kY3pXUVlXNXM0eGxkT2tiNHBrcFZqejhHZDl2QUZWM2N5OTFISGRRTjBJNUdQRjA3NFdQcnctVFNyM1FGcjViZ2R1amNiX1lzOUdFclFnNWpwTGltcl9rN0I2RXdQVUp4ZTA?oc=5",
-   "published": "2026-12-19T08:06:31+00:00",
-   "title": "Autoridades emitiram 80 alertas de cibersegurança este ano e garantem apoio às PME",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

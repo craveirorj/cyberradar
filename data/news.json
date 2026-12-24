@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T12:22:55.139312+00:00",
+ "updated": "2026-12-24T12:43:55.253899+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "The Record",
@@ -119,7 +119,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SANS ISC",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -345,7 +345,7 @@
  "translation": {
   "provider": "gemini",
   "done": 2,
-  "pending": 189,
+  "pending": 191,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,69 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "b43b7dbabbc0b224",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "published": "2026-12-24T12:34:14+00:00",
+   "title": "CISA ordena correções urgentes para duas falhas zero-day no Quantum CatDV",
+   "summary": "A agência CISA emitiu uma ordem para a correção imediata de duas vulnerabilidades de dia zero que afetam o Quantum CatDV. Estas falhas de segurança podem ser exploradas por cibercriminosos para criar novas contas de administrador no sistema. Com este acesso privilegiado, os atacantes conseguem entrar na aplicação e comprometer os dados e a integridade da plataforma. É fundamental aplicar os remendos de segurança disponibilizados para evitar intrusões não autorizadas.",
+   "image": null,
+   "points": [
+    "A CISA ordenou correções urgentes para duas falhas zero-day.",
+    "As vulnerabilidades afetam a aplicação Quantum CatDV.",
+    "Atacantes podem criar contas de administrador para aceder ao sistema.",
+    "O impacto inclui o acesso indevido e total à aplicação."
+   ],
+   "title_original": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas zero-day dão acesso administrativo total a intrusos, comprometendo a segurança da aplicação.",
+   "todo": "Atualize a aplicação Quantum CatDV com as correções urgentes disponibilizadas e reforce a monitorização de novas contas de administrador."
+  },
+  {
+   "id": "d701f336a61ad901",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-24T12:25:47+00:00",
+   "title": "Três vulnerabilidades do Movable Type exploradas em ataques",
+   "summary": "Foram detetadas explorações ativas de três fragilidades de segurança que afetam o software Movable Type. Estas brechas permitem que agentes maliciosos executem comandos diretamente no sistema operativo alvo. Além disso, os atacantes conseguem obter dados confidenciais através do aproveitamento destas falhas. A exploração destes pontos fracos coloca em risco a integridade e a confidencialidade dos servidores afetados.",
+   "image": null,
+   "points": [
+    "Três vulnerabilidades do Movable Type estão a ser exploradas em ataques.",
+    "As falhas permitem a execução de comandos no sistema operativo.",
+    "Os atacantes conseguem obter informações sensíveis.",
+    "O impacto resulta no compromisso dos servidores e fuga de dados confidenciais."
+   ],
+   "title_original": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas permitem o roubo de dados e controlo remoto de servidores através de comandos do sistema.",
+   "todo": "Aplique imediatamente as atualizações de segurança para o Movable Type e verifique os registos de atividade à procura de acessos suspeitos."
+  },
+  {
+   "id": "1a39bd3b913349cd",
+   "source": "CNN Portugal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbk1HQ0xPZG5UNDZnSEJHOXpaeTBleVVrd2xHOU82elpway1mTVB6blZaeFRhblp2SzFta2JMclVDcWI3czhRQ0RkTWZzQzVIQ05BUlo4SzVzTWhiYVNJS0JmbDNDNnh5VHhYZ2FobWZ6bVE3d1N6TnZwb2I3U3dNZUkyamFxNnM2T3NYNW1lTEhIYUlMT1h5eUFVVXpDZDZrXy0xbVVvUTYyakxiMFdDMlBWQWpKUHZsUWhaQzNMaWZwZ2RNR1g1aVMzUDdiX2xrVi1VRWxoRTJkMGU1akRFOVBMYzFDakdubnZsMnlObFNBcms?oc=5",
+   "published": "2026-12-24T12:22:30+00:00",
+   "title": "Fidelidade contactada por grupo criminoso que diz ter dados de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "4586c4d4f4e2d9c7",
@@ -417,6 +480,23 @@
    "todo": "Valide sempre por especialistas humanos a segurança, o desempenho e a aplicabilidade real de qualquer solução criptográfica gerada ou assistida por inteligência artificial."
   },
   {
+   "id": "d16554ea1e455661",
+   "source": "Jornal Económico",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHl3cE5kZ1RVWUFFV3RheUQzZ29lRjk3ZnBmam8xWDdwVmVXYkJUQ2drUTkxcm5lR3I4c21kankwbEMxTkxPSWF5VDZNUHd0djc3VjlOSWFTUFlWMUFCdDBuYVYtNkJFQkVURUtmcUdKWXdUM2c0WnpIcnMydFFaUHU4TE1tSTZlWEtiUVYtdWVmcHpIbVFBUTFlX3JJUThyUFNRQldrSDRZZWFKc2JqSEVIM01USXVIbXBz?oc=5",
+   "published": "2026-12-24T12:03:38+00:00",
+   "title": "AHP defende reforço do apoio às PME da hotelaria em matéria de cibersegurança",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "9aa8754a9fa31693",
    "source": "Malwarebytes Labs",
    "region": "US",
@@ -438,6 +518,23 @@
    "enriched": true,
    "why": "A segurança de um telemóvel novo decide-se na primeira hora de utilização e na forma como os dados são migrados.",
    "todo": "Faça sempre uma cópia de segurança completa do telemóvel antigo antes de iniciar a transferência para o novo dispositivo."
+  },
+  {
+   "id": "32ec7570ad89ef35",
+   "source": "TSF",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRnczZExNUGdQNFdhbm9OR185Zk81UXNjWUx0aGFhb3BpTm5BTjRSVlJIT2VCSUNzMGdieDlYd1VoNGZPWGpwdkgxMWREb3FhUWNXNlpFTGlyU1RxNmdZWHdVb1NQZWtyOFkxZWhsLUZBTUxxM1hBUXRzNDljZjQtcU1UN1VKSHZlUmVPc2Z2QWNRUS1tcjl2bml0NGd3OERzZHo4c0RPVGtxeXp6b1R6dVQ4eWtOdEQxS1JxLWhCRFpkdjlmcDVvWDFuVDRMOEHSAb8BQVVfeXFMTmUwRFdoNFlpdzJsd2pWZzVhRk1udHJJazU5R2NiajQyVmoxZG1WWGtLRFdwYU5fVHNsVGx4T2ZpbkpMVzdMYUlCa0t5SUFQS3p1OV9xWUZzT0FBQ19LSzJsUnNmOEZtVUFXUWo2Y0daYmtkSjRyeXFJcUE3c1U0azhJZi13VE5CNG1zS2lYSzNvMjUzTE1vZk52TmcyNXEzamJPVHlFTFpNdV9xVmRtNW96dDlTNEJDOUljNHBQUVE?oc=5",
+   "published": "2026-12-24T11:49:00+00:00",
+   "title": "Cinco dias após ciberataque, aplicação e site da Caixa Geral de Depósitos estão disponíveis",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "fd549446220f52d8",
@@ -503,6 +600,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "ebdfe3b21eaf0a6e",
+   "source": "O Vilaverdense",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWJJZ2xXZHJEUUxpSzA1WHFiSS1hZGR5UWF4RnNGXzhMTmx3QndXWVk3bTRmYTBoaVU2MHd5SXlob1VteEphV3lvenJJdXEyTG40bEdESk1HTzNZZk80YzNibENiSFNkaEJvSFZMdVdYY3dNTjFFRER3Mk1oMjBvdGQyY05CeFI0WU1fLVhNdEpsRDFxTFpMUDdaYkE2bVNNOHBqbUFidW9JSWZ1UHhF?oc=5",
+   "published": "2026-12-24T11:21:00+00:00",
+   "title": "Fidelidade investiga alegado ataque informático e diz não ter detetado fuga de dados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -971,6 +1085,23 @@
    "enriched": true,
    "why": "Importa porque demonstra a eficácia comprovada de uma solução de segurança contra ameaças avançadas.",
    "todo": "Utilize soluções de segurança certificadas por entidades independentes para proteger os sistemas da sua organização."
+  },
+  {
+   "id": "ae261ee6d5232e0a",
+   "source": "Plataforma Media",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjBWbTZDenVyQUlabXhmTmJvd1N6SHk2VHBoaS1hQ0dXQWI0QVM5NFRrYm8ydVkyNS1kMzdodFd1Q2llNkdSY3JxR2JGa2lUdERfSG9hTUMwTEhrX2RkU1ROLWZxRmVYQzFLTGRLN3JPMWRuN1B6RXJyYUpDcHBDdkhxVTJlV0wxUzFfX3YxVTg5RFVoRFo3MzlaQTEzTzdFd3BVNXZya0xTS042dDJURTUzU1dCUzREUkNiZXprUDBjZUU0TVNXRHVNSVdvUQ?oc=5",
+   "published": "2026-12-24T09:03:16+00:00",
+   "title": "Singapore cyberattack exposes personal data of 1.1 million people in NHG Health breach",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0bbda688050d9438",
@@ -15880,6 +16011,23 @@
    "todo": "Mantenha todo o software atualizado e adote uma postura de desconfiança perante contactos ou downloads inesperados."
   },
   {
+   "id": "c012051b18cd826e",
+   "source": "WNWN-FM",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3d6d3hxQkE3ZW93Y2N1YUR6Rmc1dGdYX3BEMDVaeFV4bkFnSFliZE0zVWxPQXdyTTNQRHZzSElGejN4Y3RqTm1abUtfMXdLamxNTERETkFrc0lHR05URUM2a1VWTUpveVY2dGwxM0hZS0dwbkdFT0tZZUJPOEVDOFpmbzRfU2FjbkJKUm5TZGFfSlNKT0ZmbA?oc=5",
+   "published": "2026-12-21T15:05:53+00:00",
+   "title": "Portugal’s Caixa Geral de Depositos targeted by cyberattack",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "e590fbacecac00f8",
    "source": "CNN Portugal",
    "region": "PT",
@@ -23663,45 +23811,6 @@
    "enriched": true,
    "why": "Importa porque estas falhas críticas já estão a ser usadas ativamente em ataques direcionados contra sistemas vulneráveis.",
    "todo": "Atualize o plugin Acronis cPanel para a versão mais recente disponibilizada pelo fabricante."
-  },
-  {
-   "id": "f20a011baddf50b6",
-   "source": "Data Portuaria",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzFyUUd6Nkc4amZ6UG9XQTliYTgwZTNXd2JSRUxZWlZsUndZa2JYTGVsVVdqY1NRdHRiSmdDenJEQzBpc083UU1nRHFKdDZRbFM2S0R2cnRaT19VZXBSbkdxY3RBSzl3TENnclRjVlV1SmRzMFlXSS1FREtGblR6NHpjN1lWMFVRREpFYWE2S2FZeWNjUTV5UU9EYVZORXpLYk1iS3IyR0RaYm1YZVBUWjc4YjRjRGp5T1lEX3NVR2E?oc=5",
-   "published": "2026-12-19T12:25:20+00:00",
-   "title": "Rotterdam conclui investigação do ciberataque e descarta afetação a clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "c4a250f127c45188",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "published": "2026-12-19T12:24:27+00:00",
-   "title": "Cidadão russo condenado a pena de prisão nos EUA pelo seu papel em campanha de ataques a sistemas ICS",
-   "summary": "Artem Revenskii foi condenado a pena de prisão nos Estados Unidos da América devido à sua colaboração com o Sector16. Este último é um grupo apoiado pelo governo russo, focado em operações de pirataria informática. Os alvos principais destas ações maliciosas foram sistemas industriais críticos, nomeadamente sistemas ICS e SCADA.",
-   "image": null,
-   "points": [
-    "Artem Revenskii condenado em tribunal nos EUA.",
-    "Colaboração com o grupo patrocinado pelo Estado russo Sector16.",
-    "Foco em operações maliciosas contra sistemas ICS e SCADA."
-   ],
-   "title_original": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a justiça norte-americana persegue indivíduos envolvidos em ataques informáticos patrocinados por estados estrangeiros contra infraestruturas críticas.",
-   "todo": ""
   }
  ]
 }

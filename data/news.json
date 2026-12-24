@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:43:53.505444+00:00",
+ "updated": "2026-12-24T14:03:49.352968+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -104,7 +104,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,10 +344,12 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 3,
   "pending": 187,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
   {
@@ -371,6 +373,109 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "0bdc250ceaea2aed",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "published": "2026-12-24T14:00:43+00:00",
+   "title": "KFC Japão alerta para fuga de dados que afeta até 17,45 milhões de clientes",
+   "summary": "A KFC Japão revelou que um serviço externo de análise de dados na nuvem foi alvo de um ataque informático. Este incidente resultou na exposição de informações pessoais de utilizadores da aplicação da marca. A empresa confirmou que a falha ocorreu num fornecedor terceiro, comprometendo a segurança dos dados dos seus clientes. Estão a ser tomadas medidas para investigar a extensão do problema e proteger os utilizadores afetados.",
+   "image": null,
+   "points": [
+    "Ataque a fornecedor de serviços na nuvem",
+    "Dados pessoais de utilizadores expostos",
+    "Até 17,45 milhões de clientes afetados",
+    "Investigação em curso pela KFC Japão"
+   ],
+   "title_original": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Demonstra o risco crítico de confiar dados sensíveis a fornecedores externos de serviços na nuvem.",
+   "todo": "Audite regularmente a segurança dos seus fornecedores e limite a partilha de dados apenas ao estritamente necessário."
+  },
+  {
+   "id": "bd6b6eeac87266d8",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "published": "2026-12-24T14:00:33+00:00",
+   "title": "À medida que a IA encontra mais vulnerabilidades, as seguradoras debatem o risco de violação",
+   "summary": "A utilização de inteligência artificial tem levado a um aumento significativo no número de vulnerabilidades de segurança reportadas. Existe um consenso sobre este crescimento, mas os especialistas e seguradoras ainda divergem sobre se esta tendência resultará num aumento real de ataques bem-sucedidos. O debate centra-se na capacidade de resposta das organizações perante a descoberta acelerada de falhas. A indústria seguradora está a avaliar como este novo cenário altera o risco cibernético.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "IA acelera a deteção de vulnerabilidades",
+    "Aumento de falhas reportadas no software",
+    "Incerteza sobre o impacto real nos ataques",
+    "Seguradoras reavaliam os riscos cibernéticos"
+   ],
+   "title_original": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "A IA está a mudar a velocidade a que as falhas de segurança são descobertas, alterando o panorama de risco para as empresas.",
+   "todo": "Mantenha os sistemas atualizados e adote uma estratégia de gestão de vulnerabilidades baseada em prioridades."
+  },
+  {
+   "id": "a58cd07e2c5547df",
+   "source": "ECO",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUJmcnBzUl9QTnRmSkozVkZJVHdaSEZqaDdQSjhtNTFGNWZnamk4X21UaUFwb3d3c3paRXRsSHMxOHZoZ2pKQnVWS1lhNDZ3MWx2VE1oZ2h6RzhNLWlCYXprZm1xeVc3a1hUNlF2ejBUU3RzamNNem1ERWx1MVQ4aTB4MWhfRDBTX1VXYUI4UnczSFNkYmdhempkd3dNVmlHaFdldHAyclhlZ0JwcTU4ZUxZb3VnemZKYk5rT2c3dUF1a1VUU2pXZzRpNHdxMGlCd29Jbw?oc=5",
+   "published": "2026-12-24T13:52:16+00:00",
+   "title": "Plano para reforçar a cibersegurança inclui vouchers para empresas, laboratório de IA e centro de simulação",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "deee2c20db7ca501",
+   "source": "RTP",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUGU2NEJjdVdBUEM5bVhhd3lUSVBnSGdKRmlra29UeU5GQzdwWU82OFo4bjZGZHRMSUxiOFpFdWt6UzRiZWxxak5qdnNORGJKYW50UUV4cVoyd1dCLW1ocERsOG5DY0dDOHhrbEdnbWF6YmNmNGVoU2t2bzRxNWp5dVR1N1BiQTlaSzRMaDZtRHFUUnNXZjBkdGdiajI?oc=5",
+   "published": "2026-12-24T13:48:48+00:00",
+   "title": "Fuga de dados pode afetar clientes do IKEA em Portugal",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "1c454096287dff08",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "published": "2026-12-24T13:45:26+00:00",
+   "title": "Tribunal holandês proíbe venda de 'óculos de pervertido' da Meta devido a riscos de privacidade",
+   "summary": "Um tribunal na Holanda proibiu a comercialização de óculos inteligentes com ligação à internet, frequentemente associados à Meta. A decisão baseia-se na violação da privacidade dos cidadãos, uma vez que os dispositivos não permitem que as pessoas optem por não ser gravadas. Esta medida destaca a preocupação crescente com tecnologias vestíveis que captam imagens em espaços públicos. O tribunal considerou que o direito à privacidade se sobrepõe à utilização destes equipamentos.",
+   "image": null,
+   "points": [
+    "Proibição judicial de óculos inteligentes",
+    "Violação da privacidade em espaços públicos",
+    "Impossibilidade de evitar gravações não autorizadas",
+    "Decisão baseada em riscos para os cidadãos"
+   ],
+   "title_original": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Esta decisão sublinha os desafios legais e éticos que a tecnologia de gravação constante impõe à privacidade individual.",
+   "todo": "Ao implementar novas tecnologias na empresa, avalie sempre o impacto na privacidade de terceiros e cumpra o RGPD."
   },
   {
    "id": "40418f61a4e80274",
@@ -411,6 +516,23 @@
    "enriched": true,
    "why": "Mostra como a engenharia social direcionada aos operadores móveis pode comprometer a segurança de contas empresariais críticas.",
    "todo": "Utilize métodos de autenticação de dois fatores baseados em aplicações em vez de SMS e adicione PINs ou palavras-passe de segurança reforçadas junto da operadora móvel."
+  },
+  {
+   "id": "cca8b5fb70df1a86",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDQ2czQ2RW94eEVrYkdBN1ZKcHhYYkxTWTk2V2lDajlBY1JsV2Y1RkQ0eUpTNndidlpwSy0tWjNqZENUWW42T3U0T2hkd09Zb1YxU0xNLUNPdFBLZHlsWWZSZXVoZGZ6NTlHaHNWTjBnY2M3bU9Ob0hXR2xhZnM3aXcydlRGUFRCRUJXYUlBdFFyYzNQNEpoeEZyTzFQN0k2V3hmLXl5N3FhbU5DbnFoR1VFZklmOGJDcFNJaldzNVdLX28?oc=5",
+   "published": "2026-12-24T13:19:49+00:00",
+   "title": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "a6c398fd22381bf2",
@@ -967,6 +1089,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMXZCSFhIRXpHMEpZTThTVmJYbmkyVUNOQUpmOWxRVUprMlJEV2lJQWV2WU9LWmlSWGdaUDk1NDBWS21VQXVQUkNKNlZqcm9OTTRxWXFNeHR3UUJhekZ0Y2JsdU9TeHlkdlRqVG1Qdll4RlpQYVBVVUZ1S2ZpdjVSTTdWMU5aUUlNSnBIQUQ5N1lhcXY0SmNQVHpwU281R1Q5VXFUOTVRRllSRTBxZVd2MDNiU1hWQ3lYZG0yN2Z2QWxhVHFuS1UxZEVjTF9sM3hROG1ET25oRGJ1QWsyVGoxVjhCcU1uVW8?oc=5",
+   "published": "2026-12-24T10:30:28+00:00",
+   "title": "Serviços da CGD já foram repostos mas de forma gradual. O que devem fazer os clientes depois do ciberataque que atingiu o Banco?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "87f570e0d85abd63",
+   "source": "Tek Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONTltRTlGdlIxSHBvbUZJQjNVdkppVnVyRVlJdFVrRy1iV0xidnJkQVlEZGdyMFd6OFFLVEJRcWY0Y2FMb0NnWWliRDU4S3p2eFBkSXNoNzdseHFNNVZXd0pCLTdxeGpuTkFkdlJqbWVZdWhrTU5xZ0Q2b3BVcVNydEM3b0tuVjFBMF9PSXJCQlRadVpvanVRM3BzcFVpcm4tYzRtZGRqS0owVHRUNWdWenpSRHNQS0tkX1ZPZEpKbXpudjRYd1hVTzZWYldqTF9tdVhDOU5lYTN4bkE?oc=5",
    "published": "2026-12-24T10:30:28+00:00",
    "title": "Serviços da CGD já foram repostos mas de forma gradual. O que devem fazer os clientes depois do ciberataque que atingiu o Banco?",
    "summary": "",

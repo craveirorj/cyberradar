@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:43:15.449089+00:00",
+ "updated": "2026-12-25T17:03:23.088301+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Google Notícias · CNCS",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,13 +338,13 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 210,
   "unenriched": 0,
   "errors": []
@@ -388,6 +388,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "e0673355fb327aed",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "published": "2026-12-25T15:53:47+00:00",
+   "title": "Adminer corrige falha crítica de execução remota de código pré-autenticação, mas imagem oficial Docker continua vulnerável",
+   "summary": "A ferramenta de gestão de bases de dados Adminer lançou a versão 6.3.4 para colmatar uma vulnerabilidade crítica com uma pontuação de gravidade de 9,8 em 10. A falha permitia que um visitante sem conta executasse código no servidor web através da página de início de sessão. Este ataque explorava especificamente o código de ligação ao PostgreSQL da ferramenta. O maintainer alertou que a imagem oficial Docker afeta os utilizadores por incluir a versão vulnerável.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+   "points": [
+    "Adminer corrigiu uma falha crítica de execução remota de código na versão 6.3.4.",
+    "Visitantes sem conta podiam explorar o problema pela página de login ligada ao PostgreSQL.",
+    "A vulnerabilidade recebeu uma pontuação máxima de gravidade de 9,8 em 10.",
+    "A imagem oficial Docker continua a incluir a versão vulnerável."
+   ],
+   "title_original": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite que atacantes não autenticados executem código diretamente nos servidores web através da ferramenta.",
+   "todo": "Atualize imediatamente a ferramenta Adminer para a versão mais recente e verifique se utiliza a imagem Docker afetada para proceder à sua correção."
   },
   {
    "id": "d8a2ff11941f5335",
@@ -640,6 +663,23 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "6fe8855bf9161c49",
+   "source": "TugaTech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbl91LTMyaGdLTVNMcHdhMVRWY3l2cUdSMkpsNHB0ME01ZVM5LUc1Q0JVZUdxc3JHM0tGQVotVVRubGhZWWlWb2M2T0M3TkMwX3hsNHJVUEFzTkpwSG45RUN5bTVwQmk5VGRiRHAzTXNySE1lZkxTd3FNSTlFSWJqS2xwZlhyakxtLTYxVE5QZXpRVDZvOF9nc0VQNGVreGJ0elhRVFNvUV9qWWI5?oc=5",
+   "published": "2026-12-25T09:37:53+00:00",
+   "title": "Casio confirma fuga na Yotpo com 1,35 milhões de registos de clientes em risco",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -3463,6 +3503,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "5266e85b68b619c8",
+   "source": "TugaTech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU1NnQWJhSkNJQVY4aHFfQmRDN0hTRHZ6cEYzYzgwTjY3a2ViNUFZYkZ0OVRua2NidkFmbWZQNW02SEhsTElwQnFIc0hKVFRKcXJWSWJYM1NxdURVSkNmNkE2bHBENDBwaGdfRzI3bU5XZ0tOMmY2bUJ3aV9TZEZlNWtfT0o0NUdQcWctQ3UxWGlHTkJiZWU1S1FDaTNIZFQ0YVBwMW0yLUxuWXdMS2NUMEJtWUY?oc=5",
+   "published": "2026-12-24T09:43:42+00:00",
+   "title": "Credibom alerta clientes para acesso indevido a NIF e dados do simulador de crédito",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -7504,6 +7561,23 @@
    "enriched": true,
    "why": "Importa porque estas vulnerabilidades estão a ser ativamente exploradas por atacantes, permitindo o controlo total de sistemas mal protegidos após a exploração.",
    "todo": "Consulte o catálogo da CISA e aplique imediatamente os patches de segurança disponíveis para o Movable Type e Quantum CatDV Server."
+  },
+  {
+   "id": "50a77123f0ada93d",
+   "source": "Caldeirão Político",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZFo2cnFBcjdDMzBvUERRNEZydWs1MjhLX0YxelpIOW5EZ2hkbUJjS2pGdmFrQWhTd0g3TFpOOXBta3RyYU5id2ozMzdRTThESjlaS1h5cGstU1NZOVgzTTRMXzY0U29FOVFNTVhtUlFyQ3JSQ0pVbmRfNFN2cTJfOEh1dmNRVzJBSUkwWjdLSVQwRURfNjltMnVVci0tNkNCN3lmZ2VLYXJLR3JXOVQ5UUtIT2Y0NmNpM3BEVlVQdnlJVHA1QzFDNUxCc3FOTEJYblI4OU9XUnNkNDBfOVQ1bkgzdw?oc=5",
+   "published": "2026-12-23T11:59:00+00:00",
+   "title": "EXPLOSIVOS, FUZIL E PRISÃO: operação contra rede suspeita de planejar atentados alcança oito estados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "9b0c765aee62dbf3",
@@ -24471,29 +24545,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "e31a255f46a91cf2",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "published": "2026-12-20T16:43:00+00:00",
-   "title": "Senado aprova renovação da FISA, enviando-a para Trump",
-   "summary": "Os legisladores aprovaram a reautorização da Secção 702 da Lei de Vigilância de Inteligência Estrangeira (FISA) com uma votação de 73 a 25. Esta medida legislativa foi aprovada num momento de intensa atividade no Congresso antes da mudança de controlo político prevista para o mês seguinte. A aprovação prolonga os poderes de fiscalização ao abrigo desta lei específica. Com esta decisão, o texto seguiu diretamente para a sanção presidencial.",
-   "image": "https://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg",
-   "points": [
-    "O Senado votou 73-25 para reautorizar a Secção 702 da FISA.",
-    "A aprovação ocorreu durante um período de intensa atividade legislativa no Congresso.",
-    "A medida prolonga os poderes governamentais de vigilância de inteligência estrangeira.",
-    "O projeto de lei foi enviado para as mãos do Presidente Trump após a votação."
-   ],
-   "title_original": "Senate approves FISA renewal, sending it to Trump",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque renova poderes legais cruciais de vigilância e inteligência com impacto direto na privacidade e na segurança nacional.",
-   "todo": ""
   }
  ]
 }

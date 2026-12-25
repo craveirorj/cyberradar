@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T06:03:13.128486+00:00",
+ "updated": "2026-12-25T06:24:28.287499+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -123,8 +123,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 204,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,52 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "352d4106f9cba2b6",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T06:09:38+00:00",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "Uma conta automatizada do projeto Eclipse Adoptium alterou o link de descarga para uma versão Linux do kit Java Eclipse Temurin 17, redirecionando-o para um alojamento externo durante pouco mais de quatro minutos. Investigadores descobriram que a listagem modificada continha assinaturas válidas geradas através da chave privada de assinatura do mercado do projeto. Este incidente ocorreu poucas horas depois de essa mesma chave e outros dados de integração contínua terem sido comprometidos numa fuga de informação. A situação afetou a integridade da distribuição oficial ao utilizar credenciais legítimas roubadas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+   "points": [
+    "Uma conta bot alterou o link de descarga do Eclipse Temurin 17 para um site externo.",
+    "A alteração durou pouco mais de quatro minutos.",
+    "A listagem foi assinada com uma chave legítima recentemente divulgada numa fuga de dados.",
+    "O incidente comprometeu a segurança na distribuição de uma ferramenta Java amplamente utilizada."
+   ],
+   "title_original": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a fuga de chaves de assinatura legítimas permite a atacantes assinar software malicioso ou alterado, enganando os utilizadores.",
+   "todo": "Monitorize os sistemas de integração contínua, proteja chaves criptográficas sensíveis e revogue imediatamente credenciais comprometidas."
+  },
+  {
+   "id": "ed64ef5091a010d5",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published": "2026-12-25T05:46:28+00:00",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Investigadores de cibersegurança revelaram a existência de uma porta traseira inserida no pacote anacron do Debian, capaz de executar um comando pré-selecionado com privilégios de root. A alteração maliciosa, identificada por um investigador da Google, ocorreu originalmente em dezembro de 2025 e afeta várias versões do software presentes em distribuições como Ubuntu e Debian. O anacron é uma ferramenta baseada no tempo para executar tarefas em sistemas Linux. Esta falha permitiu a introdução de código não autorizado com o nível máximo de privilégios no sistema operativo.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg",
+   "points": [
+    "Um investigador da Google descobriu uma porta traseira oculta no pacote anacron do Debian.",
+    "A modificação permite executar cargas úteis com privilégios de root.",
+    "O problema afeta as versões 2.3-46 a 2.3-53 presentes em sistemas como Ubuntu e Debian.",
+    "A alteração não autorizada foi introduzida originalmente em dezembro de 2025."
+   ],
+   "title_original": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a inclusão de portas traseiras em pacotes oficiais de distribuições Linux populares expõe milhares de sistemas a acessos de root não autorizados.",
+   "todo": "Atualize imediatamente os pacotes afetados para as versões corrigidas e verifique a integridade do software instalado."
   },
   {
    "id": "61482636a88686d8",
@@ -13300,6 +13346,23 @@
    "no_ai": true
   },
   {
+   "id": "e5e7c7d59acc4d3d",
+   "source": "CNN Portugal",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWUV0QXZ3QVFCalpyYkZwV0E3YmZSR01Xa21ueFlJT183dHFnLVZvRHRHOHBXY3BQSDJXYjNCR1BGWW1qRjdKZW02TGxZWDdnOEthUWZ5QjhaaFd4cG9IdnlYWUUzWWJvSVNoV0dxejdzUTlWSWJzeGZnSjQ4VlcyajhfeU9zUDNvQURJMmwwdGpKaUQ3WURhTDVxTU56MU8wYUN4dGFCb1Z2X0tGZDVUWVdBNU95OFZJVDRJN2dMaUpNWDB6Tl9xLUQ4SWc0Qklqd25JZWRsa1ZQTHJF?oc=5",
+   "published": "2026-12-22T09:55:00+00:00",
+   "title": "Administração Trump \"está em queda livre\" e vai passar \"próximos dois anos em roda solta\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "0c2ed6aa42eb3ce3",
    "source": "The Economic Times",
    "region": "PT",
@@ -25097,40 +25160,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d08e63465beef055",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEpKMG9QZFdydEZlLW14eU9JWmZPd0lpUGF0OC1nNHlkb0hlUkktRV92aVZtT3o0QzdOWi12dERJVnN6ZEdqSGdxS3VGNmRzVThVbVhSWER3WUVBRjQwV3NXRkUyLWZBdTd2ZTZPRE9ubW1iRUZUQkpzbXBsay0tTkFrRU10TEd5RjJoTjBLdjlucHdqM3llZ1hURnVObFlCVGdVdVdsb3d6Nmc?oc=5",
-   "published": "2026-12-20T06:19:00+00:00",
-   "title": "Austrália investiga ciberataque contra ministério do Interior",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "b740e8200dc4cccc",
-   "source": "TV Sim Brasil",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdUpQNDY3ZHJKYkZtOTJvOTQ0RW4tR3pJUWtNdVRBS0s2R0d6UDlCd3BFMlZGRzJCc3NXeFZCRVAyQXpnTmluTEdDSGtUaDlqUVBjWUMtMzM2LXlsLVFsN2p5V3RxTmdiLWVxeURtdFl5azNod2NXd3JWZllNU2FHdV8xbFdwV3EyUUltX1lYUFEyM1JCM3dHWDBjRm56WFNWeHZzV1FsdEhhS0preGtUc1V1N3FQMmM?oc=5",
-   "published": "2026-12-20T06:12:12+00:00",
-   "title": "Nubank nega vazamento de 120 milhões de registros na dark web",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:23:30.500355+00:00",
+ "updated": "2026-12-25T10:42:41.939419+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -124,7 +124,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -344,12 +344,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
+  "done": 2,
   "pending": 206,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
   {
@@ -395,6 +393,52 @@
    "enriched": true,
    "why": "Esta funcionalidade permite uma análise mais rápida e intuitiva de padrões de tráfego, essencial para identificar anomalias.",
    "todo": "Explore o novo menu de estatísticas no Wireshark para otimizar a sua análise de rede."
+  },
+  {
+   "id": "ae09608f5ff70189",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "published": "2026-12-25T10:01:01+00:00",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "summary": "O grupo norte-coreano Lazarus Group utilizou uma nova versão totalmente reescrita da porta dos fundos BLINDINGCAN para atacar um computador no Japão em novembro de 2026. Esta atualização mantém os comandos e formatos anteriores, mas emprega agora tecnologias avançadas como X25519, ChaCha20 e LZMA. A ameaça inclui ferramentas capazes de decifrar palavras-passe armazenadas nos navegadores Chrome e Edge.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+   "points": [
+    "O grupo Lazarus Group atacou um computador no Japão em novembro de 2026.",
+    "Foi utilizada uma nova versão totalmente reescrita da porta dos fundos BLINDINGCAN.",
+    "A ameaça integra novas tecnologias de encriptação e acordo de chaves.",
+    "Foram usadas ferramentas para extrair e decifrar credenciais do Chrome e Edge."
+   ],
+   "title_original": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "category": "Malware",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como grupos de cibercriminales atualizam constantemente o seu malware para roubar dados sensíveis de navegadores.",
+   "todo": "Mantenha o software e os navegadores atualizados e evite guardar palavras-passe em texto simples nos browsers."
+  },
+  {
+   "id": "97f72a19083b70a4",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "published": "2026-12-25T09:15:38+00:00",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "summary": "O investigador de segurança Abhinav Agarwal descobriu três métodos para contornar a autenticação por certificado de cliente na biblioteca TLS wolfSSL. Um dos casos envolveu um servidor nginx que aceitou um pedido após uma rejeição anterior ter alterado as autoridades de certificação confiáveis. Estas falhas foram todas corrigidas, embora não tenham sido atribuídos identificadores CVE para o seu acompanhamento.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+   "points": [
+    "Abhinav Agarwal detetou três falhas de desvio de autenticação no wolfSSL.",
+    "Um servidor nginx aceitou pedidos indevidos devido a alterações nas autoridades de certificação confiáveis.",
+    "As vulnerabilidades afetam uma biblioteca TLS usada em servidores e dispositivos embutidos.",
+    "Todas as falhas foram corrigidas pelos responsáveis, sem atribuição de CVEs."
+   ],
+   "title_original": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia vulnerabilidades críticas em bibliotecas TLS que podem permitir o acesso indevido a servidores.",
+   "todo": "Atualize imediatamente as bibliotecas TLS e servidores afetados para as versões corrigidas mais recentes."
   },
   {
    "id": "83f773920f86c7c8",
@@ -6336,6 +6380,23 @@
    "enriched": true,
    "why": "Alerta utilizadores antigos e plataformas sobre os riscos persistentes associados a servidores desatualizados.",
    "todo": "Alterar credenciais de acesso antigas e utilizar palavras-passe fortes e únicas em cada serviço."
+  },
+  {
+   "id": "3b5c728c2e1c5d01",
+   "source": "OneBullEx",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEYxS1Z4dzBVNnNudjY2cFo1QUVwUWJhcTdpdzBmTzFfeC1xYmpPSG9Gd0xVX0xsdnlPc2taWm45RGFfWDJ5Um5CM1Fld3phTlEwS2s1Q3dTRG5RZWU0a3dxVTRPTmlwS3JQVnVsb0M5cnQyQmQ4Z2R6alE4QUtyTG9zX09OM3pPS1ZsOW1ubVJ2NFg3VDdZRmdvMWNXaTNoNjdhMkxlVHpwdzlLSTV1SlRwbWJRMWhHZHZOejYwZFJxa0xSdV91Z2hnTzc1R2FocGJz?oc=5",
+   "published": "2026-12-23T13:54:15+00:00",
+   "title": "Co-CEO da Kraken pede segurança em camadas para exchanges em 2026",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "3d71f1d33809b449",
@@ -24810,114 +24871,6 @@
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMG8wZ2NSbVFDVTZJdFRwNHBqMUtDQ0RYdnBWWktVOWM4R2Nhc2hNVDdwOFVwY1dqVERrdDNzd1gxSlBETDNlVDBRaGNLZHhkSzd3bV85ZjZ3Q0ZrNVdwd3RWcWlhWXlwZ0gzS3VMM2pJVHI3V3FWSmNxZzhYaXR4Z0V1MmpzQjdNaC1vSGphWGRvN2xhbUNQRGRVOUJsUzZ3ZEVyZFNtdnZxMGlNaXBJWlJtRUpoQndtLVBNLXhxOGJEY2dZNGppT0oyd3p4VHZ2dTltcW1rUTNPejg4bWlwYWN4ZUdhR3JrMVV1T09xenp4NlZuZzRDSTVXcHM3ZXhiX1BvTTlGRmNTYWx5Rk5OdlQzbmNTWW9MMHR6bkxR?oc=5",
    "published": "2026-12-20T10:41:15+00:00",
    "title": "Ciberataque ao governo da província de Alberta, na Austrália, expõe dados de 350.000 habitantes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "b2bf602d226a4f68",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html",
-   "published": "2026-12-20T10:32:02+00:00",
-   "title": "Bot Farm Usou IPs Residenciais dos EUA para Executar 330.000 Esquemas de Falsos iPhones",
-   "summary": "Uma exploração automatizada utilizou milhares de endereços IP residenciais nos Estados Unidos para dinamizar cerca de 330.000 participações em falsos concursos durante dez dias no ano de 2022. A operação foi descoberta pela Ransomnews através da análise de milhares de capturas de ecrã recuperadas de um bucket da Amazon S3 exposto. Estas campanhas aliciavam as vítimas com falsas ofertas de prémios populares para as direcionar para testes de streaming baratos que se transformavam em subscrições mensais dispendiosas. O esquema recolhia dados pessoais e empurrava os utilizadores para cobranças recorrentes indesejadas de valor considerável.",
-   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-32.png?resize=1024%2C432&#038;ssl=1",
-   "points": [
-    "Uma bot farm automatizou 330.000 participações em falsos concursos usando IPs residenciais dos EUA.",
-    "A campanha prometia prémios falsos como iPhones e vales de oferta para roubar dados e cobrar subscrições caras.",
-    "A operação foi descoberta pela Ransomnews após analisar capturas de ecrã de um armazenamento Amazon S3 mal configurado.",
-    "O processo envolvia três etapas principais: promoção do prémio, recolha de identidade e pagamento."
-   ],
-   "title_original": "Bot Farm Used US Residential IPs to Run 330,000 Fake iPhone Giveaway Scams",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como redes de bots utilizam IPs residenciais legítimos para automatizar fraudes em larga escala e burlar utilizadores.",
-   "todo": "Desconfie de ofertas online demasiado boas para ser verdade, como telemóveis ou vales de oferta gratuitos, e evite introduzir dados de pagamento em sites desconhecidos."
-  },
-  {
-   "id": "7b9b5d128417f2ff",
-   "source": "Correio da Manhã",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSWw2V3BoWlhGYUpRVF9tRTF0elhfOVJkWndsX2ZMUHYwTnBhNTV3Y19td050ZEhNVzRpMWJNLWNKMmRmZGVueGtncW4wR0RrUGpCNnNTbEZmYnZ6NTFuSXpkYS1kTjFuVkk5WW9sZlRVVzB3Ylg1VWItN0h2Zjl0V2R3TU10ay02NjZaRHJTcElmRXFmOWkybkdMVm1tM1lmUGZ4WG1nZzVsM1otU1ZyYXFtZkc0WTRXUkdEanFBSHA2d1VwZENmX0hBemdPakw2ZFhwS2t2ZWt0UdIB1AFBVV95cUxNNFRfa2U2ZDJha2o5R3NSeVFHaTV3aXgxXzdhTFNxcDJQcWNqaFZjWlR1aUQzU0FvamJrT3M1OXlpWUgyV0JJcm5WZ2d0RUVYWUplZ01QZlRWMklVMVJlQ2N1NXlfYmhFODhlMlUtdkFrYXNfTXJPOUYwZ2xEVWdGb3I0RzhrSm5taks3WUZCdDlJN0RHS2FRbnZIT2NBRG1GQ3RsMDUxbFppcEozbWRQamhYQU5CV0M3OWtJTmRPZDVBNEJyZGNiZmsySmVOWlM4UXhsVg?oc=5",
-   "published": "2026-12-20T10:29:00+00:00",
-   "title": "Proteção Civil dos Açores diz que não há evidência de dados pessoais comprometidos em ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ad98c2c8c9b15b31",
-   "source": "Renascença",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWVISklMVWRXUkJDaTJrbTVHdUxyNHEwQjd4RXJXSjR5LWpkd3VYY19mdFBDZnJBUDdubmMydmlqaGRFcU5ORVJxbF9DVUpRRTVOYW5tZURybEI4YWs3eTR3dzZzam5ValdzM3hmVGdvSElrM2VhQi11NXJvZWNkX29HclBobk53MnJNdk1BOEFtRHFZWmVqUTJoTW9JNllmLUUwbFh5M09zQVJzNjZmZNIBtgFBVV95cUxNeEtpbzY0amZlanAxTWc4LW5NY2NqemNTNmp2RmtKUDl4anowYy1VYjhJZ3ppT2szQndwTVNwY2JQYVlJVGJPNmxYV2FfcThKR2Z6R3NtVjV5Q1BRSTFoQVFtaDdKQW95ckIzc1Nod05tUU1BM21tb0hsUEZkZGFqYVpnbVN4QlkwRmdjbHRaUUJNSXNzN2liUGJzRExRZ2IzUGw0cXJ6dGdyVWRPOTRudDNjeUU3UQ?oc=5",
-   "published": "2026-12-20T10:27:00+00:00",
-   "title": "Ciberataque a banco francês terá rendido 220 milhões de euros",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "980cbcc0f8afd7c1",
-   "source": "Renascença",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEtpbzY0amZlanAxTWc4LW5NY2NqemNTNmp2RmtKUDl4anowYy1VYjhJZ3ppT2szQndwTVNwY2JQYVlJVGJPNmxYV2FfcThKR2Z6R3NtVjV5Q1BRSTFoQVFtaDdKQW95ckIzc1Nod05tUU1BM21tb0hsUEZkZGFqYVpnbVN4QlkwRmdjbHRaUUJNSXNzN2liUGJzRExRZ2IzUGw0cXJ6dGdyVWRPOTRudDNjeUU3UdIBtgFBVV95cUxNeEtpbzY0amZlanAxTWc4LW5NY2NqemNTNmp2RmtKUDl4anowYy1VYjhJZ3ppT2szQndwTVNwY2JQYVlJVGJPNmxYV2FfcThKR2Z6R3NtVjV5Q1BRSTFoQVFtaDdKQW95ckIzc1Nod05tUU1BM21tb0hsUEZkZGFqYVpnbVN4QlkwRmdjbHRaUUJNSXNzN2liUGJzRExRZ2IzUGw0cXJ6dGdyVWRPOTRudDNjeUU3UQ?oc=5",
-   "published": "2026-12-20T10:27:00+00:00",
-   "title": "Ciberataque a banco francês terá rendido 220 milhões de euros",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "269caf811cd897a4",
-   "source": "dnoticias.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFpZUEk2U2wtNXllZTZGV1IyVFNyWFBoWU9JYU04RExUSklzNGx0RHFrMzhnLUtRMmpkVGY1Yklzcm9McXN5TG1uVkpkcmlqdnV4S0lrYVFqWEZ1OEwwVGczTkFtdTN4NXFHZk85RkhkMXJfQTl2RkI4eURDaU5LWnc0cDk3N2lZbTBHSGs0SmY4aHg5VEtpd2dvNnY1elROWU81ZVpiNDlzaG5PYXc?oc=5",
-   "published": "2026-12-20T10:24:00+00:00",
-   "title": "Austrália investiga ciberataque contra ministério do Interior",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "019f462166374ecc",
-   "source": "dnoticias.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVlJmQUtTeFNiTUtpWjVPVU92eG9SUE05eW10blkybkpKRmVWOElHMzNPckQ2NHg1dnMtdzJDTHFDQjljclpfUHUyN0dVaXJId0VkVXp4NWIyS0xILTFyd3Q3ZDRTY2dpQVBOcm5UR0xpRlFMbFVfYldCZU1jOWlXUEJWUGo1M09qeUJiYlhKbzZnU0c5M1FyRjZPa21PU1Q2T0pnemtyVmw?oc=5",
-   "published": "2026-12-20T10:24:00+00:00",
-   "title": "Austrália investiga ciberataque contra ministério do Interior",
    "summary": "",
    "image": null,
    "points": [],

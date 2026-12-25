@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:03:33.514489+00:00",
+ "updated": "2026-12-25T10:23:30.500355+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -124,7 +124,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -338,16 +338,18 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 206,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
   {
@@ -371,6 +373,28 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "cde9df20e81ea5dd",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33654",
+   "published": "2026-12-25T10:15:10+00:00",
+   "title": "Funcionalidade de Distribuição do Wireshark",
+   "summary": "O Wireshark introduziu uma nova funcionalidade focada em estatísticas de distribuição. Esta ferramenta permite aos utilizadores analisar melhor os padrões de tráfego de rede. A funcionalidade visa facilitar a interpretação de grandes volumes de dados capturados. É uma adição útil para profissionais que realizam diagnósticos de rede e análises de segurança.",
+   "image": null,
+   "points": [
+    "Wireshark adiciona estatísticas de distribuição",
+    "Ferramenta facilita análise de tráfego",
+    "Melhoria na interpretação de dados de rede"
+   ],
+   "title_original": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Esta funcionalidade permite uma análise mais rápida e intuitiva de padrões de tráfego, essencial para identificar anomalias.",
+   "todo": "Explore o novo menu de estatísticas no Wireshark para otimizar a sua análise de rede."
   },
   {
    "id": "83f773920f86c7c8",
@@ -1615,6 +1639,23 @@
    "enriched": true,
    "why": "Mostra uma mudança estratégica na postura de cibersegurança dos EUA, abrindo espaço para a contratação de capacidades ofensivas ao setor privado.",
    "todo": ""
+  },
+  {
+   "id": "49de269b27b3ee5c",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZEctRm9DY3dqOTNqMHBSZ1hmQzZJclpTYmw5TlFwSDRfZjNvb3pkRnZJa2pzenZKY3F1eC1MRVpJcFdZekFpbW0ybU4xV2NSS08xX0dub3JZcTNsazIwS3VQZ2d0ZVU5em5iUGdtOFdGc1NGU0pydXE3VjFIVXBNaWpGTFFtdFVKcndMQ051X0tRNHpoMm9xTy1UdXJvbXJRdU9ZVkowdnBTRXpzcGFacnBsYmR0RjQtcjJ0QU5iQ0NhZjFmWGtUcWRsZEFxY0lxVG85YS1EeVU2MUROc3RJbjl3MXUtX2VNZ3JEbmRYbVRXbjZ1?oc=5",
+   "published": "2026-12-24T14:57:48+00:00",
+   "title": "É cliente da CGD? Saiba o que fazer para proteger as suas contas após o ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "e830709adb2465b0",
@@ -2968,6 +3009,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOelAwU3d1ek9FcGhhcF9KVFQ0aHdpWmdTZnYxQldtLXU2cUM4cnRuSXE4NFZyVnpNa1ZUYnhWc21aM09xZXB4d0lVbG0zY3VORms3SEF6dll1UEdpYVRuMXI5Rm03cUR4MkRXZHBoSkl4anJMS1VkRFI5a2hUS01IajA0aDM4MHgyc1ZseU1PLS1fRWdQVmxCOVVMc0dUb0ttZmYwd0RzbmRWSmdQcXdzLXNyY1BWMkHSAbwBQVVfeXFMTVFkbFRWbUhxd3ZoN25falJoNk1NRG42V3F5Z0pweWpTR2UyV2FqSzJmal9HS21jaTZ1R21kdjQwc1RrcERBZWk3NndveUw3cVNWTHJRRkZqV3p2bWNZTHZhQ1dxeFlBX3JRVG9SMnJ0a2RGR29DU1dTU3VlUWdUemlCM0gxTEdVRC1xYmg4UmR6dG1WREl0WkNZNldnY2tCcmZIQlprSFhycWVKUnVkLW5xMU1fR3RmNnZFTlU?oc=5",
+   "published": "2026-12-24T10:06:37+00:00",
+   "title": "Fidelidade alvo de ciberataque? Grupo criminoso diz ter dados de clientes",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "4c8f9d50fb956231",
+   "source": "Pplware",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGctclNrNkRZUHp6enZVdllHLWZrWUczQzVKeWg0b1BvYXJCdEVEZnpXOW5raGN3NlctNXlhdDNkQnM1Q1VFWWVGc3B5RWRwbjdOTzc4VkFkRk56SXdQTldsRllYXzUteGd5Z2tHRW9xMVZ2M1E0aEdtTkFXMGItX19YTmR3bnRzRV9OSkxpNUxVdjdLaFRmcEtsSnJ2by1md0xWOGFfWFhGNmJB0gGyAUFVX3lxTE9KZHlhaVVvS3p1b3lOS0x1QVdYVHp6ZGdDajQyMTFFdkhvWVlFSS11R3JMb3I2cUp6cUpzeGROU2g5NjU0VFgyalZzM2JaZ0ZlSFZMcGxuT05RZ0NiUW1VTkJOaXhkU2pRX1p4cVAzc3RmOU41dVREUW42UFJGUkJ6SnF2ckRSOU1URW5KODM0MGxST2x3SVlwNjN0dTY2Y2J3VDZpQmdtdFJrQjJkeGRqMEE?oc=5",
    "published": "2026-12-24T10:06:37+00:00",
    "title": "Fidelidade alvo de ciberataque? Grupo criminoso diz ter dados de clientes",
    "summary": "",
@@ -8633,6 +8691,23 @@
    "enriched": true,
    "why": "Importa porque o acesso não autorizado a credenciais de integração expõe os sistemas ligados dos clientes a riscos profundos de infiltração e persistência.",
    "todo": "Os clientes devem rodar imediatamente todas as credenciais e segredos partilhados com a plataforma da Ivanti, além de monitorizar acessos suspeitos nos seus tenants."
+  },
+  {
+   "id": "6a88449f0f0a1b9f",
+   "source": "Tribuna do Sertão",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYURZNXhxREZkQk5FMVZoTUFJeDBGcVpOZnRqT1hhMExlamlmSVh4TW9UUFpMMEJ6aDdnS216UkdlNzA1NUdOQnVNUlVwQ3kwWWFfUDh3OTFDZDdFblhTOXNvMUdQVVdCWkpteE16dDAxRkk0TzQweHpnYklicnB3OXNTbS1HUzBkRXNacmFyNDFscXRfQ3lqdFJYaEtJSko3NUxtMXpaN0xhQTFwcnloTXZxaG50MjlwcTdmYlBsVjU1QnNLTXRrMQ?oc=5",
+   "published": "2026-12-23T00:43:00+00:00",
+   "title": "Cibersegurança exige atenção das empresas durante o período de férias",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "e5e374ddd4c31094",
@@ -24848,108 +24923,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3c72a36fb13ed893",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0RHQUF2aWN4M2o3M1NnRWlLaWlfZ211cHVEdDVsd1NULU5OS0dHZllXU1VzZUd1ZjZtV0NpcnpuRzA1RVppWnpJRkJDVFp3R1dldU1zYmxoMk5SbzRuTlRqSThOSFhISllmbEJaQ18yYko5NTQxWk8ybkVDSzd6S2xqSlk1X0Y2NlM1dzMwQkZYaGtNeUR2ejQyYWFUMmdlY0VSSjZzS0R4dGlEUjQ4bUllZk1CNUVrSm5CN3Y2bVp6RVY3dDcxaGYyMNIBxgFBVV95cUxQaGFqUDQ3QWlwRlFzQXZ4WWh2MTJFQllWUVdvQlhMaUh4VFNpMjFTUFo1U2YyTzdiYk9ubEJkQ3FKN2dhVF9TcTF2LWVOVkJ6WFkwak5WS09HYkhQVWJZLWw1bXlBakZQSURIbjV4UXNXUXR4MWkyZTZhbkpteFR5d0MzcElNeFN1UVRNSFp5Z1I2c045MzNUMDZobkRRaXk5bVdTcnRiRGlkLThwTEFuSmNjZDlWUnhtNGRYMEcyVnlVa0l2Z0E?oc=5",
-   "published": "2026-12-20T10:18:25+00:00",
-   "title": "\"Site\" do Serviço de Proteção Civil dos Açores restabelecido após ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "cee6c6fd119744d2",
-   "source": "BOL",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVdZRXgybzJTMTctd0dmNXpjcU93bjFQcm1vNnMxS1NZTW9iRXdOSzZBRXBHQlVFU2NocHpqcDFEUXNxckRsWkZQVEJrcUdLZXppelFrMVhwT0RBVVN0cTY5bXBlMjRIcGdmM0dISXptU3BybHk0em1uUlNXd05xdkk4aERDb1A4LTdLcWM4MFlIblRqRFNBZXlUQ2hORkJEU016ZFVwUW55WDhIR3ZNaVJ6WUdheEHSAbcBQVVfeXFMTkVXWUV4Mm8yUzE3LXdHZjV6Y3FPd24xUHJtbzZzMUtTWU1vYkV3Tks2QUVwR0JVRVNjaHB6anAxRFFzcXJEbFpGUFRCa3FHS2V6aXpRazFYcE9EQVVTdHE2OW1wZTI0SHBnZjNHSEl6bVNwcmx5NHptblJTV3dOcXZJOGhEQ29QOC03S3FjODBZSG5UakRTQWV5VENoTkZCRFNNemRVcFFueVg4SEd2TWlSellHYXhB?oc=5",
-   "published": "2026-12-20T10:18:15+00:00",
-   "title": "Ataque hacker deixa prateleiras de mercado vazias na Austrália antes do Natal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "986bc04c55b0ccc7",
-   "source": "Jornal de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3dRdDdlbTJhUDRqenR6bkNUUC1oNkVyRkdnV09zR3lVZWUtUEtHQUN5d19rNGtCMkJIYlJlbmlQdTdQakozMmhMRUh6aHlUalVFNFlaNGpDWTI1djdSWWdiREo5bllhX0VGZnhKVktGaGMtMTU1QzhvaElHTFVGMFdsOXNTN1o5NWZuYjBrb2NwWnRwMGZubXVwd2YxTmdOamtyUDhRdkVkcldSU1RN?oc=5",
-   "published": "2026-12-20T10:17:00+00:00",
-   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e79eff5331aaf802",
-   "source": "Jornal de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3dRdDdlbTJhUDRqenR6bkNUUC1oNkVyRkdnV09zR3lVZWUtUEtHQUN5d19rNGtCMkJIYlJlbmlQdTdQakozMmhMRUh6aHlUalVFNFlaNGpDWTI1djdSWWdiREo5bllhX0VGZnhKVktGaGMtMTU1QzhvaElHTFVGMFdsOXNTN1o5NWZuYjBrb2NwWnRwMGZubXVwd2YxTmdOamtyUDhRdkVkcldSU1RN0gGkAUFVX3lxTE1jZ004dU1BUUl6MnhYMDMyMlhBWXphYm1QNENkMDJQVDhPR0dZeWZtRFNudXFYSU1WVlU5ZEZwZFJCa3VFTThiS25qXzNVd3BxT1RrLUtHV084cGZsRlFQTlpVWUJJNjFIOFNIUXBYZTktYU5MYUF1Nl9GQVRsbmFnQkROU3ZvUWF4REVGWTdvTW50YTFrbDBqU01OdTdiMkVYOWRY?oc=5",
-   "published": "2026-12-20T10:17:00+00:00",
-   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "11faf4bb28b46f7b",
-   "source": "Expresso das Ilhas",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeFNXajZLX3lNbDVqNENxN3JDY0QxbDJleVFJT0JFdlZFT2k4eFpmMFpDQ1Zod1dUWTlyMDFIX1A5TEh4MEw4U1VTTEU4X2szbm91UGZsN1NMTWNwUWF3RHpCa0t0S0dLMUdHWUtDOGtqM3Q4ZkpMOTlqRldWaHp1SS0tSF9wV1plU0xjcWFjZ1g1QTdrYk43ZUJiRFlKaXlmMGkxeDRlWUIxNF9JeG9pN3VmcUliSUQ5UVloa3BibUkwN0pycXRQM1BqWTd5U1Bna1B3LXk5dU1kRDA?oc=5",
-   "published": "2026-12-20T10:07:00+00:00",
-   "title": "Bruno Castro, CEO da Visionware - “A cibersegurança é uma questão de soberania e defesa nacional”",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "db0a2e38ddff66ba",
-   "source": "Pplware",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT1FyY2ZSTU9aQlVNdkxGRUVkRXVhby1CZ0hVYjcxSUg3X2xBbXM2SWZzMVY0VTVLYVlvYlFoLXFKbVBlVk5rRFpabnhNTFJDQW8tbWs0a1YyM2JKc2txdmpPTVF4YlBNdFVVd1hEaU9NMHJqNUpmMHdKTFljeTZqeUdGSDFWWGNBY3JzeXpnLUZNckZsYmtqVWlLZjNzUVJqMlZvN0ZwWm0yeTNHU3liT0xNS25CUk81dmduX1k4RXdrYXR2b0tF0gHMAUFVX3lxTE5uOGIxSWV4UEdlNzNkMmtUUVFWZnlBc3VtcHlXLU9iT0RYVFgwTmtVbGdmNDZZUWFCWTZDWXdVZzkzdUZ0NEVPQnQwdnNuYUctZy1ZXzQyeExwWDdNOEZUdDJWSEgtb25YckFSY1dHZzdBTDhzZmIwNVUtdTZKZ2F4MzdfV0h3dVNmelhoQ3RWdG9wVzhCaFNBZ2JWbnN6cmJmUjJaM2RGWUxvcGhqeVVfZUVoVUtPaEVVRDBLMWtTak9sY1YxbTNwd1k0Sg?oc=5",
-   "published": "2026-12-20T10:06:12+00:00",
-   "title": "Banco CTT: clientes queixam-se de contas pirateadas e milhares de euros desaparecidos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

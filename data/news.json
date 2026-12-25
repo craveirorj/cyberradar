@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:03:15.897384+00:00",
+ "updated": "2026-12-25T19:23:02.265716+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -263,8 +263,8 @@
   },
   {
    "source": "Securelist (Kaspersky)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
   },
   {
    "source": "Risky Bulletin",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,12 +344,10 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 0,
-  "pending": 211,
-  "unenriched": 1,
-  "errors": [
-   "JSON ilegível (lote de 1): [   {     \"i\": 0,     \"t\": \"Atacante Abusa de Firewall Universitária em Campanha contra o WordPress que Escaneou Mais de"
-  ]
+  "done": 1,
+  "pending": 210,
+  "unenriched": 0,
+  "errors": []
  },
  "items": [
   {
@@ -398,15 +396,21 @@
    "lang": "en",
    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
    "published": "2026-12-25T18:28:52+00:00",
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+   "title": "Atacante utiliza firewall de universidade em campanha contra WordPress que varreu mais de 351.000 sites",
+   "summary": "Investigadores de cibersegurança revelaram uma campanha em grande escala onde um atacante utilizou a firewall da rede de uma universidade indonésia como infraestrutura para visar sites em WordPress. A infraestrutura comprometida consistia numa firewall OPNsense baseada em FreeBSD. Através desta rede, os atacantes realizaram varueres a mais de 351.000 páginas. O incidente demonstra como recursos académicos vulneráveis podem ser desviados para potenciar ataques cibernéticos em massa.",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
-   "points": [],
-   "title_original": null,
+   "points": [
+    "Atacante explorou a firewall de uma universidade indonésia.",
+    "A infraestrutura usada baseava-se num sistema FreeBSD OPNsense.",
+    "A campanha afetou mais de 351.000 sites WordPress através de varueres em massa.",
+    "Investigadores da Censys detetaram e divulgaram os detalhes da operação."
+   ],
+   "title_original": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "raw": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and"
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como a infraestrutura de instituições legítimas pode ser cooptada para lançar ataques em larga escala contra sistemas WordPress.",
+   "todo": "Monitore os registos de acesso e tráfego de rede para detetar padrões suspeitos de varrimento e reforce a segurança dos sites WordPress."
   },
   {
    "id": "896552123e668020",
@@ -24528,23 +24532,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "5f9363e2eed5d751",
-   "source": "TecheNet",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nWFJEaFZJcUFfWm5FaVItOXVhZmpoWklUNUZqZlpXZUFIZG9odElrNnNqQXQ1T0RIdjMwaldIUmhYRVFIRzd4RW0wdmN6Sm5yQnMzVHoyNnMzbERfcDlFWS1HQldlOGtXeHQ2aWxCQQ?oc=5",
-   "published": "2026-12-20T19:04:39+00:00",
-   "title": "Países Baixos registam mais de 500 fugas de dados numa semana",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

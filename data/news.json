@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T23:04:22.056163+00:00",
+ "updated": "2026-12-25T23:22:49.231878+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "SentinelLabs",
@@ -223,8 +223,8 @@
   },
   {
    "source": "Help Net Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "Exceeded 30 redirects."
   },
   {
    "source": "Security Affairs",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -329,12 +329,12 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "gemini",
-  "done": 2,
+  "provider": "nenhum",
+  "done": 0,
   "pending": 217,
   "unenriched": 0,
   "errors": []
@@ -5800,6 +5800,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f34068d2881cdabe",
+   "source": "news.lavx.hu",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHZJV1Y4VkdMVjFybkk1dmpsRmQxSDZjTkVkdU4yckY5d2E4NEZhOU5uXy01VGdVV2pXa1l0R045WVhpNzItSGZObE9WYVo2ZWRTVWdFRXZNWHNhU1VMMjVZUDJ1WFB0RUZ0UjVNQ0FqSXFibHJocjNEcGswNGlQNmNfM0Ntb1NqUzAtaVRKWkE1LTNOLWkyeERDT21oalBBb3lmekgzRQ?oc=5",
+   "published": "2026-12-23T19:00:55+00:00",
+   "title": "Casio warns online shoppers after possible exposure of 1.35 million records",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -24551,46 +24568,6 @@
    "enriched": true,
    "why": "A interrupção de serviços bancários digitais demonstra o impacto operacional imediato de incidentes de cibersegurança em instituições críticas.",
    "todo": "Em caso de indisponibilidade de serviços digitais, utilize os canais de atendimento oficiais e evite clicar em links suspeitos recebidos por e-mail ou SMS."
-  },
-  {
-   "id": "c0ca01d514d010f7",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-   "published": "2026-12-20T23:12:25+00:00",
-   "title": "Anthropic lança Rattle, uma linguagem semelhante ao Rust, para quando a IA escreve a maioria do código",
-   "summary": "A empresa Anthropic disponibilizou no GitHub a Rattle, uma nova linguagem de programação inspirada no Rust e acompanhada por um assistente de provas e um modelo formal de processadores x86. Esta ferramenta de investigação permite demonstrar a correção de um programa até ao nível dos bytes do executável compilado. Contudo, a criadora alerta que a tecnologia ainda não deve ser aplicada em ambiente de produção ou na verificação de código malicioso. O lançamento surge num contexto em que a inteligência artificial assume a escrita de volumes crescentes de código.",
-   "image": null,
-   "points": [
-    "A Anthropic lançou a linguagem de programação Rattle como antevisão de investigação no GitHub.",
-    "A ferramenta permite provar a correção de programas até ao nível dos bytes compilados em x86.",
-    "O projeto inclui um assistente de provas e um modelo formal de processadores.",
-    "A empresa desaconselha o uso da linguagem em produção ou para verificar código não confiável."
-   ],
-   "title_original": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque oferece novas abordagens matemáticas para garantir a segurança do código gerado por inteligência artificial.",
-   "todo": "Acompanhe a evolução de ferramentas de verificação formal, mas evite utilizar projetos em fase de investigação para sistemas em produção."
-  },
-  {
-   "id": "2f64cd8c28ad95fd",
-   "source": "Observador",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UbTEwUVNWazhFeW1ESjZXaExEc1VfNmdEdVNnd0VIYzUxcDJLVllYX25naGs0ck02WkFHUEhaREt1Qm9GenhXbnJ1Z1FIRHoydGZLSlRfbmlTY2NRS0lQUm9BM0M3QkxVYWRTMFFJY01keGFINEZnYg?oc=5",
-   "published": "2026-12-20T23:05:00+00:00",
-   "title": "Um ciberataque não espera por despacho",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

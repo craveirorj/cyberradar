@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:04:21.156584+00:00",
+ "updated": "2026-12-25T09:23:10.140863+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,12 +14,12 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -189,7 +189,7 @@
   {
    "source": "Tenable",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 207,
+  "provider": "gemini",
+  "done": 2,
+  "pending": 206,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,50 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "83f773920f86c7c8",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/smartphones-tablets/android/whatsapp-encriptacao-pos-quantica-mensagens/",
+   "published": "2026-12-25T09:00:00+00:00",
+   "title": "WhatsApp já blinda mensagens contra computadores quânticos sem precisar fazer nada",
+   "summary": "O WhatsApp iniciou a implementação de uma nova encriptação pós-quântica para defender as conversas dos utilizadores contra perigos futuros associados à computação quântica. Esta atualização de segurança aplica-se de forma totalmente automática, dispensando qualquer configuração manual ou alteração de definições por parte dos utilizadores. O objetivo é antecipar-se às ameaças tecnológicas do futuro que poderão quebrar os sistemas de cifra atuais. Para beneficiar desta proteção adicional, os utilizadores apenas necessitam de manter a aplicação atualizada com a versão mais recente.",
+   "image": null,
+   "points": [
+    "O WhatsApp introduziu encriptação pós-quântica para proteger as mensagens.",
+    "A atualização é aplicada automaticamente sem exigir configuração manual.",
+    "A medida antecipa-se aos riscos colocados pela futura computação quântica."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque protege preventivamente as comunicações atuais contra a futura quebra de criptografia por computadores quânticos.",
+   "todo": "Mantenha a aplicação WhatsApp sempre atualizada com a versão mais recente disponível na loja oficial."
+  },
+  {
+   "id": "36d6f03385fa58d8",
+   "source": "Tenable",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+   "published": "2026-12-25T08:58:32+00:00",
+   "title": "CVE-2026-159651: Perguntas frequentes sobre a porta traseira na cadeia de fornecimento do anacron",
+   "summary": "A Google Security revelou a existência de uma porta traseira no agendador de tarefas anacron para Linux, identificada como CVE-2026-159651 e com uma pontuação CVSSv3.1 de 7.0. Esta falha na cadeia de fornecimento afeta versões distribuídas no Ubuntu 26.10 Desktop, além de versões de testes do Debian e do Kali Linux, embora as versões estáveis do Debian e as edições LTS do Ubuntu fiquem de fora. A vulnerabilidade permite a execução de uma carga útil específica com privilégios de root, caso essa carga seja previamente colocada no sistema afetado. Até ao momento, a Google não reportou sinais de exploração ativa desta porta traseira na prática.",
+   "image": "https://www.tenable.com/sites/default/files/images/articles/cve-2026-159651-anacron-supply-chain-backdoor.png",
+   "points": [
+    "A Google Security revelou uma porta traseira no pacote anacron para Linux.",
+    "A falha afeta distribuições como Ubuntu 26.10 Desktop e Kali Linux.",
+    "O problema permite executar uma carga específica como root, mas sem exploração reportada."
+   ],
+   "title_original": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque expõe sistemas Linux a acessos privilegiados não autorizados através de um componente comprometido na cadeia de fornecimento.",
+   "todo": "Verifique se utiliza versões vulneráveis do anacron (2.3-46 a 2.3-53) e aplique as correções disponibilizadas pela sua distribuição Linux assim que surgirem."
   },
   {
    "id": "407b14d902fbc0e3",
@@ -25093,74 +25137,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d671b6fc69c45803",
-   "source": "SAPO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUkhMWUtmN0NtYWVWS05nNmV0XzhaTk9MMUU3djBfVGFraHp1c1ktcENUbWhxRXZfWllSTDgyeElpZlNqYUZfM2IzMkx2UldycFh6RUduSWxjcVVXZGY5SEF0VHYzMU83Wksybm1rZGJnczhwWTFuNW5Wb3VMLXhqTTJQZVFqQkhaNDFtUTZva2hBMXlmaHdzWVl4RzlCdkxtYWZBSUlfMWxkd09kTVd3WGhDcWJPeFpNRml3a0xtdEQ0eVF1TE1LSzRPNU0?oc=5",
-   "published": "2026-12-20T09:20:00+00:00",
-   "title": "'Site' do Serviço de Protecção Civil dos Açores reestabelecido após ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "269c71522d7ed036",
-   "source": "Executive Digest",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUYyZlZhY1pldmdCNi1vQ1ljNEcxMTFsMEh3SnVFeU5iTzlvY3o4blAxZDE0MVF1cENHVXBGVkh5NVhaQS1IdE5OTVhncTRnVnFybFJ3TWM1NmZ1ZEFHZTUwckp3UXlEa1YwS0ZqMzA2YmhBb3VCRUxuVjZwVWtSTk1xUjByY2JnWmozTmdoQWtOSWRvSVdzNzNLT1RQcURsRHBsRTlPakdMSldNaS0wSnl6aw?oc=5",
-   "published": "2026-12-20T09:19:00+00:00",
-   "title": "Ciberataque ao governo da província de Alberta expõe dados de 350.000 habitantes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "60f409bcb3b8b4c9",
-   "source": "SIC Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNMUppd3JTY3kzM1FjOExmRWhaeTlYSVF1ZlBkSFltck0ySGVib09mLW8tc09sMWxhd19yYnhxQmNaN2dsVWxhVElJbTB6NmFaMlFGWnZmbzl5VGZvbm1DNUxwY25NakNoSVdvMmdPSTJKOWxBczVVZEIzT0xTRkRKZUVla0IyQkZZRGF4aWhRUzM1U1RaaS13QnJxRnY2NHh3ckhOR1gwUmZNX0VXVXpmdmZtS3M0ZW90WnZ2MWo0bkFfR2ZFOXVNTzNxdjlGbmsyS2NBYjNEQVpEZllKRlZOMmpySzBVWDlja2MwZ2x5NjNFNEdoNENxMThNUXRpeHNuU1pPNW9kWE5maGpOM1AzRE1nUUFKcms3al81SWg1WGN1eFY4cTZkR3o5Z0JBVjVBU0NNaTNrclNXZzFqbFZXRTktblZwNzh5b3RTblFSLVdjQUZJWXF1Tzl2QlZiODdSMHF5QV9NX1VQLXJ4VUFfVGQyMC0wUVctSUVNY1Z0VHN1WndHUTAtLUl0eVlmZ2taN3l1TDZyNHlVNTdW?oc=5",
-   "published": "2026-12-20T09:11:15+00:00",
-   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a0c183465e3c24ee",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbzBnSFpmQkZweWdMVm1xbVpVS2ZaRjUzRmg0WWRlQW9SLVNPSEJlQzdyQ0ltZmd3d2NoMTAyOHNBdFp5YmxzVFRJeHNCbkVXdjdxNW5MN0RvT0NyZURiQ2hhdGxBR0RzOHIwcVpNdE4tMGV0THRMcEh1T0daMnAyUlo3b2FIdGRaNk9Vb0syRWJZS3ljc2UtRXFUSThFTzV4bUw4TDVHLXhIYThEeW13T2JScWlRQ3N5?oc=5",
-   "published": "2026-12-20T09:06:00+00:00",
-   "title": "Site do Serviço de Proteção Civil dos Açores alvo de ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

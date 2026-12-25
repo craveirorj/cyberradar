@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T02:42:46.157604+00:00",
+ "updated": "2026-12-25T03:04:22.909067+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -169,7 +169,7 @@
   {
    "source": "CrowdStrike Blog",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SentinelLabs",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 202,
+  "provider": "gemini",
+  "done": 2,
+  "pending": 201,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,51 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "57a353dc444aa1ff",
+   "source": "CrowdStrike Blog",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "published": "2026-12-25T03:02:47.218125+00:00",
+   "title": "Como a Plataforma Falcon se Defende Contra a CVE-2026-142748 (NemesIIS)",
+   "summary": "Este artigo aborda a forma como a ferramenta Falcon protege os sistemas contra a vulnerabilidade CVE-2026-142748, associada ao NemesIIS. O texto foca-se na capacidade de defesa da plataforma perante esta ameaça específica. Os detalhes fornecidos centram-se na mitigação do risco criado por esta falha de segurança. No entanto, não foram disponibilizados mais dados pormenorizados sobre o incidente.",
+   "image": null,
+   "points": [
+    "Plataforma Falcon aborda a vulnerabilidade CVE-2026-142748.",
+    "Ameaça relacionada com o NemesIIS.",
+    "Foco na proteção e defesa contra falhas de segurança."
+   ],
+   "title_original": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra os mecanismos de defesa disponíveis contra uma vulnerabilidade específica relevante para a segurança dos sistemas.",
+   "todo": "Mantenha as soluções de segurança e os sistemas sempre atualizados com as correções mais recentes do fornecedor."
+  },
+  {
+   "id": "631df2b3d84d7665",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+   "published": "2026-12-25T01:45:20+00:00",
+   "title": "Violação de Saúde em Singapura: Atacantes Acederam a Dados de 1,1 Milhões de Pessoas",
+   "summary": "O grupo de saúde pública NHG Health, em Singapura, confirmou um acesso não autorizado ao seu sistema de gestão de relacionamento com o cliente. O incidente afetou a informação pessoal de cerca de 1,1 milhões de indivíduos, embora não tenham sido detetadas provas de exfiltração de dados. O acesso ocorreu num sistema externo baseado na nuvem, utilizado para interações administrativas, e não nos registos médicos. A intrusão foi detetada a 22 de dezembro de 2026 e terá explorado uma fraqueza numa aplicação de inquéritos e o uso indevido de uma chave de sessão.",
+   "image": null,
+   "points": [
+    "NHG Health sofreu acesso não autorizado a sistema CRM.",
+    "Dados pessoais de 1,1 milhões de pessoas foram expostos.",
+    "Incidente detetado a 22 de dezembro de 2026 durante verificações.",
+    "Exploração envolveu fraqueza numa aplicação e chave de sessão."
+   ],
+   "title_original": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como falhas em sistemas de fornecedores terceiros podem expor dados de milhões de cidadãos.",
+   "todo": "Audite regularmente o acesso de fornecedores externos e reforce a segurança em sistemas na nuvem."
   },
   {
    "id": "36d6b416210ab2e5",
@@ -784,6 +829,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeERaYUt2ME40VUxLS2xzRDFNVlhxMGUycUdPdjQyeERla2lMYnJ2bDNtenpWNmhCMlRmRzlkRlJmNmxlUVVTcGxqYUo4TWxhUVhuaW1sNWZRbk9zZ3huSDNWc1YyQmZPQkRjWURTZUFNUmd1VTRHU0FBMTZqbTFhWUtIT3RQZFVULTd1S3BUeFktRHlicXFnR0Y4X094dVFCVGZHa21BMEkyUDZBTmRqMEdMdzh1WUpEdXc?oc=5",
+   "published": "2026-12-24T17:08:22+00:00",
+   "title": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3353330833d29d51",
+   "source": "Expresso",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQZjZWSjR5WWFrdF9BZ2l4RXZuLUtWTXdRQ0RZcDFLd014Ym1QZWNEQ2VTLWZ5eVdJQ01BLWNNSFlOX0U0dGdqVkJEQ3ZHU2NVLVZfV19sWkhjd3Z6NHpUdzBJdW9ubkI4RThuQUZzbjR5VkI4VjhVT3BSbmFVbHFrbjBKcWVPT3RQNnVDbXN0ZXdBZ0xHeHVPX3kzWHlrb21uOVMzRERfVW92MDFuZVROUC1wWndRbHpEYTlYOGZ3U2t6N2lFZXlNRFlBamQ3TFd2RFlzVk9rSmVfd2xxenVnRnNMcGJSOFZfWXc0X0t1UHBJWHdXX3hCTnllSDFmRnR6eWc3LUdvR2xEOE9mdDAyMUxBaEZZZmZuSDVITFpoOG55VWJlYXhmbU5YOXRpX1EyTS1rZW5aYWRPNW12ck5MYmJ5ZnA2anY5QmphREpEX1FHY1lWUE1wanNCZ0k5Q0c1Mm9tdEJZWWJYLV9QS2RyOU01bWR6M2pmMXdlWXNIdmFlZVd5UWpRdFMyOElZb2FqMnVlbDFkVUctTXc?oc=5",
    "published": "2026-12-24T17:08:22+00:00",
    "title": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
    "summary": "",
@@ -24956,23 +25018,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ09VYWVXNGhaVjhXM3owYWEzMlhacnRsaGpldTdpcGx5cEdOUTdlMnFXVzhEUjk1SENUdVpOVDcyMlFkSXJvN2R4cDlmcmRCX19RWUs0YlRMcTVRUmlWQU1iNGdQSlA0WUNaMWxDblBFWjVSY05lMkdXTldkMG81engxOUpTZ3ZPblJfWTgxVkkyMTM0Y05nZ2tn?oc=5",
    "published": "2026-12-20T04:29:00+00:00",
    "title": "Austrália investiga ciberataque contra ministério do Interior",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "883cf4b1ccf4781e",
-   "source": "G1",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUpxRDVvOW5QanU2MGlaNU5sUjNpUE9FQ1RKSmZVdVdRWmVTdVNYSy1aZFEyWjg4RW5CZWRHNDF0aENOU2NvNW1QTzRqS2Nzb2NKZk0tNnFYek9ISTlqTWxKZTNVUS0yX1lnQkwtS2RXbzJEbE50WWFsREpOaWNIV1g4ZVREM2V2Z05QRFUwU3BxbmgyZ3BLT1BmWXd5bFY4QW85RDl0M1pnUlU5OENoMVFUOFUweEFUcGpSc2ZKNnRodHhjcURJeENKR21ra3FoQTUzaGhWb9IB5gFBVV95cUxPV1FYTGlvUTVHWk1wVWF1aV8zeHJsR2w2UHNmVVJ4U0hkNU1iTGRkQ0FlSVBWUEdZbEI5Mll5Q1BfVVZvMGZjTHpORlNfbWVsYlQxZGFXOVhzZnB6M0pWMExfSFdrTmdlUV9mZWhpS1F4c21tZ1RNaHhZT3V4anRZU1JNekQyRVBjWUtTVl81VDE3UDlkLVVVS2xYUnQ0ZW16c3VkOHVoSkF1N3hLTDYwcTNkaFVTMXJWenRfajA4bWZrcTBUV2ZnbWZzdktCX0dxT0N0X3N3Q3dVUmxLaXg4dl8tbUNZdw?oc=5",
-   "published": "2026-12-20T03:00:01+00:00",
-   "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
    "summary": "",
    "image": null,
    "points": [],

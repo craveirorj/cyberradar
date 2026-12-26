@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T21:22:41.975304+00:00",
+ "updated": "2026-12-26T21:44:09.862667+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -104,7 +104,7 @@
   {
    "source": "TechCrunch Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ars Technica Security",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 174,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 175,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,45 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "2b5c5d12c49c94c3",
+   "source": "Diário do Distrito",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlJvcFJFdzlyQmhMb2x1UklfRkItajNjX0IzQTBLckdFY2I3OW5wb1k1bVBvSDFyNHgzQ3ZwS1J5UUNmNERzRWw2MDdKdTVIUS1mVnpIc0VFZUJ0dFRRcFBIUEZtYW1qZ21GaDFWVUt0dFJjOHBrQk1QdENhWXhPY1V1TEVaV0U?oc=5",
+   "published": "2026-12-26T21:39:59+00:00",
+   "title": "Sem clicar em nada: o alerta sobre anúncios no Instagram que está a assustar donos de iPhone",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "1088c21ad7967c5b",
+   "source": "TechCrunch Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "2026-12-26T21:30:32+00:00",
+   "title": "Ciberataques norte-coreanos a criptomoedas são alegadamente impulsionados por IA e engenharia social",
+   "summary": "Piratas informáticos norte-coreanos conseguiram comprometer os computadores de pelo menos cinco trabalhadores da bolsa de criptomoedas Binance. Esta intrusão ocorreu antes de um ataque de grande escala, avaliado em 6,3 mil milhões de dólares, que obrigou a Binance a suspender as levantadas durante vários dias no outono. O incidente demonstra a capacidade destes grupos em infiltrar sistemas internos de empresas do setor através de métodos avançados. O impacto direto incluiu a paralisação operacional da plataforma e perdas financeiras significativas.",
+   "image": null,
+   "points": [
+    "Hackers norte-coreanos infiltraram computadores de cinco trabalhadores da Binance.",
+    "O ataque antecedeu uma invasão de 6,3 mil milhões de dólares.",
+    "A Binance foi forçada a suspender levantamentos durante vários dias no outono."
+   ],
+   "title_original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes visam diretamente os funcionários para comprometer grandes plataformas de criptomoedas.",
+   "todo": "Reforce a formação dos trabalhadores contra engenharia social e limite os acessos internos a sistemas críticos."
   },
   {
    "id": "36912e9aaaf0f0ca",
@@ -1095,6 +1134,23 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1hWbDhTeGlPenZnQTZ4R044TkFRZGdzMDUwSl9fTkkyWEN2THZ1ZVVBckl4azd1RVd4bzNkRDFqX2VNMTZPSms2cXVFZHRyVnVmdFR2RV9LYjJuT3k5UEF5WVlJQ0hqTUNENW8wRTFpMkN0VEJ1VHFvSy01VG4weG02RkVwNEhVcUtfM0R0blpGZ1dqR1BxT3oxMGUwVmxoNEl6V0JKRQ?oc=5",
    "published": "2026-12-26T06:42:24+00:00",
    "title": "Coinbase diz que falha em software permitiu que invasores roubassem fundos corporativos no dia de Natal",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f0595f5af542a2e2",
+   "source": "www.itsecurity.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVhxVE1ybnE5azY0MDliNUZXZWFuRE9hYkpNOHVWenhfR0J5RUtlQ1NHVTFiQnFQZHNodjdKTTJoek9aQk1NUGtteGFoUzg5QlZUY05JOG9pZEM0RjJfajNDU1BiRGtOR1Jvd3c5b09nYkZySFZLaHdTR3ZkYWRTYUZ2cGdpU25xajkxQndEOXJmZDNVMTFPWjlRQko?oc=5",
+   "published": "2026-12-26T04:51:40+00:00",
+   "title": "Governação da IA entre os desafios de cibersegurança de 2027",
    "summary": "",
    "image": null,
    "points": [],
@@ -2274,6 +2330,23 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZV9CbEhRSDlfeEF1S2stUzI2VWFXbklkUklQOGQwdVFxbVhYb0d6azlRN2xqSTlrMHlBbVJ3ZDhidFZvR0VFZk1kZTRYeXJHb0lkQmtNUW1KY2ZxTDlDMnJTcnhCMFNLdm5WVi1yMVR6Q042OUw4X2tpQzhCTmZyV05oSkxQWTN1MnJOSE5oLTZFMTRWdWw1UnFBNXM?oc=5",
    "published": "2026-12-25T05:37:00+00:00",
    "title": "Dólar rompe sequência de alta e Bitcoin volta a US$ 50 mil",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "05046906709c1e79",
+   "source": "theScore",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10MkxLSzNzc2RSWWczb0dNdk5qQnRINmdaMmVkYlBMWEE0YUNjal9fUzI3SmVpZGNNWWdVeVNWLUpRZnhoTmh0RFdEYms3ZlVyOFhQQnZ4VFQ?oc=5",
+   "published": "2026-12-25T05:34:59+00:00",
+   "title": "Portugal vs Spain | July 6, 2026 | World Cup Matchup",
    "summary": "",
    "image": null,
    "points": [],
@@ -18655,80 +18728,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1JsTXVLQ1NWZVpvOTR4ZEljRWRzN0dfcE40MDdKLXpVTGo3Y2x5bUxJQzFfb0xqY0J2VTNkRE1YVllDUU92TGtTRWRJODY4TkFyMTJ5WUgwYTFHUXU4a0MweVF1Z3Z3Nzd0WjNycFduWTdaWXNzZlVoYmNXbWIxTU80TURMclVuUXNzQUFhUHdsSFZ6SFVudDJ5VFVEazJFd2JUUTlOajVJR3duQmQw?oc=5",
    "published": "2026-12-21T21:45:00+00:00",
    "title": "Ministro alerta para agravamento da cibersegurança devido à IA",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ff57b981d87bba67",
-   "source": "cwibc.co.id",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cc0Vwb3kyT3EwVVlYcURsU3MtMlo3cEJKTHcxUDZ2UE1QbW9CWnB0TE9tanZYaDV5R2dPeVQ0RU10aWVZcGtGLWZTa0oyNzRfODJ4SGNyOFlGcVB3UGo4MHFHNU4?oc=5",
-   "published": "2026-12-21T21:34:00+00:00",
-   "title": "Dutch Prosecutors Accuse ShinyHunters Hacker of Murder Plot",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9ace60d7c16d2d0d",
-   "source": "BeritaJejaring.co.id",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43NTQzeDdXa2d1TkxvZGFIT3FkbVVuYUQtakdEazRQc2RlUU5wb0ZfSFRLdzBSNVhzcUxHLVloZ1JwRno2d2x5a0xjVERIU2EwTzAzdXVUTnVUNXBheWg1T3ExZXNZNEJTMzI3em1qTW0tVE1VR0JZ?oc=5",
-   "published": "2026-12-21T21:31:00+00:00",
-   "title": "Dutch Hacker Faces Murder Plot Allegations Against Google Researcher",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "de80848a753c540e",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
-   "published": "2026-12-21T21:23:47+00:00",
-   "title": "Apache corrige falhas de gravidade máxima no Traffic Server que podiam expor recursos protegidos",
-   "summary": "A Apache Software Foundation corrigiu 39 vulnerabilidades no Traffic Server, destacando-se duas falhas com a pontuação máxima de gravidade 10.0. O problema principal, identificado como CVE-2026-150543, afeta versões específicas do software de proxy e cache e resulta de falhas nas regras de controlo de acesso baseadas em IP. Esta falha permitia que um atacante remoto e sem autenticação acedesse e modificasse dados protegidos sob configurações específicas. A organização recomenda a atualização imediata para as versões corrigidas.",
-   "image": null,
-   "points": [
-    "A Apache corrigiu 39 vulnerabilidades no Traffic Server, incluindo duas com gravidade máxima.",
-    "A falha CVE-2026-150543 permite acesso indevido a recursos protegidos por falhas nas regras de ACL.",
-    "Atacantes remotos podiam explorar o problema sem autenticação para ler e modificar dados.",
-    "A Apache insta todos os utilizadores a atualizarem para as versões corrigidas."
-   ],
-   "title_original": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque estas vulnerabilidades críticas em servidores proxy podiam permitir o acesso remoto e não autorizado a dados protegidos.",
-   "todo": "Atualize o Apache Traffic Server para as versões corrigidas mais recentes e reveja as configurações das regras de acesso."
-  },
-  {
-   "id": "01f101975968fb2b",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2xDb1RoTWZzUzJIUmhYbmZtYkJBd0VKTHNiWU9NYW02ZThwSkNfYUxmcFhXaG1GTW0tY0dFT1VzZmlPQUVlNUU2QW5jUi0xRXZOVTdibU00SkgtblBkUkVYLXAxZTBNbXBMZ1h5ek42Yk5mcjRNMnVPeUFQQWRXMTBuUzBXOGNUQ0REVzludFctOUg5blBtb3IwZUdJejNYaG1sVjM5RkZlUDlrX1J0TEh2UDh4SDBNMFE?oc=5",
-   "published": "2026-12-21T21:22:31+00:00",
-   "title": "Andebol: Sporting vence Marítimo e vai entrar em 2027 no primeiro lugar",
    "summary": "",
    "image": null,
    "points": [],

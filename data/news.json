@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T16:42:53.624382+00:00",
+ "updated": "2026-12-26T17:04:27.837135+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 189,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 187,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "ada30f1d438aafba",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published": "2026-12-26T16:49:38+00:00",
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "summary": "O sistema de saúde norte-americano Orlando Health sofreu perturbações operacionais recentes devido a um ataque cibernético. A organização foi obrigada a desligar os seus sistemas informáticos para mitigar a situação. O incidente foi provocado pelo uso de inteligência artificial através da ameaça ARTEX. Esta ocorrência afetou a infraestrutura tecnológica da entidade na Florida.",
+   "image": null,
+   "points": [
+    "Alvo: O sistema de saúde Orlando Health, localizado na Florida.",
+    "O quê: Um ataque cibernético impulsionado por inteligência artificial, denominado ARTEX.",
+    "Impacto: A organização teve de colocar os seus sistemas de TI offline, causando perturbações.",
+    "Como: Utilização de tecnologias de IA maliciosas associadas ao grupo ou ferramenta ARTEX."
+   ],
+   "title_original": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a inteligência artificial está a ser utilizada para potenciar ataques informáticos a setores críticos como a saúde.",
+   "todo": "Manter os sistemas atualizados, implementar cópias de segurança offline e reforçar a monitorização de ameaças baseadas em IA."
   },
   {
    "id": "2f60e13c4ef555fb",
@@ -5927,6 +5950,23 @@
    "enriched": true,
    "why": "Importa porque a adoção crescente de IA traz novos vetores de ataque que exigem ferramentas especializadas de defesa e monitorização.",
    "todo": "Avalie os riscos associados às ferramentas de inteligência artificial utilizadas na sua empresa e garanta que dispõe de soluções de monitorização adequadas."
+  },
+  {
+   "id": "0041f5e64836e367",
+   "source": "TradingView",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRVpibDhpVEc0bEV4UHBaajREWEwyQ3I0Z0JwYzNydXBQbm13VVIzVnRwWVFaTEpYNkdTVkF4dV9RT3htRjZ3QVNLQXQ2amVuWjRDaHdSbEEzVHlDc1d0ZjR4bEtyUFdPMmg4QjVRSQ?oc=5",
+   "published": "2026-12-24T01:28:26+00:00",
+   "title": "Evernode será encerrada e relançada após ataque hacker e alerta contra compra de EVR",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "65be0f4542beb77e",
@@ -20327,248 +20367,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUhHZVNYMTVkQkk0bjdyV3dvbTdMamQ3S3A5YU04X1I3YjZQRzAzT2RyS2k3cUtqQW1vdGgwSlE2UzhyQ2lFaGItekNQcTdlR1h1NnB3NHVWYkdaTjJkYmpKU25HRVFNeU5NM3RDcnJIS2RoTVFYSHJIX0JSUF9LU0xzbUNmajZMa2NVWnRVWHRkNkJCVHlBYlJzTlFiSmRjaWkyQlJOT2ZjbGV1d3daN0hLMA?oc=5",
    "published": "2026-12-21T17:02:31+00:00",
    "title": "Brico Depôt alerta em Portugal para fuga de dados que pode expor Cartão de Cidadão",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "adcc025064e93981",
-   "source": "dnoticias.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDB1MEtLTHVTV1JBRGg4X0dfRXpNSXNjT2VFVklwNUVaOHdJOGx1ZGJYSUZFbXdadlNVbFplT015cU1HWmRWYjN6VmJZeThJb3lkM081TlQyc0ZFR05LT2dzT0hTd0ZxYURQcUxiT08wUG91N21zVWdCZ2FjejB2b1RzSk0xX3dvQVVtRExfVTZQTUdTdTJnOE04ZENRV0Ztcl9fQlkxV2t5R2ZDWGlLTnh0UFg2X0tESy1CMg?oc=5",
-   "published": "2026-12-21T17:00:00+00:00",
-   "title": "Portugal regista mais de uma centena de incidentes de cibersegurança por dia?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "f7fb845b05427a74",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/ia-torna-ataques-ciberneticos-mais-faceis-diz-ceo-da-microsoft/",
-   "published": "2026-12-21T17:00:00+00:00",
-   "title": "IA torna ataques cibernéticos mais fáceis, diz CEO da Microsoft",
-   "summary": "O CEO da Microsoft alertou que a inteligência artificial acelera os ataques cibernéticos e facilita a descoberta de vulnerabilidades a um ritmo superior à correção pelas empresas. O avanço tecnológico permite que agentes mal-intencionados executem ações complexas com mensagens simples, elevando os custos de proteção. Como exemplo recente de incidentes, o DOJ norte-americano sofreu uma invasão associada à exploração de uma falha em tecnologias Microsoft. O impacto incide sobre a segurança global e a necessidade de maior antecipação defensiva.",
-   "image": "https://www.estadao.com.br/resizer/v2/SMBRHRRTRROU7EUGKK42G23NSI.jpg?quality=80&auth=cd4777dfa96d6a993d8dfb41bf5a3f455744b1c4bd0b08a4a8c6a40ca025abda&width=710",
-   "points": [
-    "Satya Nadella alertou sobre o impacto da IA nos ciberataques.",
-    "A IA acelera a descoberta de falhas e reduz o tempo de resposta das empresas.",
-    "DOJ sofreu invasão recente associada a vulnerabilidade da Microsoft."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como a IA está a nivelar por cima as capacidades ofensivas, exigindo defesas mais rápidas e dispendiosas.",
-   "todo": "Mantenha os sistemas atualizados com urgência e reforce a monitorização face à velocidade dos novos ataques."
-  },
-  {
-   "id": "fb98a58140b7027e",
-   "source": "Observador",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXQ3Wkpha2wzSGtNOHhZYk5XODdZVm9RTFFsSGJIdlN4MC1acHRYY1VnbVFFQ1pSQ2xpSi1rWVFjZk5iZTJiVURkemxOcm1KV25CRU11czJJcU54YnBfMy1EQ1p5NjVGQnZDZkVTelJaZmt4cl9GeXk5ZE5abU5PZWhZVGR6ZE5aSnFpVmV4SXlXeGZhQUFRc0J1cWFIWnhUbUZwYWo2QWNDdU1aZ1lhTGJMYzE?oc=5",
-   "published": "2026-12-21T17:00:00+00:00",
-   "title": "Ciberataque à Caixa Geral de Depósitos: quais são os verdadeiros riscos?",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a9305b21338ca334",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "published": "2026-12-21T16:59:49+00:00",
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "summary": "A Meta e a Microsoft decidiram acelerar os seus cronogramas de migração para a criptografia pós-quântica devido ao avanço tecnológico impulsionado pela inteligência artificial. A Meta planeia concluir as atualizações criptográficas necessárias até ao final de 2027, logo após a Microsoft antecipar o seu próprio calendário. Esta corrida tecnológica visa preparar a infraestrutura para futuras ameaças informáticas avançadas. O impacto foca-se na proteção antecipada de dados corporativos perante a computação quântica.",
-   "image": null,
-   "points": [
-    "Meta e Microsoft aceleram migração pós-quântica.",
-    "Meta aponta conclusão das atualizações para o final de 2027.",
-    "Medida antecipa-se aos riscos de segurança futuros."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Antecipa a proteção de dados críticos contra futuros ataques facilitados pela computação quântica e IA.",
-   "todo": "Avalie a preparação criptográfica dos seus sistemas e acompanhe as normas para a transição pós-quântica."
-  },
-  {
-   "id": "7738acbed1bc5bed",
-   "source": "AOL.com",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWNfS053RFdUMDJUZC1Tb01TMTd0ZzRaMjUzUW9nbXQ3U3N2ZVBNdDRWeUJ2UWR2SGgyOG5lNmM1YnU3QXlpYmdfb0Z3TG5CY2F5WVpjWFRSdXV6dU13bV8yMWRuQnM2TVE4ZWVpREtmTGFoUDNHRlJua1FlQVd0ZlBMQWZVSEliUWc?oc=5",
-   "published": "2026-12-21T16:59:44+00:00",
-   "title": "Spain's traffic authority says services hit by cyberattack",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "41470963e5bd8af1",
-   "source": "Opinião em Pauta",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2dhemZDZURmeG82MzBxMEM1UEx3R083c3lzT3EySkdPRXNmN2ZEbzlWeGFEWGttTjBqcnVzV2NxeUlCNkU3MnNrRGxPdWZ2cUszWUE5c2pNc2UzalFRdmM5azBWUEJ6ZTEtZEhod0J6MWJHNnhEUk0xUlVaZTBvLVFhLXM1WGhoUWt0djMwU0Y?oc=5",
-   "published": "2026-12-21T16:59:00+00:00",
-   "title": "Crescem os ataques digitais a empresas e órgãos públicos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "fa6a5ba53ea42280",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYzNNTWhkMURfQ2xhWVFTeHNOZ0VZbFF6b04xS2V1ai1wQVZob0dMREVMSjR2aVRhU3UxTGxFNnVtc1hzLTktYVVOa25ZWGplMklncHVWWGJxZllZanZxbFRIcGhPREVZOUFpTnF2cmtWMm5JMVoxUHNlbjNVSUJRLXlXV3VlUWFIWkNOdGlSUkJQZXJmUTcyQmpfVDJsNFNiUVdTTDBNbzJKbXhUSXJuSmYwREhURlprMmZ5aUNjY01oYjdBZFRoOFE3TzFrWmRaX3hvQ28xc181WlFsQWpwU2xZb2NhN1FHYWxwTVRlLXhvLUNU0gHvAUFVX3lxTE1LTFl2Tkg3UVgtMElMclF3QjE3TGQtVHJrSTA3bE10TDZ5cFAtTU13cXVwa2JHbV82Wk45Sld5TnZrcHFqQl9hcmI5NHRBcTk2OE13WmlkWkt5aHVXX3ZnNzB4MW5Gem5NWVBBRmFXV3o0Q29XSFZtY0RoUmt5aXRiV2pSQnVzd1ZsOWhfQUtWX3NIc0IxdDd2TUMzcm1MeVpYbVVxNzYxd2EyS3N4dEN0UklqdlV1eGtjbzNYd0JsMGlWODVZWmMtaEZkNlR0cXVndXpWWUFyZmc0V0ZlYmJxTHpGaFJQSVFpOUpUOXlV?oc=5",
-   "published": "2026-12-21T16:51:17+00:00",
-   "title": "Acesso ao site e app da CGD pode demorar dois dias a ser reposto, alerta Centro de Cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "84af5212a824d861",
-   "source": "CERT-EU",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://cert.europa.eu/publications/security-advisories/2026-029/",
-   "published": "2026-12-21T16:48:57+00:00",
-   "title": "2026-029: Vulnerabilidade crítica no Keycloak",
-   "summary": "A RedHat emitiu um aviso a 15 de dezembro de 2026 para alertar sobre uma falha crítica de autenticação no Keycloak. O problema afeta instalações configuradas com intermediação de identidade externa, permitindo que atacantes se façam passar por utilizadores locais e administradores. O CERT-EU aconselha a atualização urgente das plataformas afetadas para mitigar o risco.",
-   "image": null,
-   "points": [
-    "A RedHat publicou um alerta sobre uma falha crítica no Keycloak a 15 de dezembro de 2026.",
-    "A vulnerabilidade afeta sistemas com brokers de identidade externos configurados.",
-    "Os atacantes podem explorar a falha para assumir a identidade de administradores locais.",
-    "O CERT-EU recomenda a aplicação imediata das atualizações de segurança disponíveis."
-   ],
-   "title_original": "2026-029: Critical Vulnerability in Keycloak",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Permite que atacantes obtenham privilégios administrativos totais em sistemas de gestão de acesso vulneráveis.",
-   "todo": "Atualize o Keycloak para a versão corrigida o mais rapidamente possível e reveja as configurações de autenticação externa."
-  },
-  {
-   "id": "fafce131718cec91",
-   "source": "Microsoft Security Blog",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-   "published": "2026-12-21T16:48:41+00:00",
-   "title": "Para além do ARTEX: O que o CyberStrikeAI ensina aos defensores sobre estruturas ofensivas baseadas em agentes",
-   "summary": "A inteligência artificial transformou a velocidade e a escala com que os cibercriminosos detetam e exploram vulnerabilidades nas organizações. Novas estruturas ofensivas baseadas em agentes permitem planear ataques, executar ferramentas de segurança e adaptar estratégias de forma autónoma. O Microsoft associou o CyberStrikeAI a ataques reais, incluindo uma intrusão num fornecedor de serviços de internet. Esta ameaça permite aos atacantes explorar múltiplos caminhos em paralelo a uma velocidade que impede a interceção manual tradicional.",
-   "image": null,
-   "points": [
-    "Estruturas ofensivas baseadas em agentes automatizam o planeamento e a execução de ciberataques.",
-    "O Microsoft detetou o uso malicioso do CyberStrikeAI num ataque a um fornecedor de internet.",
-    "A ferramenta permite explorar várias vulnerabilidades em simultâneo a velocidades extremas."
-   ],
-   "title_original": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a automação por IA acelera drasticamente os ataques, tornando a resposta manual ineficaz.",
-   "todo": "Mantenha as aplicações atualizadas, proteja credenciais expostas e elimine servidores com permissões excessivas."
-  },
-  {
-   "id": "07d950967f32aaf1",
-   "source": "Malwarebytes",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORjY2cG9nRS1PVF9lRWJDTjRza0pONGkxTFNpTW5rRmpwaHdoZXFka1hmcEdUaG1IcE5sQ2w3RnVyR2NkQVM3NXZGN1pCS3Bmd3h2MzVBZGd3aUJOVHZTZ0NKSks3SmpQTTVkVzY3cTNSZG95S1RKVnVnX2xVSmtxNzlhczJvWFZZay1sSXJSeTJsbk8yR3VQeFBwTmt5aDdLbDl0WGgzblBBNjFEQmVIN093?oc=5",
-   "published": "2026-12-21T16:47:49+00:00",
-   "title": "Aplicações falsas do Muse foram roubadas. Facebook contas, mesmo com a autenticação de dois fatores ativada",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "1ff645028a7bcf52",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjdMeWJScGhCeDJ5Q1ZmUGZsUHFyeEdlNmJ4aHhLR3pYa3l2MkFlRUl3aGpqeWh0aTdlSmF0WWNWWDBmNjMzMW5zQ21GTklHeUFpT2d5SXh5MTJxaGRicnpjN3BQeG1XSkdEZGIwd2ZOcWd1Q0kyZWc0Z3ZuTS0tX0xDdVgwTGE1OGZaM3ZacDFRRlNmXzJKLUc1U3d3OWJTMDYwaVpRRlM?oc=5",
-   "published": "2026-12-21T16:46:31+00:00",
-   "title": "VÍDEO: Rúben Neves assiste na goleada do Al Hilal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a3abdb671f39f79f",
-   "source": "Jornal de Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRFpDTXI3VVRwSkVnc2RsTC1BbUdOUEpRQThaTXFQZUZ5eGhhOXRfYWdIWUV0ZnpHajJSRi1mYmh4eWNraG5MX0N5QzZ6b1NycTRCQWdEN1BZT3RqNEF2d09IZ2VnRGdNUUlsekRDb2pfcEpwZVptUHFQTTBodklGNU1zN0d4blhWYUY2RHBhb0I5Ti05R2ZneDlkT25waVlYeHpsaTAzVDNQUFJjUWVtMmpUUGJTTGhEQWp4cHdWZjFHeWNreDJncnFHMkxkNmRUUWlWcWx6eELSAcoBQVVfeXFMT0NpeC1WaDRueGVHNGt3QmRHbG9iLXdSclBUYjJnVVhpVjNRQU9jTHhEU0tVQk9JNHEzZUp2bndwUmtzbl9VdFBYeURWYWtwVkRkVmpBZHJlczZLZUtqbjE3VnB2VG5nMlhfTnhVMTl5SlhHeVpwb0ZiVmw4OElBSFFVbWxZSjZIN201QXZBNk1lM1BMeXFlVEZuUWc2d2F6dUdZLW13bUdBbERyLW83LXhxUUN5c01NSm5yN1M5d2RzX3kxYzA0bDBKQQ?oc=5",
-   "published": "2026-12-21T16:45:00+00:00",
-   "title": "Desafio já não é só evitar ataques, mas garantir que serviços continuam a funcionar, diz especialista",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "72b7e6dd02ebf16d",
-   "source": "Tu Futbolero",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOWt6LUUxZW5IYkNEZUlEczBGVUpEYTRTdUVCcHZxQXJsN3NsdWlPeDd0RVNOelJndGh5dXQ5UWpyVXNVbDNHUDRfVkx1NV9MN1pKN1FqTUNlT0M3NE9PNjF4eWlKVmwybFhHa0tteHZzeldsa2t2andQdXpQNU5jQ3VFYUY3WGlIVXZTVjFGbk5FV193cWtlaS1LQ181WTZj?oc=5",
-   "published": "2026-12-21T16:41:29+00:00",
-   "title": "PSG hit by cyberattack, season ticket holders' data may be exposed",
    "summary": "",
    "image": null,
    "points": [],

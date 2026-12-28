@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T00:03:14.074973+00:00",
+ "updated": "2026-12-28T00:18:04.437182+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -345,7 +345,7 @@
  "translation": {
   "provider": "nenhum",
   "done": 0,
-  "pending": 167,
+  "pending": 166,
   "unenriched": 0,
   "errors": []
  },
@@ -14641,46 +14641,6 @@
    "enriched": true,
    "why": "Importa porque a escassez de recursos na resposta a incidentes torna o cumprimento dos prazos e regras regulatórias atuais extremamente difícil para as organizações.",
    "todo": "Antecipe cenários de crise reforçando parcerias prévias com fornecedores de serviços forenses e assessoria jurídica."
-  },
-  {
-   "id": "b63a7da8ad5b269a",
-   "source": "MS-ISAC (CIS)",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164",
-   "published": "2026-12-23T00:10:23+00:00",
-   "title": "Múltiplas vulnerabilidades na plataforma ServiceNow AI podem permitir a execução arbitrária de código",
-   "summary": "Foram descobertas falhas de segurança na plataforma ServiceNow AI, sendo a mais grave capaz de permitir a execução arbitrária de código. Esta plataforma em nuvem é amplamente utilizada por entidades governamentais, bancos e grandes empresas para gestão de serviços de TI e automação. Com uma exploração bem-sucedida, um pirata informático pode instalar programas, alterar dados ou criar novas contas de utilizador com total privilégio, dependendo das permissões da conta afetada. O impacto tende a ser menor em contas com privilégios reduzidos em comparação com contas administrativas.",
-   "image": null,
-   "points": [
-    "Descobertas falhas graves na ServiceNow AI Platform.",
-    "A vulnerabilidade principal permite a execução arbitrária de código.",
-    "Atacantes podem roubar ou apagar dados e criar contas administrativas.",
-    "Contas com menos privilégios limitam o impacto potencial."
-   ],
-   "title_original": "Multiple Vulnerabilities in ServiceNow AI Platform Could Allow for Arbitrary Code Execution",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a plataforma é muito usada por grandes organizações e o acesso indevido pode comprometer dados críticos e sistemas inteiros.",
-   "todo": "Atualize a plataforma ServiceNow com as correções disponibilizadas pelo fabricante e reveja os privilégios das contas de utilizador."
-  },
-  {
-   "id": "725ae4e7fe0174aa",
-   "source": "The Brussels Times",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQck9teVl1N2VUemVKQ1kwM0ZNa2NnMi1kR3pIRklDU1lYdERLTmdWMjNXdXdONFIxRThrcGFSSG1vOFo1X0thSl9icmt3RFdjLVlBMjEwV0hvWVVqaUNOU3NtZllHVEZ3THQ4Mi15WWVuRlhlVkxjd0pROUE1cndQM3dxODJXalNsaHJsVg?oc=5",
-   "published": "2026-12-23T00:07:57+00:00",
-   "title": "Portugal's largest bank targeted by cyberattack",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

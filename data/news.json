@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T06:57:48.551314+00:00",
+ "updated": "2026-12-28T07:03:36.266671+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
@@ -123,8 +123,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "DataBreaches.net",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 168,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 166,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "8b4e3c1c8f6335ae",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/microsoft/windows/falha-critica-windows-11-smb-cve-2026-126983/",
+   "published": "2026-12-28T07:00:00+00:00",
+   "title": "Windows 11: falha crítica sem correção deixa apagar ficheiros e Microsoft deixa aviso",
+   "summary": "A Microsoft confirmou a existência de uma falha de segurança crítica no protocolo SMB 3.1.1, que afeta o Windows 11 e o Windows Server. O problema, registado sob a identificação CVE-2026-126983, ainda não dispõe de uma atualização de correção oficial. Esta vulnerabilidade concede a atacantes não autenticados a capacidade de aceder, modificar ou eliminar dados nos sistemas afetados. A situação representa um risco severo para a integridade dos dados nas organizações e utilizadores afetados.",
+   "image": null,
+   "points": [
+    "Afeta o Windows 11 e o Windows Server através do protocolo SMB 3.1.1.",
+    "Identificada como CVE-2026-126983 e considerada de gravidade máxima.",
+    "Permite a atacantes sem conta aceder, alterar ou apagar dados.",
+    "A Microsoft confirmou o problema mas ainda não lançou uma correção."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque permite a intrusos manipular ou destruir dados críticos sem necessitarem de credenciais de acesso.",
+   "todo": "Monitore os avisos oficiais da Microsoft e aguarde pelo lançamento da atualização de segurança para aplicar a correção."
   },
   {
    "id": "3fd71c4df9140b31",
@@ -14810,51 +14833,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "b0bb7cf042ecf869",
-   "source": "Help Net Security",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-   "published": "2026-12-23T07:00:10+00:00",
-   "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-   "summary": "O CEO da IO, Chris Newton-Smith, explicou em entrevista como as equipas de segurança devem lidar com o uso não autorizado de ferramentas de inteligência artificial nos locais de trabalho. Quando ocorre uma fuga de dados confidenciais através de chatbots, as empresas devem analisar primeiro os seus próprios registos para rastrear a informação. O especialista detalha as perguntas adequadas a fazer ao trabalhador envolvido, as expressões que se devem evitar e as medidas de controlo para mitigar estes riscos.",
-   "image": null,
-   "points": [
-    "Chris Newton-Smith explicou como gerir o uso de IA não aprovada no trabalho.",
-    "Empresas devem analisar os próprios registos para rastrear dados acedidos.",
-    "É importante saber o que perguntar e evitar ao trabalhador envolvido.",
-    "Existem controlos específicos para reduzir a utilização não autorizada."
-   ],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque ajuda as empresas a responder de forma eficaz quando funcionários partilham dados confidenciais em chatbots não autorizados.",
-   "todo": "Defina políticas claras sobre o uso de ferramentas de IA no trabalho e eduque os colaboradores sobre os riscos de partilhar dados confidenciais."
-  },
-  {
-   "id": "bcee4e2ddf561dc4",
-   "source": "WIRED Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-   "published": "2026-12-23T07:00:00+00:00",
-   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "summary": "A primeira-ministra da Estónia apresentou medidas rigorosas para traçar o rumo contra a agressão russa até 2027. As propostas incluem o encerramento das fronteiras aos cidadãos russos, o bloqueio das exportações de alumina e um maior aperto regulatório sobre as criptomoedas. Estas ações pretendem limitar os recursos e exercer pressão sobre a Rússia.",
-   "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
-   "points": [
-    "A primeira-ministra da Estónia propôs medidas contra a agressão russa para 2027.",
-    "As ações incluem fechar fronteiras a cidadãos russos e bloquear exportações de alumina.",
-    "Pretende-se também apertar o cerco e a regulamentação sobre as criptomoedas."
-   ],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa para conhecer as estratégias políticas planeadas a nível europeu para combater a ameaça russa através de restrições financeiras e tecnológicas.",
-   "todo": ""
   }
  ]
 }

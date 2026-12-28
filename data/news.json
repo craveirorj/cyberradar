@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:03:22.036558+00:00",
+ "updated": "2026-12-28T22:22:46.775668+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -123,8 +123,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -219,7 +219,7 @@
   {
    "source": "The Register Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Help Net Security",
@@ -243,8 +243,8 @@
   },
   {
    "source": "Graham Cluley",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "HackRead",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 144,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,46 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "44b89d9f6b0b75bc",
+   "source": "The Register Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "published": "2026-12-28T22:03:09+00:00",
+   "title": "Anthropic sob críticas por recolha de metadados em utilizadores do Claude",
+   "summary": "A empresa Anthropic enfrentou críticas após ser descoberto que as suas aplicações Claude Desktop e Claude Code CLI podiam recolher um volume considerável de metadados dos sistemas dos utilizadores. Um utilizador revelou online a existência de dezenas de pontos de dados recolhidos, incluindo configurações de sistema, dados de hardware e informações de contas. Um funcionário da Anthropic justificou a situação afirmando que se tratou de um teste temporário para detetar fraudes e revenda de acessos. A funcionalidade acabou por ser desativada e removida após a denúncia pública.",
+   "image": "https://image.theregister.com/?imageId=5318509&width=800",
+   "points": [
+    "A Anthropic recolheu metadados detalhados de sistemas através do Claude Desktop e Claude Code CLI.",
+    "Um utilizador detetou dezenas de pontos de controlo e dados recolhidos pelas aplicações.",
+    "A empresa alegou que os dados serviram para um teste interno contra contas falsas.",
+    "O módulo de inspeção foi desativado e removido na sequência das críticas."
+   ],
+   "title_original": "Anthropic under fire for hoovering up metadata on Claude users",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como a recolha excessiva de metadados por ferramentas de IA pode expor dados sensíveis dos utilizadores e sistemas.",
+   "todo": "Reveja regularmente as permissões das aplicações instaladas nos seus dispositivos e mantenha-se informado sobre as políticas de privacidade dos serviços que utiliza."
+  },
+  {
+   "id": "dbbeeec8830a22ca",
+   "source": "24Horas.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNkZ4ZzFTODlLczB1YVZyQ2xmWFNQMVhTTnBfSmtGN0dfM3M3NkM4YVlXel9RRlJwRURFcVVzSGRjM3BJRlJ4UkFGUzhIckVMWTRuc1Nsc1dvUlJzWG82YlBsVmtJMHJfWjVzVA?oc=5",
+   "published": "2026-12-28T22:00:00+00:00",
+   "title": "ALVO DE BURLA, DOJA CAT REVOLTA-SE",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Phishing/Fraude",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "4d67993bdc1e92e4",
@@ -13966,23 +14006,6 @@
    "enriched": true,
    "why": "Permite compreender como os cibercriminosos utilizam e gerem ferramentas de inteligência artificial em ataques automatizados.",
    "todo": "Audite regularmente as configurações de servidores e diretórios para evitar a exposição acidental de dados ou ferramentas sensíveis."
-  },
-  {
-   "id": "ba81d1a18cc405f7",
-   "source": "NewsBreak: Local News & Alerts",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeXczd1BheUoyZ0FZUkhtUFZodXJxcFJnbUtfUFplaDYxcnRGWmdNOUIwLUF5b2M4aVJsdHZGRUZYbS0zbW1rTmtrZHJJUElGUWdfS0hlYlhvQUt5b0lLNFd3UDZlNXZ1SkhLTkNJM0paR0lrUV94T3RHNFN3Q2ZYZHhWUjRLLWJNdTZVdU5yZ2lDLVBVcU9kcWIzSTlPNzFoV1RXYldTRzJLdjZmYm1hTm1aTlJFWmpXczhzMm55ZUp3b0wwRjRSaWxhWQ?oc=5",
-   "published": "2026-12-23T22:03:03+00:00",
-   "title": "Portugal puts its cyber crisis office on alert following bank attack",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

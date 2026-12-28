@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:03:16.847168+00:00",
+ "updated": "2026-12-28T03:22:59.559871+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -123,8 +123,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 165,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "1535b36aa7acfbbb",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published": "2026-12-28T03:04:29+00:00",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "O projeto Vim emitiu um aviso sobre uma vulnerabilidade crítica que afeta versões vulneráveis do editor de texto em terminal. Ao abrir um ficheiro de texto criado para o efeito, é possível executar comandos no sistema operativo com os privilégios do utilizador afetado. Esta falha consegue contornar a configuração estrita de 'modeline', criada para limitar alterações permitidas num ficheiro. A vulnerabilidade recebeu a identificação CVE-2026-160591 e uma pontuação de 8,5, sendo considerada de risco elevado.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
+   "points": [
+    "Vulnerabilidade no Vim afeta versões vulneráveis do editor em terminal.",
+    "Abre portas à execução de comandos do sistema operativo ao abrir ficheiros maliciosos.",
+    "Contorna as verificações da definição estrita de modeline.",
+    "Identificada como CVE-2026-160591 com uma pontuação de gravidade alta de 8,5."
+   ],
+   "title_original": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite a execução remota de comandos no sistema do utilizador apenas através da abertura de um ficheiro de texto.",
+   "todo": "Atualize o Vim para a versão com o patch 9.2.1608 e evite abrir ficheiros de texto de origem desconhecida ou não信頼."
   },
   {
    "id": "fb9bf7679175d798",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:44:11.295225+00:00",
+ "updated": "2026-12-28T17:03:51.749393+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -74,7 +74,7 @@
   {
    "source": "Dark Reading",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SecurityWeek",
@@ -84,12 +84,12 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -249,12 +249,12 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,7 +314,7 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
@@ -338,18 +338,16 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
   "provider": "gemini",
-  "done": 5,
+  "done": 3,
   "pending": 155,
   "unenriched": 0,
-  "errors": [
-   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-  ]
+  "errors": []
  },
  "items": [
   {
@@ -373,6 +371,51 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "dea7c19d98325fad",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+   "published": "2026-12-28T16:59:13+00:00",
+   "title": "Google coloca barreiras de proteção contra quebra de criptografia no Gemini",
+   "summary": "A Google começou a implementar novas salvaguardas nos seus modelos de inteligência artificial Gemini, nomeadamente o Carbon e o Neon, para impedir que sejam utilizados na quebra ou enfraquecimento de protocolos de criptografia. A medida surge na sequência de progressos na criptoanálise e de alertas oficiais para a necessidade de transição para a encriptação pós-quântica. A empresa garantiu que o impacto na investigação defensiva e educacional será mínimo, afetando apenas pedidos muito específicos. Esta alteração reflete a atualização das políticas de utilização proibida de IA da empresa.",
+   "image": null,
+   "points": [
+    "A Google adicionou barreiras de segurança aos modelos Gemini para impedir ataques a protocolos criptográficos.",
+    "A medida protege pressupostos matemáticos e classes de complexidade fundamentais para a segurança digital.",
+    "A empresa assegurou que a investigação defensiva e a educação continuam a ter acesso desimpedido.",
+    "A decisão acompanha avisos governamentais para acelerar a migração para a encriptação pós-quântica."
+   ],
+   "title_original": "Google is putting crypto-cracking guardrails on Gemini",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque previne o uso de inteligência artificial avançada para comprometer a segurança de sistemas criptográficos essenciais.",
+   "todo": "Acompanhe os avanços na encriptação pós-quântica e prepare os seus sistemas para futuros padrões de segurança."
+  },
+  {
+   "id": "d9a283849d38af84",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "published": "2026-12-28T16:45:00+00:00",
+   "title": "Coinbase confirma incidente de segurança após roubo de 84 milhões de dólares no Dia de Natal",
+   "summary": "A plataforma Coinbase foi alvo de um incidente de segurança no dia de Natal, resultando no roubo de mais de 80 milhões de dólares em criptomoedas. O acontecimento foi confirmado pela própria empresa, embora os detalhes específicos sobre como o ataque foi executado não tenham sido avançados no texto. Este roubo de ativos digitais representa um duro golpe na segurança da plataforma durante o período festivo. O impacto traduziu-se numa perda financeira significativa em criptomoedas.",
+   "image": "https://cms.therecord.media/uploads/Coinbase_d8f689fd59.jpg",
+   "points": [
+    "A Coinbase confirmou um incidente de segurança ocorrido no dia de Natal.",
+    "O ataque resultou no roubo de mais de 80 milhões de dólares em criptomoedas.",
+    "A plataforma foi diretamente visada, sofrendo perdas financeiras avultadas."
+   ],
+   "title_original": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que grandes plataformas de criptomoedas continuam a ser alvo de ataques altamente lucrativos, mesmo em dias feriados.",
+   "todo": "Reforce a monitorização de segurança e garanta que utiliza autenticação multifator robusta e armazenamento a frio para ativos digitais."
   },
   {
    "id": "9a1e48027e237cad",
@@ -600,6 +643,23 @@
    "enriched": true,
    "why": "A segurança de plataformas de IA é crítica, e a rápida resposta da empresa visa mitigar riscos de acessos indevidos.",
    "todo": "Altere imediatamente as suas palavras-passe e credenciais de acesso à plataforma Mistral AI."
+  },
+  {
+   "id": "8e94cb0f6838f52f",
+   "source": "sapo.pt",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3VGTDFBck1tejFvWmJxc196Sy04QlFXUzhpN0c1N3N6XzZJVWVEZW4tOFFZU0hILWhpY0tDZ25zcFpSX2ZIQXZHWW5kLXBBRTZ3WWVzcjdUWXVURW52QXhoSzEtSE5ZTmVoVWJxejFzZFE0RVI3UlZSTFFCNGZNTnRaR3VRMTR3Q0NzQzFaQjdfNll5NERpMjN0MlNEQlVnR2xhZUw4Y0VINVNaVzFPUDBnbFRzQQ?oc=5",
+   "published": "2026-12-28T15:35:00+00:00",
+   "title": "BNU Timor deteta alerta de cibersegurança e suspende acessos ‘online’",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "1d9fde817b8c6759",
@@ -1081,6 +1141,28 @@
    "enriched": true,
    "why": "Protege as comunicações contra ameaças futuras decorrentes do desenvolvimento de computadores quânticos.",
    "todo": "Mantenha a aplicação WhatsApp sempre atualizada para a versão mais recente."
+  },
+  {
+   "id": "97aaab849b250045",
+   "source": "Dark Reading",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "published": "2026-12-28T14:00:00+00:00",
+   "title": "Reavaliando a Bola de Cristal Cibernética: Será que 2026 correspondeu às expectativas?",
+   "summary": "Uma análise retrospetiva, realizada um ano após as previsões da Dark Reading para 2026, avaliou o estado real da cibersegurança. O estudo examinou quais as tendências que ganharam aceleração, aquelas que estagnaram e o papel transformador da inteligência artificial. Concluiu-se que a IA alterou o panorama sem, contudo, reescrever os fundamentos da segurança digital. O impacto reflete-se numa compreensão mais madura de como as ameaças e as tecnologias evoluíram no setor.",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&quality=80&disable=upscale",
+   "points": [
+    "Uma análise examinou o cumprimento das previsões de cibersegurança feitas para o ano de 2026.",
+    "O estudo identificou tendências que aceleraram e outras que acabaram por estagnar.",
+    "A inteligência artificial modificou o cenário tecnológico sem alterar os fundamentos da segurança."
+   ],
+   "title_original": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque permite avaliar com precisão o impacto real das novas tecnologias face às previsões da indústria.",
+   "todo": "Mantenha uma estratégia de cibersegurança focada nos fundamentos enquanto acompanha a evolução das ferramentas de inteligência artificial."
   },
   {
    "id": "c13ba256e1639112",
@@ -2186,6 +2268,23 @@
    "todo": "Atualizar os planos de resposta a incidentes e monitorizar continuamente os sistemas digitais para detetar atividades anómalas."
   },
   {
+   "id": "a7fef071c7cead57",
+   "source": "TVI Player",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMllqM2N3QlFkUzlzY3E3TXp1LTRJcEVMTEdtZmRRUXEwY1M5QUVtTFhPdjFGczEtUjcwX3Q0d0owX3dMSHlMVlNySWVtU2RVODMweVpkWjhhWDlRR0lWWWlaaC1hTGVSSlBmMElDT1hLRWRjdDY2SFVVVi1tbGt4YXNEcmtodUpJVHYwOHRfWTFGc2c2VEQ3SWQ2UFgzbmM?oc=5",
+   "published": "2026-12-28T09:48:00+00:00",
+   "title": "As armas que Trump diz ameaçarem os EUA: \"Facilmente conseguiriam destruir estes sistemas\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "f73b9ae4d9bceefa",
    "source": "Executive Digest",
    "region": "PT",
@@ -2257,6 +2356,23 @@
    "enriched": true,
    "why": "Importa porque demonstra a rápida adoção por atacantes de novas ferramentas maliciosas de código aberto para comprometer servidores através de falhas conhecidas.",
    "todo": "Atualize e aplique patches de segurança nos servidores Microsoft IIS para mitigar vulnerabilidades exploradas."
+  },
+  {
+   "id": "b942c7ea2f6dcb49",
+   "source": "Consumidor Global",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTFpFVHR3ck95Zk8wNk9Ma3BtWWkwQVVxSlkwNVJIMTU0aGs2dXFfeEsyZUo2OS1BSElRczFxMDNvNjZqVURtalJkczZsSzRzbm9ld0xRX3hUZFNTSFlIc0cwWFB1Q2dJTk5jWl9DWXhLMk5jMFpPZFdhTDZ6YkV4ZHpEbm9vQ2ZuWldrbERhYWRBUVVTdFFmY3hLa09GUTR0V1BxUnhhSEs0ZGRGYU9yU0VnOGtPUVlCU242NmpnMEY1UdIBxwFBVV95cUxNWWRhT2lZYmNDVXFURkJ6cndKbzRIUmkyQVVtbXMxcG9sOEJUUTdwOUd6MG1CMmQ4dUw2RE1RaF9zc3BTVUh4c1hvaU1iTEhfVlVJbmk0U0pEYTc4NEtQajM1RnNqODhfYUlsaHROd3BLaV9WLVVZdzk2T1Y1a0l2X1dCNzZ4TXRhMzUxVEV4OHVyQ1pGYk9iemlpQ2lQUzJpWWZ5UGlnWWlnNkFQQ0hDaVRDZkh0cFMxeF91bnlPZDk1ZUJGNWpn?oc=5",
+   "published": "2026-12-28T09:36:27+00:00",
+   "title": "A Ikea lança este aviso aos seus clientes após sofrer o ciberataque",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "985d9e7afd19891e",
@@ -14176,169 +14292,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0dHQUZ6UE5laEloTHl4cElhOHNnNVRMblpESS1YNGpiQ2VKaWZVaUxzLTBhRVV5TjJhN0gxTFhQRDZWMFZ5VTlCQWRoMnJiU3NhOG9JeEhvSlBGYTdkeFNkcGRCdkJoazR4TXRkcFpHbXBKZXNGTU5CTjdCbk9TNQ?oc=5",
    "published": "2026-12-23T17:05:24+00:00",
    "title": "Portugal ativa Gabinete de Crise para a cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ab2da6e61297a8a2",
-   "source": "Pplware Segurança",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://pplware.sapo.pt/internet/seguranca/cncs-identificou-5-730-vulnerabilidades-em-115-entidades-nacionais-durante-2026/",
-   "published": "2026-12-23T17:00:00+00:00",
-   "title": "CNCS identificou 5.730 vulnerabilidades em 115 entidades nacionais durante 2026",
-   "summary": "O Centro Nacional de Cibersegurança (CNCS) detetou milhares de falhas informáticas em mais de uma centena de organizações em Portugal. As entidades afetadas já foram alertadas pelas autoridades para aplicarem as correções necessárias nos seus sistemas. O anúncio foi feito pelo coordenador do CNCS, Lino Santos, num momento em que o país regista um aumento preocupante de ameaças cibernéticas.",
-   "image": null,
-   "points": [
-    "CNCS encontrou 5.730 vulnerabilidades em Portugal.",
-    "Foram atingidas 115 entidades nacionais desde o início de 2026.",
-    "As instituições notificadas tiveram de corrigir as falhas detetadas.",
-    "O país enfrenta um agravamento nas ameaças informáticas."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia o aumento expressivo das ameaças em Portugal e a urgência de corrigir falhas de segurança nas organizações.",
-   "todo": "Reveja e corrija rapidamente as vulnerabilidades apontadas pelas autoridades e mantenha os sistemas atualizados."
-  },
-  {
-   "id": "896f13cb1d242513",
-   "source": "Pplware",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHg4ZzFZMHljME8yWjlDTUM0eFRHYTRYUHRYNXNzMnBtMnNISUlkVGtTU1lVTzliT2VZUVBnUWNCdTJwOUxkOGk3Z1FldWQyU05wYUp5eVl4eDBiM1F3TmlnbE1PYzREeXN1SHNzbFd5c3V2b1pxWGd1LWU5T2pfbXc5a0sxendZS2FsS0kyM0RTMHowa0t4YlB6NVp6dGhodEprMm1Ua2UzTEg0R1ZHWmZxOEFZczlGQzVBME1xcmTSAcYBQVVfeXFMTVdhYkp0M18tZlhxMFAybGlzVXRvSXJTNTh1RDhtU3pORE1DY0otU1IyYkxyMXRjb1BCUXhwalZMVGI5V3BGTEtJTmUzcjM1ZmEwX1hMQTI1aFhSRHlsZTJteWFBcktfb2E5dy1Qa2I5YWNjLUphbkMtSU1jN1NKc0RkeEpEemFuVXo3b2VrbzhhWWZLRGRxOGpNWUVvc1I1c0xIb003Ulg3aG5GbDFkZmstWFpQLUc1WExGN0lZaWJrVE1rLWhR?oc=5",
-   "published": "2026-12-23T17:00:00+00:00",
-   "title": "CNCS identificou 5.730 vulnerabilidades em 115 entidades nacionais durante 2026",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "261a39fae3a582e3",
-   "source": "Pasquale Pillitteri",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFg0bTR1V1lycHZNRnJBazl5MXlpeGJ4UlQ2RjVpNlNFTlZlcW40OGJYU012TnN6OGkybXBjYmpONTVBNGNRZmVWVm9SYktBU01pcWxwaXdyT21GZ1FuUTJ3eFV2UDd3WEstRXV3Z2l6TmxYYnlLMkdQZG1OcFFJenlCREZkNDFPMkoxS3VmemVQaGJseE5sWnEwOFVPdHV3?oc=5",
-   "published": "2026-12-23T16:57:12+00:00",
-   "title": "Apple hackeada? SafePay ameaça vazar dados, mas as provas são fracas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "98d411f550cc9594",
-   "source": "CyberScoop",
-   "region": "US",
-   "lang": "en",
-   "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-   "published": "2026-12-23T16:55:31+00:00",
-   "title": "Palo Alto Networks vai comprar a startup de segurança de IA ofensiva Terra Security",
-   "summary": "A Palo Alto Networks anunciou a intenção de adquirir a startup Terra Security por um valor avançado pela imprensa de 550 milhões de dólares. A tecnologia da Terra utiliza enxames de agentes de IA para testar aplicações, APIs e redes, detetando falhas exploráveis e aplicando correções virtuais temporárias. Esta aquisição visa integrar ferramentas de teste ofensivo automatizado na plataforma Cortex da empresa compradora. A medida surge como resposta ao uso crescente de estruturas ofensivas automatizadas por parte dos cibercriminosos.",
-   "image": null,
-   "points": [
-    "A Palo Alto Networks vai adquirir a startup Terra Security.",
-    "A tecnologia usa agentes de IA para testar falhas e aplicar correções.",
-    "A solução será integrada na plataforma Cortex da Palo Alto."
-   ],
-   "title_original": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra a corrida das grandes empresas de cibersegurança para integrar IA ofensiva automatizada na defesa.",
-   "todo": "Atualize e avalie regularmente as defesas de rede com testes automatizados para acompanhar a velocidade dos ataques modernos."
-  },
-  {
-   "id": "8c199f247f37ffec",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "published": "2026-12-23T16:50:51+00:00",
-   "title": "Novo malware WA Sync rouba sessões do WhatsApp Web, cookies de navegadores e palavras-passe guardadas",
-   "summary": "Investigadores de cibersegurança revelaram uma campanha de roubo de contas direcionada a pequenas e médias empresas na região da Ásia-Pacífico. Através de um agente comprometido, os atacantes assumem o controlo de contas corporativas do WhatsApp. Com o acesso, enviam faturas falsas aos clientes e roubam dados de correio eletrónico, contas de nuvem e contas bancárias.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
-   "points": [
-    "Uma campanha afeta PMEs na região da Ásia-Pacífico através de roubo de contas.",
-    "O malware WA Sync compromete sessões do WhatsApp Web e dados de navegadores.",
-    "Os atacantes enviam faturas falsas e furtam acessos a emails e bancos."
-   ],
-   "title_original": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como o roubo de sessões de aplicações de mensagens pode levar diretamente a fraudes financeiras e perda de dados corporativos.",
-   "todo": "Utilize autenticação multifator em todas as contas críticas e monitorize regularmente as sessões ativas em dispositivos ligados."
-  },
-  {
-   "id": "2612bd4b5eec39f7",
-   "source": "Risky Bulletin",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://risky.biz/risky-bulletin-germany-takes-down-ai-coded-dark-web-marketplace/",
-   "published": "2026-12-23T16:49:42+00:00",
-   "title": "Risky Bulletin: Alemanha encerra mercado da dark web codificado por IA",
-   "summary": "Várias empresas sofreram incidentes cibernéticos recentes, incluindo a aplicação de dietas Yazio, que sofreu uma violação de dados que afetou mais de 26 milhões de utilizadores em novembro. Na Polónia, a empresa de energia Tauron suspendeu os pagamentos por fatura na aplicação móvel após um ataque cibernético. Adicionalmente, a filial belga do supermercado Carrefour foi alvo de um roubo de dados de cartões de fidelização.",
-   "image": null,
-   "points": [
-    "A aplicação Yazio sofreu uma violação que expôs dados de mais de 26 milhões de utilizadores.",
-    "A empresa de energia polaca Tauron foi atacada e suspendeu pagamentos na app.",
-    "A cadeia Carrefour na Bélgica sofreu um roubo de dados de cartões de fidelização."
-   ],
-   "title_original": "Risky Bulletin: Germany takes down AI-coded dark web marketplace",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque evidencia a onda contínua de incidentes de segurança e fugas de dados em diferentes setores comerciais na Europa.",
-   "todo": "Assegure que os dados de clientes e utilizadores estão devidamente encriptados e reveja os controlos de acesso aos servidores."
-  },
-  {
-   "id": "c5dd11cfe3088a4f",
-   "source": "TechCrunch Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "published": "2026-12-23T16:43:29+00:00",
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "summary": "A Cloudflare registou um aumento impressionante de 3.000% nos pedidos de assistência para responder a ciberataques durante o mês de dezembro. Este crescimento acentuado coincide com a proliferação de ferramentas de pirataria informática impulsionadas por inteligência artificial. Vários atacantes, incluindo atores estatais, estão a aproveitar estas tecnologias para acelerar as suas campanhas maliciosas. O objetivo principal destas investidas é explorar vulnerabilidades de segurança que tinham sido ignoradas pelas organizações.",
-   "image": null,
-   "points": [
-    "A Cloudflare viu os pedidos de resposta a ataques subirem 3.000% em dezembro.",
-    "O aumento foi impulsionado pelo uso de ferramentas de pirataria baseadas em inteligência artificial.",
-    "Atacantes e estados-nação usam a IA para acelerar campanhas e encontrar falhas.",
-    "O impacto traduz-se na exploração rápida de vulnerabilidades de segurança negligenciadas."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como a inteligência artificial está a acelerar e a escalar a capacidade dos atacantes para explorarem falhas rapidamente.",
-   "todo": "Reforce a monitorização de segurança e corrija rapidamente vulnerabilidades conhecidas para mitigar ataques automatizados por IA."
-  },
-  {
-   "id": "42fbd83aa638021b",
-   "source": "The Korea Times",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSWQ4eWQ4VHV0d2dEMzVNYnFSZ3A2SVNWSWg4VXJkSV9xalRCd1BQQzBuTk42UWpTNnZGS3hTTUwyZnhVNW9iZEM5R3pqX2Z6QUl3MERKNUNtRDhvWFFweDdCdzlqeEZBWWNoZHhvWEdTZTM1OFNtU3JkRU85YmNPS3hrWktKaTEtVm1aX0pDb27SAZYBQVVfeXFMTl9pdHRRU09XZU51bTlUdnZTc0cxN004LXNIcGlYcXVSbGR5TDI1YXBTNFUxX0xIeWZfZEtfMmp0SHhkWGluQTJjVjg1U0tqQVlPb2VkY3BPRm5EcG5sOUI3OXBWd05tc2xBYlVhMGxXWWJGQWlfaEhxTVc3YUl5dkppanUybVRNdWFSVGxiaTREanNOcUJB?oc=5",
-   "published": "2026-12-23T16:42:00+00:00",
-   "title": "Will cyberattacks make cash king once again?",
    "summary": "",
    "image": null,
    "points": [],

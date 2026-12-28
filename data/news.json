@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:43:12.563702+00:00",
+ "updated": "2026-12-28T16:05:45.232037+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -249,7 +249,7 @@
   {
    "source": "HackRead",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -314,12 +314,12 @@
   {
    "source": "Google Notícias · ransomware",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,10 +344,13 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 157,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 158,
+  "unenriched": 2,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  ]
  },
  "items": [
   {
@@ -371,6 +374,74 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "60bbcf8c38d35589",
+   "source": "TugaTech",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0RrNEVkQ18yU3IyeUxqVHJmQjluTG9GSWV4SXktclJ1c2xXYkEtSDF1Rk5JYlZwQjd1VFp0UENLamJ5S2pwa3BId3NuNzFFTE5VbXFISWVzQ0dnMTZlUUpNUDFCWUhubjM4YlJiVDZ4R0hrS29XY256SFVidW1uZ2VZLU1RbkFmTDktTmdDT0hyeG91dUtjMDZpa0ZDMDI2ZmdLTXRlWFhLMmM?oc=5",
+   "published": "2026-12-28T15:59:23+00:00",
+   "title": "Incidente de segurança na Automóvel Online expõe nomes e moradas em Portugal",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "dd782f69391d64a5",
+   "source": "Lusa",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOWczSG90MVRYYW1SMmZLa1NiUGI3YmxfSS1JdUF2dFctQmpSYVRZR29wVUdCRUpMLS1jNHhfdFZsekVYR0lPMDBMck92R0tsbWVRZW1NTTZyM0NRT0Z3SERoQzZvNnVmM3RMN3pxM0RySHVtVnRFeWw1VEdOU0UwNzRRemh5WUhaQkVRaDBGWmtmejR1bVFia3dIOUl1MVlLQTNfYzVXMjZmMUgtdE5iUTNUanlqal9VbVRwX3BjV1FDWTFSQjR6aVdB?oc=5",
+   "published": "2026-12-28T15:57:00+00:00",
+   "title": "BNU Timor deteta alerta de cibersegurança e suspende acessos ‘online’",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "7bdb1cbbedc02f56",
+   "source": "Notícias ao Minuto",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjhLS2xGekxLX3NGTElESFJUWXZnVnJDa2hITlVaRnVFTzl0R2RuZm5ER3BTTkFYOWdJYUMtRnhlbmpWYkVvQnJ4UWcwNlBRS3FzbDU0Q2ZES0VkLVpvSUtTQWtpTVM4d09Wcm45dTFXUloyamZqa0hwdWE0MXpqaWNWS1lidG1HSVg2WFN2VG5FS3htVUIxZFBQTTlwSGZEOW9ieTN2VUdyRUhQSWlvZEsyd1c?oc=5",
+   "published": "2026-12-28T15:52:00+00:00",
+   "title": "Aviação em 2026: Sem ciberataques reportados, mas IA traz novos riscos",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "9f189192657b580a",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published": "2026-12-28T15:45:22+00:00",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Fuga de dados",
+   "translated": false,
+   "enriched": false,
+   "raw": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
   },
   {
    "id": "1d9fde817b8c6759",
@@ -454,6 +525,23 @@
    "enriched": true,
    "why": "Importa porque demonstra o risco crítico que os fornecedores externos representam para a segurança de grandes massas de dados confidenciais.",
    "todo": "Avalie e reforce rigorosamente a postura de segurança e os controlos de acesso de todos os fornecedores externos que gerem dados sensíveis."
+  },
+  {
+   "id": "0119303cab092142",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206739/intelligence/the-hidden-links-between-dataflow-mossad-veterans-and-israels-cyber-industry.html",
+   "published": "2026-12-28T15:07:53+00:00",
+   "title": "The Hidden Links Between Dataflow Security, Mossad Veterans and Israel’s Cyber Industry",
+   "summary": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security, an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company, which develops exploits used to […]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "Italian-founded hacking firm Dataflow Security has built close ties to Israeli intelligence, raising questions about exploit sales and oversight. Dataflow Security , an Italian cyberweapons company founded by Luca Todesco in 2019, has become an important player in Israel’s offensive cyber industry. Todesco was just 22 when he founded the company, which develops exploits used to break into phones and computers and spy on their users. An investigation by IrpiMedia reveals the company’s close connections to Israel’s intelligence community. One key figure is Eyal Tsir Cohen, who has managed two Israeli companies controlled by Dataflow, DF Security Israel and Random Research, since late 2025. Nine months earlier, Israeli Prime Minister Benjamin Netanyahu had shortlisted Cohen to lead Shin Bet, the country’s domestic intelligence agency. His candidacy also received public support from a former brigadier general representing tens of thousands of current and former security personnel. Dataflow itself started small, with 2,500 euros in capital and one shareholder. Over three years it generated almost 63 million euros in revenue, with about 63 percent coming from outside the EU and just 11 percent from Italy itself. It now runs five subsidiaries abroad: two in Israel, one in Spain, two in the United States. The Israeli angle isn’t incidental, it’s foundational. Eleven months after the company was founded, Israeli investor Ofer Cohen bought a 22.62 percent stake and has stayed the second-largest shareholder ever since. He spent time in Mamram, the Israeli military’s IT and communications unit, before becoming a serial cyber entrepreneur, and he’s listed as Dataflow Security US’s point of contact on the federal database American companies use to chase government contracts. “Ofer Co"
   },
   {
    "id": "2ecf7ef8dcb90c6d",
@@ -637,6 +725,23 @@
    "enriched": true,
    "why": "A adoção de métodos de autenticação modernos reduz significativamente o risco de acesso não autorizado por roubo de credenciais.",
    "todo": "Considere adotar chaves de acesso nos serviços que já suportam esta tecnologia para reforçar a segurança das contas."
+  },
+  {
+   "id": "82afa47473c47205",
+   "source": "TDM",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFVFSnk2ZlQ5VkZWdHlPdHF1M0ROdTJHTktiMTBQb3BHZE95eTI2X1U4Nk1PdExoeDBEd1Q5TlZzRlJIcnVFTV9Sanctcy1WSmlNSVlDWmdIR1dVODl0WEhqQnBrUFJNamxzaXBOSVY4aERpSWFJZkFyczNWOFlCajR1a19tRTFmb0FxR0pXRjlWRlo4WXNz?oc=5",
+   "published": "2026-12-28T14:28:53+00:00",
+   "title": "Funcionário da DSF \"acedeu a dados pessoais de residente\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "9ad4766b04bd18ef",
@@ -998,6 +1103,23 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0JIb2dxUktET0FXdEpNNHU1S0ZOOG5HSkVhUTczTHk3SzU5WjNpelJ4QXdWX0xzVUxjTUZiUGhTUTJZM094NVZFV2hWSTdkcklfOVJTQ055TGF6eU1HSlNyMmFyWVRBRVd4djBuQ3lyOTdDYVYxMlRrOFVRLWR2QkxqcmZESklTckN6LWtCbjlvR3JWTEJLM0VlNUxETmlrZ0g1RWRwdHZIdFhFWXd1dFpJVU1CRlh4X0xxRjRLUFM1M3FOOXRENlhSZkc1ZEhZeTcyYUhLQ3o?oc=5",
    "published": "2026-12-28T12:46:22+00:00",
    "title": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "2d2a47b19a946cb6",
+   "source": "Renascença",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRlBDZS1WaU44T0ZGMHR1LXBWMHpMSnptb0hnYTlNWXNBSVhuZE85V0twRWd4ckNHSXN1NHdNWEZRcExBNWFXdWxHeEZKb3ppMHdjeGM0MVlMWWZmVWRoRno3VkZITzhLODZ1MFNrR3c2bmtRYVhOSVM2UjlFNzk5aEh6Qmk0ZDc0YUdvQkVaNDJLVzhKVDhWSmNmLVdwbjduNEs2Yzh0VzNQM1JaazhNNFRqZlNkWTk5bEJGVVJrUjZGY0XSAcMBQVVfeXFMTUZQQ2UtVmlOOE9GRjB0dS1wVjB6TEp6bW9IZ2E5TVlzQUlYbmRPOVdLcEVneHJDR0lzdTR3TVhGUXBMQTVhV3VsR3hGSm96aTB3Y3hjNDFZTFlmZlVkaEZ6N1ZGSE84Szg2dTBTa0d3Nm5rUWFYTklTNlI5RTc5OWhIekJpNGQ3NGFHb0JFWjQyS1c4SlQ4VkpjZi1XcG43bjRLNmM4dFczUDNSWms4TTRUamZTZFk5OWxCRlVSa1I2RmNF?oc=5",
+   "published": "2026-12-28T12:42:00+00:00",
+   "title": "Plataforma de Registo Automóvel Online terá sido alvo de ataque informático",
    "summary": "",
    "image": null,
    "points": [],
@@ -1787,6 +1909,23 @@
    "enriched": true,
    "why": "Importa porque demonstra que mesmo grandes operadoras de telecomunicações são vulneráveis a incidentes que expõem dados de clientes.",
    "todo": "Fique atento a comunicações da sua operadora, verifique regularmente o extrato de contas e utilize palavras-passe fortes e únicas."
+  },
+  {
+   "id": "60314e9615818662",
+   "source": "TVI Player",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENoZm1IUmhWN1RKYUVTS09iRnZ0X3gtQjRDTmdrU1dncU40aVE4LTB5X2hiOFM0eWVMNlZERFp2b1FIQzZsM1p3bjdNNmJqcXZwd0ZpUTUyUzg0alRxUkdNaU1tNEh2bjU1c1Ryc3RPaFBDb2VVcnBkbW4zRFBHQy1PUEx1R21yM1YteHZlYTFmRWNOdzBHWTVoR2VWWEU?oc=5",
+   "published": "2026-12-28T09:54:00+00:00",
+   "title": "Ataque a Cuba: os interesses de Trump \"nem são sempre os interesses dos EUA\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "df8718254bbdf7b4",
@@ -14077,169 +14216,6 @@
    "enriched": true,
    "why": "Importa porque concede acesso total e sem autenticação à conta com mais privilégios de gestão numa base de dados.",
    "todo": "Desative o registo automático de novos utilizadores e aplique imediatamente as correções de segurança disponibilizadas pelo fabricante."
-  },
-  {
-   "id": "d148a7586e109f67",
-   "source": "Tecmundo",
-   "region": "BR",
-   "lang": "pt",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/kansas-declara-estado-de-emergencia-apos-ataque-cibernetico-impulsionado-por-ia/",
-   "published": "2026-12-23T16:00:00+00:00",
-   "title": "Kansas declara ‘estado de emergência’ após ataque cibernético impulsionado por IA",
-   "summary": "O estado americano do Kansas declarou estado de emergência depois de um ataque cibernético ter comprometido bases de dados governamentais e dados sensíveis de cidadãos. A invasão, detetada em dezembro e auxiliada por inteligência artificial, teve como alvo o Departamento do Trabalho do Kansas e afetou o sistema de seguro-desemprego. O incidente resultou na extração de informações pessoais de requerentes, bloqueando temporariamente a plataforma e causando atrasos nos pagamentos. As autoridades garantem que não foram detetadas modificações nos registos nem tentativas de fraude até ao momento.",
-   "image": "https://www.estadao.com.br/resizer/v2/D2EL76JFKRGGFOA3GJOANJ3QG4.jpeg?quality=80&auth=40c3a59c6e31813e7e626f1700309acc3649fdd98c6df212f4954e726704668a&width=710",
-   "points": [
-    "O estado do Kansas sofreu um ataque cibernético automatizado por inteligência artificial.",
-    "O Departamento do Trabalho do Kansas foi o alvo, afetando o sistema de seguro-desemprego.",
-    "Foram extraídos dados pessoais e bancários de requerentes entre julho de 2018 e dezembro de 2026.",
-    "O acesso à plataforma foi bloqueado, provocando atrasos nas solicitações e pagamentos de benefícios."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como a automação por IA está a ser utilizada para escalar ataques cibernéticos contra dados governamentais sensíveis.",
-   "todo": "Monitorize regularmente as suas contas bancárias e reporte de imediato qualquer atividade suspeita ou cobrança indevida às autoridades."
-  },
-  {
-   "id": "79b7bd508939aeba",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
-   "published": "2026-12-23T16:00:00+00:00",
-   "title": "Orlando Health reporta incidente cibernético que perturba telefones e sistemas de IT",
-   "summary": "A organização Orlando Health sofreu um incidente cibernético que causou perturbações nos seus sistemas de tecnologias de informação e nas linhas telefónicas. A entidade, com operações na Florida, no Alabama e em Porto Rico, encontra-se a trabalhar ativamente para restaurar a normalidade dos seus sistemas afetados. Até ao momento, os responsáveis ainda não divulgaram publicamente o número exato de localizações atingidas por esta interrupção tecnológica. A investigação e os trabalhos de recuperação continuam em curso.",
-   "image": "https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp",
-   "points": [
-    "A Orlando Health foi vítima de um incidente cibernético que afetou as suas operações.",
-    "O ataque provocou perturbações nos sistemas de IT e nas linhas telefónicas da organização.",
-    "A instituição opera em várias regiões, incluindo a Florida, o Alabama e Porto Rico.",
-    "Ainda não foi revelado o número total de locais afetados enquanto decorre a recuperação."
-   ],
-   "title_original": "Orlando Health reports cyber incident disrupting phones, IT systems",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela como incidentes cibernéticos conseguem paralisar infraestruturas críticas e canais de comunicação de organizações de saúde.",
-   "todo": "Implemente planos de contingência robustos para garantir a continuidade operacional e canais de comunicação alternativos durante falhas nos sistemas."
-  },
-  {
-   "id": "9dda4d6fc3d190c3",
-   "source": "Portal VV8",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNk5kQ05udjV0T1A1bXhuOVlGMEZwZjJINGs4MFlIZ0xlcC1mZ2ExeGhTckFtOXVlaTN2UlowbVNucmozNHVPRlVtaG5vWDBSa2NJM2xIeHlFN2tCeHVoVVBfUGRwcS1KeTFqMThZb0gxcEVwRFEtbTB4SjBtbkpMQVFYTkZjRXBKa2VvU1p0SlZ2RVFyU2VaaGtPWE9XVVdwVmFRZ2dQOGwzNEEtMmtLbA?oc=5",
-   "published": "2026-12-23T15:53:32+00:00",
-   "title": "Ataque cibernético afeta equipamento de radioterapia no Caism da Unicamp",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "6c5822b25df6f94c",
-   "source": "Livemint",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWFjTUp5eXVqVDk0ZG9FaGNQYnYwaHF4UEtXVG1GNldneEpaM1BpOExVWERvVU5DQ2YzcnpITU9TdDhnMWl2UTN5Q2V1M0J0bUtVdVFqNlhDcmJfZ0I0ZjhaMlI3U1VxUW5IbDBiYlh6aVdsUTFINWh4aS12UnNveFFqWnUtalJHSmlPWkpUbEtyTkdjRUJhR3FIM2lxS1cwcWhlem1iOTAtMGtvUW5rN3NUOXJURzBYY1F0eFFUOUlDUdIBxwFBVV95cUxQaHRfbWdOcXI2MnVWY1YtU3o4ZkdrazM3YXJuVU1uV1FCMDA4OGhrZWNKTDRDWXlSckQ4Y3NVaV9RLVhlRmJZY19pQm5pNGU1a2pnbU5pRE5mVkpOMks5UTZVMVlwbkl4QjBDNHFuZnlWVFFPY2ItWk03Vlk5d1VTV0Z0akJfTG9PUXo0Z3BnbGpEWDdKcmNsdGdKTmhtU1ZKZlVuSGd3bHdDWW4yUGV0STRqaTJ4SnpkVUxWY0ctUnExak1yV3Nj?oc=5",
-   "published": "2026-12-23T15:53:30+00:00",
-   "title": "How Cyberattacks Are Disrupting Essential Services Across Europe | Details",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9e677b04d0be08e2",
-   "source": "Cyber Centre Canadá",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
-   "published": "2026-12-23T15:53:14+00:00",
-   "title": "Aviso de segurança da Adobe (AV26-1300)",
-   "summary": "A Adobe reportou vulnerabilidades que afetam vários dos seus produtos de software, incluindo versões do Adobe Experience Manager, Adobe DNG SDK e Adobe Photoshop. O alerta foi emitido para informar utilizadores e administradores sobre falhas presentes em múltiplas versões e componentes específicos. O impacto destas falhas pode expor os sistemas afetados a potenciais explorações se não forem aplicadas as correções necessárias. As autoridades e o fabricante recomendam a consulta dos avisos e a respetiva atualização dos softwares.",
-   "image": null,
-   "points": [
-    "Afeta múltiplos produtos Adobe",
-    "Inclui falhas no Experience Manager e Photoshop",
-    "Exige atualizações de segurança urgentes"
-   ],
-   "title_original": "Adobe security advisory (AV26-1300)",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Protege os sistemas empresariais contra explorações conhecidas em softwares amplamente utilizados.",
-   "todo": "Atualize de imediato os produtos Adobe afetados para as versões mais recentes disponibilizadas pelo fabricante."
-  },
-  {
-   "id": "06d8eb4a285fc8db",
-   "source": "ECO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWjdXbnBtbFJMMWdrT1RrRnRSN0JYVmM1bmlUUy1CUmlBUmZIMFBMTVd4ZkxzajQ3NGdEbFFPbXVBdUZBNFlLYjIwbDZuS1VBQ2htdnlGZXFjQk1BVDJFSG12ZkFpanFlRkd3Njg5WjliNzhLbXBXbjhBWHdxREg2QmVkTWJFUDg1Z3Zmb3QxZVFTUVYzZWdOVzR4RGwtOE9mQUpOemlidGRFVzAyMXBJbmZNUTg?oc=5",
-   "published": "2026-12-23T15:50:22+00:00",
-   "title": "Ciberataque à CGD: clientes podem exigir indemnizações? 12 perguntas e respostas",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8c219966df07ffb0",
-   "source": "Cybersecurity Dive",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
-   "published": "2026-12-23T15:47:00+00:00",
-   "title": "Congresso prepara ajuda de cibersegurança para serviços de água em dois grandes projetos de lei",
-   "summary": "Os legisladores aprovaram a autorização de ajuda para o setor das águas, uma medida considerada tardia pelos especialistas. No entanto, os respetivos programas de apoio ainda necessitam de financiamento para avançar. Esta iniciativa legislativa visa reforçar a proteção digital de infraestruturas críticas essenciais.",
-   "image": "https://imgproxy.divecdn.com/JADFScCEOwTdI-a0EMwmkuRmDDRlKdMpV7ch4HNw7cY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMDk5OTMxMjc2LmpwZw==.webp",
-   "points": [
-    "O Congresso aprovou projetos de lei para auxiliar o setor das águas.",
-    "Especialistas consideram a medida de apoio tardia mas necessária.",
-    "Os programas criados continuam a precisar de financiamento oficial."
-   ],
-   "title_original": "Congress tees up cybersecurity help for water utilities in 2 major bills",
-   "category": "Geral",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque visa proteger infraestruturas críticas essenciais contra crescentes ameaças cibernéticas.",
-   "todo": "As entidades gestoras de água devem monitorizar a evolução legislativa e reforçar a segurança das suas redes."
-  },
-  {
-   "id": "def381b684154088",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "published": "2026-12-23T15:43:25+00:00",
-   "title": "Grafana corrige falha crítica de expressões SQL que pode permitir execução de código arbitrário",
-   "summary": "A Grafana Labs corrigiu uma vulnerabilidade crítica no seu software de monitorização e dashboards que pode causar a falha de um servidor. Esta falha pode ser explorada para executar código arbitrário com as permissões do processo Grafana. O problema é acessível tanto por utilizadores com o perfil de visualizador como por visitantes sem conta na plataforma. A empresa emitiu um aviso para alertar os utilizadores sobre a necessidade de atualização.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
-   "points": [
-    "A Grafana Labs corrigiu uma falha crítica de segurança no software de monitorização.",
-    "O problema pode ser explorado por visualizadores ou visitantes sem conta.",
-    "A vulnerabilidade permite executar código arbitrário ou fazer falhar o servidor."
-   ],
-   "title_original": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a falha permite que utilizadores com permissões mínimas ou visitantes executem código malicioso no servidor.",
-   "todo": "Atualize o software Grafana para a versão mais recente disponibilizada pela empresa."
   }
  ]
 }

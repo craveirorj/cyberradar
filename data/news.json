@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:03:34.528658+00:00",
+ "updated": "2026-12-28T15:22:58.703395+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "CyberScoop",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Threat Intelligence",
@@ -259,7 +259,7 @@
   {
    "source": "Check Point Research",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Securelist (Kaspersky)",
@@ -294,17 +294,17 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -344,7 +344,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
+  "done": 2,
   "pending": 156,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,67 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "3dc8ec741ed035a1",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+   "published": "2026-12-28T15:16:14+00:00",
+   "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+   "summary": "A empresa Sompo Japan foi afetada por uma nova violação de segurança através de um fornecedor externo. O incidente colocou em risco cerca de 27,57 milhões de registos confidenciais de clientes. Entre os dados expostos encontram-se informações pessoais, números de apólices de seguro e dados de saúde. Esta é a segunda vez que um fornecedor da seguradora é alvo de uma brecha desta natureza.",
+   "image": null,
+   "points": [
+    "A Sompo Japan sofreu uma nova violação de dados através de um fornecedor.",
+    "Foram expostos até 27,57 milhões de registos sensíveis.",
+    "Os dados comprometidos incluem informações pessoais, apólices de seguro e registos de saúde."
+   ],
+   "title_original": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra o risco crítico que os fornecedores externos representam para a segurança de grandes massas de dados confidenciais.",
+   "todo": "Avalie e reforce rigorosamente a postura de segurança e os controlos de acesso de todos os fornecedores externos que gerem dados sensíveis."
+  },
+  {
+   "id": "2ecf7ef8dcb90c6d",
+   "source": "Unit 42 (Palo Alto)",
+   "region": "US",
+   "lang": "en",
+   "link": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "published": "2026-12-28T15:00:14+00:00",
+   "title": "Abuse with RMMs: The Needle in a Haystack",
+   "summary": "Cibercriminosos estão a tirar partido de ferramentas legítimas de monitorização e gestão remota (RMM), como o ScreenConnect e o AnyDesk. Os atacantes utilizam estes softwares autorizados para desdobrar códigos maliciosos nos sistemas infetados. Esta técnica dificulta a deteção, uma vez que estas aplicações são habitualmente usadas por administradores de sistemas. As equipas de segurança precisam de adotar novas estratégias para identificar este uso abusivo.",
+   "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_Malware_Category_1920x900-3.jpg",
+   "points": [
+    "Atacantes exploram ferramentas legítimas de RMM como ScreenConnect e AnyDesk.",
+    "O objetivo é desdobrar malware disfarçado de software administrativo legítimo.",
+    "A tática dificulta a deteção pelas equipas de defesa devido à natureza legítima das ferramentas."
+   ],
+   "title_original": "Abuse with RMMs: The Needle in a Haystack",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque os atacantes usam software legítimo para iludir as defesas tradicionais e instalar malware sem levantar suspeitas imediatas.",
+   "todo": "Monitorize rigorosamente a utilização de ferramentas RMM na rede e restrinja a sua instalação apenas a utilizadores autorizados."
+  },
+  {
+   "id": "9a852937e4a89498",
+   "source": "IDNFinancials",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQmxIMFF5bDlRV2VudHFTM2xfRVJjcE00Q2c0M0xyVnhub2dLZlNDd3MyY2FtRWpHN091QmR2NlpYNmg2Yzc5eXQxQUdXcUVjM09kQWdVRTNmamo5bXhyU1FFZ2JWa1pqOS03bjgxTVhIMDRYcGt0cnEybDhnQW5sZXh4TV9pdzNES3V0Tll1dHBYRVRXdmo2N3RtQmw1U0hMYXRHTXctY1h5VGE4ZFNKenpmbngwU3YtUm5zWjlwZjRiX2VaY1NFUlJGMHoyRDlBTmFub1dzR3J5VnZYbnl6R0hNdXhpTVNoSFQ0cHRuQmVERXU4WDRRemRnS1JXc1U?oc=5",
+   "published": "2026-12-28T15:00:00+00:00",
+   "title": "Piratas informáticos invadem sistema cloud da Samsung através de fornecedor e expõem dados de funcionários",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "26a49ca9351563de",
@@ -857,6 +918,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUHg4cVhpaWFxOTBVRU9wa3hGM3c2T0NQM2cwYWdabkd6Yy1tekRCRmRLRDZPN2JSYy0weElfMDBWUlZoQnNpTzBDV2FkbkxVOHRZbWlZb2V1SERfeWFDOHVXZkR4R05LdzlDZF9RRFp0aEVTbm1hUW13Z3VCVDJoYU5aamZQSnRJeVNyZS1WZFp2N2VzWWhlRTVPbG44ZU83cV9rZzcyb0lJUG5KTTFLR01DUU1zemtwa2FUOTc3ODJZVndvZkFtUzZXb2xuZjJuUTd3NE8wZ2FHdTloUExwM3FOTnF6d25xTndiUE9Vbw?oc=5",
+   "published": "2026-12-28T12:46:22+00:00",
+   "title": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "3952075b05096709",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0JIb2dxUktET0FXdEpNNHU1S0ZOOG5HSkVhUTczTHk3SzU5WjNpelJ4QXdWX0xzVUxjTUZiUGhTUTJZM094NVZFV2hWSTdkcklfOVJTQ055TGF6eU1HSlNyMmFyWVRBRVd4djBuQ3lyOTdDYVYxMlRrOFVRLWR2QkxqcmZESklTckN6LWtCbjlvR3JWTEJLM0VlNUxETmlrZ0g1RWRwdHZIdFhFWXd1dFpJVU1CRlh4X0xxRjRLUFM1M3FOOXRENlhSZkc1ZEhZeTcyYUhLQ3o?oc=5",
    "published": "2026-12-28T12:46:22+00:00",
    "title": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
    "summary": "",
@@ -14185,79 +14263,6 @@
    "enriched": true,
    "why": "Importa porque demonstra como a inteligência artificial está a ser utilizada para comprometer sites legítimos e infetar utilizadores através de downloads.",
    "todo": "Evite descarregar software de fontes não oficiais e utilize soluções de segurança atualizadas para detetar ficheiros maliciosos."
-  },
-  {
-   "id": "924d711ef7d7810e",
-   "source": "The Record",
-   "region": "US",
-   "lang": "en",
-   "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "published": "2026-12-23T15:20:00+00:00",
-   "title": "Suspeito de liderar complexo de burlas extraditado do Japão para os EUA",
-   "summary": "Um cidadão chinês chamado Su Yuanmiao compareceu num tribunal federal norte-americano numa terça-feira. Trata-se da primeira vez que um alegado líder da indústria de burlas no Sudeste Asiático é extraditado para os Estados Unidos. O suspeito enfrenta agora acusações formais perante a justiça norte-americana.",
-   "image": "https://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg",
-   "points": [
-    "Su Yuanmiao, cidadão chinês, foi presente a tribunal nos EUA.",
-    "É o primeiro alegado líder de burlas do Sudeste Asiático extraditado para os EUA.",
-    "O suspeito enfrenta acusações criminais federais."
-   ],
-   "title_original": "Suspected scam compound boss extradited to US from Japan",
-   "category": "Phishing/Fraude",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque marca a primeira extradição de um cabecilha de redes de burlas do Sudeste Asiático para responder perante a justiça dos EUA.",
-   "todo": ""
-  },
-  {
-   "id": "b5a0e49f0ad96910",
-   "source": "Ink.com",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHUxTldFdVp4YWN1WkVoM2dHLUN2cWZWRHVvc1NtQ0dBRWVVSm9NRmpuMTJYaGc1R0hvaG5GUU9iX0t1ZjZjRF9JLTlSWU1qSXNqNVVyd2NQNGluSFNOVV90UENONTVEcUlvM3R2TjhVNlRVT0dueW9lQ1VqUnprZA?oc=5",
-   "published": "2026-12-23T15:17:00+00:00",
-   "title": "Portugal: Alert over wave of AI cyberattacks",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "0889f2a662fd2c0f",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd2Y0UlJENTNPdTVlZEpxeWpzUWJEbkNEZW9xQTNpUlZPMm9xWEZ0NUxVNXY0UlZDaDJubTE1ckVvc3M2SmxOWXVXcTk5Z0xFQ3YzR2hnWkpJY1N6WF81VTZJMldvcjlILXMtNWo0RnV6WThZUzlSb2hXQnpLQ2k5VE9xV3lId2E3VTJFaDhYeTVsSUFLVEFHb0VwX2tqVkRKM0pmQ2w4bTFMUmQ3Vzc5SnlSWE5GVHZidmgxcWI0MFlLM1NOTDBSbzZjWGZldGlVQzEyWTU5TUhTTmZkU3k2cDNhSmtqV21hZFRNTW1iY2JhSnhy0gHvAUFVX3lxTE9wNzZ0SkttUGRvMjBVS3VuSGVNc3B4dmlOU1FiUnY2TmhQWVI4UW8xS3Nva3dwN29uVVJkcEl4TTBRYXpqZnF4QVctX052NmZPR0hqWVYtWTJXcGRvMDRIc0toaURRWGloUFpNUS1rZ0RCcjktVFRCTll4bU5Qb19NOC1XNnQ4MHlGYmhtVEd5eWNDaElXbXV5LS1hSnBiU0JCMXJlSU5qU1hkYnhvTVRydVVOXzZTWE4wWkdyQ1UwNGpDa3cwS1pKNXpoSF9neTI0NDNQUDdtVmRPclFaODY1cXpNSEQ4T0V2eWJoTkdV?oc=5",
-   "published": "2026-12-23T15:16:00+00:00",
-   "title": "Seguro promulga Orçamento do Estado, mas pede fiscalização de alguns artigos",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "545fad72ae843c78",
-   "source": "Jornal SOL",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMDN6bS1mYzBBN2E0NVlQQUQwVmNjRFpwcWZ0d0xhRDNfUC10dzJBbF9FbUVoX0Y3Unp1X3k5NnMyTUw4WlVDNXpwbDVrSlM1ei1SdXg2NTFSRC04Z3pwZDNaeTdCQ1pHZVFuUmRhUVJBQUlaUXVBMzlYbTlleE9qNm5LNE94RkNjbzVsR3M2cndWZVpBbWNkdVEyeUlCSGVNd1hWUDdHYkhuWXN3amVrTWFobkltNkU2cUpaWWZDQksycDFMUi1QckQ4eWxjOTUxbzhmQzNQTUJ3eWJram1v?oc=5",
-   "published": "2026-12-23T15:01:58+00:00",
-   "title": "Endesa volta a sofrer ciberataque. Clientes estão sem acesso à área pessoal",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

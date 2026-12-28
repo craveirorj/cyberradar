@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T13:43:05.504667+00:00",
+ "updated": "2026-12-28T14:04:44.098729+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "TechCrunch Security",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,8 +344,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 155,
+  "done": 2,
+  "pending": 156,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,52 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "12937d703cce600a",
+   "source": "CSO Online",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+   "published": "2026-12-28T14:01:20+00:00",
+   "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+   "summary": "Em 2026, vários investigadores utilizaram ferramentas de inteligência artificial para detetar vulnerabilidades críticas em sistemas como Fortinet FortiWeb e o kernel Linux. Contudo, os cibercriminosos aproveitaram essas descobertas para lançar ataques reais poucos dias após a publicação das falhas. Foram registados casos de criação de contas de administrador falsas, roubo de credenciais e propagação de worms. Esta situação demonstra que a descoberta rápida de falhas pela IA não é acompanhada pela correção atempada por parte das organizações.",
+   "image": "https://www.csoonline.com/wp-content/uploads/2026/05/4168361-0-93538100-1778155802-shutterstock_2545849245.jpg?quality=50&strip=all",
+   "points": [
+    "Investigadores usaram IA para descobrir falhas graves em produtos como Fortinet FortiWeb e Microsoft IIS.",
+    "Cibercriminosos exploraram as vulnerabilidades poucos dias após a respetiva divulgação.",
+    "Os ataques resultaram em roubo de credenciais, criação de contas falsas e criação de worms.",
+    "A velocidade de exploração superou a capacidade de resposta na aplicação de correções."
+   ],
+   "title_original": "12 times attackers exploited critical AI-discovered bugs in 2026",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes exploram rapidamente vulnerabilidades descobertas por IA antes de as empresas aplicarem as correções.",
+   "todo": "Aplique atualizações de segurança e patches de correção assim que forem disponibilizados pelos fornecedores."
+  },
+  {
+   "id": "c3c57ff2594abae8",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/o-whatsapp-esta-a-preparar-as-tuas-conversas-para-um-novo-tipo-de-ameaca/",
+   "published": "2026-12-28T14:00:01+00:00",
+   "title": "O WhatsApp está a preparar as tuas conversas para um novo tipo de ameaça",
+   "summary": "A Meta está a atualizar a encriptação de ponta a ponta do WhatsApp com novos algoritmos pós-quânticos para proteger as mensagens contra futuros computadores quânticos. Esta alteração tecnológica ocorre de forma automática e gradual, sem exigir qualquer configuração por parte dos utilizadores. Nesta fase inicial, a proteção abrange conversas de texto individuais e alguns grupos, com planos para abranger chamadas no futuro. O objetivo é antecipar o risco associado à capacidade que os futuros computadores quânticos terão para quebrar a criptografia atual.",
+   "image": "https://cdn.4gnews.pt/imagens/o-whatsapp-esta-a-preparar-as-tuas-conversas-para-um-novo-tipo-de-ameaca-og.jpg",
+   "points": [
+    "O WhatsApp integrou novos algoritmos de encriptação pós-quântica.",
+    "A atualização protege as mensagens de texto contra potenciais ataques de computadores quânticos.",
+    "A implementação é automática e gradual, sem necessidade de alterações pelo utilizador.",
+    "A proteção abrange inicialmente conversas individuais e alguns grupos."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Protege as comunicações contra ameaças futuras decorrentes do desenvolvimento de computadores quânticos.",
+   "todo": "Mantenha a aplicação WhatsApp sempre atualizada para a versão mais recente."
   },
   {
    "id": "3f75a46227254573",
@@ -559,6 +605,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTBSUGNQdHQxeC1hNmFqVkxZRVhvUm1IWUZraTZtTHd5ODVjVURCRFA4RTRPbFQ3MkNzWmhCR3ZLcl9YM3Y4Q1JBdFhhOTFjZUFuU0RVWGJabDJsbFdfU1VNbTRkYlNXVDB1U0s3eFNpSWk0dkJyRVB1X1pJYzNlVzJJNGFDY1N2Um9YdlVKaVFJbkttakZsSmx3XzI2SlFOSjd1UmFhX2JGRjZNekpZa0tVS005U2I2U2syQmYxMUV5UU9S?oc=5",
+   "published": "2026-12-28T12:46:22+00:00",
+   "title": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "f95e72ad103f0e12",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUHg4cVhpaWFxOTBVRU9wa3hGM3c2T0NQM2cwYWdabkd6Yy1tekRCRmRLRDZPN2JSYy0weElfMDBWUlZoQnNpTzBDV2FkbkxVOHRZbWlZb2V1SERfeWFDOHVXZkR4R05LdzlDZF9RRFp0aEVTbm1hUW13Z3VCVDJoYU5aamZQSnRJeVNyZS1WZFp2N2VzWWhlRTVPbG44ZU83cV9rZzcyb0lJUG5KTTFLR01DUU1zemtwa2FUOTc3ODJZVndvZkFtUzZXb2xuZjJuUTd3NE8wZ2FHdTloUExwM3FOTnF6d25xTndiUE9Vbw?oc=5",
    "published": "2026-12-28T12:46:22+00:00",
    "title": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
    "summary": "",
@@ -2085,6 +2148,23 @@
    "region": "PT",
    "lang": "en",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWMtOW5qUUhTd0RQTmEwLTZOVnN0bkVBR1FxaTQtcE41WXlXdmRhbFlqWlBCR1hMcUI3VlMxa3dmQklFNVhpeGNCYmY3QkRXQW45QzBIN0s4S2ZJLVBJRDBRS0VmWUFfeWtweGp6cXhTUnlyVmxzSFRMNXk5bklzOXRNd1NjUVhodjlaU2twS2ZvMlduU3F6V2VnRzhZQ25GVl82T3N1ekNyVHJRRGl6SUVmMA?oc=5",
+   "published": "2026-12-28T04:52:00+00:00",
+   "title": "Will cyberattacks make cash king once again?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "393db374ad9563a3",
+   "source": "Philstar.com",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXlhR3lubUprLWpQLWViNWllTkh2ZEs0TTVUUEVQSVotREpJVzVfcXNwZE9VbmZidW9WM3NjWndSaE1ZNWRzQVVhVUdZTjdqelZMbElrRDN3a3RBdkxTN1ZNYlJRd2U4WXNGd0lYTTZtUnlpTGFEZ1VfVmUzdnVYOVVFTkxVdjlLZlRCaEFWY0pIN3NaOVc4YnVKcW1RRWc1d29UU0tn?oc=5",
    "published": "2026-12-28T04:52:00+00:00",
    "title": "Will cyberattacks make cash king once again?",
    "summary": "",
@@ -14236,201 +14316,6 @@
    "enriched": true,
    "why": "Importa porque permite aos utilizadores gerelarem a sua privacidade e decidirem se querem ou não utilizar ferramentas de IA intrusivas.",
    "todo": "Reveja regularmente as aplicações associadas ao seu telemóvel e remova assistentes ou dados que não considere essenciais."
-  },
-  {
-   "id": "185f18018ae7881e",
-   "source": "Tenable",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
-   "published": "2026-12-23T14:00:00+00:00",
-   "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
-   "summary": "A Tenable Research descobriu uma cadeia de vulnerabilidades na plataforma Apigee da Google Cloud Platform que permitia escapar ao ambiente de testes e aceder a dados sensíveis de clientes. Um atacante com permissões básicas de implementação de API conseguia assumir o controlo de uma organização Apigee e ler informações de outros utilizadores na infraestrutura partilhada. A Google já corrigiu todas as falhas no backend, não sendo necessária qualquer ação por parte dos utilizadores para mitigar esta cadeia específica.",
-   "image": "https://www.tenable.com/sites/default/files/inline/images/1%20-%20AgentMap%20maps%20privilege%20escalation%20paths.png",
-   "points": [
-    "Tenable Research descobriu vulnerabilidades na plataforma Apigee do Google Cloud.",
-    "Falhas permitiam fuga do ambiente seguro e acesso a dados de outros clientes.",
-    "A Google já corrigiu todas as falhas reportadas no backend da plataforma."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Mostra como a combinação de pequenas falhas em serviços cloud pode expor dados sensíveis de vários clientes.",
-   "todo": "Aplicar o princípio do privilégio mínimo em serviços críticos e mapear continuamente caminhos de identidade."
-  },
-  {
-   "id": "b75fc4cc58400706",
-   "source": "Infosecurity Magazine",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
-   "published": "2026-12-23T14:00:00+00:00",
-   "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-   "summary": "A CISA estabeleceu o dia de Natal como prazo limite para as agências corrigirem uma falha crítica de segurança no software ServiceNow. As autoridades tiveram de verificar se os atacantes conseguiram infiltrar-se nos sistemas antes da aplicação da correção. A medida visa traçar o impacto de vulnerabilidades exploradas ativamente no terreno.",
-   "image": null,
-   "points": [
-    "A CISA determinou prazo até ao dia de Natal para correção no ServiceNow.",
-    "As agências tiveram de verificar se houve intrusão prévia por parte de atacantes.",
-    "A falha crítica exigia uma resposta urgente para evitar comprometer os sistemas."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Impõe um prazo rigoroso para mitigar uma vulnerabilidade ativa e proteger infraestruturas essenciais.",
-   "todo": "Atualizar os sistemas afetados com a máxima urgência e verificar eventuais sinais de intrusão."
-  },
-  {
-   "id": "31f18b1ee0c8a6e9",
-   "source": "Marketeer",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcGFaWEZiTktoR1Q4ZDgtQVBadzNPdEhQX1Ezc1ozWHJ1eWl5UjVYbk91WktRVFVJX2JYSmloUkd2TGRZZ045bkIyeHJaR3JBZlRmMTFvaHpFVUpIU3gydlVHX3JNaXVGTWtMelJ5dEhjT2FVOUd0bzVaMFhGS0VQYkx6RmJJZXB5V0NaVy1KS0wxU3NiZFpWdDMzeF9KVzZ0VnZDaUZrT2lVaEFqZFpNMkRXakQtcTRPdURsU2VWdHdKOHM2X3dHa05FOHVoU3AyUTF6WWRQQjVLRWQwVGtDUTZvUUtBUQ?oc=5",
-   "published": "2026-12-23T13:58:00+00:00",
-   "title": "Portugal deve preparar-se para um apagão digital: empresas e famílias estão em risco, alerta Centro Nacional de Cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "b818d4dd1419e292",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "published": "2026-12-23T13:54:39+00:00",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "summary": "O mercado de jogos independentes itch.io revelou a ocorrência de uma violação de dados após atacantes terem roubado informações de contas registadas antes de abril de 2015. Além dos dados dos utilizadores, o código-fonte do website foi retirado de um servidor mais antigo. A empresa divulgou o incidente para alertar a comunidade afetada.",
-   "image": null,
-   "points": [
-    "O itch.io sofreu uma violação de dados em servidores antigos.",
-    "Foram roubadas informações de contas criadas antes de abril de 2015.",
-    "Os atacantes também acederam ao código-fonte do site."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Alerta utilizadores antigos e plataformas sobre os riscos persistentes associados a servidores desatualizados.",
-   "todo": "Alterar credenciais de acesso antigas e utilizar palavras-passe fortes e únicas em cada serviço."
-  },
-  {
-   "id": "3b5c728c2e1c5d01",
-   "source": "OneBullEx",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVEYxS1Z4dzBVNnNudjY2cFo1QUVwUWJhcTdpdzBmTzFfeC1xYmpPSG9Gd0xVX0xsdnlPc2taWm45RGFfWDJ5Um5CM1Fld3phTlEwS2s1Q3dTRG5RZWU0a3dxVTRPTmlwS3JQVnVsb0M5cnQyQmQ4Z2R6alE4QUtyTG9zX09OM3pPS1ZsOW1ubVJ2NFg3VDdZRmdvMWNXaTNoNjdhMkxlVHpwdzlLSTV1SlRwbWJRMWhHZHZOejYwZFJxa0xSdV91Z2hnTzc1R2FocGJz?oc=5",
-   "published": "2026-12-23T13:54:15+00:00",
-   "title": "Co-CEO da Kraken pede segurança em camadas para exchanges em 2026",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3d71f1d33809b449",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "published": "2026-12-23T13:49:52+00:00",
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "summary": "Uma campanha maliciosa assistida por inteligência artificial teve como alvo mais de 130 organizações nos Estados Unidos e na Europa. Entre os alvos afetados encontram-se fornecedores de componentes, fabricantes de armas e instituições políticas. Os atacantes utilizaram ferramentas avançadas para otimizar o alcance e a eficácia da operação.",
-   "image": null,
-   "points": [
-    "Campanha maliciosa apoiada por IA visou mais de 130 organizações.",
-    "Os ataques afetaram os setores aeroespacial e de defesa na Europa e EUA.",
-    "Fornecedores de componentes e fabricantes de armas foram incluídos nos alvos."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Evidencia a utilização de inteligência artificial por atacantes para visar setores estratégicos e industriais.",
-   "todo": "Reforçar a monitorização de ameaças avançadas e sensibilizar os colaboradores para campanhas de phishing direcionadas."
-  },
-  {
-   "id": "cd91149f35466769",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmRLZy03U3FQUUJrWVBmMnJiZDVPeG5EbHByY01CWFhQaVc1WjZranhDcVJUR1RrOGcxaEZXOG1XVGxHWnh1VHlITEVBaDluTl8xa3dyaGY3b1NXZ1dSeXlVQVRuMldOcGZYbFQxa2xLQ2M4azB5cHFzLXNQdXRPZEtLaGM3dnFWUndSWmZGaUo5YzFUdWc5eXhvZGNFaXN4S1psUWxBLUExYWJvMmFVb1VJcW9HVzlMVFZvOF9Yd1hMVG52dXFKc20wNkplS3ZCTG1ycTY1ZHp5VGtJU3Fj?oc=5",
-   "published": "2026-12-23T13:45:29+00:00",
-   "title": "AIE alerta: guerra no Irão deixará uma marca de 25 anos no petróleo e gás",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "1415d02053f1a4b0",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://4gnews.pt/poucos-portugueses-sabem-o-que-acontece-ao-dinheiro-num-ciberataque-ao-banco/",
-   "published": "2026-12-23T13:45:01+00:00",
-   "title": "Poucos portugueses sabem o que acontece ao dinheiro num ciberataque ao banco",
-   "summary": "Um ciberataque recente que afetou a aplicação e o site da Caixa Geral de Depósitos gerou dúvidas sobre a segurança dos fundos dos clientes. As autoridades e especialistas esclarecem que o dinheiro não desaparece, uma vez que os saldos continuam registados em sistemas com cópias de segurança, afetando apenas o acesso digital. Caso ocorram transações não autorizadas devido a fraudes, a lei obriga os bancos a devolverem o montante rapidamente, salvo negligência grave do utilizador.",
-   "image": "https://cdn.4gnews.pt/imagens/poucos-portugueses-sabem-o-que-acontece-ao-dinheiro-num-ciberataque-ao-banco-og.jpg",
-   "points": [
-    "O ataque à CGD afetou apenas os canais digitais, mantendo o saldo seguro.",
-    "Os depósitos bancários estão protegidos pelo Fundo de Garantia de Depósitos até 100 mil euros.",
-    "O banco deve devolver valores de transferências não autorizadas no dia útil seguinte."
-   ],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": true,
-   "why": "Esclarece os consumidores sobre os seus direitos e a segurança dos seus fundos durante um ciberataque bancário.",
-   "todo": "Desconfiar de mensagens SMS ou e-mails alusivos a ataques e nunca partilhar códigos de acesso pessoais."
-  },
-  {
-   "id": "ca843021d0da63c5",
-   "source": "4gnews",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVEc2eThWNlk1TW0xZ0hHeDZNYmNxZlJKR0tPeGV6RDlJMlBqVm5EZElqN0VZZEhydkZEV0c4d3JGaklsRmRYekh2YXhHTHZ1WFFUam5HMFdXWWtVOWF2bmxLVUtmY2s1SHZNaDZ4ajlKd2J3aG5PbXJ0bG4xUXlCd2RSXzZLS0tRZ3lDRE1pY29MRVFyanZYbUJjVQ?oc=5",
-   "published": "2026-12-23T13:45:01+00:00",
-   "title": "Poucos portugueses sabem o que acontece ao dinheiro num ciberataque ao banco",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "67b50d994e4243df",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHJHUEZ3bjJMOHI4RHBrN1FZaWZ0RncxNS1lR01DeVNHWFhxSVhJWjZzY3phU2dNYnRfYm4xVjlyb0o4WFhEUHVEQ2xodUZoVV9xV1BzZ21CTDVyM3Q5YkhvUVR6aldzSXZoT2UyQlV0Wl9hUVdiWldsY0Z3cWVPV29DVnZsNjgwS0VCNUlXVUJfTldCMlUtaGdXb3NSa3VvQjhWM1lBYmNvdVJjZFpDRWdTRUI2N0JG?oc=5",
-   "published": "2026-12-23T13:44:00+00:00",
-   "title": "Endesa suspende plataforma de clientes após incidente de cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

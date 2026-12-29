@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:03:37.846123+00:00",
+ "updated": "2026-12-29T15:23:00.949476+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -99,7 +99,7 @@
   {
    "source": "CSO Online",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "TechCrunch Security",
@@ -279,7 +279,7 @@
   {
    "source": "Cyber Centre Canadá",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "4gnews",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -329,12 +329,12 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -344,7 +344,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
+  "done": 2,
   "pending": 128,
   "unenriched": 0,
   "errors": []
@@ -373,6 +373,28 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "c0274208a494a63c",
+   "source": "Cyber Centre Canadá",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+   "published": "2026-12-29T15:05:46+00:00",
+   "title": "Aviso de segurança da SonicWall (AV26-1289) – Atualização 1",
+   "summary": "A SonicWall identificou falhas de segurança nos modelos SMA1000, incluindo as versões 6210, 7210 e 8200v anteriores à atualização 12.4.3-04052. A vulnerabilidade afeta a interface de gestão API e permite a ultrapassagem de autenticação. A agência CISA adicionou esta falha ao seu catálogo de vulnerabilidades exploradas. Os utilizadores e administradores devem aplicar as correções necessárias assim que possível.",
+   "image": null,
+   "points": [
+    "SonicWall afetada em modelos SMA1000 por falha na API.",
+    "CISA adicionou a CVE-2026-152654 ao catálogo KEV.",
+    "Vulnerabilidade de contorno de autenticação descoberta."
+   ],
+   "title_original": "SonicWall security advisory (AV26-1289) – Update 1",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a falha já é ativamente explorada por atacantes e compromete dispositivos de acesso remoto da SonicWall.",
+   "todo": "Atualize os produtos afetados para a versão recomendada pela SonicWall."
+  },
+  {
    "id": "3cefd144deb0f86e",
    "source": "BleepingComputer",
    "region": "US",
@@ -393,6 +415,46 @@
    "enriched": true,
    "why": "Mostra que mesmo as maiores tecnológicas enfrentam riscos de segurança em ambientes de desenvolvimento e nuvem.",
    "todo": "Monitorize rigorosamente os acessos a ambientes de testes e reforce a segurança nas plataformas na nuvem."
+  },
+  {
+   "id": "29d3d4a9e287e1ae",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/ciberataques-em-portugal-pj-alerta-para-instituicoes-que-ainda-utilizam-windows-2003/",
+   "published": "2026-12-29T15:00:00+00:00",
+   "title": "Ciberataques em Portugal: PJ alerta para instituições que ainda utilizam Windows 2003",
+   "summary": "Uma nova vaga de ciberataques continua a afetar várias empresas e organismos públicos em território nacional, sendo a Repsol o caso mais recente. Perante esta situação, a Polícia Judiciária emitiu um alerta focado na utilização contínua de sistemas informáticos obsoletos, como o Windows 2003. As autoridades sublinham que desligar temporariamente as plataformas não soluciona as fragilidades presentes. O uso destes sistemas desatualizados deixa as organizações altamente expostas a incidentes.",
+   "image": null,
+   "points": [
+    "Empresas e organismos públicos em Portugal são alvo de ciberataques.",
+    "A Repsol foi a organização mais recente a ser afetada.",
+    "Polícia Judiciária alerta para o uso de sistemas obsoletos como Windows 2003.",
+    "Desligar plataformas temporariamente não resolve as vulnerabilidades."
+   ],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": true,
+   "why": "Importa porque demonstra que o uso de software desatualizado continua a expor gravemente as organizações portuguesas a ciberataques.",
+   "todo": "Substitua sistemas operativos desativados e obsoletos por versões suportadas e mantenha os planos de resposta atualizados."
+  },
+  {
+   "id": "5fbfdfaf79b67b17",
+   "source": "Intercept Brasil",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FUW1KSHdHd09sRXBGUVpMVWFkdUVFN2hkWUhKNF8xRmttYXdZQ1ZHUEpFb3JUcFdMUVE0WTNWcE9PT3pQZEZoVTRxRzlLaVBkckVIdm5fZmlhSnlPbGZTTTZ2YUpJQVVKNnF6MFVBMmd5RU1uNWhwTUhKcjNjdw?oc=5",
+   "published": "2026-12-29T15:00:00+00:00",
+   "title": "Saiba como denunciar imagens de abuso sexual infantil em ambientes digitais",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "6cb1f1df1c0bdd67",
@@ -537,6 +599,23 @@
    "no_ai": true
   },
   {
+   "id": "41bbeecd02ea8566",
+   "source": "FinanceX Magazine",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWxhRWFnM3Vha3JPa3BPVkJsajhISUpuYVo2WWtIbzBpZF9HOG1iVXpwU1dOMzQ1MTMxOTlCR1RSRmtScHhoZG0zMmZkQl9pQ01ETUk4VGJacHBHUnJJRmRPRkpDc29vc05rUkJFd3JqTlMyOUZBeWsyWjNJRW5adzJUamRLZTl2SzFYSjZFNllvSi1xaTNKeW5TWF91ZldWc1NvZw?oc=5",
+   "published": "2026-12-29T14:00:44+00:00",
+   "title": "Dutch Bank Cyberattack Threat Pulls Three Lenders Partly Offline",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "b83171799849a68b",
    "source": "Dark Reading",
    "region": "US",
@@ -580,6 +659,23 @@
    "enriched": true,
    "why": "Importa porque demonstra como plataformas de partilha de ficheiros piratas podem ser armadilhadas para infetar rapidamente os computadores dos utilizadores com malware desconhecido.",
    "todo": "Evite descarregar conteúdos de sites de pirataria e mantenha as soluções de segurança e os sistemas operativos atualizados."
+  },
+  {
+   "id": "b8e1ebb0aeec38ef",
+   "source": "Notícias ao Minuto",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWU5GSlBmMXYxNVlidFNxbXk0eEU2VGFrUjZqV3gyX1RTYjN1bk5pa09yNXBtdjFyX3p4MEw0X1dHZXBQQWU3YVFxb0YxVFpCM2twTUxlYVViOHdfa1ZNWlVHZm9uV0NfWS13Rk5LRmNwZ2RiS0huTzJEZF9pdjJwaWNQLVdLLVVPazZnRGxLV2d5SGpPbVRPMnpxYk1YVkdlQnlBRGZ1NnJpTm15WHc?oc=5",
+   "published": "2026-12-29T13:56:00+00:00",
+   "title": "Ciberataques em dezembro: Um em cada três inquéritos da PJ foi neste mês",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "61da39fb5c3ff41e",
@@ -13135,91 +13231,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RXUVdhem14SFUxRHJUbHJ4SF9yVm9iOWV1TlM2OFdHRTdJOHNCVkNKZ01RRE5rZnZNdkYydkRDUTVzanFHcldteFh2NFl1QVBhYi1URTVST1F1S0FOdlZJMC1xMkVxcWF0SjJSWTVMS0h2LXBXR1R0b2d6R09OLWRLa3Ixa2RjdWtCY0RDbXFWLTNlWXBZM2oyUnZQQ2s?oc=5",
    "published": "2026-12-24T15:23:20+00:00",
    "title": "Serviços digitais da Caixa Geral de Depósitos já estão disponíveis",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "de5618df90370816",
-   "source": "Público",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV21NNTV4UnlVUDBRdWNpcHJnUUZ2bnNhaEEwNXcxREt6UG5kbjRjLXdQLXprNC1VUkxxTjN0UEVKVDZTUnkzM2xHbVNYejA3SEdiOUlDQi1oUXBfazAxY0RKMURsWVEzRUtFUE81cE95T2c2cU1xN2ZEekR2ZWxMT2pQdW1CeDBmMXd3RXg4emFUdlozWktodnFHR0tMUThkUVA0LS12OEY1cnpnR25vS253Q2wwRzBxWW5ERHAzdUlZcFNWb3M5a1c0YnE?oc=5",
-   "published": "2026-12-24T15:20:34+00:00",
-   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3aff0c862b66e061",
-   "source": "Público",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUUdqcGgtVjNRbW8zY0VBdzdiZG5ES21uLV93R1J6UEFxNmVaLXY2MEpoUExaWWJUaFdvc1c3Zmp5QzVTR0hzYmV2Q0VIa2VSZmZ1TjVFb1k0SnQxTUEyLWdFUXBXYktGTU9YNjF5X3htRl9RVEJ2dGxyeVhLSUxYRE1KWVNhajFOb3FkaFk2RnZQbDdLeHBRRDc1b204UUNGeldKNm1ndkpZMVQ5SEtsSzMxV1RXXzNXTUlnSEgtV1lnaDVnZXBBSDVTdFJBSnp1WWw2aEdmMGdOTkphSVFOdG9xTEM3cnM?oc=5",
-   "published": "2026-12-24T15:20:34+00:00",
-   "title": "Credibom confirma que ciberataque a prestador externo expôs informação de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "af74716816ededac",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRGVMakxTQkU4UF9Ub012Z3J4U2ZoVnBHQnZPQnpTU0x3ZWlWcGYtWjlTQllGVktQNVhmVnJwTlJmdjBMaDdaTDhURTQzSmZpXzB5Ulhac3FuU2k2MGNTV0oyVTFOcHpfQkEwcWFsbUg2ekRqMkRmQkJWeEpadjdCU3ZxQ0ZhY3FfQXNTWlZySDROdUxpTk1vNVVCN1RzV3N5dlZ6eVk4NDNjRlBtc3hHZWd6bDF2bnRyN2Rpb1JHLWRaNlE5LTRtMEc3dkJuek03YmM1aEVxLXFOSkZ1Umx2WjB3?oc=5",
-   "published": "2026-12-24T15:19:53+00:00",
-   "title": "Serviços digitais da Caixa Geral de Depósitos voltam a estar disponíveis após ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "53146452bba6014a",
-   "source": "TSF",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOGNPN05nbG5JYWJBYXhRVmlGSDNlejUzeEhIU3M1MFNoZ1g1THpPZVhMZ1g5cWtiWHZURlRhem13RVlqWmpZcmdRa2xhOVV5UzA5bnlkalJzR1pmWGxUaGJ0MmxYMDFyN0l2VGoxYUdoR3dPVVpzc2YzdGdJak4zckNrX1cyRVFpZGVQVXlzNDNUamZMUTdfb29CVmpFVTMwQVAxZEthaXltLVk1dDhVMHFLcDhlU3BfT2VsdXkwXzFYdExlZlRRN05nYjXSAbsBQVVfeXFMUFYzdU8xM2lQRHRQWGhWYmtvQlNYWXZGTy1ZLUNaQ2ExajdqTzJuSXU3T2VTalpNSHdzOTZybXgyQl9HTGVfeVpkUldFZk9MM0JqVmFKSDRBMHl5dVJnR1BFWGo2V29sX0xnUUxzb2Jucmd6c29Qb243S012bVAzWEpCcGduUnl5ZHRfSjhXMDdMcnBMQ3N5TVlvc0szcURMNnd1MTlkRElMWkxnQkxvSjNsRGFnTjVLRkoxNA?oc=5",
-   "published": "2026-12-24T15:18:00+00:00",
-   "title": "CEO da CGD garante que ciberataque não teve impacto nas contas dos clientes ou do banco",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "649c82e6b9c5bed0",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQmRDb1hleW4wazFvUzg1d0M5bDF2TzhTTDFwWG1PLVhlRkFsLUh0ZGxNak9Ib0daRGdKbGxudm1IY3lmMjhkaTF0czBfYXVKWWszWUFVTEROQlBrTXUtRzlueVh6ZFh3QnppNTFYX01lZGREM3FTVEtweGtlUmxqTkxFOHQ4R2hEQzZWdlNHWmc?oc=5",
-   "published": "2026-12-24T15:17:28+00:00",
-   "title": "CNN Hoje - 24 dezembro de 2026",
    "summary": "",
    "image": null,
    "points": [],

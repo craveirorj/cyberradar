@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T17:03:14.461077+00:00",
+ "updated": "2026-12-29T17:23:04.207758+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -84,7 +84,7 @@
   {
    "source": "The Record",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CyberScoop",
@@ -123,8 +123,8 @@
   },
   {
    "source": "SANS ISC",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "DataBreaches.net",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 120,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 116,
   "unenriched": 0,
   "errors": []
  },
@@ -422,6 +422,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "f6d0bd6af9b215ac",
+   "source": "The Record",
+   "region": "US",
+   "lang": "en",
+   "link": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00+00:00",
+   "title": "Dois estudantes de Viena hackearam antena da Starlink e ganharam 100.000 dólares de recompensa da SpaceX",
+   "summary": "Dois estudantes universitários em Viena compraram antenas Starlink em segunda mão e conseguiram assumir o controlo do sistema operativo de um dos terminais de satélite. Esta vulnerabilidade permitiu-lhes extrair dados cruciais da antena e manipular o hardware com acesso físico modificado. Pela descoberta desta falha crítica, a dupla foi galardoada com uma recompensa de 100.000 dólares atribuída pela própria SpaceX através do seu programa de bug bounty.",
+   "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
+   "points": [
+    "Dois estudantes universitários em Viena hackearam antenas Starlink usadas.",
+    "Conseguiram assumir o controlo total do sistema operativo de um terminal de satélite.",
+    "A exploração resultou num prémio de 100.000 dólares pago pela SpaceX.",
+    "A falha foi descoberta através do programa de bug bounty da empresa."
+   ],
+   "title_original": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra que o hardware em segunda mão pode conter vulnerabilidades críticas que permitem o acesso a sistemas por satélite.",
+   "todo": "Adquira equipamento tecnológico exclusivamente através de canais oficiais e mantenha os sistemas atualizados com as correções mais recentes do fabricante."
   },
   {
    "id": "8f1de172c96b3178",
@@ -12966,125 +12989,6 @@
    "points": [],
    "title_original": null,
    "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "c58ef5546899d710",
-   "source": "Expresso",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeERaYUt2ME40VUxLS2xzRDFNVlhxMGUycUdPdjQyeERla2lMYnJ2bDNtenpWNmhCMlRmRzlkRlJmNmxlUVVTcGxqYUo4TWxhUVhuaW1sNWZRbk9zZ3huSDNWc1YyQmZPQkRjWURTZUFNUmd1VTRHU0FBMTZqbTFhWUtIT3RQZFVULTd1S3BUeFktRHlicXFnR0Y4X094dVFCVGZHa21BMEkyUDZBTmRqMEdMdzh1WUpEdXc?oc=5",
-   "published": "2026-12-24T17:08:22+00:00",
-   "title": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3353330833d29d51",
-   "source": "Expresso",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQZjZWSjR5WWFrdF9BZ2l4RXZuLUtWTXdRQ0RZcDFLd014Ym1QZWNEQ2VTLWZ5eVdJQ01BLWNNSFlOX0U0dGdqVkJEQ3ZHU2NVLVZfV19sWkhjd3Z6NHpUdzBJdW9ubkI4RThuQUZzbjR5VkI4VjhVT3BSbmFVbHFrbjBKcWVPT3RQNnVDbXN0ZXdBZ0xHeHVPX3kzWHlrb21uOVMzRERfVW92MDFuZVROUC1wWndRbHpEYTlYOGZ3U2t6N2lFZXlNRFlBamQ3TFd2RFlzVk9rSmVfd2xxenVnRnNMcGJSOFZfWXc0X0t1UHBJWHdXX3hCTnllSDFmRnR6eWc3LUdvR2xEOE9mdDAyMUxBaEZZZmZuSDVITFpoOG55VWJlYXhmbU5YOXRpX1EyTS1rZW5aYWRPNW12ck5MYmJ5ZnA2anY5QmphREpEX1FHY1lWUE1wanNCZ0k5Q0c1Mm9tdEJZWWJYLV9QS2RyOU01bWR6M2pmMXdlWXNIdmFlZVd5UWpRdFMyOElZb2FqMnVlbDFkVUctTXc?oc=5",
-   "published": "2026-12-24T17:08:22+00:00",
-   "title": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "572a39418c7f21e7",
-   "source": "UrduPoint",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHhDTmhqeUhWNllvMzZXZ1VJOEJCb0dlX2t6RUNsUGt3bmc5SE5MLUE1SVg1QjFpV2ZjQTVlTW1ZblQ3dEhXZWhjZGRuNlRTYnRkRDFkVEdJX2VqR0ZKc3plOVpQWnJZa2FuZUVtVEhmUkhEemFGWjVhdjFMLV9lMWJsbG9VMnUxeU9wRmVhQktHcnpCNFBrZA?oc=5",
-   "published": "2026-12-24T17:06:18+00:00",
-   "title": "Notification Issued on Petroleum Price Changes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "2213027e8b985af7",
-   "source": "IT Forum",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SdDFrYVVNUUpmbk81dGp4NjJVUURlQVd0SzktQTBCdzBtcnU2dENURnBtaDVvS1FicVRHbFpiUmRFY1dTLW4tZDZ2MDh6LVh0b1B4RzNHT29TWTRuUnBDNFI5RzlvQ2FGWDZzTDBCRERpSG16MU1fRNIBfkFVX3lxTFBPTktnNmdMOXdtTm5DRmdFSHF0eWFFUE45MkRvZVBwWWUtR2JVa0hGNGszLV8tRngzY0VyMmVBLUZFQ2FRN0lQSUp0TTRYSW1hX2l5M1ZVaFYtVlFjTm80d0FZSUZDNTNTWjlIOG45LWdLUVVTbTVMTjdXUTdrUQ?oc=5",
-   "published": "2026-12-24T17:05:44+00:00",
-   "title": "Cinco riscos de cibersegurança que devem entrar na agenda dos CISOs em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "9c14b0b3babbd3e9",
-   "source": "SIC Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUkYycTJqNmRCcXNXUWpHS2llOG9scGNidERWMV9iMlF3OEFPYTJPVVVQOGR0bkhQRl9MYzk4elF4dFVVODVWaDZIVkotd2wtX1NYeWswVEgzY3JNOTc1eEZfQzNHa2owS3gxOGQzVmxjX1ZNMGRYYkVDTmJDUnMxSGlHVWkzWkJodmtxRmd1cUJ3UkJpc0ZaLUx5UnRxMkdXcjRZMG5sbndCck1xcGFzWktzNHU2a3pQRjZMcUM5dmxOVnJ6V05aQzBTamxYenZNSzhwSUV1alAxek9sN1ltN1FKMjFUTFU?oc=5",
-   "published": "2026-12-24T17:04:59+00:00",
-   "title": "Ciberataques mais do que quadruplicam em Portugal e especialistas alertam para agravamento em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "4a9a163ec1a99c29",
-   "source": "SIC Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxQaW5RY21KTWhSd1lTSEx6cDVtOC05cElQRFpCRGdrMTVpbTRuQXJ5M2drTWQwUzNhUUpHbkpUWWVIaGhKTkp5U0NITURMQmc3WjIwZk0zWEVhLWRsQU40cEtLUWMwY0RzSTVFa0xkZ0g5dTBSN2R0WlUtTWhFeDNrWTJVSGc5R1lwNXI0b0x6cWppazV2N2RSOTljd2FiLVVVM0Y4Q3Z1SVJrM0hkMHhlWjVvbzN3Um81QVVKZnhvZE15My1YMmNmZEQ0VkoyN1JSd3AxU2dNTjNVck9zbUJscVNNUmlSdUVWUE5JUzBQS3UzZUxWT2NxZlBIQXVXSUNIUjNIY0xVclBjQ2x1Zm4tbjNDWDRsSVQ2ZS1ublV6VTFUOWI3QlNsajQxTzU4VjQzdHB0NjBZbzBabDJ6d2QxMmNaRnU1Q3ZwSmF4Slp4MF91X28weVhLdF80RHE1T2puX3NOa1FyN2VjcVEwUE5tUUpPNE9ab1RtRGhNMDBEdEx3VkEyOHBYLWszMnRDaC1MeFdCME5CbzBxcEZxSURxMGZlWFVydENUb0dnX2JETW1nOUNheHJzQnNSLXFQTV9USDdDLUk4YzNGNE5fVkVWWWVvMEhpTHRGUTdFUzg4OGs3OVFaR1llXzJ5Vng5Wjg?oc=5",
-   "published": "2026-12-24T17:04:59+00:00",
-   "title": "Ciberataques mais do que quadruplicam em Portugal e especialistas alertam para agravamento em 2027",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "94d53a21e33c7310",
-   "source": "Observador",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUlR0R25fUW1pNzU5MTFCNmQ4M2J3aFNHRmQ2ME9Qbm5vbTdPQmNNbGJMY0lLLWFWVWtJY3hySW1mRWtVWHhBWGNCanRTVGNTNm50ZHJsQzdoVHgwUk4tU2ZNWWdqWGhSbHJnLXphbVktM0RQNjVPTkdfUHJSaHpQYWI2TkQ2RGRTSjAxZ0hRWWdQeVkzaVpYVGYybS1jTDZMZ0doZUxJdGpaQ2c?oc=5",
-   "published": "2026-12-24T17:04:00+00:00",
-   "title": "França abre inquérito após ciberataque que visou o Ministério do Interior",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

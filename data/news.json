@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T12:04:52.002928+00:00",
+ "updated": "2026-12-29T12:23:04.689339+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "CISA Advisories",
@@ -119,7 +119,7 @@
   {
    "source": "Schneier on Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "SANS ISC",
@@ -134,7 +134,7 @@
   {
    "source": "Malwarebytes Labs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Microsoft Security Blog",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -329,7 +329,7 @@
   {
    "source": "Google Notícias · dark web",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Portugal na imprensa internacional",
@@ -338,14 +338,14 @@
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
+   "ok": true,
+   "added": 0
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 125,
+  "provider": "gemini",
+  "done": 4,
+  "pending": 124,
   "unenriched": 0,
   "errors": []
  },
@@ -373,6 +373,75 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "93014809156d771d",
+   "source": "Schneier on Security",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "published": "2026-12-29T12:04:28+00:00",
+   "title": "On the AI Cryptography “Crisis”",
+   "summary": "Um artigo recente argumenta que a preocupação com a inteligência artificial a quebrar a criptografia atual é exagerada, apontando falhas históricas em chaves DKIM. No passado, milhares de organizações utilizaram chaves RSA extremamente fracas sem que isso resultasse em explorações maliciosas conhecidas. O impacto real da falha foi nulo, uma vez que os dados protegidos não atraíram ataques direcionados. Adicionalmente, vulnerabilidades globais em mecanismos de email continuam a tornar a força da criptografia irrelevante perante ataques de spoofing.",
+   "image": null,
+   "points": [
+    "Especialistas desvalorizam o risco de a IA quebrar sistemas criptográficos atuais.",
+    "Milhares de domínios usaram chaves DKIM fracas durante anos sem incidentes.",
+    "A falta de ataques ocorreu porque os alvos não compensavam o esforço.",
+    "Falhas gerais em serviços de email tornam a força criptográfica secundária."
+   ],
+   "title_original": "On the AI Cryptography “Crisis”",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda a colocar em perspectiva os reais perigos da inteligência artificial face a vulnerabilidades humanas e operacionais.",
+   "todo": "Foque a segurança em aspetos práticos e globais das suas defesas em vez de recear cenários teóricos de IA."
+  },
+  {
+   "id": "7d96709abae81ef0",
+   "source": "Tecmundo",
+   "region": "BR",
+   "lang": "pt",
+   "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-adiciona-protecoes-ao-gemini-contra-ameacas-a-criptografia/",
+   "published": "2026-12-29T12:00:00+00:00",
+   "title": "Google adiciona proteções ao Gemini contra ameaças à criptografia; confira o que muda",
+   "summary": "O Google DeepMind introduziu novas salvaguardas nos modelos Gemini para impedir que sejam utilizados na quebra de sistemas criptográficos. A medida proíbe expressamente o uso da inteligência artificial para enfraquecer a segurança criptográfica ou facilitar ataques, aplicando-se de imediato aos modelos Carbon e Neon. O impacto para os utilizadores comuns é reduzido, pois o estudo, a revisão de códigos e a transição para a criptografia pós-quântica continuam permitidos. Esta restrição visa evitar o desenvolvimento de ameaças sem travar a investigação legítima na área.",
+   "image": "https://www.estadao.com.br/resizer/v2/F5RG264O5BDO5FGGDETG473UUA.jpg?quality=80&auth=b9a7472a43125516d0c6082a720029f44dc0b6aeeb0e22f5e9ba27b6e3eac1f9&width=710",
+   "points": [
+    "O Google DeepMind atualizou o Gemini com barreiras contra ataques criptográficos.",
+    "A política proíbe usar a IA para reduzir a segurança de sistemas.",
+    "A medida afeta modelos recentes como o Carbon e o Neon.",
+    "Estudos legítimos de criptografia e transição para novos padrões continuam autorizados."
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Mostra como as empresas de tecnologia estão a regular o uso indevido de ferramentas de inteligência artificial generativa.",
+   "todo": "Garanta que as políticas internas de utilização de IA na sua organização cumprem as restrições éticas e legais vigentes."
+  },
+  {
+   "id": "f96059099920e3af",
+   "source": "Malwarebytes Labs",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
+   "published": "2026-12-29T11:53:00+00:00",
+   "title": "If your phone is lost or stolen, do these 5 things first",
+   "summary": "O roubo de um telemóvel pode resultar em prejuízos financeiros avultados e no acesso indevido a dados pessoais e contas bancárias. Um caso recente na Holanda demonstrou que criminosos conseguiram retirar milhares de euros através de uma aplicação de pagamentos, mesmo com várias medidas de segurança tomadas pela vítima. O principal problema foi a demora excessiva em alertar a instituição bancária sobre o incidente. Para mitigar o impacto, é crucial agir rapidamente bloqueando o dispositivo e contactando o banco e a operadora.",
+   "image": null,
+   "points": [
+    "Telemóveis roubados dão acesso rápido a dinheiro e dados pessoais.",
+    "Atrasar o contacto com o banco pode invalidar a proteção contra pagamentos fraudulentos.",
+    "Bloquear remotamente o aparelho deve ser uma das primeiras prioridades.",
+    "A operadora móvel deve ser contactada para suspender imediatamente o cartão SIM."
+   ],
+   "title_original": "If your phone is lost or stolen, do these 5 things first",
+   "category": "Phishing/Fraude",
+   "translated": true,
+   "enriched": true,
+   "why": "A perda de um smartphone atual equivale à perda de uma carteira com cartões de crédito, exigindo uma reação imediata.",
+   "todo": "Ative as proteções nativas contra roubo no seu dispositivo e memorize os contactos de emergência do seu banco."
+  },
+  {
    "id": "605100386dbc99ee",
    "source": "SANS ISC",
    "region": "US",
@@ -394,6 +463,29 @@
    "enriched": true,
    "why": "Permite identificar e compreender as táticas iniciais utilizadas por potenciais atacantes na internet.",
    "todo": "Monitore regularmente os registos de tráfego dos seus servidores e mantenha os sistemas atualizados para detetar sondagens suspeitas."
+  },
+  {
+   "id": "95ed34304f6d210f",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/news/microsoft-comeca-a-desativar-autenticacao-basica-smtp-no-exchange-online-em-janeiro",
+   "published": "2026-12-29T11:15:00+00:00",
+   "title": "Microsoft começa a desativar autenticação básica SMTP no Exchange Online em janeiro",
+   "summary": "A Microsoft vai iniciar a desativação da autenticação básica SMTP no Exchange Online para mitigar os riscos associados a credenciais tradicionais. O objetivo da medida é forçar a adoção do protocolo OAuth, que oferece maior segurança contra acessos não autorizados. As organizações afetadas que necessitem de mais tempo podem solicitar exceções temporárias válidas até março de 2027. Esta alteração pretende reduzir globalmente o impacto de ataques baseados no roubo de passwords simples.",
+   "image": null,
+   "points": [
+    "A Microsoft vai desativar a autenticação básica SMTP no Exchange Online.",
+    "A iniciativa visa combater os riscos associados ao uso de credenciais tradicionais.",
+    "A medida acelera a transição obrigatória para o protocolo OAuth.",
+    "As empresas podem pedir exceções temporárias até março de 2027."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Elimina métodos de autenticação obsoletos e vulneráveis, aumentando a resiliência das caixas de correio empresarial.",
+   "todo": "Reveja os sistemas que utilizam autenticação básica SMTP e migre o mais rapidamente possível para o OAuth."
   },
   {
    "id": "4aae44ac72093cdb",
@@ -579,6 +671,23 @@
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXdGWldaTjBMTW1KVXhuc0RUTENnZjR6VlBLRTVZeGozNHB1QldNeUtGaTlQTjBxcE94X0QzMG9yTkxyR2tlS2ZGRGljUWxpY1dQTkpEbTBoZnpCeXp0Q24wV29USDZ0aXdyZFRfTzhlXzM0UThoMlhmM1RoVXZGbzNSajFFZENnMVViME14OG1jTnFNQlN3WkRoN0REMXJsa2RqTjY4SU5oSFl2MklJ?oc=5",
+   "published": "2026-12-29T10:33:41+00:00",
+   "title": "Banco português de capital chinês foi alvo de ciberataque este mês",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "933c0772975125ad",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0lqcHFxWl92UTIyZUFYXzJsUHBxbHhNc1Jzdk9UWV96SEFBU1dMd1pVZnk0Nm9Jb2RkeU9YSzI0SmZYcnhvb05SV281RnhoR2dOc29iNzZWSlZJRkZrTWNSbzVwTWt2ZzhGUVB6ZzYxN013cUlJYTY1VHM4Wm9zZ1dwYmdYTHRHOF9raWJIRnZXT1ZVTDNaakpGT3NlQ3paVjRJcS1MMnFrVHdXM2g1SVc0akdwbUVwaHV3UVhGa3huOFlad0Z4aQ?oc=5",
    "published": "2026-12-29T10:33:41+00:00",
    "title": "Banco português de capital chinês foi alvo de ciberataque este mês",
    "summary": "",
@@ -13261,118 +13370,6 @@
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbk1HQ0xPZG5UNDZnSEJHOXpaeTBleVVrd2xHOU82elpway1mTVB6blZaeFRhblp2SzFta2JMclVDcWI3czhRQ0RkTWZzQzVIQ05BUlo4SzVzTWhiYVNJS0JmbDNDNnh5VHhYZ2FobWZ6bVE3d1N6TnZwb2I3U3dNZUkyamFxNnM2T3NYNW1lTEhIYUlMT1h5eUFVVXpDZDZrXy0xbVVvUTYyakxiMFdDMlBWQWpKUHZsUWhaQzNMaWZwZ2RNR1g1aVMzUDdiX2xrVi1VRWxoRTJkMGU1akRFOVBMYzFDakdubnZsMnlObFNBcms?oc=5",
    "published": "2026-12-24T12:22:30+00:00",
    "title": "Fidelidade contactada por grupo criminoso que diz ter dados de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "4586c4d4f4e2d9c7",
-   "source": "SecurityWeek",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "published": "2026-12-24T12:19:04+00:00",
-   "title": "Violação de Dados na ScyllaDB Cloud Expõe Informações de Clientes e Código-Fonte",
-   "summary": "Um cibercriminoso explorou uma vulnerabilidade de dia zero para infiltrar-se nos sistemas da ScyllaDB Cloud. Com este acesso indevido, o atacante comprometeu os ambientes de desenvolvimento, de produção e de integração e entrega contínuas (CI/CD). O incidente resultou na exposição de dados sensíveis de clientes e de código-fonte proprietário da empresa. Esta falha demonstra os riscos severos associados a falhas desconhecidas em infraestruturas em nuvem.",
-   "image": null,
-   "points": [
-    "Um atacante aproveitou uma falha de dia zero.",
-    "Foram comprometidos ambientes de desenvolvimento, produção e CI/CD da ScyllaDB Cloud.",
-    "O incidente expôs código-fonte e dados de clientes."
-   ],
-   "title_original": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como vulnerabilidades desconhecidas podem expor código-fonte crítico e dados de clientes em ambientes em nuvem.",
-   "todo": "Mantenha os sistemas atualizados, reforce a monitorização dos ambientes de desenvolvimento e produção, e adote políticas rigorosas de gestão de vulnerabilidades."
-  },
-  {
-   "id": "36e72d3cba0e0baa",
-   "source": "Jornal PT50",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmFvOXN1X0ZROWZvWFM0eGs2UUV6VzBJRVVBa3UxendlT0lHRks4TWxYVkdOS2YtNXZ1dGlTT19ETkNCQlUzbUFFUnJpUGlxdWRXa3lDOVptcFJUYl8ycmhrUFNkSjd2V0FMWlRXUVMzejlTMTlGaUlLR291a2xuQ0t4RXJMYWlYZnU2RkxMVktBczRNSE85NVUtdzFzaE1UUjE3bFRNWQ?oc=5",
-   "published": "2026-12-24T12:13:00+00:00",
-   "title": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "6a680354456db05b",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJmTDVQU2d0WW1vS2J5dGVuRzNNcWVSRkMtSTVQLUpjVXlmMjk5QUNvbWdPRjJoRDJkNzQzejhRUGNxdkEyTjF3a0xYVkNwWEZ1dHZXZnVpR2x2VnNMeW5zci1rZmJDLWZZRmhTOW1ILXhpcXF1RWV1VHhfVW5MREpxWUxjTXhXR05lZndhaHhvZzNIRmhuSmxrM1hXNHFZUURiR21vR1VHLTFY?oc=5",
-   "published": "2026-12-24T12:12:00+00:00",
-   "title": "Em Seul, o Natal também se celebra debaixo de água",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "fd50af242cd21f30",
-   "source": "TVI",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOS0x0TC1sM3lxSzEyckV5bFdKczVIcWhIUnIxN3NxNUlBdTVkOE5IX2tvS3d6Umk1aGU4N1RiYm1mUXpkZjRRN2t3RHk4a3NEX1I3Skt2YnRWOW5VSkNpQ28tRTltenZTTkZITFFsUjJDS2VoUW1vcF9BYjVLSi1nN3c3TG9ZVjN2eE5qcDdIaDRyV3lPRDU0Mlp1N2ZnZ1VjY0Fucmk1QzdjX19HVlNqN3VCLTA5WUtEUVpWS3Fadk4xd1RDemZtMnFtNGtTRDBCUVREbExobi1IWS0wZXphd3lXMG1hV2tlSjBjOGpWY2o3LVVN?oc=5",
-   "published": "2026-12-24T12:10:55+00:00",
-   "title": "Fidelidade contactada por grupo criminoso que diz ter dados de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "b72ee36511714ebe",
-   "source": "Schneier on Security",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-   "published": "2026-12-24T12:07:46+00:00",
-   "title": "Resultados de Investigação em Criptografia com 222 Artigos da Anthropic",
-   "summary": "A Anthropic disponibilizou discretamente um repositório no GitHub contendo 222 artigos de investigação em criptografia assistida por IA. Contudo, análises iniciais revelam grandes discrepâncias entre o volume de trabalho e a realidade de engenharia. Várias notas teóricas apresentam construções inviáveis na prática, enquanto notas aplicadas contêm falhas graves de desempenho, segurança e especificações omissas. Esta publicação em massa demonstra que os selos de verificação formal não substituem o julgamento crítico de design em criptografia.",
-   "image": null,
-   "points": [
-    "A Anthropic publicou um repositório com 222 artigos de investigação criptográfica.",
-    "As provas formais geradas por IA apresentam falhas teóricas e práticas significativas.",
-    "Foram detetados problemas como chaves inviáveis, reduções quânticas lentas e falhas de implementação."
-   ],
-   "title_original": "Anthropic’s 222 Cryptography Research Results",
-   "category": "IA",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque revela as limitações atuais e os riscos de confiar cegamente em ferramentas de IA para criar e verificar sistemas criptográficos complexos.",
-   "todo": "Valide sempre por especialistas humanos a segurança, o desempenho e a aplicabilidade real de qualquer solução criptográfica gerada ou assistida por inteligência artificial."
-  },
-  {
-   "id": "d16554ea1e455661",
-   "source": "Jornal Económico",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHl3cE5kZ1RVWUFFV3RheUQzZ29lRjk3ZnBmam8xWDdwVmVXYkJUQ2drUTkxcm5lR3I4c21kankwbEMxTkxPSWF5VDZNUHd0djc3VjlOSWFTUFlWMUFCdDBuYVYtNkJFQkVURUtmcUdKWXdUM2c0WnpIcnMydFFaUHU4TE1tSTZlWEtiUVYtdWVmcHpIbVFBUTFlX3JJUThyUFNRQldrSDRZZWFKc2JqSEVIM01USXVIbXBz?oc=5",
-   "published": "2026-12-24T12:03:38+00:00",
-   "title": "AHP defende reforço do apoio às PME da hotelaria em matéria de cibersegurança",
    "summary": "",
    "image": null,
    "points": [],

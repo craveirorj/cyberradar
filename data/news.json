@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:22:51.027843+00:00",
+ "updated": "2026-12-29T11:42:57.092928+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -124,7 +124,7 @@
   {
    "source": "SANS ISC",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "DataBreaches.net",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 125,
+  "provider": "gemini",
+  "done": 1,
+  "pending": 124,
   "unenriched": 0,
   "errors": []
  },
@@ -373,11 +373,51 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "605100386dbc99ee",
+   "source": "SANS ISC",
+   "region": "US",
+   "lang": "en",
+   "link": "https://isc.sans.edu/diary/rss/33658",
+   "published": "2026-12-29T11:22:43+00:00",
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "summary": "Um estagiário da SANS detetou recentemente 51 pedidos direcionados a um honeypot, originados pela ferramenta ToolShell. Esta situação gerou dúvidas sobre se se tratava de uma simples verificação automática ou de um ataque ativo contra os sistemas. A análise deste tipo de tráfego ajuda a compreender melhor o comportamento dos agentes maliciosos na internet. Pequenas empresas devem estar atentas a este tipo de sondagens na sua rede.",
+   "image": null,
+   "points": [
+    "51 pedidos da ferramenta ToolShell detetados num honeypot.",
+    "Incidente registado por Trevor Baumann, estagiário da SANS.",
+    "Atividade gerou debate entre varrimento inofensivo e ataque real.",
+    "Importância da monitorização de tráfego suspeito em servidores."
+   ],
+   "title_original": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Permite identificar e compreender as táticas iniciais utilizadas por potenciais atacantes na internet.",
+   "todo": "Monitore regularmente os registos de tráfego dos seus servidores e mantenha os sistemas atualizados para detetar sondagens suspeitas."
+  },
+  {
    "id": "4aae44ac72093cdb",
    "source": "Jornal de Notícias",
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlh5bEtKX1IxY250MTdQWnRtVWt2aVdRNnVndDFTZDRldHJyTjFnZFVCVllBUFBXUXFyYUlUSkVHbzVQZ2RHNzhITE1MNTNyYURpUG81by1CZ1NFV3kwTmJxRGVwd1ZaU2JEdmZhTlBjSUJsZVI4cDFxck1lVGh2WTFqRnI5VmJTTjZyNUJ6WjhIeWkwbmlKaVpDQlVnTmM3QzFHQ2NSSmxBRHlIN0400gGfAUFVX3lxTE1IWkxEQnlSdmhtemNJeWxjdmQ3aG9EeHhtc0hxWE5va0JfTV9sbUM3VV9KY3haVjlKZFFCTnlkaVdOZS1udjZ1UF9ubVdBdEZqTnF2akFqc05jOF8xeklMM3lQSVB1QTg5UTRtclozd0xMcUg3RU1HeEkxMnZTbDg0V1Y1bkZTM29LMjlfd0M0OVZaNHpFWHlsMEMtTHBmVQ?oc=5",
+   "published": "2026-12-29T11:09:00+00:00",
+   "title": "Cibersegurança: há empresas e instituições \"que utilizam Windows 2003\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "783cbd685c6f75e2",
+   "source": "Jornal de Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlh5bEtKX1IxY250MTdQWnRtVWt2aVdRNnVndDFTZDRldHJyTjFnZFVCVllBUFBXUXFyYUlUSkVHbzVQZ2RHNzhITE1MNTNyYURpUG81by1CZ1NFV3kwTmJxRGVwd1ZaU2JEdmZhTlBjSUJsZVI4cDFxck1lVGh2WTFqRnI5VmJTTjZyNUJ6WjhIeWkwbmlKaVpDQlVnTmM3QzFHQ2NSSmxBRHlIN040?oc=5",
    "published": "2026-12-29T11:09:00+00:00",
    "title": "Cibersegurança: há empresas e instituições \"que utilizam Windows 2003\"",
    "summary": "",
@@ -13412,108 +13452,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "a3988b440d230632",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaWVud0ZpdWg4U2o4dlFFUFlkaHE0aWNaNmJ3Vy1Ja05qOWpRTDR6cjlVY0QyUmlQQ1kyRzE1WUFjTXV3SjJnZDBZc3YwMm1uQ3FXVkJoWTB3NHM3TUk1Z3FoeVBVZU9UMy13Vm9wamhGRlZpeVNqdU9keHNmWDFQcXhiR0liLTlfS0xCNTI3Qkg4WTQ5NEhjc01yZ29rUGJ2emJYOENpdDM4U1FMSmlGY2RuMkppVW5DUUNwR09ybXVzYnF6V3cycHlOZzFleUs5Q0JrZmlFSnJ1bGotSUZpT3ZPeUd6QmtJaUE?oc=5",
-   "published": "2026-12-24T11:38:38+00:00",
-   "title": "Um jovem morto e três em estado grave após despiste em Santa Maria da Feira",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "fd549446220f52d8",
-   "source": "JM Madeira",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUEVnYTVobXZDVmFsSmxPc0c0TUlSOHFkU1JhbGY4WUtLRldkS3liSC1aaVpFVlFGUG5xcElkd00wam5oTHlCdndSLWJpenV1MkFNSUpyM09iX3UxT0xNZUlpTVhUbEdWdGJieHFzamtSTXdqSHdGNUh6U29jX21ZS05DQ1FfYUU0TTVQRG15S05vQXBjcVQ4Vm1JYUhydHJPN1VVSUdKNWNVUEZROWhtT2hHaWs5dDFrN1BBTTVnV04wYmVCYl8yZXNWc2VOSzdPbzZ1RUFFSkltMzFVSXJCSkRubE5Hay03S0E?oc=5",
-   "published": "2026-12-24T11:36:30+00:00",
-   "title": "Ciberataque à UMa rouba números de telefone, IBAN, faturas das propinas e até valores em dívida",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8689c262b4c7397c",
-   "source": "Notícias ao Minuto",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2JqSGpSMFpsNGJONTd5VVhIaEFBbS1GczJSc0lXYjdDRDVoZjlpdC1pbGJINzFINDR0T05BT19iQk1DelRNd2FXUVBQVngtVVZDVHZMdWdWcUcwRFQ4TXN3RUZ1VGhEV01CQ0pVZk9aZnp1aWpudFFNd050NjhCWHJpMGxrZ3B1SWltVFJSMlJBQ3RtMURkOVhHVG1xaUsyQnJyYm1LQjFpWUpkMUpuLQ?oc=5",
-   "published": "2026-12-24T11:30:39+00:00",
-   "title": "PME de hotelaria em risco: AHP alerta para lacunas em cibersegurança",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "bcf59dfa6b37b323",
-   "source": "Maisfutebol",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNTF3MXlCT2pEdG1mQkRkbkNzOXBKTHVrT0ZjT3gtOEpRQnViTU1QekQ2NmR2QlFmQzVQOUxpRkhtUjk3a0Vka2RZUGVCZ203VVJoWm0zX2ZaNkNJUXVCdUI5a1FoSTB0NlJ1VEhielZTNnl2dWdheXJSbmRRTHp2WV9EUTZGb1FHdEYyaEFhVC1hbUhlRjVzYkxURlJScG5FZXlQUWVVeWliaGtaVlNKamRBTFNqbXFyX0taZTlHSXM2X002M1kyWXBfeF80Q01meWo4Wg?oc=5",
-   "published": "2026-12-24T11:24:42+00:00",
-   "title": "Serviços da Caixa Geral de Depósitos regressam à normalidade após ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "24e2c84f4e368a2e",
-   "source": "RTP",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnFKR3FvZjdVYVR0ZFN1elZpajhnclNPa0toVmxhWmtlSk1WZm9UYU1McV9wY3BwWGo3Y0VIbWg2S3IyV2FQUThCV0RtSS1tSUNSY3hQM1hCSFA0NFhZOW51VG5oRkxYUnFBMTdoWVFWZDZaZm1ONHlORzhnOWhMT2ZCOEhSTTY4cnpEczdtSEpKd25QempwMWhFcWZYanBYOVpzVkNfbi1OZw?oc=5",
-   "published": "2026-12-24T11:23:06+00:00",
-   "title": "11h CGD repõe serviços digitais após ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ebdfe3b21eaf0a6e",
-   "source": "O Vilaverdense",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWJJZ2xXZHJEUUxpSzA1WHFiSS1hZGR5UWF4RnNGXzhMTmx3QndXWVk3bTRmYTBoaVU2MHd5SXlob1VteEphV3lvenJJdXEyTG40bEdESk1HTzNZZk80YzNibENiSFNkaEJvSFZMdVdYY3dNTjFFRER3Mk1oMjBvdGQyY05CeFI0WU1fLVhNdEpsRDFxTFpMUDdaYkE2bVNNOHBqbUFidW9JSWZ1UHhF?oc=5",
-   "published": "2026-12-24T11:21:00+00:00",
-   "title": "Fidelidade investiga alegado ataque informático e diz não ter detetado fuga de dados",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
    "translated": false,
    "enriched": false,
    "no_ai": true

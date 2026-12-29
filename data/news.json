@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:03:11.195377+00:00",
+ "updated": "2026-12-29T21:23:11.045436+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": false,
-   "error": "resposta sem notícias (feed vazio ou página HTML)"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "CISA Advisories",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -334,12 +334,12 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='api.ransomware.live', port=443): Read timed out. (read timeout=25)"
   }
  ],
  "translation": {
@@ -13346,29 +13346,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "1c587e9a43ad1b32",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html",
-   "published": "2026-12-24T21:11:15+00:00",
-   "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
-   "summary": "A MongoDB corrigiu uma falha crítica de segurança no software Ops Manager que permitia a invasão de contas sem necessidade de autenticação prévia. Através de um registo com caracteres Unicode semelhantes aos de um utilizador legítimo, cibercriminosos conseguiam redefinir palavras-passe e obter controlo administrativo total. O problema afetava instalações com o auto-registo de utilizadores ativo por predefinição. Esta vulnerabilidade permitia comprometer contas privilegiadas, incluindo o Global Owner, bloqueando o acesso aos utilizadores legítimos.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/04/4155680-0-59164700-1775651083-shutterstock_2270845563.jpg?quality=50&strip=all",
-   "points": [
-    "Falha crítica no MongoDB Ops Manager com pontuação máxima de gravidade.",
-    "Atacantes sem privilégios conseguiam manipular o sistema usando caracteres Unicode parecidos.",
-    "Permitia obter controlo total da consola e alterar dados confidenciais.",
-    "A empresa já disponibilizou atualizações para corrigir o problema detetado."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque permite que atacantes externos assumam o controlo total de bases de dados críticas sem precisar de credenciais.",
-   "todo": "Atualize imediatamente o MongoDB Ops Manager para as versões 9.0.3 ou 8.0.29 e desative o auto-registo de utilizadores se não for necessário."
   }
  ]
 }

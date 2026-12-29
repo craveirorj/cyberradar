@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T08:28:33.041613+00:00",
+ "updated": "2026-12-29T08:44:16.081379+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -14,7 +14,7 @@
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Krebs on Security",
@@ -79,7 +79,7 @@
   {
    "source": "SecurityWeek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "The Record",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Check Point Research",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -299,12 +299,12 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -344,7 +344,7 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 4,
+  "done": 1,
   "pending": 134,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "95f16cc4233e8a91",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/eztv-atacado-malware-torrents-windows-pirate-bay/",
+   "published": "2026-12-29T08:30:00+00:00",
+   "title": "Cuidado! Ataque ao EZTV enche torrents de malware e chega ao The Pirate Bay",
+   "summary": "O conhecido indexador de séries EZTV sofreu um grave compromisso de segurança, no qual os seus conteúdos legítimos foram substituídos por ficheiros maliciosos. Estes ficheiros infetados com malware espalharam-se também através de plataformas como o The Pirate Bay, elevando drasticamente os perigos associados à pirataria digital. Este ataque em larga escala coloca em risco os utilizadores que descarregam conteúdos nestas plataformas. Os atacantes conseguiram transformar o acesso a ficheiros numa ameaça direta aos dispositivos das vítimas.",
+   "image": null,
+   "points": [
+    "O indexador de séries EZTV foi alvo de um ataque massivo.",
+    "Ficheiros legítimos foram substituídos por conteúdos com malware.",
+    "A ameaça chegou também ao The Pirate Bay.",
+    "Utilizadores de plataformas de torrents correm sérios riscos."
+   ],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": true,
+   "why": "Mostra como a pirataria digital é utilizada ativamente para distribuir malware perigoso pelos dispositivos dos utilizadores.",
+   "todo": "Evite descarregar conteúdos de plataformas de torrents e indexadores piratas para proteger os seus sistemas contra infeções."
   },
   {
    "id": "4d9908f3ea524b9c",
@@ -13814,63 +13837,6 @@
    "points": [],
    "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "265d22b906d23bc8",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSVZnN09kd1Y4NUtURk5sYzNHUmo5U1ZLbTFCT1IzdmkySW1iZjdaSUJVdVBJTzJCVlItQUhlOXE5aG5JTzhwOFp2VEx4R1dqdFZ2cDhVcjZMd1doTFRRQS1QQ1RNUjE3Q240RkF1ZlNKQzVpbkMzaEFjVHkyOGRuajU5a2NqaWtwQmUwQTZxblhONk1ya0hSdWZyTksyUy1yS3FWTmZTSW5fMjJIV1VHQ9IBqwFBVV95cUxPcG1SZlE5d1BfLWMxbENjRTFoa0g0T3RSZEhkNmd3b0FrX1IzUk5ENVJ2dzJDRHFuaDJLazlXbGt6MUYweUg0TjR6LXFMU2tHVDRYRmljcFJqWE16TjQzMEtDdHN1QTZJMWNub2VNSjFLUGVHSDE1RHFTM2tKaHhPeldiYW1uY0xXRi1zRl9acFZhRXd0UERGUWhMMnVJclhtcG1kOHhKX0NCckE?oc=5",
-   "published": "2026-12-24T08:34:57+00:00",
-   "title": "CGD diz que app e homebanking vão estar \"brevemente disponíveis\"",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e8d2d2cf8b3ebb52",
-   "source": "Security Affairs",
-   "region": "EU",
-   "lang": "en",
-   "link": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-   "published": "2026-12-24T08:32:27+00:00",
-   "title": "CISA adiciona falhas do Quantum CatDV Server e do Six Apart Movable Type ao catálogo de vulnerabilidades exploradas",
-   "summary": "A Agência de Cibersegurança e Infraestrutura dos EUA (CISA) adicionou falhas críticas dos sistemas Quantum CatDV Server e Six Apart Movable Type ao seu catálogo de vulnerabilidades conhecidas e exploradas. Estas falhas permitem a execução remota de comandos no sistema, fugas de informação sensível e falhas de autenticação e injeção SQL. Ataques explorando estas fragilidades já foram observados ativamente no terreno. As empresas afetadas utilizam estas plataformas de gestão de conteúdos e servidores para publicação online.",
-   "image": null,
-   "points": [
-    "A CISA atualizou o catálogo KEV com quatro novas vulnerabilidades.",
-    "Os sistemas afetados são o Movable Type da Six Apart e o Quantum CatDV Server.",
-    "As falhas permitem a execução de comandos, acesso a dados e injeção SQL sem autenticação.",
-    "Foram detetados ataques ativos a explorar estas fragilidades no terreno."
-   ],
-   "title_original": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque estas vulnerabilidades críticas já estão a ser exploradas ativamente por atacantes, podendo comprometer totalmente os servidores afetados.",
-   "todo": "Atualize imediatamente os sistemas Movable Type e Quantum CatDV Server para as versões corrigidas pelos fornecedores."
-  },
-  {
-   "id": "af01f34e4594551d",
-   "source": "Executive Digest",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNUFXTzdzalhMamZJMUtvRGx4M29WekNGbDFrQjBEenpndE92UXlxVmZ5UGhYY0N6OHI4R3pvNTBDazBvS1ZoVWpxSWgtREVnTi1ka09nd0lPcVQ2SnF2QWZtRzRDSWlOWVAwa1ExY2lXS3dwNHh0Mkl5c21ZX1pwcnQteWdZd2hoSnpKMWdjWjVJYkhHLTM4SEx2SUNNekhya1VWN2ZIN2JJUThvdEhRQUQyOTByUDI0ZFZYME5uWmNRUUpscmlQaXN5MU4tZ29lQVRPSXBQc3E1TGJfSWd4cEF3V2Z3UWwzTjJiZEFOUG9YT3RFZGJWaQ?oc=5",
-   "published": "2026-12-24T08:27:00+00:00",
-   "title": "Ciberataque a fornecedor da Ikea pode ter exposto dados de clientes em Portugal. Veja quem está em risco e que informação foi afetada",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
    "translated": false,
    "enriched": false,
    "no_ai": true

@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-29T10:43:09.311476+00:00",
+ "updated": "2026-12-29T11:05:47.828321+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Pplware Segurança",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -89,7 +89,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -344,8 +344,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 3,
-  "pending": 128,
+  "done": 5,
+  "pending": 127,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,116 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "dbcec46269a98df0",
+   "source": "Pplware Segurança",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://pplware.sapo.pt/internet/seguranca/claude-desktop-modulo-oculto-umber-finch-espiar-computador-anthropic/",
+   "published": "2026-12-29T11:00:33+00:00",
+   "title": "Claude esteve a espiar o seu PC? Anthropic desativa módulo escondido após polémica",
+   "summary": "Um programador externo descobriu um módulo oculto chamado Umber Finch na aplicação de ambiente de trabalho do Claude. Este componente encriptado conseguia vasculhar o sistema operativo dos utilizadores e recolher vários dados técnicos. Na sequência da polémica gerada pela descoberta, a Anthropic acabou por desativar a ferramenta. O incidente afetou quem utilizava a aplicação instalada no computador.",
+   "image": null,
+   "points": [
+    "Programador externo detetou módulo oculto na aplicação do Claude.",
+    "Componente chamado Umber Finch recolhia dados técnicos dos computadores.",
+    "Anthropic desativou o módulo após a polémica."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Mostra como aplicações legítimas podem conter funcionalidades ocultas de recolha de dados que comprometem a privacidade.",
+   "todo": "Desinstale aplicações de ambiente de trabalho que não utilize regularmente e verifique o tráfego de rede e permissões dos programas."
+  },
+  {
+   "id": "26e30605da1dde6f",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+   "published": "2026-12-29T11:00:00+00:00",
+   "title": "Em 2027, a parte mais difícil da remediação será a própria correção",
+   "summary": "O aumento de vulnerabilidades detetadas com ajuda de inteligência artificial evidencia um problema antigo na cibersegurança. Embora se descubram e corrijam falhas rapidamente, as organizações demoram meses ou anos a aplicarem essas correções nos seus sistemas. Dependências complexas e incompatibilidades tornam a atualização de software um processo demorado e arriscado. Exemplos como o Log4Shell provam que versões vulneráveis continuam a ser descarregadas anos após o alerta.",
+   "image": null,
+   "points": [
+    "Inteligência artificial acelera a descoberta e validação de vulnerabilidades de software.",
+    "Empresas demoram meses ou anos a aplicar correções e atualizações.",
+    "Complexidade de dependências e incompatibilidades dificultam a remediação rápida."
+   ],
+   "title_original": "In 2027, the hardest part of remediation will be the fix itself",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Alerta as empresas para o abismo entre a disponibilidade de correções e a sua implementação efetiva nos sistemas.",
+   "todo": "Mantenha um inventário rigoroso de ativos e dependências de software para acelerar a aplicação de correções."
+  },
+  {
+   "id": "e710ebdcd30abee5",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "published": "2026-12-29T10:56:50+00:00",
+   "title": "Microsoft Defender falha ao bloquear sites maliciosos em iPhones",
+   "summary": "A Microsoft confirmou que os utilizadores de iPhone com a versão iOS 27 continuam a conseguir aceder a sites maliciosos. Este acesso indevido ocorre mesmo quando as equipas de TI bloqueiam essas páginas através da ferramenta Microsoft Defender for Endpoint Web Protection. A falha compromete a eficácia das políticas de segurança definidas para dispositivos móveis na empresa.",
+   "image": null,
+   "points": [
+    "Utilizadores de iPhone com iOS 27 acedem a sites maliciosos bloqueados.",
+    "Problema afeta a ferramenta Microsoft Defender for Endpoint Web Protection.",
+    "Equipas de TI perdem controlo sobre o bloqueio de conteúdos perigosos."
+   ],
+   "title_original": "Microsoft Defender fails to block malicious sites on iPhones",
+   "category": "Geral",
+   "translated": true,
+   "enriched": true,
+   "why": "Deixa os dispositivos móveis vulneráveis a páginas perigosas, contornando as defesas configuradas pelas empresas.",
+   "todo": "Acompanhe os boletins de segurança dos fornecedores de antivírus e aguarde por atualizações que corrijam a incompatibilidade."
+  },
+  {
+   "id": "151ac202b4a42de4",
+   "source": "SecurityWeek",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "published": "2026-12-29T10:50:00+00:00",
+   "title": "Serviço Citrix Cloud Hacked através de vulnerabilidade conhecida da Apache",
+   "summary": "Um atacante conseguiu comprometer o serviço Citrix Endpoint Management na cloud através de uma falha de segurança na Apache Axis. Esta exploração permitiu ao intruso aceder e roubar dados pertencentes aos clientes do serviço. O incidente demonstra o risco associado a vulnerabilidades já conhecidas que continuam por corrigir em infraestruturas na nuvem.",
+   "image": null,
+   "points": [
+    "Atacante explorou uma falha da Apache Axis no Citrix Cloud.",
+    "Incidente afetou o serviço Citrix Endpoint Management.",
+    "O ataque resultou no roubo de dados de clientes."
+   ],
+   "title_original": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o perigo de falhas conhecidas em serviços na nuvem de terceiros que armazenam dados empresariais sensíveis.",
+   "todo": "Garanta que os fornecedores de serviços cloud aplicam rapidamente atualizações de segurança e monitorize o acesso aos dados."
+  },
+  {
+   "id": "5583b6377924011c",
+   "source": "IT Security",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://www.itsecurity.pt/news/news/kali-linux-20264-chega-com-cinco-novas-ferramentas-e-atualizacoes-de-seguranca",
+   "published": "2026-12-29T10:45:00+00:00",
+   "title": "Kali Linux 2026.4 chega com cinco novas ferramentas e atualizações de segurança",
+   "summary": "Foi lançada a última versão do ano da distribuição Kali Linux, destinada a profissionais de cibersegurança. Esta atualização traz cinco ferramentas inéditas, 148 atualizações de pacotes e o ambiente gráfico GNOME 51. Além disso, foram introduzidas melhorias significativas na plataforma Kali NetHunter para testes de intrusão.",
+   "image": null,
+   "points": [
+    "Kali Linux lançou a última versão do ano para profissionais de segurança.",
+    "Atualização inclui cinco novas ferramentas e 148 melhorias de pacotes.",
+    "Foram integrados o ambiente GNOME 51 e melhorias no Kali NetHunter."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "Mantém os especialistas atualizados com as ferramentas mais recentes para auditorias e testes de segurança.",
+   "todo": "Atualize as suas distribuições de testes de intrusão para aceder às correções de segurança e novas funcionalidades."
   },
   {
    "id": "5cecf39c012dfd29",
@@ -549,11 +659,45 @@
    "todo": "Atualize o Vim para a versão 9.2.1608 ou posterior e evite abrir ficheiros de texto recebidos de fontes desconhecidas ou não confiáveis."
   },
   {
+   "id": "b0f75333724a14ba",
+   "source": "SAPO Mag",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUlwR3dBTlNJaml2Z2hrdGdzSmlLX3U1eUpwZHE1NUZsRlRzQlJxS0gtd1JOTlNOOWdIZmZ2SV85TDlSbTh4djVHZjJ6RXhWMG9FVlBrQVQtakFWS3JBT2R6RW9DeWtUX1RmZ2Zmanp5ZXN6Rlh0dVRXUncwY1o3LUF2cWotYU1rZGYtdGtBc1BPcVRjaUY0S2ZrV2N5ZW9iRkV1Y3dn?oc=5",
+   "published": "2026-12-29T09:45:00+00:00",
+   "title": "Bate-SAPO: Está preocupado com esta onda de ciberataques?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "3cfba2d00d8da9eb",
    "source": "Público",
    "region": "PT",
    "lang": "pt",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSFk2OHRnLS15VUtHVlh6TnpoMlRaRkVrc0kzRXcwdDFCbDVZOV9Hekg1RWs2T1kxNFF4VE93ekJFYXVCUm9CRVlnTnNtcU9fbXkyUkNNbnJEbnpKSEttdFR6UFAxQ3E3aTRqLWxiODRnSjJVbnVubXZUWXpiZWRmSlViaEhLdi12TDRKWmJMdm41czF0YXFCcjYyTFhHOWpZS0ZVWVpYV3kxWEtVcHRHRnUtUmxoR1hRY3UtY0ZSWlgxNXJUaFZpZE02X0tuSld2OG1XMEhkbmh3QWF4U2VSbUFWMTV0QWY4T2tkNkhxQUpPSnJyQVUw?oc=5",
+   "published": "2026-12-29T09:40:11+00:00",
+   "title": "PJ cria equipas para antecipar cibercrimes e alerta para vulnerabilidades nos sistemas do Estado",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "ef21018cfd021d5a",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNODRjUXlLdVZGZHRwN2lUVEFudk5GX3RGTHRsWDNibnRKZGZnano4S1VyRGZvRGpFN2NtWm5KOU5BeVEyeFlZM2Y4WDM0OXB1d3JKOVItM2FIR0FRNS1JeVNydjFJQkk3UkNMUkJGN2d0T2hpbjFJcXZwdGhvVEhHY3hWMXE3U3JaOVNrcG5CTU9ZRmlSczNmRmY4VXNOWVhLV3JzbV9NbmVod3d5TlRkTkRwc3lEc3B1cUQ4TkZDUm5HaklodmZ6blZfeV9RNVRxcGxlMkstTTY2amF6OXI1Zk90TzcydE1NUEdVOEhB?oc=5",
    "published": "2026-12-29T09:40:11+00:00",
    "title": "PJ cria equipas para antecipar cibercrimes e alerta para vulnerabilidades nos sistemas do Estado",
    "summary": "",
@@ -13429,154 +13573,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "ab2421c8d807f23d",
-   "source": "ECO",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjFFQjg5dUl6eVRfRW5rSFNzQnVPblpLLXVtSzN0N2dDT2ZXNjcyYVAtZUpnSnotLWx2T2JMRkFmbE9Ma184b3gyeXdQUHlOb004VG5KTXFhZVNvamx0c3I1emppaGVmbkU4VlY0WXQtZFFKMzJwWm96RzhvWEc2Z1ozazlFVldVSVZ1cVpzbUJhY19fNjBROXV3R2V3WTIybGZ1eWF2aURud28?oc=5",
-   "published": "2026-12-24T11:01:29+00:00",
-   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "6cbb9da9423a5b42",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNU0yVWpvZGNNcHdoaXdsZDdTV3IwdU1QbXo5UERIRE16cllENTBtZDlJZUxlS0loUEtkdHJWZVI1QUNUMEc2S01jR1lmQ25NYXB2RmZQTUNhYU5VQ2c4SFlnX1NWZmVLRTh2YlhUOUlJalB4TWlmYmtaRXZ6RmRMX3l6RDJWNWxFUzg0emZJR0c3enhMdTBIbHBkeUpTM3ZTcThJWHBic2lNTTdBM00wVTU3bk5XYTJhX1BJNUlIZU5iZ9IBvAFBVV95cUxNMDV1a0hQRm1GaDZ6bGkxeTRIRFdGNGYzak5ManNkQzFuZDA1V3dFNWYwSi1NTXJlZEtkdjE3aVZHLTh3dmRyUXRGbXY5elFBOGFaWkFFWnlHelVRa0dEaFZlQUJuZk1xajhEbnJmQXZNdEpUWm9yX3BpLWRBM1dDVnFNcDJHRy1JRVcwYlpIOGdyV25PZHQzV2JZMFlvMmI1RTFJODFxcTFUM2tmWUxNX3dEVnprQ1Rnb2diZw?oc=5",
-   "published": "2026-12-24T10:59:03+00:00",
-   "title": "Fidelidade sem evidências de acesso a dados após alegado ataque informático",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "2cc89de662ed8c7d",
-   "source": "Jornal de Negócios",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcmY0QUd3LWNwNk56SjFOUXZMMHhYTXoycHJzNFYwS1RHTE9oaDRTNjFDX0RFd1U0VXVjNDJNRmJhSUdjT3k4akx4UkVMUVJVM3FfazJOUVVCaHpoWGZaeE03aE1TYmg5d1FNb2R3cVYwNmZpSmdDdFJZUGh5V24teG8tMC1OXzRmcUJCbzl5NHI2QzFDU09BRTExQkFrSDMyZ0FmNW1YSXJKb3pQMXBhZ3RKQmhIS0FuZEhFUW13?oc=5",
-   "published": "2026-12-24T10:56:10+00:00",
-   "title": "Pontegadea de dono da Zara investiu 3,7 mil milhões este ano",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "051b47c9102e9fde",
-   "source": "24 Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPakpLcjM2Z0lueFVDek9kVDhoWUcwdUZnczVsSDBNZEIxYl95Z2dCcXl3eVlFTGJud1pBRHhrNmxkZTFXREEyaHU4NDNERGtzUl9yeFhyRTNQUmtrX214RlNIcFF0SU5JWldNcFlYWHBqWk1CQnZ6bDVzREJndURiMTRtbWNnLTBtWGpFZmpjX1FMazNBdFJXQW1qX2hEMmpfMjVXcjJSOXRzLXJlNThzWDkzclMyaWcyZzBucUlPcEF0UmNsaUxPSGUyUkZOUWttT3dF?oc=5",
-   "published": "2026-12-24T10:55:39+00:00",
-   "title": "CGD restabelece Caixa Direta Online e app após ciberataque. Clientes devem atualizar aplicação",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "ffd88ebeec4b9cde",
-   "source": "CNN Portugal",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnVrNjVKX3RQTjUzY0pGWE9KcU9qNHlYUk9CYXFvbTMtUk5lUVIwNGpYOWlYUk1MQlBZa1hnYUNSZHN6STRSTFB0eGo0ZmlqOWd1V1IzM21URDN2V2RadGlVRXIwazZLV2F6R1UxYVlVVjhab0RWeTJmaTRLdmNaUmdtdFp6X04wdXh0M244TFVYbHVFOHhFQ3J1Ti1sWFJuWkFKeUxpOXhhUGowMGJQVFl1Rklmd0RCVkszWTdUTQ?oc=5",
-   "published": "2026-12-24T10:54:00+00:00",
-   "title": "Primeiro dia de cessar-fogo na Ucrânia já deu um \"sinal positivo\"",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "dbe0624abaf4c583",
-   "source": "Notícias de hoje - IOL",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMndjOGI3SGIyOVNja000ZkJFNUszNkxhSkFYSmdMZmdkMmtEVlJSblhDSjdURFpINXhyQVk4OVZtaWdoOXVSWVg4ZUxVSXhpbkxma3BMdm9uUDdUWmNlRkptN3ZKZEpxTmFUSmo5aEd5VnNxTE5xcGtoaDFIMjMyOXhoX2lUMEVZYi12NDR1dy1RRkJXQ1FZa3ZFN2ZXR1pRMkJfdnE3RHFiY1JFaHBjZDB1US15QnBUT0k1WlhodDBybDJyU3VhdE1hY0ZfTkR2OWY5V3dna00ySms?oc=5",
-   "published": "2026-12-24T10:52:00+00:00",
-   "title": "É cliente da Caixa Geral de Depósitos? Após ciberataque, há novidades sobre as contas que deve mesmo saber",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "d46863fba7acdc6d",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "published": "2026-12-24T10:50:25+00:00",
-   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "summary": "A Microsoft emitiu um aviso aos clientes sobre uma vulnerabilidade ainda sem correção oficial no protocolo Server Message Block. Esta falha de segurança permite que potenciais atacantes consigam ler, modificar ou apagar ficheiros partilhados na rede sem precisarem de credenciais válidas. A empresa avançou com medidas de mitigação para proteger os sistemas afetados enquanto o remendo definitivo não é lançado. A situação representa um risco significativo para a integridade e confidencialidade dos dados das organizações.",
-   "image": null,
-   "points": [
-    "A Microsoft detetou uma falha não corrigida no protocolo Server Message Block.",
-    "Atacantes podem aceder, alterar ou eliminar ficheiros partilhados sem credenciais.",
-    "A empresa disponibilizou recomendações de mitigação para proteger os utilizadores.",
-    "O impacto afeta a segurança e a confidencialidade dos dados em rede."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque a falha permite acesso total a ficheiros partilhados na rede sem autenticação válida.",
-   "todo": "Consulte os alertas da Microsoft e aplique imediatamente as mitigações temporárias recomendadas para o protocolo SMB."
-  },
-  {
-   "id": "8b5336e8dce6bfc6",
-   "source": "CSO Online",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
-   "published": "2026-12-24T10:45:53+00:00",
-   "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
-   "summary": "A Palo Alto Networks anunciou a intenção de comprar a Terra Security por cerca de 550 milhões de dólares para integrar testes de ataque baseados em inteligência artificial na sua plataforma Cortex. A tecnologia da Terra utiliza agentes autónomos para testar sistemas em tempo real, simulando ataques que exploram vulnerabilidades com rapidez. Esta aquisição visa unir capacidades de ataque e defesa na mesma plataforma para responder a ameaças que evoluem à velocidade da máquina. O negócio deverá ficar concluído no terceiro trimestre fiscal de dois mil e vinte e sete.",
-   "image": "https://www.csoonline.com/wp-content/uploads/2026/10/4235787-0-31296100-1792065592-shutterstock_691590181.jpg?quality=50&strip=all",
-   "points": [
-    "A Palo Alto Networks vai adquirir a Terra Security por cerca de 550 milhões de dólares.",
-    "A tecnologia usa agentes de inteligência artificial para testar vulnerabilidades em sistemas vivos.",
-    "A integração junta ferramentas de ataque e de defesa na plataforma Cortex.",
-    "O negócio deverá estar concluído no terceiro trimestre fiscal de 2027."
-   ],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque reflete a aposta na automação e em testes de intrusão contínuos impulsionados por inteligência artificial na segurança.",
-   "todo": "Adote práticas de testes de segurança contínuos e avalie soluções automatizadas para detetar vulnerabilidades antes dos atacantes."
   }
  ]
 }

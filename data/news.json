@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:42:42.736926+00:00",
+ "updated": "2026-12-30T15:03:57.530158+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -24,7 +24,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -129,7 +129,7 @@
   {
    "source": "DataBreaches.net",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Malwarebytes Labs",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -343,11 +343,13 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 113,
   "unenriched": 0,
-  "errors": []
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  ]
  },
  "items": [
   {
@@ -373,6 +375,29 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "a0f46f8cf2cf8e8f",
+   "source": "SAPO Tek",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://tek.sapo.pt/noticias/internet/artigos/mypos-atingida-pela-vaga-de-ciberataques-dados-da-fidelidade-expostos-e-repsol-confirma-fuga-de-informacao/",
+   "published": "2026-12-30T14:58:41+00:00",
+   "title": "myPOS atingida pela vaga de ciberataques. Dados da Fidelidade expostos e Repsol confirma fuga de informação",
+   "summary": "A plataforma myPOS sofreu um acesso não autorizado ao seu portal de comerciantes, resultando na exposição de dados de clientes associados a pedidos de pagamento. A empresa já notificou a Comissão de Proteção de Dados da Irlanda sobre o incidente. Paralelamente, a Fidelidade e a Repsol confirmaram também ter sido alvo de fugas de informação, marcando uma semana de elevada atividade de ciberataques em Portugal.",
+   "image": null,
+   "points": [
+    "Acesso não autorizado ao portal myPOS",
+    "Dados de pagamentos de clientes expostos",
+    "Fidelidade e Repsol confirmam fugas de dados",
+    "Notificação às autoridades de proteção de dados"
+   ],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": true,
+   "why": "Estes incidentes demonstram a vulnerabilidade de grandes empresas a ataques que comprometem dados sensíveis de clientes e parceiros.",
+   "todo": "Monitorize as suas contas bancárias e comunicações por atividades suspeitas e ative a autenticação de dois fatores em todos os serviços."
+  },
+  {
    "id": "0ba41a3839be3194",
    "source": "SIC Notícias",
    "region": "PT",
@@ -388,6 +413,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "f0f4c8b32f8657eb",
+   "source": "DataBreaches.net",
+   "region": "US",
+   "lang": "en",
+   "link": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+   "published": "2026-12-30T14:30:11+00:00",
+   "title": "SYNLAB alvo de ataque informático: dados médicos, bancários e números de Segurança Social roubados",
+   "summary": "A rede de laboratórios SYNLAB em França foi vítima de um ciberataque que resultou no roubo de informações sensíveis dos seus pacientes. Entre os dados comprometidos encontram-se registos de saúde, moradas, números de Segurança Social e detalhes bancários. A empresa confirmou o incidente a 29 de dezembro de 2026 e alertou os utilizadores para redobrarem a vigilância contra possíveis fraudes.",
+   "image": null,
+   "points": [
+    "Ataque informático à rede SYNLAB França",
+    "Roubo de dados médicos e bancários",
+    "Exposição de números de Segurança Social",
+    "Alerta aos pacientes para risco de fraude"
+   ],
+   "title_original": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "A exposição de dados médicos e financeiros é extremamente grave, facilitando ataques de phishing e roubo de identidade a longo prazo.",
+   "todo": "Esteja atento a comunicações não solicitadas e considere a monitorização de crédito ou a alteração de credenciais bancárias se for cliente da entidade."
   },
   {
    "id": "81a7d65ce10df999",
@@ -14491,57 +14539,6 @@
    "enriched": true,
    "why": "Importa porque a vulnerabilidade dava acesso total de root a utilizadores não autorizados em sistemas Linux amplamente utilizados.",
    "todo": "Atualize imediatamente os pacotes afetados através dos repositórios oficiais da sua distribuição Linux."
-  },
-  {
-   "id": "897724c403f50551",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWZDODZ0Q1RSWjV6WVRZU0V0Qmx6aWRDZVJkdmZMUlVxcEJjS0tYR0xvMlpsX1FDM0NiYjNuNlp0NTlfYU8yNzB4UzRwTllKZ01IUnA3TG9TSWFnYlpBdWV3S2xoUzdzV1BjMVNQMDk0bVRCNm5ldnNyOXc3UHp1UUg5WlBSZzRoaU9PdWZndThzU1dEeGI0?oc=5",
-   "published": "2026-12-25T15:00:32+00:00",
-   "title": "Ikea alerta para fuga de dados de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "dea364fc390bf825",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2tFQVhiRk55OUQxUkJWRmpYdlYwN2JxV3NfZkZHUWMzT3F6QVlaTjdMZDlpbmNPd3cxdjVkSHYteVBVcnNMaThyMFhCZGMwTkJUQ1h6T205VHVJUVN0Y21VVkVZcXdYSkl3TUNhOEFiM2dSSG1GY3RFQmVFRmhqeVMxYU4zWDRTZF8tQjhCMjRJenVzZnFB?oc=5",
-   "published": "2026-12-25T15:00:32+00:00",
-   "title": "Lacunas \"significativas\" de quadros nas indústrias 1+4",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "667c1ddf704c387f",
-   "source": "TVI Player",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaVFVNzhPRnUwZFRjYUFWYXYzQ0NWcHhGNHhackplaE80RGxWSFR3WE9rQWwtanBhUnZSNC1lRUttVGV3aU9oTmdyYnJSR291S3YxUUpTanFpMFNnb29wR250M1ctUDRoZFBiOUZvNjlzVVh3VWstbVh3X3Fsd2FocjMtQko3ZU5odGExRGFQRE1RNUQ3azZTLTNfdUkzY3M?oc=5",
-   "published": "2026-12-25T14:57:00+00:00",
-   "title": "Mensagem de Leão XIV trouxe uma \"novidade em relação a outros papas\"",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }

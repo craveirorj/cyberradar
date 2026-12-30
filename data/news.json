@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T06:03:36.774341+00:00",
+ "updated": "2026-12-30T06:24:03.137540+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -218,13 +218,13 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "Help Net Security",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Security Affairs",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "gemini",
-  "done": 1,
-  "pending": 106,
+  "provider": "nenhum",
+  "done": 0,
+  "pending": 107,
   "unenriched": 0,
   "errors": []
  },
@@ -388,9 +388,9 @@
     "O restante das ameaças incluiu domínios registados, sites comprometidos e IPs diretos.",
     "Os atacantes aproveitam ferramentas legítimas para dificultar a deteção."
    ],
-   "title_original": "Phishers favor free services provided by Google and Cloudflare",
+   "title_original": null,
    "category": "Vulnerabilidade",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque mostra como os cibercriminosos abusam de serviços legítimos e gratuitos para dar credibilidade aos seus ataques.",
    "todo": "Desconfie de links em mensagens inesperadas, mesmo que utilizem nomes de marcas ou plataformas conhecidas e gratuitas."
@@ -3821,6 +3821,23 @@
    "enriched": true,
    "why": "Importa porque a exploração ativa da falha coloca em risco imediato os sistemas que ainda não aplicaram as correções de segurança.",
    "todo": "Atualize os dispositivos SonicWall afetados com os patches de segurança mais recentes disponibilizados pelo fabricante."
+  },
+  {
+   "id": "644b61ebaed74455",
+   "source": "www.mojkraj.hr",
+   "region": "PT",
+   "lang": "en",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcVBkeFF3d09fRTZhMlVFS2dETlNpZjUyUHFEZE5EOEhVU3JLM3doODYyeDZMcUJ0RjluZXc1cGpmRFZyWTZmRzY4OGJTWG8yQzFJM0dQT09lYnNYaXRTTC11RTRLWm5nWGxGRmktMG1RUWRqbkMzcUI0TUt0dEJwcW5VSnJ5T3VMd2VwSjhtOEN4M1dWX2YtQ2UzOA?oc=5",
+   "published": "2026-12-29T09:10:15+00:00",
+   "title": "Banks resolve difficulties, suspicions of cyberattacks remain",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "b20278fe9cad3020",
@@ -13581,29 +13598,6 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
-  },
-  {
-   "id": "352d4106f9cba2b6",
-   "source": "The Hacker News",
-   "region": "INT",
-   "lang": "en",
-   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "published": "2026-12-25T06:09:38+00:00",
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "summary": "Uma conta automatizada do projeto Eclipse Adoptium alterou o link de descarga para uma versão Linux do kit Java Eclipse Temurin 17, redirecionando-o para um alojamento externo durante pouco mais de quatro minutos. Investigadores descobriram que a listagem modificada continha assinaturas válidas geradas através da chave privada de assinatura do mercado do projeto. Este incidente ocorreu poucas horas depois de essa mesma chave e outros dados de integração contínua terem sido comprometidos numa fuga de informação. A situação afetou a integridade da distribuição oficial ao utilizar credenciais legítimas roubadas.",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
-   "points": [
-    "Uma conta bot alterou o link de descarga do Eclipse Temurin 17 para um site externo.",
-    "A alteração durou pouco mais de quatro minutos.",
-    "A listagem foi assinada com uma chave legítima recentemente divulgada numa fuga de dados.",
-    "O incidente comprometeu a segurança na distribuição de uma ferramenta Java amplamente utilizada."
-   ],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": true,
-   "why": "Importa porque demonstra como a fuga de chaves de assinatura legítimas permite a atacantes assinar software malicioso ou alterado, enganando os utilizadores.",
-   "todo": "Monitorize os sistemas de integração contínua, proteja chaves criptográficas sensíveis e revogue imediatamente credenciais comprometidas."
   }
  ]
 }

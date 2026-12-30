@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T19:22:48.071383+00:00",
+ "updated": "2026-12-30T19:44:21.119923+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -43,13 +43,13 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CERT/CC (Carnegie Mellon)",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -284,7 +284,7 @@
   {
    "source": "4gnews",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "CISO Advisor",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 3,
   "pending": 118,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,46 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "e9dc7c2a13c34163",
+   "source": "4gnews",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://4gnews.pt/seguranca-social-direta-esta-em-baixo-nesta-quarta-feira-30/",
+   "published": "2026-12-30T19:25:30+00:00",
+   "title": "Segurança Social Direta está em baixo nesta quarta-feira (30)",
+   "summary": "O portal da Segurança Social Direta sofreu uma falha que impediu o acesso de vários utilizadores às suas áreas pessoais e serviços. A plataforma apresentou uma mensagem de manutenção e gerou dezenas de queixas online, havendo relatos de problemas prolongados na consulta de processos. A entidade tinha alertado recentemente para possíveis dificuldades devido a atualizações nos sistemas. Esta indisponibilidade afeta a entrega de declarações, o acompanhamento de subsídios e a consulta de pagamentos.",
+   "image": "https://cdn.4gnews.pt/imagens/seguranca-social-direta-esta-em-baixo-nesta-quarta-feira-30-og.jpg",
+   "points": [
+    "Falha no portal da Segurança Social Direta impediu o acesso a serviços online.",
+    "Utilizadores depararam-se com avisos de manutenção e registaram dezenas de queixas.",
+    "A entidade havia avisado sobre possíveis dificuldades decorrentes de atualizações recentes nos sistemas.",
+    "A interrupção afetou a consulta de processos, pagamentos e o envio de declarações."
+   ],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": true,
+   "why": "A falha impede os cidadãos e empresas de aceder a serviços essenciais e prazos importantes na Segurança Social.",
+   "todo": "Guarde uma captura de ecrã com a data e hora da mensagem de erro para comprovar as dificuldades caso tenha prazos a cumprir."
+  },
+  {
+   "id": "373d762e06b6d269",
+   "source": "Público",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRzNtQjVvX0g4Q21aZGlWemgyRkhGZ3F2ZHN5d3RPQ3lVVS1tbU9ZSVlaZ1JxLXUwdV93aHgzQzNaUEtkeFFkUnN4Yk85SHRXVlVMWTExdkUzREtfNE4xNjY5VjNLTEZiOHV4cnI5d0pmcy1nbVlTUnA5dWNtbE0wX19udFg4NnkxaWZhWXJHV0NVNFhWLWlWa0xUQUp6a1RyTWd5MDJldkxxSGhsZnRGQ1JTdEx6SDZvVG5ocnkyTHlNY0tHRTlQcGMzZnFDZFZjSGhzTldWazB4NGktaVF3akJQMFI?oc=5",
+   "published": "2026-12-30T19:24:20+00:00",
+   "title": "Ciberataque a fornecedor de serviços informáticos afecta dezenas de instituições financeiras italianas",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "691dd2a5f4a7e576",
@@ -411,6 +451,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "aadcfafb34cac96c",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
+   "published": "2026-12-30T18:51:32+00:00",
+   "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+   "summary": "O estado do Wyoming declarou uma emergência cibernética após sofrer uma série de ataques coordenados aos seus sistemas estatais. Os incidentes, que começaram no início de dezembro e se intensificaram no Natal, envolveram intrusões assistidas por inteligência artificial e suspeitas de roubo de dados. O governador assinou a ordem executiva depois de empresas contratadas e servidores públicos terem sido visados por explorações de vulnerabilidades. A equipa tecnológica do estado trabalhou para conter as ocorrências e proteger os serviços afetados.",
+   "image": null,
+   "points": [
+    "O Wyoming tornou-se o quarto estado a declarar uma emergência cibernética num mês.",
+    "Ataques coordenados afetaram sistemas estatais, servidores web e o prestador financeiro CGI.",
+    "Incidente principal no dia de Natal levantou suspeitas de roubo de dados.",
+    "As autoridades reforçaram a segurança e mantêm os detalhes confidenciais para proteger os sistemas."
+   ],
+   "title_original": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+   "category": "IA",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como ataques sofisticados e coordenados conseguem paralisar infraestruturas governamentais críticas.",
+   "todo": "Monitorize regularmente os acessos aos sistemas críticos e mantenha planos de contingência atualizados para responder a intrusões em períodos festivos."
   },
   {
    "id": "11bc0e57f9964bf1",
@@ -1789,6 +1852,29 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "bb6d18169a654a91",
+   "source": "CISA Advisories",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-30T12:00:00+00:00",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "summary": "A CISA adicionou oito novas vulnerabilidades ao seu catálogo de falhas exploradas conhecidas, com base em evidências de exploração ativa. As fragilidades afetam produtos como consolas Trellix HX, software PaperCut NG/MF e VMware vCenter da Broadcom. Estas falhas representam riscos significativos e são frequentemente utilizadas por cibercriminosos como vetor de ataque. A diretiva BOD 26-04 obriga as agências federais a priorizarem a correção rápida destas brechas de segurança.",
+   "image": null,
+   "points": [
+    "CISA adicionou oito vulnerabilidades ativamente exploradas ao catálogo KEV.",
+    "As falhas afetam tecnologias da Trellix, PaperCut e Broadcom VMware.",
+    "A diretiva BOD 26-04 exige que agências federais priorizem a correção destas falhas de alto risco.",
+    "Explorações bem-sucedidas destas vulnerabilidades podem conceder total controlo dos ativos afetados."
+   ],
+   "title_original": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Ajuda as organizações a identificarem e priorizarem a correção de falhas que já estão a ser ativamente usadas por atacantes.",
+   "todo": "Consulte o catálogo da CISA e aplique imediatamente os patches de segurança disponíveis para os produtos afetados na sua infraestrutura."
   },
   {
    "id": "d182a9832202289e",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:23:11.441242+00:00",
+ "updated": "2026-12-30T15:45:19.335042+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -43,8 +43,8 @@
   },
   {
    "source": "Tecmundo",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "resposta sem notícias (feed vazio ou página HTML)"
   },
   {
    "source": "CISA Advisories",
@@ -64,7 +64,7 @@
   {
    "source": "BleepingComputer",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Krebs on Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -254,7 +254,7 @@
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -294,12 +294,12 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -344,10 +344,13 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 1,
-  "pending": 113,
-  "unenriched": 0,
-  "errors": []
+  "done": 0,
+  "pending": 117,
+  "unenriched": 4,
+  "errors": [
+   "gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  ]
  },
  "items": [
   {
@@ -373,6 +376,40 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "4002a00eb67f5a86",
+   "source": "BleepingComputer",
+   "region": "US",
+   "lang": "en",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "published": "2026-12-30T15:26:18+00:00",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Malware",
+   "translated": false,
+   "enriched": false,
+   "raw": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
+  },
+  {
+   "id": "88041659ff8a19bd",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "published": "2026-12-30T15:18:58+00:00",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by"
+  },
+  {
    "id": "6fc5c11243cd2bdc",
    "source": "Invezz",
    "region": "PT",
@@ -388,6 +425,23 @@
    "translated": false,
    "enriched": false,
    "no_ai": true
+  },
+  {
+   "id": "d134f9abde12c7ea",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "published": "2026-12-30T15:07:26+00:00",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg",
+   "points": [],
+   "title_original": null,
+   "category": "Vulnerabilidade",
+   "translated": false,
+   "enriched": false,
+   "raw": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the"
   },
   {
    "id": "3ae1feb403eb9b92",
@@ -433,6 +487,23 @@
    "enriched": true,
    "why": "Estes incidentes demonstram a vulnerabilidade de grandes empresas a ataques que comprometem dados sensíveis de clientes e parceiros.",
    "todo": "Monitorize as suas contas bancárias e comunicações por atividades suspeitas e ative a autenticação de dois fatores em todos os serviços."
+  },
+  {
+   "id": "446c6ce7b4474e90",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206911/cyber-crime/cybercrime-in-2026-an-industry-that-keeps-breaking-records.html",
+   "published": "2026-12-30T14:40:47+00:00",
+   "title": "Cybercrime in 2026: An Industry That Keeps Breaking Records",
+   "summary": "Cybercrime hit new records in 2026, with rising losses, ransomware attacks and AI-powered fraud turning it into a global industry. Cybercrime in 2026: An Industry That Keeps Breaking Records Cybercrime continued to expand in 2026, becoming a more organized and profitable business. The numbers tell a story of industrial-scale attacks, growing financial losses and criminals […]",
+   "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-66.png?resize=1536%2C1024&#038;ssl=1",
+   "points": [],
+   "title_original": null,
+   "category": "Ransomware",
+   "translated": false,
+   "enriched": false,
+   "raw": "Cybercrime hit new records in 2026, with rising losses, ransomware attacks and AI-powered fraud turning it into a global industry. Cybercrime in 2026: An Industry That Keeps Breaking Records Cybercrime continued to expand in 2026, becoming a more organized and profitable business. The numbers tell a story of industrial-scale attacks, growing financial losses and criminals increasingly using artificial intelligence to improve their operations. Ransomware, data theft, software vulnerabilities and online fraud remain central to an underground economy that operates across borders. The FBI reported that cybercrime cost victims $20.877 billion in 2025 , a 26% increase over the previous year. Its Internet Crime Complaint Center (IC3) received more than 1 million complaints , with an average reported loss of $20,699 per complaint. These figures, published in 2026, cover reported cases in the United States. The actual damage is likely higher because many victims never report incidents. Ransomware remained one of the biggest threats. According to Cyble’s 2026 Annual Threat Landscape Report , extortion groups listed 10,387 victims between December 2025 and November 2026 , a 64% increase year over year. This represents an average of almost 29 victims every day. The researchers also identified 95 new ransomware groups , while victims were reported in 152 countries. These figures reflect organizations named on criminal leak sites, rather than independently confirmed attacks. The same report highlights another worrying development: attackers exploited 1,679 software vulnerabilities , almost seven times the 241 recorded in the previous reporting period. Of these exploited flaws, 62% reportedly required no login, user interaction or particular technical skill. Criminals are increasingly"
   },
   {
    "id": "0ba41a3839be3194",
@@ -765,6 +836,23 @@
    "no_ai": true
   },
   {
+   "id": "9b19e4c3e66f4b76",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOdzN3RndYdFFOQ1Fmd1k2cUlHb2JfcWlvOHVRUzJmNUdWRzNiNmt5amhxTVNXR2FlV2JfeTlqb0paRWE0d1ZoZ3ZxbHRVLXliSExWVjlFb3lJZUVPOXJjelBOMDlXVExIVzdLVWFYS285ZHFwQXo4YlRQQnJHTFVoX1h5bEszaG4xcE55VFVjOGNaT3dFT2s4VWtqak94cDFYRG80emhoV0dOYlBCZ1BKS1JOSjJRZnNDbEw2VFhyVEc4bWNqbmwwdnNKT0xvaHZrcGxwcmpnVFNsenhhNUNvTGhNSFcwak8xMU8zVk5vWXlBM3NCdTRHNFJLc0wxT2EtYkNCQXJSLWt6YWRtLXIybjR3a2lDUXowOFlfdWhZdTBPNFNoV2JwcXlxczlJb3g3cDZlVC1KRWl2T2JZclB0M2YwTWhkTHRicklFdmx1Q2hLdlI4VDR6ZW5CV00yNENjTXU4alI1eEJUekRZUWE0SHQ3aW9Yd0tTcDA5ak1FbWFlVHdmUEk1NFA5b3JELUhoTS1jQWJCWGpaRFRvYzhj?oc=5",
+   "published": "2026-12-30T13:04:44+00:00",
+   "title": "Seguradora Crédito y Caución alvo de ciberataque em Portugal e Espanha",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "55975abdcf26e565",
    "source": "Pplware Segurança",
    "region": "PT",
@@ -968,6 +1056,23 @@
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVEhhNUJpTy1JbDdNYmpXelk3SkJFMmRHVjRweTFQNzdOc1pwdEVuUXR1Sjg1bW90RzF6cWJJWFBNSmx6bHkxalJSQTV1X0tIb0tyOXFwdHJHNHhIZ1RuTW8weHJHRmE5WTlBNzhrZnR0RnhuekVtQlFVSTRBQ2loaUFXSXZLM2VkdDIwQ2ROVUZBM0htdDRqaHU4cXZMZzlQVTJYdUNzSWotQmR1QmVVdG5JeUFBa0J0X04xQlBxcXA2V3FyVWZBdzl6dVM1Q1B1aVdmaVpTMkZlWGt6MEhQVUJLQ3l4U0ZLUF9VemxjM21PYkVJcWc?oc=5",
    "published": "2026-12-30T12:23:48+00:00",
    "title": "Ciberataques com IA, mais alvos e cada vez menos tempo para reagir: estamos preparados para o que 2027 pode trazer?",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "d182a9832202289e",
+   "source": "Correio da Manhã",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUUyVjJFQXJCZmlWLWdxdm83QUlxWmwwSm5Dck1MNGxKR24zRFVESXctLW9iaU1MNGlMdkxRTHp5WFpsZEtHNUt5S1otVWVNNVlmUWQxVk01bmdyTVFIOVpQNzhMVjAtTjRBREQxX1BWSGxlV3pReG9Zd2ZWYUI2NFBOUzJuS3JsZTFzQnI2bUpxTklpVC1OM2VhdmNtUVpoVGRFbG5wRU5NSmJ1NWc2NEluONIBrgFBVV95cUxPaU9kRUJmRjQxV1g0UjkxaVJkbjByN2lnN211SlZMcGpNZHhVb05yNlBoTFVpR2VsZVZjTGgzb3BycU56OVFuOWVCLTVYX1R4NHhxbGR0ejFqc0ZneHVQbTBadlAwMk9GWUwwaUZSd1VOSGlpUTUyY1premJQLVhxcFJ1dU1velBob0hseS16bENxU2FXWjgyT2pkWjFMNE52ZlRSRUs4X3hjcXcxOVE?oc=5",
+   "published": "2026-12-30T11:52:00+00:00",
+   "title": "Seguradora Crédito y Caución alvo de ciberataque em Portugal e Espanha",
    "summary": "",
    "image": null,
    "points": [],
@@ -14548,51 +14653,6 @@
    "enriched": true,
    "why": "Permite que atacantes não autenticados executem código diretamente nos servidores web através da ferramenta.",
    "todo": "Atualize imediatamente a ferramenta Adminer para a versão mais recente e verifique se utiliza a imagem Docker afetada para proceder à sua correção."
-  },
-  {
-   "id": "d8a2ff11941f5335",
-   "source": "DataBreaches.net",
-   "region": "US",
-   "lang": "en",
-   "link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-   "published": "2026-12-25T15:39:06+00:00",
-   "title": "Agência de pagamentos do Hospital da Universidade Nacional de Seul alvo de ciberataque com fuga de dados",
-   "summary": "A agência de processamento de pagamentos com cartão do Hospital da Universidade Nacional de Seul sofreu um ciberataque. Um intruso não autorizado conseguiu aceder ao sistema de comerciantes da Korea Payment Network, que presta serviços ao hospital. Este incidente resultou na divulgação não autorizada de informação pessoal de alguns pacientes. A falha de segurança foi tornada pública através de um aviso publicado no sítio web oficial do hospital.",
-   "image": null,
-   "points": [
-    "Alvo: Sistema de pagamentos do Hospital da Universidade Nacional de Seul.",
-    "O quê: Acederam sem autorização à rede da Korea Payment Network.",
-    "Impacto: Houve fuga de dados pessoais de vários pacientes."
-   ],
-   "title_original": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-   "category": "Fuga de dados",
-   "translated": true,
-   "enriched": true,
-   "why": "Mostra como a cadeia de fornecimento externa pode expor dados sensíveis de doentes através de ataques a parceiros tecnológicos.",
-   "todo": "Audite regularmente a segurança dos fornecedores externos e reforce o controlo de acessos aos sistemas de pagamento."
-  },
-  {
-   "id": "4a3ad37d1c0fc8ac",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "published": "2026-12-25T15:21:32+00:00",
-   "title": "Google descobre porta traseira com um ano no Anacron que afeta Debian, Ubuntu e Kali Linux",
-   "summary": "Investigadores de segurança da Google detetaram uma porta traseira introduzida há um ano nos pacotes Anacron de distribuições Linux como Debian, Ubuntu e Kali Linux. Esta falha permitia a agentes maliciosos com acessos limitados no sistema elevar os seus privilégios até ao nível de root. A descoberta afeta várias distribuições populares e representa um risco significativo para a integridade dos servidores e computadores afetados.",
-   "image": null,
-   "points": [
-    "Investigadores da Google detetaram uma porta traseira no Anacron.",
-    "A falha foi introduzida há cerca de um ano em sistemas Linux.",
-    "Permitia a atacantes com acessos limitados obter privilégios de root.",
-    "Afeta distribuições populares como Debian, Ubuntu e Kali Linux."
-   ],
-   "title_original": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "category": "Malware",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque a vulnerabilidade dava acesso total de root a utilizadores não autorizados em sistemas Linux amplamente utilizados.",
-   "todo": "Atualize imediatamente os pacotes afetados através dos repositórios oficiais da sua distribuição Linux."
   }
  ]
 }

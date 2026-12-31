@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T05:42:52.941924+00:00",
+ "updated": "2026-12-31T06:05:25.250560+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -345,7 +345,7 @@
  "translation": {
   "provider": "gemini",
   "done": 1,
-  "pending": 124,
+  "pending": 125,
   "unenriched": 0,
   "errors": []
  },
@@ -373,6 +373,29 @@
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
   },
   {
+   "id": "d9680ebe1b5d2928",
+   "source": "Help Net Security",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+   "published": "2026-12-31T06:00:49+00:00",
+   "title": "Chicane: Open-source deception proxy for AI attackers",
+   "summary": "A Manifold Security desenvolveu o Chicane, um proxy reverso de código aberto criado para se interpor entre aplicações web e agentes de inteligência artificial maliciosos. A ferramenta engana os atacantes ao fornecer credenciais falsas, APIs de engodo e confirmações simuladas de alterações bem-sucedidas. Enquanto os utilizadores legítimos acedem à aplicação real, os agentes de IA recebem respostas positivas falsas que os induzem em erro. Desta forma, o sistema protege os recursos sensíveis e desvia os atacantes dos alvos verdadeiros.",
+   "image": null,
+   "points": [
+    "A Manifold Security lançou o Chicane, um proxy reverso de código aberto.",
+    "A ferramenta intercepta agentes de IA maliciosos em aplicações web.",
+    "Responde a tentativas de ataque com dados falsos, credenciais e falsos sucessos.",
+    "Protege ficheiros sensíveis e desorienta os atacantes automatizados."
+   ],
+   "title_original": "Chicane: Open-source deception proxy for AI attackers",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque oferece uma nova linha de defesa baseada em engano especificamente direcionada para neutralizar agentes de inteligência artificial automatizados.",
+   "todo": "Considere avaliar ferramentas de engano e proxies de segurança para detetar e desviar tráfego automatizado malicioso nas suas aplicações web."
+  },
+  {
    "id": "a7f3b99c3569f7d8",
    "source": "Help Net Security",
    "region": "EU",
@@ -388,9 +411,9 @@
     "Credenciais roubadas mantêm-se ativas e indetetadas durante meses.",
     "As equipas de segurança enfrentam dificuldades para travar estas ameaças."
    ],
-   "title_original": "The identity security blind spots attackers are counting on",
+   "title_original": null,
    "category": "Phishing/Fraude",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Importa porque demonstra como os atacantes exploram falhas relacionadas com identidades e acessos para comprometer os sistemas das empresas.",
    "todo": "Reveja e restrinja as permissões dos utilizadores e agentes de IA, e reforce os processos de verificação de identidade e gestão de credenciais."

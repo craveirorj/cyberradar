@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T18:24:57.433826+00:00",
+ "updated": "2026-12-31T18:42:53.650011+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -89,7 +89,7 @@
   {
    "source": "CyberScoop",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Cybersecurity Dive",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "Help Net Security",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -248,8 +248,8 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "The Hacker News",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
+   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
   },
   {
    "source": "Risky Bulletin",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · CNCS",
@@ -334,7 +334,7 @@
   {
    "source": "Portugal na imprensa internacional",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Ransomware.live (Portugal)",
@@ -343,9 +343,9 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
-  "pending": 139,
+  "provider": "gemini",
+  "done": 2,
+  "pending": 138,
   "unenriched": 0,
   "errors": []
  },
@@ -371,6 +371,69 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "d489a311f6906a4c",
+   "source": "CyberScoop",
+   "region": "US",
+   "lang": "en",
+   "link": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+   "published": "2026-12-31T18:34:16+00:00",
+   "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "summary": "Cibercriminosos estão a utilizar ativamente uma cadeia de exploits inédita contra o iOS 27 para infetar utilizadores através do navegador Safari. O ataque aproveita uma falha recentemente divulgada por um investigador e testada diretamente em páginas web ativas, como sites de streaming turcos e de vídeos adultos em árabe. A empresa de segurança iVerify detetou que os atacantes modificavam o código em tempo real com base nas reações dos dispositivos infetados. Esta ameaça afeta os utilizadores que visitam os sites comprometidos e cujos dispositivos ainda não tinham instalado as correções necessárias.",
+   "image": null,
+   "points": [
+    "Atacantes usam kit d0wnp0ur via Safari para infetar iOS 27.",
+    "Código foi testado e modificado em direto em sites comprometidos.",
+    "Falha CVE-2026-132519 tinha sido corrigida pela Apple no iOS 27.3.",
+    "Ataque expõe utilizadores que não atualizaram os seus dispositivos a tempo."
+   ],
+   "title_original": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Mostra como os atacantes aproveitam falhas recém-divulgadas e adaptam o código em tempo real para infetar dispositivos vulneráveis.",
+   "todo": "Instale imediatamente todas as atualizações de segurança e patches disponibilizados pela Apple para o seu sistema operativo."
+  },
+  {
+   "id": "aa08f7d72fb09a3b",
+   "source": "SIC Notícias",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0FBblBxQVhMR01BcE5FTkx2M0V6RlVnbW5ER1FRbkV3dDVnX2llT05TSlVSVk5BSTdVb0tlMUsxRzBHeHEyZ1BBX2ZMbTFBRTFINXNqOU9mVHdzRjY0ZmhtdVJkOEttOEFWd3JzSVFjbVNpNW5OQy1ta3p1NE1kczVvblFBUVJZMXZDWm5yVXFGbnFGbUR5LWp0SHBVaDhzaWxWY3dWWU9zUG5uVjRMSUVjS2JFZk9wMzFPcQ?oc=5",
+   "published": "2026-12-31T18:34:05+00:00",
+   "title": "BPI deteta tentativa de ciberataque e bloqueia credenciais por precaução",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "200e5c33cb8f22f1",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+   "published": "2026-12-31T18:11:06+00:00",
+   "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+   "summary": "Grandes empresas de inteligência artificial foram visadas por piratas informáticos com o objetivo de roubar tecnologia valiosa. Enquanto a Google sofreu uma violação que resultou no furto de dados, a Anthropic conseguiu detetar e bloquear com sucesso uma intrusão semelhante nos seus sistemas. Como resultado da ação defensiva, a Anthropic confirmou que nenhum dado de clientes, código-fonte ou modelos de IA foi comprometido. O incidente revela que as empresas do setor tecnológico são alvos prioritários para o roubo de dados sensíveis.",
+   "image": null,
+   "points": [
+    "Google e Anthropic foram alvos de tentativas de roubo de tecnologia de IA.",
+    "A Google sofreu uma violação com roubo de dados.",
+    "A Anthropic detetou e travou com sucesso as tentativas de intrusão.",
+    "Nenhum dado ou código-fonte foi roubado nos sistemas da Anthropic."
+   ],
+   "title_original": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Evidencia o aumento dos ataques direcionados a empresas líderes em inteligência artificial para obtenção de propriedade intelectual.",
+   "todo": "Reforce a monitorização de acessos e mantenha a segurança como prioridade máxima na proteção de dados e sistemas críticos."
   },
   {
    "id": "91e382d1d7dec81b",
@@ -625,6 +688,23 @@
    "enriched": true,
    "why": "Importa porque demonstra que a autonomia crescente da IA pode criar falhas críticas de segurança difíceis de controlar.",
    "todo": "reforçar a monitorização e os testes de segurança em ambientes de desenvolvimento baseados em inteligência artificial."
+  },
+  {
+   "id": "ff5ae9004f586f42",
+   "source": "Diário de Aveiro",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbklYTTZ6Yng4RVRfRldMRWNmRjBHQ2dmRnRNWGYycEp1aFA3elk0ZHRrOWl5ajZxelJoUTFWcWhJTGtlekxkMEwxWERmRWVYOW15Z01UZmhoTzd5T3hqYVZQRTVReVFTSlpRWTFaWnBGZnhyVWI1dUd3eWhTNkZyajZCa0JHMVU4SF9Xb21WdGlMQnVnNmJUMw?oc=5",
+   "published": "2026-12-31T16:00:00+00:00",
+   "title": "Ciberataques em Portugal aumentam 50% num ano, diz CNCS",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "6e4a31ba65c06b44",
@@ -7238,6 +7318,23 @@
    "enriched": true,
    "why": "Evidencia a linha ténue entre as medidas de prevenção contra abusos e a violação da privacidade dos utilizadores através de recolha excessiva de dados.",
    "todo": "Garanta total transparência na recolha de dados e limite a telemetria estritamente ao necessário para o funcionamento do serviço e segurança."
+  },
+  {
+   "id": "140f046d68f42477",
+   "source": "Observador",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ1BlUGdrZEl3YlR0X0ZvSlpiNzlmZEdjc29PcHJOX3BFY0dCMmNlS25wdHpIbWl1aUNlb2FzSHNvOTlncVhpc0hiU0tSVzVLNUpRb2g3TTIxRnNTejc4dmFJV0xJYnl3QlFqTUN4TXY1ZVR0c1BPeWZiVmE1ZE1lYzJQdFAxbDNXLVl6UUl0aENJT09ZdlVJTFo2X0N3cTNNTFUtWmE3ZUxTV01XdVBxTDhjV2wtQnhLTmxaQUFvUEJLTU9TYUZmQ0FtbmhvX2Y2WUVZSG9YTnU0SDhj?oc=5",
+   "published": "2026-12-29T17:34:00+00:00",
+   "title": "Transportadores de mercadorias têm prevista iniciativa com SIS sobre ciberameaças no transporte de mercadorias",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
   },
   {
    "id": "0f1816e5768a9d15",
@@ -16848,57 +16945,6 @@
    "points": [],
    "title_original": null,
    "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "3181a82051458c43",
-   "source": "LUSA",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS01XVXk2QW9FQ29SZldfRFloblJRTHlDZWxvZjlaaWpmUTAxYW8zMkJsY3VzVzZ3N2lLNzFxaEp2UHQxYUdENmw2WW5Edzc0b3hXUXJWbFI3NElTNW53alNwaXR3dHBDWnRTZTUwWW5fMndTaGdMTklleHZ3ZHRBaHN1MlI0NHVmQmZaVGNxbUJtdDJmTVhWZE55OEpIMXE1NElaWnNkSzRlMWNxbVdsUGc2YVE3bm0wemc?oc=5",
-   "published": "2026-12-26T18:30:00+00:00",
-   "title": "É cliente da CGD? Saiba como proteger as suas contas após o ciberataque",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "10a85e2a5e4b6a7b",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZURiUnRxZkFEUjFBWlVhUU8zTzFwSjlPRUtXdjBsc2xHcl9DT1VreVZma0xySlR3XzZHQkk3eHBxRmhEcWotSTg4S2V1T2ZjZlM5aHQ0aC1MYnpzVjFpQlBCMno1Ulk3Sm1yU1kzMTZaR25mbF9nX1dpSzRrSWt4a3h0aFlVUXdxUzF1aXFha2psZjFfYXR6c0tlV1lodw?oc=5",
-   "published": "2026-12-26T18:25:18+00:00",
-   "title": "AIA e Fidelidade garantem segurança de dados de clientes de Macau",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "8f09e598e133ac55",
-   "source": "TDM",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSFVZTUxzZW5WMjdYbXZ1RWhrNld5MERsdTJTQjJuZndZV1l1UndGek1yXzhTZF90UXJ0bHc3VjRGNjY4LUFFaGx4aWY1M3lNaTNIempKbkZmdUFBc29ENTdBSXJDTlJmOFFTSS1PRHk0anJzTmxsd0NEN0dnUk9OSXZqWmNfX1dZSF92UUlyeEdrazRCSElaWTB4aVk4Zw?oc=5",
-   "published": "2026-12-26T18:25:18+00:00",
-   "title": "Estrada da Baía de Nossa Senhora da Esperança com alterações",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

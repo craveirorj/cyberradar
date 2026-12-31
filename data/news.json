@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T01:05:09.349731+00:00",
+ "updated": "2026-12-31T01:22:59.780489+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
+   "ok": true,
+   "added": 0
   },
   {
    "source": "SAPO Tek",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": false,
-   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
+   "ok": true,
+   "added": 1
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
+   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
   },
   {
    "source": "Risky Bulletin",
@@ -294,7 +294,7 @@
   {
    "source": "Google Notícias · ciberataque",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · cibersegurança",
@@ -304,7 +304,7 @@
   {
    "source": "Google Notícias · fuga de dados",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Google Notícias · dados à venda",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 122,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,52 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "928245ecb2eb8dae",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "published": "2026-12-31T01:14:13+00:00",
+   "title": "Piratas informáticos assistidos por IA abusaram da API de tickets do HaloPSA semanas antes da revelação do Halo2Shell",
+   "summary": "Uma operação apoiada por inteligência artificial explorou a funcionalidade anónima de criação de tickets no HaloPSA pouco antes de os detalhes da vulnerabilidade Halo2Shell se tornarem públicos. A atividade maliciosa utilizou o Numa, um agente de IA associado a um operador de fala russa, para aceder a websites. O incidente foi detetado no início de dezembro de 2026 através de pedidos anónimos direcionados à API do sistema. Embora tenha ocorrido uma intrusão automatizada, os dados específicos de impacto total não foram detalhadamente especificados além da exploração inicial.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+   "points": [
+    "Operador russo usou o agente de IA Numa para intrusões em sites.",
+    "Abuso da API de criação anónima de tickets no HaloPSA.",
+    "Ataque ocorreu dias antes da divulgação pública da falha Halo2Shell.",
+    "Registada atividade suspeita através de pedidos POST na API."
+   ],
+   "title_original": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "category": "Ataque/APT",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra como agentes de inteligência artificial estão a ser ativamente utilizados por cibercriminosos para automatizar e acelerar ataques explorando vulnerabilidades recém-descobertas.",
+   "todo": "Desative funcionalidades anónimas desnecessárias e aplique rapidamente as atualizações de segurança e correções disponibilizadas para o HaloPSA."
+  },
+  {
+   "id": "e3d2b9998f81b94e",
+   "source": "HackRead",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/",
+   "published": "2026-12-31T01:01:38+00:00",
+   "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+   "summary": "A Google confirmou que um cibercriminoso conseguiu roubar código-fonte pertencente aos modelos de inteligência artificial Gemini 4 Hydrogen e Carbon. O ataque informático concretizou-se através da exploração de uma vulnerabilidade relacionada com as credenciais de um funcionário. Apesar do roubo de propriedade intelectual ao nível do código, a empresa garantiu que os dados dos utilizadores não foram comprometidos. O incidente destaca os riscos contínuos associados à segurança das credenciais internas nas grandes tecnológicas.",
+   "image": null,
+   "points": [
+    "Cibercriminoso roubou código dos modelos Gemini 4 Hydrogen e Carbon.",
+    "Ataque executado através da exploração de credenciais de um colaborador.",
+    "A Google confirmou oficialmente a ocorrência da violação de segurança.",
+    "Os dados dos utilizadores permaneceram seguros e não foram afetados."
+   ],
+   "title_original": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque evidencia que mesmo as maiores empresas tecnológicas são vulneráveis a roubo de código-fonte através do comprometimento de credenciais de colaboradores.",
+   "todo": "Implemente autenticação multifator (MFA) robusta em todas as contas de colaboradores e reforce a monitorização de acessos a código sensível."
   },
   {
    "id": "e2218e4fc956d34f",
@@ -1891,6 +1937,23 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
+   "id": "723ad4b9b08cd108",
+   "source": "TradingView",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15bzlQSWVaN1oxYk9UQlNsaEU3ZWdRazNrWGQ3S2xvZHRsM1lxTE1pelJKVWx3cGs0YXRKczBkNFYwMVlJVGtsMDN5LWMtU2VHV0ZhQXFWNDN2WEtyd1oyRGEyQkI4UQ?oc=5",
+   "published": "2026-12-30T14:08:18+00:00",
+   "title": "Ações de cibersegurança sobem com investigação do FBI sobre código de IA do Google",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true
@@ -9291,6 +9354,23 @@
    "no_ai": true
   },
   {
+   "id": "06866b0756e0b719",
+   "source": "TDM",
+   "region": "PT",
+   "lang": "pt",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM193XzUxZ1JTYk5qV1pyOWFmNi1SRFZUbXk1NTRwNGc0UVdTSXJ4ZkYxMmxkc0pwcFBtZEpWcGtyUTV1ckp0OGc1RldWU2tKUjZJdDg2UE5RWUFJRmxVX3BnQ2owcjltcC1BcVM0WHdFMjY1em9oMlRabS1ZNmxVb1NpUEo3VWl1ZWxGZVkxN2hoZDhzS3NScFFEbjhVZw?oc=5",
+   "published": "2026-12-28T15:50:39+00:00",
+   "title": "Funcionário da DSF \"acedeu a dados pessoais de residente\"",
+   "summary": "",
+   "image": null,
+   "points": [],
+   "title_original": null,
+   "category": "Geral",
+   "translated": false,
+   "enriched": false,
+   "no_ai": true
+  },
+  {
    "id": "ef7a1a5b4d10f7c2",
    "source": "The Hacker News",
    "region": "INT",
@@ -15479,23 +15559,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXSVFyRG5lNkUyY3kyUm1XYmNuTDZkOUVjQS10elNUal8yd05LV2sxcUgtRkszQ1VmaDAtWFZnTlNTN3Fxdjk5NFdadHFTZkd1NG01amVLeG5pMGZOVWZ4Ym5SSkFaWVJ5Ml9UcWNIRldJTjR3Q0ZNbGJESEE?oc=5",
    "published": "2026-12-26T01:30:02+00:00",
    "title": "Ikea alerta para fuga de dados de clientes",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Fuga de dados",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "e1eaf0de07647517",
-   "source": "Funchal Notícias",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2RzY0MyNzdWSHo5U0pEV2hjZk0wMnRsbHY2STA3OHpwUFhwamdaMUM4cTdDM24zN3FmN08tRGdkNVk3YjNTYmxQQl9lMC0tY3FlWHZxVmhaYmh2akdBZmtTcS1zaDBUNGhHb2huWGJQQlNwTThUWjdUQTgxWThxd2paUkt3R2YyYzh6N3pON2pVTG4zNzh0ZVJjb2NubVFxZ0lkYjlSbzI3VjVTSHJPVkdXdjYyUQ?oc=5",
-   "published": "2026-12-26T01:16:02+00:00",
-   "title": "Fidelidade investiga alegada fuga de dados após contacto de grupo criminoso",
    "summary": "",
    "image": null,
    "points": [],

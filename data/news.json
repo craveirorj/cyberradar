@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:22:50.773788+00:00",
+ "updated": "2026-12-31T15:42:50.041340+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
@@ -24,7 +24,7 @@
   {
    "source": "SAPO Tek",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "WeLiveSecurity (ESET) PT",
@@ -154,7 +154,7 @@
   {
    "source": "Unit 42 (Palo Alto)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Threat Intelligence",
@@ -229,7 +229,7 @@
   {
    "source": "Security Affairs",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "WeLiveSecurity (ESET)",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -319,7 +319,7 @@
   {
    "source": "Google Notícias · burlas digitais",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · CNCS",
@@ -344,8 +344,8 @@
  ],
  "translation": {
   "provider": "gemini",
-  "done": 2,
-  "pending": 136,
+  "done": 1,
+  "pending": 137,
   "unenriched": 0,
   "errors": []
  },
@@ -443,12 +443,35 @@
     "A investigação focou-se em rastrear e descompilar campanhas EtherHiding entre várias redes.",
     "O método permite identificar carteiras de operadores e cargas maliciosas ativas."
    ],
-   "title_original": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "title_original": null,
    "category": "Malware",
-   "translated": true,
+   "translated": false,
    "enriched": true,
    "why": "Revela como o malware moderno abusa de tecnologias blockchain para ocultar operações e dificultar a deteção.",
    "todo": "Monitorize o tráfego de rede e adote soluções de segurança capazes de detetar comportamentos anómalos associados a infraestruturas descentralizadas."
+  },
+  {
+   "id": "cdf2bee05faba0c2",
+   "source": "Security Affairs",
+   "region": "EU",
+   "lang": "en",
+   "link": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+   "published": "2026-12-31T14:52:02+00:00",
+   "title": "CISA dos EUA adiciona falhas do Trellix, PaperCut e VMware vCenter ao catálogo de vulnerabilidades exploradas",
+   "summary": "A agência norte-americana CISA atualizou o seu catálogo de vulnerabilidades exploradas com várias falhas de segurança que afetam os produtos Trellix HX, PaperCut NG/MF e VMware vCenter. Verificaram-se ataques ativos por parte de cibercriminosos que exploraram estas vulnerabilidades em servidores expostos à Internet. Entre os casos mais graves encontram-se falhas de zero-day no Trellix HX e cadeias de exploração no PaperCut. O impacto destas falhas inclui a execução arbitrária de comandos e acessos indevidos aos sistemas afetados.",
+   "image": null,
+   "points": [
+    "A CISA adicionou vulnerabilidades do Trellix, PaperCut e VMware vCenter ao catálogo de explorações conhecidas.",
+    "Atacantes exploraram falhas de zero-day no Trellix HX e encadearam vulnerabilidades no PaperCut.",
+    "A falha CVE-2026-13403 no Trellix HX permite a execução arbitrária de comandos por atacantes não autenticados.",
+    "Os problemas afetam servidores ligados à Internet e comprometem a segurança dos sistemas empresariais."
+   ],
+   "title_original": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque estas falhas já estão a ser ativamente exploradas por atacantes contra servidores empresariais expostos.",
+   "todo": "Atualize imediatamente os softwares Trellix HX, PaperCut NG/MF e VMware vCenter para as versões corrigidas pelos fabricantes e restrinja o acesso direto destes servidores à Internet."
   },
   {
    "id": "59d1c9ef5fba9ffa",
@@ -16630,62 +16653,6 @@
    "points": [],
    "title_original": null,
    "category": "Ataque/APT",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "2f60e13c4ef555fb",
-   "source": "Leak.pt",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TRWF2eUpFUTU1dkJ3aFNXdk4waTF4REo5VTAzS29EUmJnWGpYMUtuemt2eDFaRENiRXBuZVFrZ205bEFiMU5kSVI1MUdFR1NpU3hrZzFySmRNSFBCWTVsOTNoeG44X0ZhaS01VA?oc=5",
-   "published": "2026-12-26T15:33:45+00:00",
-   "title": "O líder da Microsoft lançou um aviso sobre a inteligência artificial que convém levares a sério",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "IA",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
-  },
-  {
-   "id": "17a9de14ad22c338",
-   "source": "BleepingComputer",
-   "region": "US",
-   "lang": "en",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "published": "2026-12-26T15:32:34+00:00",
-   "title": "Coinbase confirma exploração no dia de Natal após levantamentos de criptomoedas de 80 milhões de dólares",
-   "summary": "A exchange de criptomoedas Coinbase confirmou que sofreu um ataque no dia de Natal, no qual atacantes exploraram uma vulnerabilidade na sua plataforma para roubar fundos corporativos. A confirmação surgiu após terem sido detetadas retiradas suspeitas de criptomoedas que ultrapassaram os 86 milhões de dólares. O incidente afetou diretamente a empresa, resultando na perda de valores significativos em ativos digitais.",
-   "image": null,
-   "points": [
-    "Atacantes exploraram uma falha na plataforma da Coinbase no dia de Natal.",
-    "Foram retirados mais de 86 milhões de dólares em criptomoedas de forma suspeita.",
-    "A Coinbase confirmou o roubo de fundos corporativos na sequência da vulnerabilidade."
-   ],
-   "title_original": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "category": "Vulnerabilidade",
-   "translated": true,
-   "enriched": true,
-   "why": "Importa porque demonstra como vulnerabilidades em plataformas financeiras podem resultar rapidamente no roubo de milhões em ativos digitais.",
-   "todo": "Monitorizar continuamente as transações e implementar correções de segurança imediatas nas plataformas de ativos digitais."
-  },
-  {
-   "id": "b695de366d0a20d1",
-   "source": "NST Online",
-   "region": "PT",
-   "lang": "en",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2luV0w5UlVtWG9wVE02T3hPQmpuTjFzcE1JTHNGeWZic1Z5ZnpYQXNDZ1hCamcxeTJjSTVBVHgxZWd5Y19qaEhiYlpuT01aVUdNeGdqT0d6REx1UUlMd19HTnc3SlNnZTROOVUtMkRUMlBSTjlfUFlfaHh2M3JrNTBRNHBQSnRUSHQ5QlhUMjA3WG5WYTRDaGdmTEV5QU1BWWNMS9IBqgFBVV95cUxQUkJ1cl84Qm54NHg5ZTlnZG1jMFNyWUtHaURyNnJzMi1xN2Q5RlY1dmxHQnFWZHhNLWdzMm03cnJfdUhFbk51andyaHpQeDZ1bUE2Zmx3c1J3NDdTaVVmeEI1NmdfQnJVb05sMWZWRHdEbXdVck5BZEFCRWgxZVVXS2xhdmFXSm9FM3RxYVIydGR0bXI0WTBWdjNac3ZmUEl1M1AybDR0dlVTdw?oc=5",
-   "published": "2026-12-26T15:30:10+00:00",
-   "title": "Cyberattacks could make cash king once again",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Geral",
    "translated": false,
    "enriched": false,
    "no_ai": true

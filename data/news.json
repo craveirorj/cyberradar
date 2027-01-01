@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T07:03:04.430721+00:00",
+ "updated": "2027-01-01T07:24:43.149121+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "source": "Check Point Research",
@@ -264,7 +264,7 @@
   {
    "source": "Securelist (Kaspersky)",
    "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://securelist.com/feed/"
+   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection("
   },
   {
    "source": "Risky Bulletin",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 2,
   "pending": 144,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,52 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "e11e4fb4ad53867b",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "published": "2027-01-01T07:02:29+00:00",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "summary": "A empresa Foxit foi alvo de um ciberataque coordenado que comprometeu sistemas como a sua Consola de Administração. Os atacantes aproveitaram uma vulnerabilidade de autorização entre inquilinos para entrar na consola e aceder a definições de integração de clientes e credenciais. O incidente veio no seguimento de relatos de inícios de sessão maliciosos em massa nas aplicações SSO da Foxit PDF. Como resultado, a empresa aconselha os utilizadores do Microsoft Entra a revogarem os segredos das aplicações afetadas.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+   "points": [
+    "A Foxit sofreu um ataque direcionado à sua Consola de Administração.",
+    "Atacantes exploraram uma falha de autorização entre inquilinos para roubar credenciais.",
+    "O incidente expôs definições de integração e dados de clientes.",
+    "Recomenda-se aos utilizadores do Microsoft Entra a revogação de segredos de aplicações."
+   ],
+   "title_original": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a intrusão expôs credenciais e definições de clientes, exigindo ações urgentes de segurança nas contas afetadas.",
+   "todo": "Revogue imediatamente os segredos das aplicações no Microsoft Entra e verifique os registos de atividade à procura de acessos anómalos."
+  },
+  {
+   "id": "2d88ff376e3e4e68",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "published": "2027-01-01T06:54:38+00:00",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "A plataforma de automação Zapier sofreu um incidente de segurança que expôs registos de clientes e dados de configuração. Um intruso utilizou a conta de um membro da equipa para aceder à ferramenta de análise Looker entre março e julho de 2026. Através dessa conta, o atacante abusou das permissões existentes para consultar dados de clientes e configurações de Zaps. O incidente poderá também ter comprometido chaves de API e tokens de acesso.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+   "points": [
+    "A Zapier sofreu um acesso não autorizado através de uma conta de colaborador.",
+    "O intruso utilizou a ferramenta Looker para consultar dados entre março e julho de 2026.",
+    "O incidente expôs registos de clientes e dados de configuração de Zaps.",
+    "Chaves de API e tokens de acesso podem ter sido comprometidos."
+   ],
+   "title_original": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "category": "Fuga de dados",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque a exposição de dados de clientes e potenciais credenciais de API coloca em risco a segurança dos processos automatizados das empresas.",
+   "todo": "Reveja e substitua chaves de API e tokens de acesso, e reforce a monitorização dos acessos às ferramentas internas."
   },
   {
    "id": "8b38d9f6c3104150",

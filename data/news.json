@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T02:22:36.754983+00:00",
+ "updated": "2027-01-02T02:43:57.057437+00:00",
  "sources": [
   {
    "source": "Segurança Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://seguranca-informatica.pt/feed/"
   },
   {
    "source": "IT Security",
@@ -18,8 +18,8 @@
   },
   {
    "source": "Exame Informática",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='visao.pt', port=443): Max retries exceeded with url: /exameinformatica/feed/ (Caused by ConnectTimeoutError(<HTTPS"
   },
   {
    "source": "SAPO Tek",
@@ -218,8 +218,8 @@
   },
   {
    "source": "The Register Security",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theregister.com/security/headlines.atom"
   },
   {
    "source": "Help Net Security",
@@ -248,13 +248,13 @@
   },
   {
    "source": "HackRead",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "415 Client Error: Unsupported Media Type for url: https://hackread.com/feed/"
   },
   {
    "source": "The Hacker News",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "source": "Check Point Research",
@@ -299,7 +299,7 @@
   {
    "source": "Google Notícias · cibersegurança",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "source": "Google Notícias · fuga de dados",
@@ -343,8 +343,8 @@
   }
  ],
  "translation": {
-  "provider": "nenhum",
-  "done": 0,
+  "provider": "gemini",
+  "done": 1,
   "pending": 139,
   "unenriched": 0,
   "errors": []
@@ -371,6 +371,29 @@
    "enriched": true,
    "why": "Ajuda as organizações a anteciparem-se aos cibercriminosos através da visibilidade sobre a sua própria infraestrutura.",
    "todo": "Considere participar em eventos de formação e sensibilização em cibersegurança para atualizar os conhecimentos da sua equipa."
+  },
+  {
+   "id": "6f107b622ae4a9c3",
+   "source": "The Hacker News",
+   "region": "INT",
+   "lang": "en",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "published": "2027-01-02T01:52:58+00:00",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "summary": "Foi detetado o primeiro kit de exploração conhecido a visar utilizadores do iOS 27, utilizado ativamente por atacantes através de sites comprometidos e do navegador Safari da Apple. O código malicioso, batizado de d0wnp0ur, baseia-se numa cadeia de exploração anterior designada sl0pra1n. Esta nova ameaça explora uma vulnerabilidade ativa identificada como CVE-2026-132519, permitindo infeções sem qualquer interação por parte da vítima.",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+   "points": [
+    "Atacantes usam o kit d0wnp0ur para infetar utilizadores do iOS 27.",
+    "A infeção ocorre através de sites comprometidos e do navegador Safari.",
+    "O ataque explora a vulnerabilidade CVE-2026-132519 sem exigir ação do utilizador.",
+    "A nova ameaça baseia-se na cadeia de exploração anterior sl0pra1n."
+   ],
+   "title_original": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "category": "Vulnerabilidade",
+   "translated": true,
+   "enriched": true,
+   "why": "Importa porque demonstra que os atacantes já conseguem explorar falhas zero-click em versões recentes do iOS através da simples navegação na web.",
+   "todo": "Mantenha o sistema operativo e o navegador Safari sempre atualizados com as correções de segurança mais recentes disponibilizadas pela Apple."
   },
   {
    "id": "5183465130d03851",
@@ -16947,23 +16970,6 @@
    "enriched": true,
    "why": "Importa porque permite a execução remota de comandos no sistema do utilizador apenas através da abertura de um ficheiro de texto.",
    "todo": "Atualize o Vim para a versão com o patch 9.2.1608 e evite abrir ficheiros de texto de origem desconhecida ou não信頼."
-  },
-  {
-   "id": "fb9bf7679175d798",
-   "source": "OrcaRouter",
-   "region": "PT",
-   "lang": "pt",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iRklxMnFGTnN5c3pKeTVIeUh5YUVmaGVPYzJ5MS1zU0JOeU96SnY1Qk9yb2p5QkFmdlZuam83VFZSUGo0aWhPSzJIT19LUXAybDVuc0RhVUdiZEhhMGhWcUJldWN5SGswTEE?oc=5",
-   "published": "2026-12-28T02:33:28+00:00",
-   "title": "CVE-2026-160651 no sshpiper: qualquer senha é aceita",
-   "summary": "",
-   "image": null,
-   "points": [],
-   "title_original": null,
-   "category": "Vulnerabilidade",
-   "translated": false,
-   "enriched": false,
-   "no_ai": true
   }
  ]
 }
